@@ -8,6 +8,258 @@
   ],
   "items": [
     {
+      "type": "site",
+      "category": "movie",
+      "title": "Batman: Knightfall - Part 1",
+      "text": "New on the movie shelf. Sealed DVD.",
+      "url": "/movies.html",
+      "image": "/images/batman-knightfall-part-1-dvd.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "John Fogerty - Legacy: The Creedence Clearwater Revival Years",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/john-fogerty-legacy-the-creedence-clearwater-revival-years-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Foreigner - Turning Back the Time",
+      "text": "New on the music shelf. Rock and Roll Hall of Fame collection.",
+      "url": "/music.html",
+      "image": "/images/foreigner-turning-back-the-time-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Creedence Clearwater Revival - Chronicle: The 20 Greatest Hits",
+      "text": "New on the music shelf. Barnes & Noble exclusive gold vinyl.",
+      "url": "/music.html",
+      "image": "/images/creedence-clearwater-revival-chronicle-the-20-greatest-hits-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Prince and the Revolution - Purple Rain",
+      "text": "New on the music shelf. Sealed vinyl.",
+      "url": "/music.html",
+      "image": "/images/prince-and-the-revolution-purple-rain-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze - Original Motion Picture Soundtrack",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/teenage-mutant-ninja-turtles-ii-the-secret-of-the-ooze-original-motion-picture-soundtrack-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Michael Jackson - Dangerous",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/michael-jackson-dangerous-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "David Bowie - The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "text": "New on the music shelf. Sealed remaster.",
+      "url": "/music.html",
+      "image": "/images/david-bowie-the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Warren Zevon - Excitable Boy",
+      "text": "New on the music shelf. Waterloo exclusive glow-in-the-dark vinyl.",
+      "url": "/music.html",
+      "image": "/images/warren-zevon-excitable-boy-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Linkin Park - Meteora",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/linkin-park-meteora-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Billy Joel - Greatest Hits Volume I & Volume II",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/billy-joel-greatest-hits-volume-i-volume-ii-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Teenage Mutant Ninja Turtles - Original Motion Picture Soundtrack",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/teenage-mutant-ninja-turtles-original-motion-picture-soundtrack-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Michael Jackson - Bad",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/michael-jackson-bad-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Cher - Love Hurts",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/cher-love-hurts-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Batman Forever - Soundtrack",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/batman-forever-soundtrack-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Bon Jovi - Slippery When Wet",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/bon-jovi-slippery-when-wet-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Aerosmith - Greatest Hits",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/aerosmith-greatest-hits-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Def Leppard - Hysteria",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/def-leppard-hysteria-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Eagles - Hotel California",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/eagles-hotel-california-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Phil Collins - Face Value",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/phil-collins-face-value-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Johnny Cash - The Essential Johnny Cash",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/johnny-cash-the-essential-johnny-cash-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Rod Stewart - Greatest Hits",
+      "text": "New on the music shelf. Walmart exclusive pink vinyl.",
+      "url": "/music.html",
+      "image": "/images/rod-stewart-greatest-hits-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Creed - Human Clay",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/creed-human-clay-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "AC/DC - Back in Black",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/ac-dc-back-in-black-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Johnny Cash - The Original Sun Sound of Johnny Cash",
+      "text": "New on the music shelf. 60th anniversary vinyl.",
+      "url": "/music.html",
+      "image": "/images/johnny-cash-the-original-sun-sound-of-johnny-cash-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Toby Keith - Should've Been a Cowboy",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/toby-keith-should-ve-been-a-cowboy-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Red Hot Chili Peppers - Californication",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/red-hot-chili-peppers-californication-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Alice in Chains - Dirt",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/alice-in-chains-dirt-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
       "type": "x",
       "title": "Game number 860 acquired",
       "text": "Happy Black Friday everyone! Game number 860 has been acquired. God of War for the PS4 is my latest pickup. I also picked up It's a Wonderful Life and White Christmas on 4K UHD.",
