@@ -1,4 +1,11 @@
 {
+  "excludeFromPurchases": [
+    {
+      "url": "/game/windows-arcade-pack-pc.html",
+      "title": "Windows Arcade Pack",
+      "reason": "Added to the site in the Nov 27, 2026 photo-dump catalog (PR #20), not a new purchase. RC confirmed Nov 28, 2026. Keep it on the PC shelf; do not put it in Latest Game Purchases or the Latest games card, and do not re-add it on a feed refresh."
+    }
+  ],
   "items": [
     {
       "type": "x",
@@ -54,14 +61,6 @@
       "text": "Single issues, graphic novels, and magazines added, including Nintendo Power #179.",
       "url": "/comics.html",
       "image": "/images/nintendo-power-179-magazine.webp",
-      "date": "2026-11-27"
-    },
-    {
-      "type": "site",
-      "title": "Windows Arcade Pack",
-      "text": "New on the PC shelf. Loose disc, WizardWorks.",
-      "url": "/game/windows-arcade-pack-pc.html",
-      "image": "/images/windows-arcade-pack-pc.webp",
       "date": "2026-11-27"
     },
     {
