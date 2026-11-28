@@ -591,7 +591,7 @@ a.score:hover::after,a.score:focus-visible::after{opacity:1}
 .hp-band-slat{background-image:repeating-linear-gradient(180deg,transparent 0 26px,rgba(0,0,0,.2) 26px 28px)}   /* slatwall */
 .hp-band-peg{background-image:radial-gradient(circle,rgba(0,0,0,.34) 0 1.5px,transparent 2px);background-size:22px 22px} /* pegboard */
 
-/* --- Latest Game Purchases + Latest Posts: box art standing on a shelf --- */
+/* --- Latest purchases (games, movies & TV, music) + Latest Posts: box art standing on a shelf --- */
 .ht-new{margin:0}
 .ht-purchases{margin:0 0 28px}
 .ht-purchases[hidden]{display:none}
@@ -1726,7 +1726,9 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       var n = dayOf(it.date);
       if (!it.title || !href || n == null || n > today) return;
       if (skip[href.toLowerCase()]) return;
-      var game = it.type === "purchase" || (it.type === "site" && /^\/game\//i.test(href));
+      var cat = String(it.category || "").toLowerCase().trim();
+      var game = cat === "game" || cat === "games" || it.type === "purchase" || ((it.type === "site" || !it.type) && /^\/game\//i.test(href));
+      if (cat === "movie" || cat === "music" || cat === "tv" || cat === "film") game = false;
       if (!game) return;
       rows.push({ it: it, href: href, n: n });
     });
@@ -1914,11 +1916,24 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
         <div class="hp-sign"><h2 class="ht-sh" id="htBuyH">Latest Game Purchases</h2></div>
         <div class="ht-row" id="htBuyRow"></div>
       </section>
+      <section class="ht-new ht-purchases" id="htMovieBuy" aria-labelledby="htMovieBuyH" hidden>
+        <div class="hp-sign"><h2 class="ht-sh" id="htMovieBuyH">Latest Movie &amp; TV Purchases</h2></div>
+        <div class="ht-row" id="htMovieBuyRow"></div>
+      </section>
+      <section class="ht-new ht-purchases" id="htMusicBuy" aria-labelledby="htMusicBuyH" hidden>
+        <div class="hp-sign"><h2 class="ht-sh" id="htMusicBuyH">Latest Music Purchases</h2></div>
+        <div class="ht-row" id="htMusicBuyRow"></div>
+      </section>
       <section class="ht-new" aria-labelledby="htNewH">
         <div class="hp-sign"><h2 class="ht-sh" id="htNewH">Latest Posts</h2></div>
         <!-- Filled from /data/new-this-week.json by the script right under this section.
-             New shelf adds (On the site cards that point at a /game/ page) go in Latest Game Purchases above.
-             Latest Posts keeps X posts and any other non-purchase items.
+             Purchase cards go in the three sections above: /game/ urls (and type
+             "purchase") in Latest Game Purchases, /movies.html and /tv.html in
+             Latest Movie & TV Purchases, /music.html in Latest Music Purchases.
+             An explicit category of game, movie, or music wins over the url.
+             Latest Posts keeps X posts, Substack, and other site news such as
+             trading cards, books, and comics. A url in excludeFromPurchases is
+             left out of every purchase row, even if it is still in items.
              The Daily Shelf card below is the evergreen fallback: it stays if the file is missing or no posts are fresh. -->
         <div class="ht-row" id="htRow">
           <a class="ht-card ht-daily" href="/daily.html"><span class="ht-cm ht-dailypix" aria-hidden="true"><i style="--c:#ff4b3e"></i><i style="--c:#5a8fd6"></i><i style="--c:#e0a33a"></i><i style="--c:#3a3f52"></i><i style="--c:#ff4b3e"></i><i style="--c:#3fbf6a"></i><i style="--c:#3a3f52"></i><i style="--c:#e0a33a"></i><i style="--c:#8f6fd6"></i><i style="--c:#ff4b3e"></i><i style="--c:#5a8fd6"></i><i style="--c:#3a3f52"></i><i style="--c:#3fbf6a"></i><i style="--c:#e0a33a"></i><i style="--c:#3a3f52"></i><i style="--c:#ff4b3e"></i></span><span class="ht-ctxt"><span class="ht-ck" id="htDailyKick">Daily Shelf</span><b class="ht-ch">Guess the game</b><span class="ht-cs">One pixelated photo off my shelf a day. Six guesses.</span></span></a>
@@ -1926,38 +1941,44 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       </section>
       <script>
 /* ============================================================================
-   LATEST GAME PURCHASES + LATEST POSTS
-   Both rows are drawn from /data/new-this-week.json
+   LATEST PURCHASES (GAMES, MOVIES & TV, MUSIC) + LATEST POSTS
+   All four rows are drawn from /data/new-this-week.json
 
    The file looks like this:
-     {"items":[{"type":"substack","title":"...","text":"...","url":"...","image":"","date":"2026-11-11"}]}
+     {"items":[{"type":"substack","title":"...","text":"...","url":"...","image":"","date":"2026-11-11","category":"movie"}]}
 
-     type   x | substack | site | game | purchase   (sets the small label on the card)
-     title  required
-     text   optional, a short line
-     url    optional. A full https link opens in a new tab, a /slash link stays on the site.
-     image  optional, a /slash path or https link. With no image the card gets a plain
-            sleeve, and a post from X gets a pull quote card instead.
-     date   required, YYYY-MM-DD
+     type      x | substack | site | game | purchase   (sets the small label on the card)
+     title     required
+     text      optional, a short line
+     url       optional. A full https link opens in a new tab, a /slash link stays on the site.
+     image     optional, a /slash path or https link. With no image the card gets a plain
+               sleeve, and a post from X gets a pull quote card instead.
+     date      required, YYYY-MM-DD
+     category  optional, game | movie | music. When set, it chooses the purchase row.
 
-   A new shelf add belongs in Latest Game Purchases when type is "purchase",
-   or when type is "site" and the url starts with /game/, unless that url is
-   listed in excludeFromPurchases (for catalog adds that are not new buys).
-   Other site news, X posts, Substack posts, and game announcements stay in
-   Latest Posts. An excluded url is left out of both rows, even if it is
-   still in items.
+   A new shelf add goes into a purchase row when:
+     - category is "game", "movie", or "music" (aliases: games, tv, movies, film, album), or
+     - type is "purchase" (treated as a game, for older items), or
+     - the url path starts with /game/, or is /movies.html, /tv.html, or /music.html
+       (or /movies/, /movie/, /tv/, /music/ if those pages are added later).
+   Other site news (cards, books, comics, shelf updates), X posts, Substack posts,
+   and game announcements stay in Latest Posts. A url listed in excludeFromPurchases
+   is left out of every purchase row and out of Latest Posts, even if it is still
+   in items. The Start here "Latest games" card stays games-only and also honors
+   that exclusion list.
 
    Newest first, six at most in each section. An item shows for 7 days after
    its date and then drops off by itself (dated Nov 8: still there Nov 15,
    gone Nov 16). A date that has not come yet stays hidden until that day.
-   Days are counted in Arizona time (UTC-7 all year).
+   Days are counted in Arizona time (UTC-7 all year). A purchase section with
+   nothing fresh stays hidden, same as Latest Game Purchases always has.
 
    Anything still set to TODO is treated as blank: a TODO url makes a card
    with no link, a TODO text is left off.
 
-   If the file will not load, or no purchases are fresh, Latest Game Purchases
-   stays hidden. If no posts are fresh, the Daily Shelf card that is already
-   in Latest Posts stays put, so that row is never empty.
+   If the file will not load, or no purchases of that kind are fresh, that
+   purchase section stays hidden. If no posts are fresh, the Daily Shelf card
+   that is already in Latest Posts stays put, so that row is never empty.
    ============================================================================ */
 (function(){
   var SRC = "/data/new-this-week.json", MAX = 6, DAYS = 7;
@@ -1976,7 +1997,11 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
   var row = document.getElementById("htRow");
   var buySec = document.getElementById("htBuy");
   var buyRow = document.getElementById("htBuyRow");
-  if ((!row && !buyRow) || !window.fetch) return;
+  var movieSec = document.getElementById("htMovieBuy");
+  var movieRow = document.getElementById("htMovieBuyRow");
+  var musicSec = document.getElementById("htMusicBuy");
+  var musicRow = document.getElementById("htMusicBuyRow");
+  if ((!row && !buyRow && !movieRow && !musicRow) || !window.fetch) return;
 
   var DAY = 864e5;
   var az = new Date(Date.now() - 7 * 3600e3);      /* Arizona wall clock, read with the UTC getters */
@@ -2002,11 +2027,28 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
     var u = link(it && it.url);
     return !!(u && skip[u.toLowerCase()]);
   }
-  function isPurchase(e){
-    if (isExcluded(e.it)) return false;
-    if (e.type === "purchase") return true;
-    if (e.type !== "site") return false;
-    return /^\/game\//i.test(link(e.it.url));
+  function pathOf(url){
+    var u = link(url);
+    if (!u) return "";
+    if (/^https?:/i.test(u)){
+      try { u = new URL(u).pathname; } catch (err) { return ""; }
+    }
+    return u.split("?")[0].split("#")[0].toLowerCase();
+  }
+  function purchaseKind(it){
+    if (isExcluded(it)) return "";
+    var cat = String((it && it.category) || "").toLowerCase().trim();
+    if (cat === "games") cat = "game";
+    if (cat === "tv" || cat === "movies" || cat === "film") cat = "movie";
+    if (cat === "album" || cat === "albums") cat = "music";
+    if (cat === "game" || cat === "movie" || cat === "music") return cat;
+    var typ = String((it && it.type) || "").toLowerCase();
+    if (typ === "purchase") return "game";
+    var p = pathOf(it && it.url);
+    if (/^\/game\//.test(p)) return "game";
+    if (p === "/movies.html" || p === "/tv.html" || /^\/movies\//.test(p) || /^\/movie\//.test(p) || /^\/tv\//.test(p)) return "movie";
+    if (p === "/music.html" || /^\/music\//.test(p) || /^\/album\//.test(p)) return "music";
+    return "";
   }
   function sleeve(type){
     var NS = "http://www.w3.org/2000/svg", box = el("span", "ht-cm ht-sleeve"), svg = null;
@@ -2088,16 +2130,23 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       fresh.push({ it: it, d: d, i: i, title: title, type: String(it.type || "").toLowerCase() });
     });
     fresh.sort(function(a, b){ return (b.d.n - a.d.n) || (a.i - b.i); });
-    var buys = [], posts = [];
+    var buckets = { game: [], movie: [], music: [], post: [] };
     fresh.forEach(function(e){
-      if (isExcluded(e.it)) return;
-      (isPurchase(e) ? buys : posts).push(e);
+      var kind = purchaseKind(e.it);
+      if (kind && buckets[kind]) buckets[kind].push(e);
+      else if (kind) buckets.post.push(e);
+      else if (!isExcluded(e.it)) buckets.post.push(e);
     });
-    if (buys.length && buySec && buyRow){
-      fill(buyRow, buys);
-      buySec.hidden = false;
+    function show(sec, rowEl, list){
+      if (list.length && sec && rowEl){
+        fill(rowEl, list);
+        sec.hidden = false;
+      }
     }
-    if (posts.length) fill(row, posts);             /* no fresh posts: the Daily Shelf card stays */
+    show(buySec, buyRow, buckets.game);
+    show(movieSec, movieRow, buckets.movie);
+    show(musicSec, musicRow, buckets.music);
+    if (buckets.post.length) fill(row, buckets.post); /* no fresh posts: the Daily Shelf card stays */
   }).catch(function(){});                            /* file missing or broken: purchases stay hidden, Daily Shelf stays */
 })();
       </script>
