@@ -17,6 +17,7 @@
     },
     {
       "type": "site",
+      "category": "movie",
       "title": "It's a Wonderful Life",
       "text": "New on the movie shelf. Sealed 4K Ultra HD.",
       "url": "/movies.html",
@@ -25,6 +26,7 @@
     },
     {
       "type": "site",
+      "category": "movie",
       "title": "White Christmas",
       "text": "New on the movie shelf. Sealed 70th Anniversary 4K Ultra HD with slipcover.",
       "url": "/movies.html",
@@ -65,6 +67,7 @@
     },
     {
       "type": "site",
+      "category": "movie",
       "title": "World Series Champions 2014: San Francisco Giants",
       "text": "New on the DVD shelf. Sealed.",
       "url": "/movies.html",
