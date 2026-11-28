@@ -1,10 +1,28 @@
 {
- "updated": "2026-11-28T08:57:39Z",
+ "updated": "2026-11-28T20:30:29Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
  },
  "youtube": [
+  {
+   "id": "CJwr4Cwa8JI",
+   "kind": "video",
+   "title": "Maximum Carnage on a real SNES and CRT",
+   "url": "https://www.youtube.com/watch?v=CJwr4Cwa8JI",
+   "thumb": "https://i.ytimg.com/vi/CJwr4Cwa8JI/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/CJwr4Cwa8JI/hqdefault.jpg",
+   "published": "2026-11-28T20:00:11Z"
+  },
+  {
+   "id": "46TjAjA_a8U",
+   "kind": "video",
+   "title": "5 Minutes of Retro Cartridge Clicks ASMR (NES, SNES, N64)",
+   "url": "https://www.youtube.com/watch?v=46TjAjA_a8U",
+   "thumb": "https://i.ytimg.com/vi/46TjAjA_a8U/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/46TjAjA_a8U/hqdefault.jpg",
+   "published": "2026-11-28T14:00:26Z"
+  },
   {
    "id": "zoYxUha7uMM",
    "kind": "video",
@@ -42,22 +60,31 @@
    "published": "2026-11-24T20:00:02Z"
   },
   {
-   "id": "vjw-iVsowVM",
-   "kind": "video",
-   "title": "Cliffhanger on a real SNES and CRT",
-   "url": "https://www.youtube.com/watch?v=vjw-iVsowVM",
-   "thumb": "https://i.ytimg.com/vi/vjw-iVsowVM/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/vjw-iVsowVM/hqdefault.jpg",
-   "published": "2026-11-23T20:00:26Z"
+   "id": "qcSxuCyLoA8",
+   "kind": "short",
+   "title": "Lethal Weapon on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/qcSxuCyLoA8",
+   "thumb": "https://i.ytimg.com/vi/qcSxuCyLoA8/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/qcSxuCyLoA8/hqdefault.jpg",
+   "published": "2026-11-28T19:00:20Z"
   },
   {
-   "id": "f7tmq-iNQOE",
-   "kind": "video",
-   "title": "Tetris, Zelda, and Frogger 2, playing on my real Game Boy and Game Boy Color",
-   "url": "https://www.youtube.com/watch?v=f7tmq-iNQOE",
-   "thumb": "https://i.ytimg.com/vi/f7tmq-iNQOE/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/f7tmq-iNQOE/hqdefault.jpg",
-   "published": "2026-11-22T05:31:54Z"
+   "id": "Z4NY7gjSkcg",
+   "kind": "short",
+   "title": "Retro Cartridge Clicks ASMR (NES, SNES, N64)",
+   "url": "https://www.youtube.com/shorts/Z4NY7gjSkcg",
+   "thumb": "https://i.ytimg.com/vi/Z4NY7gjSkcg/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/Z4NY7gjSkcg/hqdefault.jpg",
+   "published": "2026-11-28T18:09:40Z"
+  },
+  {
+   "id": "IDTDOo-JvSU",
+   "kind": "short",
+   "title": "Batman Beyond: Return of the Joker, title screen on a real N64",
+   "url": "https://www.youtube.com/shorts/IDTDOo-JvSU",
+   "thumb": "https://i.ytimg.com/vi/IDTDOo-JvSU/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/IDTDOo-JvSU/hqdefault.jpg",
+   "published": "2026-11-28T16:00:37Z"
   },
   {
    "id": "9IVLTyQGXUM",
@@ -85,83 +112,56 @@
    "thumb": "https://i.ytimg.com/vi/C1WXjn4lUSI/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/C1WXjn4lUSI/hqdefault.jpg",
    "published": "2026-11-27T22:49:59Z"
-  },
-  {
-   "id": "B5_u01fWtAk",
-   "kind": "short",
-   "title": "The Jungle Book on a real SNES",
-   "url": "https://www.youtube.com/shorts/B5_u01fWtAk",
-   "thumb": "https://i.ytimg.com/vi/B5_u01fWtAk/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/B5_u01fWtAk/hqdefault.jpg",
-   "published": "2026-11-27T19:00:07Z"
-  },
-  {
-   "id": "NOCRWNGMT9s",
-   "kind": "short",
-   "title": "Turok: Rage Wars, title screen on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/NOCRWNGMT9s",
-   "thumb": "https://i.ytimg.com/vi/NOCRWNGMT9s/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/NOCRWNGMT9s/hqdefault.jpg",
-   "published": "2026-11-27T16:00:25Z"
-  },
-  {
-   "id": "pnBnO5Ix63M",
-   "kind": "short",
-   "title": "LEGO Batman: Legacy of the Dark Knight, final hit on the Penguin",
-   "url": "https://www.youtube.com/shorts/pnBnO5Ix63M",
-   "thumb": "https://i.ytimg.com/vi/pnBnO5Ix63M/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/pnBnO5Ix63M/hqdefault.jpg",
-   "published": "2026-11-27T02:30:15Z"
   }
  ],
  "tiktok": [
   {
+   "id": "7713318365879684365",
+   "title": "Double Dragon II: The Revenge on NES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713318365879684365",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMUr2BKIi3YH9MBZN1BLBlAhIwIpsZfwAtiIK~tplv-tiktokx-origin.image?dr=9636&x-expires=1796068800&x-signature=8cN%2BM9FtKyjTV00jCQZHjOMAD%2Fo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796068800,
+   "published": "2026-11-28T20:14:39Z"
+  },
+  {
+   "id": "7713146416952085791",
+   "title": "Jungle Book on my SNES and a CRT. Mowgli in the jungle.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713146416952085791",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ociwIHALhQtpgrBAdeEF5OQT0iNvGerCkDYWeV~tplv-tiktokx-origin.image?dr=9636&x-expires=1796068800&x-signature=QFSNq87jJa9lPPTvuTR0z30HJ0U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796068800,
+   "published": "2026-11-28T09:07:24Z"
+  },
+  {
    "id": "7713001674192751886",
    "title": "Killer Instinct on my Super Nintendo and CRT",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713001674192751886",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/og4xiWaFBIACWvK2wkURlAiIAwAvytJI7oUZg~tplv-tiktokx-origin.image?dr=9636&x-expires=1796025600&x-signature=3ketw6rTRFGZ6XPL6cCCB2YvLms%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796025600,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/og4xiWaFBIACWvK2wkURlAiIAwAvytJI7oUZg~tplv-tiktokx-origin.image?dr=9636&x-expires=1796068800&x-signature=CLF%2FUnNos8n56tAoXeWElJQmw8E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796068800,
    "published": "2026-11-27T23:45:44Z"
   },
   {
    "id": "7713000730180750605",
    "title": "Army Men: Sarge's Heroes, Green vs Tan on my N64 and CRT",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713000730180750605",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ooSBCn2AIhxDwt5UBfcVWpfUCVDFKFErgQ8QPY~tplv-tiktokx-origin.image?dr=9636&x-expires=1796025600&x-signature=2KxIPTCZ0FT6CJbD%2By0OhEfseVQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796025600,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ooSBCn2AIhxDwt5UBfcVWpfUCVDFKFErgQ8QPY~tplv-tiktokx-origin.image?dr=9636&x-expires=1796068800&x-signature=afeT5b%2FuLObQbq8uiWCoPnBgdAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796068800,
    "published": "2026-11-27T23:42:04Z"
-  },
-  {
-   "id": "7712545744946810126",
-   "title": "Mad Max on a real NES",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7712545744946810126",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oopRpJiIIBw1yuhfDdipI3Uyg5ujKBAIBADKBy~tplv-tiktokx-origin.image?dr=9636&x-expires=1796025600&x-signature=gZU4p%2F1UFnRsz5NRTBA8PCLDYdA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796025600,
-   "published": "2026-11-26T18:16:30Z"
   },
   {
    "id": "7711866853739580685",
    "title": "WCW Mayhem, Sting vs The Hitman on a real N64 and CRT",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7711866853739580685",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAdDFB0fgC2t404GIBCiEf4BSDBmrIAZUDUVgv~tplv-tiktokx-origin.image?dr=9636&x-expires=1796025600&x-signature=EKTnzmB7QY%2BoC2tsAAy3TFqSrlk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796025600,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAdDFB0fgC2t404GIBCiEf4BSDBmrIAZUDUVgv~tplv-tiktokx-origin.image?dr=9636&x-expires=1796068800&x-signature=fe65sOhO8xv6MwSjQc7XvOCpOTQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796068800,
    "published": "2026-11-24T22:22:03Z"
   },
   {
    "id": "7711864525133319438",
    "title": "Penguin rolls into the boss fight in a giant duck, a nod to his duck ride in Batman Returns. Who remembers that one?",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7711864525133319438",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYAJieCGvA4WG8eQBoDIANFIDOGLQubMseflO4~tplv-tiktokx-origin.image?dr=9636&x-expires=1796025600&x-signature=JAA6Gte%2BUdCvTP9B7lO9IJLvTAc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796025600,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYAJieCGvA4WG8eQBoDIANFIDOGLQubMseflO4~tplv-tiktokx-origin.image?dr=9636&x-expires=1796068800&x-signature=TktkZ8lM2Z8gdOEqP%2BP83godecQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796068800,
    "published": "2026-11-24T22:13:01Z"
-  },
-  {
-   "id": "7711864219158842637",
-   "title": "Ready 2 Rumble Boxing on a real N64 and CRT",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7711864219158842637",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okDJDE0BuICBVF5CfS6fknQ7zFOpBVgtGrIgAD~tplv-tiktokx-origin.image?dr=9636&x-expires=1796025600&x-signature=2p5kbe0%2FDXnbJDJIpiYIhYhkuMo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796025600,
-   "published": "2026-11-24T22:11:49Z"
   }
  ]
 }
