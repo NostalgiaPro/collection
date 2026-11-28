@@ -1694,8 +1694,10 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       </div>
       <script>
 /* Newest shelf adds, from /data/new-this-week.json. A purchase, or a site item
-   whose link is a game page. Newest first, three at most. No seven-day cutoff,
-   so the card keeps the latest ones after they leave Latest Game Purchases. */
+   whose link is a game page, unless its url is listed in excludeFromPurchases
+   (catalog adds that are not new buys). Newest first, three at most. No
+   seven-day cutoff, so the card keeps the latest ones after they leave
+   Latest Game Purchases. */
 (function(){
   var box = document.getElementById("htLatest");
   if (!box || !window.fetch) return;
@@ -1713,11 +1715,17 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
   }
   fetch("/data/new-this-week.json").then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
     if (!d || !d.items) return;
+    var skip = {};
+    (d.excludeFromPurchases || []).forEach(function(x){
+      var u = link(x && x.url);
+      if (u) skip[u.toLowerCase()] = true;
+    });
     var rows = [];
     d.items.forEach(function(it){
       var href = link(it.url);
       var n = dayOf(it.date);
       if (!it.title || !href || n == null || n > today) return;
+      if (skip[href.toLowerCase()]) return;
       var game = it.type === "purchase" || (it.type === "site" && /^\/game\//i.test(href));
       if (!game) return;
       rows.push({ it: it, href: href, n: n });
@@ -1933,8 +1941,11 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
      date   required, YYYY-MM-DD
 
    A new shelf add belongs in Latest Game Purchases when type is "purchase",
-   or when type is "site" and the url starts with /game/. Other site news,
-   X posts, Substack posts, and game announcements stay in Latest Posts.
+   or when type is "site" and the url starts with /game/, unless that url is
+   listed in excludeFromPurchases (for catalog adds that are not new buys).
+   Other site news, X posts, Substack posts, and game announcements stay in
+   Latest Posts. An excluded url is left out of both rows, even if it is
+   still in items.
 
    Newest first, six at most in each section. An item shows for 7 days after
    its date and then drops off by itself (dated Nov 8: still there Nov 15,
@@ -1986,7 +1997,13 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
     if (text != null) e.textContent = text;
     return e;
   }
+  var skip = {};
+  function isExcluded(it){
+    var u = link(it && it.url);
+    return !!(u && skip[u.toLowerCase()]);
+  }
   function isPurchase(e){
+    if (isExcluded(e.it)) return false;
     if (e.type === "purchase") return true;
     if (e.type !== "site") return false;
     return /^\/game\//i.test(link(e.it.url));
@@ -2056,6 +2073,11 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
   }
 
   fetch(SRC, { cache: "no-cache" }).then(function(r){ return r.ok ? r.json() : null; }).then(function(data){
+    skip = {};
+    ((data && Array.isArray(data.excludeFromPurchases)) ? data.excludeFromPurchases : []).forEach(function(x){
+      var u = link(x && x.url);
+      if (u) skip[u.toLowerCase()] = true;
+    });
     var fresh = [];
     ((data && Array.isArray(data.items)) ? data.items : []).forEach(function(it, i){
       if (!it) return;
@@ -2067,7 +2089,10 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
     });
     fresh.sort(function(a, b){ return (b.d.n - a.d.n) || (a.i - b.i); });
     var buys = [], posts = [];
-    fresh.forEach(function(e){ (isPurchase(e) ? buys : posts).push(e); });
+    fresh.forEach(function(e){
+      if (isExcluded(e.it)) return;
+      (isPurchase(e) ? buys : posts).push(e);
+    });
     if (buys.length && buySec && buyRow){
       fill(buyRow, buys);
       buySec.hidden = false;
