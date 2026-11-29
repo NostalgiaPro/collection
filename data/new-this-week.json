@@ -8,6 +8,24 @@
   ],
   "items": [
     {
+      "type": "site",
+      "category": "movie",
+      "title": "Friday the 13th 8-Movie Collection",
+      "text": "New on the movie shelf. Sealed Blu-ray.",
+      "url": "/movies.html",
+      "image": "/images/friday-the-13th-8-movie-collection-blu-ray.webp",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "Rocky Heavyweight Collection",
+      "text": "New on the movie shelf. Sealed Blu-ray.",
+      "url": "/movies.html",
+      "image": "/images/rocky-heavyweight-collection-blu-ray.webp",
+      "date": "2026-11-29"
+    },
+    {
       "type": "x",
       "title": "Game room upgrade: Big Lip Radio hat",
       "text": "My game room just got a massive upgrade. There's now a Big Lip Radio hat in it.",
