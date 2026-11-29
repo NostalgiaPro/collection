@@ -464,7 +464,9 @@ def main():
     extra = []
     if os.path.exists(os.path.join(sd.ROOT, "console")):
         extra = sorted("/console/" + f for f in os.listdir(os.path.join(sd.ROOT, "console")) if f.endswith(".html"))
-    extra += [f"/game/{old}.html" for old in sorted(REDIRECTS)]
+    # Redirect stubs stay on disk (written above, and kept so they are not
+    # deleted) so old links still work. They are not listed in the sitemap:
+    # a sitemap URL that meta-refreshes is a Search Console "Page with redirect".
     write_sitemap([g["slug"] for g in games], extra)
     print(f"{len(games)} game pages, {sum(1 for g in games if posts.get(g['slug']))} with X posts, "
           f"{sum(1 for g in games if mentions.get(g['slug']))} on lists, {len(reviews)} reviewed, "
