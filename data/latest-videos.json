@@ -1,10 +1,19 @@
 {
- "updated": "2026-11-28T22:30:40Z",
+ "updated": "2026-11-29T08:51:48Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
  },
  "youtube": [
+  {
+   "id": "R1P_QOOS9Zs",
+   "kind": "video",
+   "title": "Doom on a real SNES and CRT, ASMR, no talking",
+   "url": "https://www.youtube.com/watch?v=R1P_QOOS9Zs",
+   "thumb": "https://i.ytimg.com/vi/R1P_QOOS9Zs/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/R1P_QOOS9Zs/hqdefault.jpg",
+   "published": "2026-11-29T00:00:20Z"
+  },
   {
    "id": "CJwr4Cwa8JI",
    "kind": "video",
@@ -51,22 +60,13 @@
    "published": "2026-11-25T20:00:05Z"
   },
   {
-   "id": "o9G7QLy0AFE",
-   "kind": "video",
-   "title": "Disney's The Jungle Book on a real SNES and CRT",
-   "url": "https://www.youtube.com/watch?v=o9G7QLy0AFE",
-   "thumb": "https://i.ytimg.com/vi/o9G7QLy0AFE/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/o9G7QLy0AFE/hqdefault.jpg",
-   "published": "2026-11-24T20:00:02Z"
-  },
-  {
-   "id": "GOdJkEOKYBw",
+   "id": "pLMDzntHgV8",
    "kind": "short",
-   "title": "Blues Brothers 2000, Elwood in prison on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/GOdJkEOKYBw",
-   "thumb": "https://i.ytimg.com/vi/GOdJkEOKYBw/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/GOdJkEOKYBw/hqdefault.jpg",
-   "published": "2026-11-28T22:00:01Z"
+   "title": "NBA Jam 2000, First quarter on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/pLMDzntHgV8",
+   "thumb": "https://i.ytimg.com/vi/pLMDzntHgV8/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/pLMDzntHgV8/hqdefault.jpg",
+   "published": "2026-11-29T04:30:37Z"
   },
   {
    "id": "1rrzVY8xnnY",
@@ -119,49 +119,49 @@
    "id": "7713318365879684365",
    "title": "Double Dragon II: The Revenge on NES",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713318365879684365",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMUr2BKIi3YH9MBZN1BLBlAhIwIpsZfwAtiIK~tplv-tiktokx-origin.image?dr=9636&x-expires=1796076000&x-signature=JojGCWsuoeSMphgv4D7K5Q6pLVA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796076000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMUr2BKIi3YH9MBZN1BLBlAhIwIpsZfwAtiIK~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=H2gZCad%2BzhlstOFY14wHbpwh204%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796112000,
    "published": "2026-11-28T20:14:39Z"
   },
   {
+   "id": "7713148379324271885",
+   "title": "Getting a tracker on an angry polar bear in Arctic World. Would you sneak up from behind too?",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713148379324271885",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o806WVuEpsQiCW6rAtCQVNIFMfQe2mCSDDYBgM~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=YZHSoF9SVp%2BPsWPBrrjiu5Z9JJo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796112000,
+   "published": "2026-11-28T09:15:01Z"
+  },
+  {
+   "id": "7713147974708251917",
+   "title": "Hudson's Adventure Island on a real NES and CRT",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713147974708251917",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okXHBf5LDDYrFc9CLKEmpEI4CBSIOePgphVXtA~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=Jp2V3entJoJxTi3C8Chj3f5RkcU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796112000,
+   "published": "2026-11-28T09:13:27Z"
+  },
+  {
    "id": "7713147675549388045",
-   "title": "Facing Nomo in Ken Griffey Jr. baseball on the N64. Who was the toughest pitcher in this game?",
+   "title": "Major League Baseball Featuring Ken Griffey Jr., at bat against Nomo on a real N64 and CRT",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713147675549388045",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0A8AmHhAicNMBUBI1iB9yf2IAp9w1kJBpK35K~tplv-tiktokx-origin.image?dr=9636&x-expires=1796076000&x-signature=WfspknMO9K6eR5cHgxKL3djGaMQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796076000,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0A8AmHhAicNMBUBI1iB9yf2IAp9w1kJBpK35K~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=rQbXE%2Fo3QmWdrsnu1f8sewC0oS4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796112000,
    "published": "2026-11-28T09:12:17Z"
   },
   {
    "id": "7713146416952085791",
    "title": "Jungle Book on my SNES and a CRT. Mowgli in the jungle.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713146416952085791",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ociwIHALhQtpgrBAdeEF5OQT0iNvGerCkDYWeV~tplv-tiktokx-origin.image?dr=9636&x-expires=1796076000&x-signature=LO6tCulUKLh%2FgdQRRZNbOgo4Tt8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796076000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ociwIHALhQtpgrBAdeEF5OQT0iNvGerCkDYWeV~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=SSir6AcCb9sAs0gUtZ5yxZfUQFA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796112000,
    "published": "2026-11-28T09:07:24Z"
   },
   {
    "id": "7713001674192751886",
    "title": "Killer Instinct on my Super Nintendo and CRT",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713001674192751886",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/og4xiWaFBIACWvK2wkURlAiIAwAvytJI7oUZg~tplv-tiktokx-origin.image?dr=9636&x-expires=1796076000&x-signature=KQ6EN9eC1%2FBYdRkx%2BUfsvFprjBQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796076000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/og4xiWaFBIACWvK2wkURlAiIAwAvytJI7oUZg~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=IGv9xI0dy4lZvfpB0GG%2BYc%2Fqd4w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796112000,
    "published": "2026-11-27T23:45:44Z"
-  },
-  {
-   "id": "7713000730180750605",
-   "title": "Army Men: Sarge's Heroes, Green vs Tan on my N64 and CRT",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713000730180750605",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ooSBCn2AIhxDwt5UBfcVWpfUCVDFKFErgQ8QPY~tplv-tiktokx-origin.image?dr=9636&x-expires=1796076000&x-signature=IHPVXxe1yig5NG8HCz3B6%2BWe2Vk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796076000,
-   "published": "2026-11-27T23:42:04Z"
-  },
-  {
-   "id": "7711864525133319438",
-   "title": "Penguin rolls into the boss fight in a giant duck, a nod to his duck ride in Batman Returns. Who remembers that one?",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7711864525133319438",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYAJieCGvA4WG8eQBoDIANFIDOGLQubMseflO4~tplv-tiktokx-origin.image?dr=9636&x-expires=1796076000&x-signature=hTtYldce9uVrpSuxfZYywolTV70%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796076000,
-   "published": "2026-11-24T22:13:01Z"
   }
  ]
 }
