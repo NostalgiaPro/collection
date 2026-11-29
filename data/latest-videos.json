@@ -1,10 +1,19 @@
 {
- "updated": "2026-11-29T08:51:48Z",
+ "updated": "2026-11-29T20:49:55Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
  },
  "youtube": [
+  {
+   "id": "ocOzdyNzGQo",
+   "kind": "video",
+   "title": "The LEGO Penguin Quoted Batman Returns and Frank Reynolds",
+   "url": "https://www.youtube.com/watch?v=ocOzdyNzGQo",
+   "thumb": "https://i.ytimg.com/vi/ocOzdyNzGQo/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/ocOzdyNzGQo/hqdefault.jpg",
+   "published": "2026-11-29T20:00:36Z"
+  },
   {
    "id": "R1P_QOOS9Zs",
    "kind": "video",
@@ -51,22 +60,40 @@
    "published": "2026-11-26T20:00:02Z"
   },
   {
-   "id": "RV3VnyPIzEI",
-   "kind": "video",
-   "title": "Lethal Weapon on a real SNES and CRT",
-   "url": "https://www.youtube.com/watch?v=RV3VnyPIzEI",
-   "thumb": "https://i.ytimg.com/vi/RV3VnyPIzEI/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/RV3VnyPIzEI/hqdefault.jpg",
-   "published": "2026-11-25T20:00:05Z"
+   "id": "I4dgtg-hIz8",
+   "kind": "short",
+   "title": "Jaws, cart in, title, then the map on my NES",
+   "url": "https://www.youtube.com/shorts/I4dgtg-hIz8",
+   "thumb": "https://i.ytimg.com/vi/I4dgtg-hIz8/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/I4dgtg-hIz8/hqdefault.jpg",
+   "published": "2026-11-29T20:30:31Z"
   },
   {
-   "id": "pLMDzntHgV8",
+   "id": "dx8wgR-bWHw",
    "kind": "short",
-   "title": "NBA Jam 2000, First quarter on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/pLMDzntHgV8",
-   "thumb": "https://i.ytimg.com/vi/pLMDzntHgV8/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/pLMDzntHgV8/hqdefault.jpg",
-   "published": "2026-11-29T04:30:37Z"
+   "title": "Mario is Missing, Luigi in the city on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/dx8wgR-bWHw",
+   "thumb": "https://i.ytimg.com/vi/dx8wgR-bWHw/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/dx8wgR-bWHw/hqdefault.jpg",
+   "published": "2026-11-29T19:00:22Z"
+  },
+  {
+   "id": "uIIg4zJytqA",
+   "kind": "short",
+   "title": "Ready 2 Rumble Boxing, Fight on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/uIIg4zJytqA",
+   "thumb": "https://i.ytimg.com/vi/uIIg4zJytqA/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/uIIg4zJytqA/hqdefault.jpg",
+   "published": "2026-11-29T17:30:20Z"
+  },
+  {
+   "id": "hz_iVfOQ1aI",
+   "kind": "short",
+   "title": "Army Men: Sarge's Heroes, Green vs Tan on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/hz_iVfOQ1aI",
+   "thumb": "https://i.ytimg.com/vi/hz_iVfOQ1aI/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/hz_iVfOQ1aI/hqdefault.jpg",
+   "published": "2026-11-29T16:00:37Z"
   },
   {
    "id": "1rrzVY8xnnY",
@@ -85,33 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/Z4NY7gjSkcg/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/Z4NY7gjSkcg/hqdefault.jpg",
    "published": "2026-11-28T18:09:40Z"
-  },
-  {
-   "id": "IDTDOo-JvSU",
-   "kind": "short",
-   "title": "Batman Beyond: Return of the Joker, title screen on a real N64",
-   "url": "https://www.youtube.com/shorts/IDTDOo-JvSU",
-   "thumb": "https://i.ytimg.com/vi/IDTDOo-JvSU/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/IDTDOo-JvSU/hqdefault.jpg",
-   "published": "2026-11-28T16:00:37Z"
-  },
-  {
-   "id": "9IVLTyQGXUM",
-   "kind": "short",
-   "title": "GoldenEye 007 on a real N64",
-   "url": "https://www.youtube.com/shorts/9IVLTyQGXUM",
-   "thumb": "https://i.ytimg.com/vi/9IVLTyQGXUM/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/9IVLTyQGXUM/hqdefault.jpg",
-   "published": "2026-11-28T02:30:39Z"
-  },
-  {
-   "id": "cDY-tVSHBmc",
-   "kind": "short",
-   "title": "Deadly Arts on a real N64",
-   "url": "https://www.youtube.com/shorts/cDY-tVSHBmc",
-   "thumb": "https://i.ytimg.com/vi/cDY-tVSHBmc/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/cDY-tVSHBmc/hqdefault.jpg",
-   "published": "2026-11-28T01:00:22Z"
   }
  ],
  "tiktok": [
@@ -119,49 +119,49 @@
    "id": "7713318365879684365",
    "title": "Double Dragon II: The Revenge on NES",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713318365879684365",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMUr2BKIi3YH9MBZN1BLBlAhIwIpsZfwAtiIK~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=H2gZCad%2BzhlstOFY14wHbpwh204%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796112000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMUr2BKIi3YH9MBZN1BLBlAhIwIpsZfwAtiIK~tplv-tiktokx-origin.image?dr=9636&x-expires=1796155200&x-signature=8fWJxPu73gGxjOq78tM9NXx8Qsw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796155200,
    "published": "2026-11-28T20:14:39Z"
+  },
+  {
+   "id": "7713149604526673166",
+   "title": "I still have Bram Stoker's Dracula for the SNES. Sony Imagesoft put this one out in 1993.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713149604526673166",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIAIAnqh0iYpdBUAI1iB8OfrIycHw5wFBpKLbK~tplv-tiktokx-origin.image?dr=9636&x-expires=1796155200&x-signature=wfdVhtIiAbcCuj15DqM056Q6du4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796155200,
+   "published": "2026-11-28T09:19:47Z"
+  },
+  {
+   "id": "7713149128066223373",
+   "title": "Cliffhanger on my SNES and a CRT. The snow stage in Cliffhanger.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713149128066223373",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIESIAIB4PAKIiwgaIn4qASAa0lzzHciqiUUa~tplv-tiktokx-origin.image?dr=9636&x-expires=1796155200&x-signature=tBX2KjKg8FGo4PrbFlWHQblkYPs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796155200,
+   "published": "2026-11-28T09:17:56Z"
   },
   {
    "id": "7713148379324271885",
    "title": "Getting a tracker on an angry polar bear in Arctic World. Would you sneak up from behind too?",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713148379324271885",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o806WVuEpsQiCW6rAtCQVNIFMfQe2mCSDDYBgM~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=YZHSoF9SVp%2BPsWPBrrjiu5Z9JJo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796112000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o806WVuEpsQiCW6rAtCQVNIFMfQe2mCSDDYBgM~tplv-tiktokx-origin.image?dr=9636&x-expires=1796155200&x-signature=df4W3bQiqw%2Be28ClS0rjmbBu%2FHs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796155200,
    "published": "2026-11-28T09:15:01Z"
   },
   {
    "id": "7713147974708251917",
    "title": "Hudson's Adventure Island on a real NES and CRT",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713147974708251917",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okXHBf5LDDYrFc9CLKEmpEI4CBSIOePgphVXtA~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=Jp2V3entJoJxTi3C8Chj3f5RkcU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796112000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okXHBf5LDDYrFc9CLKEmpEI4CBSIOePgphVXtA~tplv-tiktokx-origin.image?dr=9636&x-expires=1796155200&x-signature=jkkg1gdfD3ESir8HPkCC2wwCBxc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796155200,
    "published": "2026-11-28T09:13:27Z"
   },
   {
    "id": "7713147675549388045",
    "title": "Major League Baseball Featuring Ken Griffey Jr., at bat against Nomo on a real N64 and CRT",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713147675549388045",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0A8AmHhAicNMBUBI1iB9yf2IAp9w1kJBpK35K~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=rQbXE%2Fo3QmWdrsnu1f8sewC0oS4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796112000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0A8AmHhAicNMBUBI1iB9yf2IAp9w1kJBpK35K~tplv-tiktokx-origin.image?dr=9636&x-expires=1796155200&x-signature=R3ivjhplP8AbhiXUJrVfTykHG4A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796155200,
    "published": "2026-11-28T09:12:17Z"
-  },
-  {
-   "id": "7713146416952085791",
-   "title": "Jungle Book on my SNES and a CRT. Mowgli in the jungle.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713146416952085791",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ociwIHALhQtpgrBAdeEF5OQT0iNvGerCkDYWeV~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=SSir6AcCb9sAs0gUtZ5yxZfUQFA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796112000,
-   "published": "2026-11-28T09:07:24Z"
-  },
-  {
-   "id": "7713001674192751886",
-   "title": "Killer Instinct on my Super Nintendo and CRT",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713001674192751886",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/og4xiWaFBIACWvK2wkURlAiIAwAvytJI7oUZg~tplv-tiktokx-origin.image?dr=9636&x-expires=1796112000&x-signature=IGv9xI0dy4lZvfpB0GG%2BYc%2Fqd4w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796112000,
-   "published": "2026-11-27T23:45:44Z"
   }
  ]
 }
