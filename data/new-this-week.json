@@ -10,6 +10,33 @@
     {
       "type": "site",
       "category": "movie",
+      "title": "National Lampoon's Christmas Vacation",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/national-lampoon-s-christmas-vacation-4k-ultra-hd.webp",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "The Matrix",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/the-matrix-4k-ultra-hd.webp",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "The Super Mario Galaxy Movie",
+      "text": "New on the movie shelf. Sealed Collector's Edition 4K Ultra HD with slipcover.",
+      "url": "/movies.html",
+      "image": "/images/the-super-mario-galaxy-movie-4k-ultra-hd.webp",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "site",
+      "category": "movie",
       "title": "Friday the 13th 8-Movie Collection",
       "text": "New on the movie shelf. Sealed Blu-ray.",
       "url": "/movies.html",
