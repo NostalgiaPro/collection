@@ -167,7 +167,7 @@ a{color:var(--link)}
 .sponsors{background:linear-gradient(#0a2c9e,#0b37b8 40%,#0a2c9e);padding:4px 6px 10px;border-bottom:4px solid #fff}
 .sponsors h2{margin:0 0 4px;color:#fff;font:400 11px/1 var(--body);letter-spacing:.3px}
 .sponsors h2 b{font-weight:bold}
-.sp{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:center}
+.sp{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:center}
 .sp a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:70px;text-decoration:none;font-family:var(--round);font-weight:700;text-align:center;line-height:1;transition:transform .15s}
 .sp a:hover{transform:scale(1.06) rotate(-2deg)}
 .sp-np{flex-direction:row!important;gap:2px}.sp-np img{width:52px}.sp-np span{color:#fff;font-size:15px;text-shadow:2px 2px 0 #c0141c}
@@ -178,6 +178,7 @@ a{color:var(--link)}
 .sp-play{width:34px;height:24px;background:#ff0000;border-radius:7px;position:relative;border:2px solid #fff}
 .sp-play::after{content:"";position:absolute;left:12px;top:5px;border-left:10px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent}
 .sp-tt span{color:#fff;font-size:22px;text-shadow:-2px -2px 0 #25f4ee,2px 2px 0 #fe2c55}
+.sp-ig span{color:#fff;font-size:16px;text-shadow:-2px -2px 0 #f77737,2px 2px 0 #c13584}
 .sp-merch span{color:#9bff3f;font-size:21px;text-shadow:2px 2px 0 #0b3a00,-1px -1px 0 #fff}.sp-merch b{color:#fff;font-size:14px;background:#e8161f;padding:2px 8px;border-radius:3px;margin-top:3px}
 
 /* Footer */

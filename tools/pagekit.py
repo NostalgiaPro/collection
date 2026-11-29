@@ -158,10 +158,11 @@ FOOT_CSS = """  .elsewhere{margin:44px 0 0;padding:18px 18px 20px;background:var
 
 def elsewhere(lead="Watch the ASMR shorts, get the weekly roundup, or play the free arcade."):
     """The "More from The Nostalgia Pro" box: every channel in one place."""
-    ext = ' target="_blank" rel="noopener"'
+    ext = ' target="_blank" rel="me noopener"'
     items = [
         (cfg.YOUTUBE_URL, "YouTube", "ASMR shorts on real hardware", "#ff3b30", ext),
         (cfg.TIKTOK_URL, "TikTok", "The same shorts, every day", "#25f4ee", ext),
+        (cfg.INSTAGRAM_URL, "Instagram", "The same shorts, as Reels", "#e1306c", ext),
         (cfg.SUBSTACK_URL, "Substack", "Free weekly roundup", "#ff6719", ext),
         (cfg.MERCH_URL, "Merch", "Tees, hats and desk stuff", "#ffd166", ext),
         ("/arcade/", "Arcade", "Free games, no ads, no login", "#3fbf6a", ""),
