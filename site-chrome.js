@@ -12,6 +12,7 @@
     var bar = document.createElement("div");
     bar.className = "shopbar shopbar-site";
     bar.innerHTML =
+      '<div class="shopbar-row">' +
       '<p class="wordmark"><a href="/"><img src="/images/np-script.webp" width="1800" height="748" alt="The Nostalgia Pro"></a></p>' +
       '<details class="shopmenu"><summary>Menu</summary>' +
       '<nav class="shopnav" aria-label="Primary">' +
@@ -20,7 +21,7 @@
         '<a href="/#npGame">Game</a>' +
         '<a href="https://nostalgiapro-shop.fourthwall.com/" target="_blank" rel="noopener">Merch</a>' +
         '<a href="/#videos">Videos</a>' +
-        '<a href="#npEras">Time Machine</a>' +
+        '<a href="/time-machine.html">Time Machine</a>' +
       '</nav></details>' +
       '<div class="ht-social shop-soc" role="navigation" aria-label="Nostalgia Pro elsewhere">' +
         '<a class="ht-soc" href="https://x.com/NostalgiaPro" target="_blank" rel="noopener" aria-label="X">X</a>' +
@@ -28,10 +29,25 @@
         '<a class="ht-soc" href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube">YT</a>' +
         '<a class="ht-soc" href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener" aria-label="TikTok">Tik</a>' +
         '<a class="ht-soc" href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener" aria-label="Instagram">IG</a>' +
-      '</div>';
-    var host = header && header.parentNode ? header.parentNode : document.body;
-    if (header) host.insertBefore(bar, header);
+      '</div></div>';
+    var anchor = document.querySelector(".wrap, .page, .crt-frame");
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(bar, anchor);
     else document.body.insertBefore(bar, document.body.firstChild);
+    var arcade = document.querySelector("header.hd");
+    if (arcade && anchor) {
+      arcade.hidden = true;
+      var banner = document.createElement("header");
+      banner.className = "pagehead";
+      banner.innerHTML =
+        '<h1>Arcade</h1><p class="standfirst">Free games. No ads. No login.</p>' +
+        '<nav class="arcade-links" aria-label="Arcade">' +
+          '<a href="/arcade/trophies/">Trophies</a>' +
+          '<a href="https://tally.so/r/rDDJJl" target="_blank" rel="noopener">Feedback</a>' +
+          '<a href="/privacy.html">Privacy</a>' +
+          '<a href="https://nostalgiapro-shop.fourthwall.com/pages/donate" target="_blank" rel="noopener">Support</a>' +
+        '</nav>';
+      anchor.insertBefore(banner, anchor.firstChild);
+    }
     if (header && !header.classList.contains("hd") && !play) header.classList.add("pagehead");
     document.body.classList.add(play ? "np-play" : "np-sub");
     var d = bar.querySelector(".shopmenu");
