@@ -1,6 +1,22 @@
 # Store reference notes
 
-Peak-era look, roughly 1985–2000. Logos on the pages are drawn in SVG and CSS from these descriptions. No trademark image files are copied or hotlinked. Where a brand never published a hex code, the value below is the nearest match from the cited source, or an unofficial interpretation called out as such.
+Peak-era look, roughly 1985–2000. The store signs are the historical logo files from Wikimedia Commons, saved under `assets/stores/`. This is a fan tribute page. Where a brand never published a hex code, the value below is the nearest match from the cited source, or an unofficial interpretation called out as such.
+
+## Logo files
+
+| Store | File in the repo | Commons file |
+| --- | --- | --- |
+| Blockbuster | `assets/stores/blockbuster.svg` | [File:Blockbuster logo.svg](https://commons.wikimedia.org/wiki/File:Blockbuster_logo.svg) |
+| Toys “R” Us | `assets/stores/toys-r-us.svg` | [File:Logo Toys R Us.svg](https://commons.wikimedia.org/wiki/File:Logo_Toys_R_Us.svg) (the 1998–2007 mark: one line, backwards R inside a blue star) |
+| Fry’s | `assets/stores/frys.svg` | [File:Fry s Electronics.svg](https://commons.wikimedia.org/wiki/File:Fry_s_Electronics.svg) |
+| RadioShack | `assets/stores/radioshack.svg` | [File:Radio Shack 1974 logo.svg](https://commons.wikimedia.org/wiki/File:Radio_Shack_1974_logo.svg) (used 1974–1994) |
+| Tower Records | `assets/stores/tower.svg` | [File:Tower Records logo.svg](https://commons.wikimedia.org/wiki/File:Tower_Records_logo.svg) |
+| Sam Goody | `assets/stores/sam-goody.svg` | [File:Sam Goody logo (c. 1940s-1980s).svg](https://commons.wikimedia.org/wiki/File:Sam_Goody_logo_(c._1940s-1980s).svg) |
+| Kmart | `assets/stores/kmart.svg` | [File:Kmart logo 1990s.svg](https://commons.wikimedia.org/wiki/File:Kmart_logo_1990s.svg) |
+
+The Kmart file’s artwork was shifted outside its viewBox, which cut the top of the K. The saved copy only moves that artwork back inside the viewBox. The drawing is otherwise the Commons file.
+
+Babbage’s has no retail-logo file on Commons (searched the file namespace for the store name). The page uses a red mall awning with the name in type, and says so only in this note.
 
 ## Blockbuster Video
 
