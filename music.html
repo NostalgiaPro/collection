@@ -140,9 +140,9 @@
 
   /* Record bins. Yellow printed wall, condensed sign, wood crates. */
   body{
-    background-color:#ffe14a;color:#1a120c;
-    background-image:radial-gradient(rgba(0,0,0,.14) .6px, transparent .75px);
-    background-size:4px 4px;
+    background-color:#f3efe6;color:#1a120c;
+    background-image:radial-gradient(rgba(0,0,0,.06) .5px, transparent .7px);
+    background-size:3px 3px;
   }
   body::before{display:none}
   .wrap{background:transparent}
@@ -150,7 +150,7 @@
   .wordmark img{
     width:min(480px,88vw);margin:0 auto;display:block;
     background:transparent;mix-blend-mode:normal;
-    filter:drop-shadow(3px 3px 0 #7a1020);
+    filter:drop-shadow(2px 2px 0 rgba(0,0,0,.28));
   }
   h1,.bin-sign{
     font-family:Anton,sans-serif;font-weight:400;
@@ -158,15 +158,15 @@
     color:#c8102e;line-height:.85;
   }
   .bin-sign{
-    display:block;width:100vw;max-width:100vw;
-    margin:0 calc(50% - 50vw);padding:4px 8px 8px;
-    background:transparent;color:#c8102e;
-    font-size:clamp(52px,13vw,148px);
+    display:block;width:min(860px,calc(100% - 8px));
+    margin:8px auto;padding:8px 12px 10px;
+    background:#ffe14a;color:#c8102e;
+    font-size:clamp(48px,11vw,120px);
     text-align:center;
-    text-shadow:4px 4px 0 #1a120c, -2px 0 0 #fff4c2;
-    border-top:8px solid #c8102e;border-bottom:8px solid #c8102e;
+    text-shadow:3px 3px 0 #1a120c;
+    border:3px solid #1a120c;
   }
-  h1{font-size:clamp(28px,5vw,44px);margin:10px 0 0;text-shadow:2px 2px 0 #1a120c}
+  h1{font-size:clamp(26px,4vw,36px);margin:10px 0 0;text-shadow:none;color:#1a120c}
   .standfirst{color:#1a120c;font-family:"Special Elite",serif}
   .navbtn{
     min-height:44px;border:2px solid #1a120c;border-radius:0;
@@ -174,19 +174,19 @@
     font-family:Anton,sans-serif;font-size:15px;letter-spacing:.06em;
     box-shadow:2px 2px 0 #1a120c;
   }
-  .navbtn.here{background:#c8102e;border-color:#1a120c;color:#ffe14a}
+  .navbtn.here{background:#ffe14a;border-color:#1a120c;color:#1a120c}
   #q{background:#f6f0e4;color:#1a120c;border:3px solid #1a120c;border-radius:0;font-family:"Special Elite",serif}
   .scores{
     border:2px solid #1a120c;background-color:#f6f0e4;border-radius:0;
     background-image:radial-gradient(rgba(0,0,0,.12) .5px, transparent .65px);
-    background-size:3px 3px;box-shadow:4px 4px 0 #c8102e;
+    background-size:3px 3px;box-shadow:none;
   }
   .score{background:transparent}
   .score b,.score span{font-family:"Special Elite",serif;color:#1a120c}
   .shelfhead{
     background:#f6f0e4;border:2px solid #1a120c;border-radius:0;
     width:max-content;min-width:160px;margin:10px 0 0 12px;
-    box-shadow:3px 0 0 #c8102e;
+    box-shadow:none;
   }
   .shelfhead h2{font-family:Anton,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1a120c}
   .shelfhead p{font-family:"Special Elite",serif;color:#1a120c}
