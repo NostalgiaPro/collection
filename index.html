@@ -1796,74 +1796,143 @@ a.pv-label:hover{color:var(--hot)}
 }
 </style>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Special+Elite&display=swap" rel="stylesheet">
 <style>
-/* Parts counter. Original lettering. The logo sits on a black plate so it cannot bleed into the sign. */
-html body{background:#111;color:#f6f3ee}
-html body::before{display:none}
+/* Parts counter. Printed ink, not a flat red slab. */
+html body{background:#12080a;color:#f6f1e8}
+html body::before{
+  display:block;opacity:1;
+  background-color:transparent;
+  background-image:radial-gradient(rgba(255,255,255,.05) .7px, transparent .85px);
+  background-size:4px 4px;
+}
 .wrap{position:relative;z-index:1}
 .dir-a .da-nav{background:#111}
 .dir-a .da-links > a,.dir-a .ht-soc,.dir-a .ht-tmbtn,.dir-a .hp-qhint{color:#f6f3ee}
 .dir-a .da-links > a:hover{color:#ffd0d0}
 .dir-a .da-hero{
-  background:#e10600;
+  background-color:#c81018;
+  background-image:radial-gradient(rgba(0,0,0,.28) .75px, transparent .9px);
+  background-size:4px 4px;
   width:100vw;max-width:100vw;
   margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);
-  padding:14px 16px 18px;
-  box-shadow:inset 0 -14px 0 #111;
+  padding:18px 16px 22px;
+  box-shadow:5px 0 0 #4a0508, inset 0 -16px 0 #12080a;
 }
 .dir-a .hp-hero-mid{width:min(860px,100%);position:relative;z-index:2}
 .dir-a .wordmark,.dir-a .hp-hero-mid .wordmark{
-  background:#111;line-height:0;overflow:hidden;
-  width:min(560px,100%);margin:0 auto;padding:10px 16px 6px;
+  background:transparent;line-height:0;overflow:visible;
+  width:min(460px,92%);margin:0 auto;padding:0;
   position:relative;z-index:2;
 }
 .dir-a .wordmark img,.dir-a .hp-hero-mid .wordmark img{
-  mix-blend-mode:normal;background:#111;
+  mix-blend-mode:normal;background:transparent;
   display:block;width:100%;max-width:100%;height:auto;
-  position:relative;z-index:2;
+  filter:drop-shadow(3px 3px 0 #4a0508);
 }
 .pc-board{
-  background:#111;margin:12px auto 0;padding:12px 14px 14px;
+  background:#16080a;margin:10px auto 0;padding:14px 14px 16px;
   width:min(720px,100%);position:relative;z-index:3;
+  border:3px solid #ff3b2e;box-shadow:4px 4px 0 #4a0508;
+}
+.pc-board::before{
+  content:"";display:block;height:12px;margin:0 0 10px;
+  background:radial-gradient(circle,#ff5a4a 3px, transparent 3.4px) center / 16px 12px repeat-x;
 }
 .pc-sign,.dir-a .hp-hero-mid h1{
   margin:0;position:relative;z-index:3;
-  font-family:"Arial Black",Impact,sans-serif;
-  font-style:italic;font-weight:900;letter-spacing:-.03em;
-  color:#e10600;text-shadow:none;line-height:.88;background:transparent;
+  font-family:Bungee,sans-serif;font-style:normal;font-weight:400;
+  letter-spacing:.01em;color:#ff3b2e;line-height:.95;background:transparent;
+  text-shadow:2px 0 0 #5a100c, -2px 0 0 #ffd2c2;
 }
-.pc-sign{font-size:clamp(26px,4.5vw,44px);text-transform:uppercase}
-.dir-a .hp-hero-mid h1{font-size:clamp(32px,6vw,64px);margin:4px 0 0}
+.pc-sign{font-size:clamp(22px,4vw,40px);text-transform:uppercase}
+.dir-a .hp-hero-mid h1{font-size:clamp(26px,5.2vw,52px);margin:6px 0 0}
 .pc-card{
-  display:grid;gap:4px;width:min(440px,100%);margin:14px auto 0;padding:12px 14px 14px;
-  background:#f7f1e6;color:#111;text-align:left;
-  border:3px solid #111;border-top:14px solid #e10600;
-  box-shadow:7px 8px 0 #111;transform:rotate(-1.5deg);position:relative;z-index:3;
+  display:grid;gap:4px;width:min(420px,100%);margin:14px auto 0;padding:14px 14px 16px;
+  background-color:#f4efe2;color:#1a120c;text-align:left;
+  background-image:radial-gradient(rgba(0,0,0,.16) .55px, transparent .7px);
+  background-size:3px 3px;
+  border:2px solid #1a120c;border-top:12px solid #c81018;
+  box-shadow:5px 5px 0 #1a120c;transform:rotate(-1.2deg);position:relative;z-index:3;
 }
-.pc-card b{font-family:"Arial Black",Impact,sans-serif;font-style:italic;font-size:clamp(22px,4vw,30px);color:#e10600}
-.pc-card span{font-size:15px;line-height:1.35}
+.pc-card b{font-family:Bungee,sans-serif;font-style:normal;font-weight:400;font-size:clamp(18px,3.4vw,26px);color:#c81018;text-shadow:2px 2px 0 #1a120c}
+.pc-card span{font-family:"Special Elite",serif;font-size:16px;line-height:1.35}
 .dir-a .searchbar{
-  background:#2a2a2a;
-  border-top:16px solid #9a9a9a;
-  box-shadow:inset 0 12px 0 #111;
+  background:#1c1c1c;
+  border-top:14px solid #b9b9b9;
+  box-shadow:inset 0 10px 0 #0a0a0a, inset 0 12px 0 #f2f2f2;
   width:100vw;max-width:100vw;
-  margin:0 calc(50% - 50vw);padding:22px 16px 16px;
+  margin:0 calc(50% - 50vw);padding:26px 16px 16px;
   position:relative;z-index:2;
 }
 .dir-a .searchbar #q,.dir-a #q{
-  background:#fff;color:#141414;border:3px solid #111;
+  background:#f6f1e8;color:#1a120c;border:3px solid #111;border-radius:0;
+  box-shadow:3px 3px 0 #c81018;font-family:"Special Elite",serif;
 }
 .dir-a .searchbar .btn,.dir-a #lucky,.dir-a #whatnext{
-  background:#e10600;color:#fff;border:3px solid #111;min-height:48px;
+  background:#c81018;color:#f6f1e8;border:3px solid #111;border-radius:0;
+  min-height:48px;font-family:Bungee,sans-serif;font-weight:400;font-size:13px;
+  box-shadow:3px 3px 0 #111;
 }
 .dir-a .da-strip{
-  background-color:#d0d0d0;
-  background-image:radial-gradient(#5c5c5c 1.6px, transparent 1.8px);
-  background-size:16px 16px;
-  border-top:8px solid #e10600;height:150px;
+  background-color:#c8c8c8;
+  background-image:radial-gradient(#6a6a6a 1.5px, transparent 1.7px);
+  background-size:18px 18px;
+  border-top:10px solid #c81018;height:168px;padding-top:10px;
 }
-.hp-counter,.pv-quiet{background:#111;color:#f6f3ee}
-.dir-a .pv-note,.dir-a .pv-note b,.dir-a .pv-shelves a,.pv-shelves a{color:#f6f3ee}
+.dir-a .da-strip .o1-track img{
+  background:#f6f1e8;border:3px solid #111;padding:3px;
+  box-shadow:0 8px 0 #111;height:120px;width:auto;object-fit:contain;
+}
+.dir-a .hp-counter{background:transparent}
+.dir-a .hp-board,.dir-a .scores{
+  background-color:#f4efe2;color:#1a120c;
+  background-image:radial-gradient(rgba(0,0,0,.14) .5px, transparent .65px);
+  background-size:3px 3px;
+  border:2px solid #1a120c;border-radius:0;
+  box-shadow:4px 4px 0 #c81018;
+}
+.dir-a .score,.dir-a .hp-mscores .score{
+  background:transparent;color:#1a120c;border-color:#1a120c;
+}
+.dir-a .score b,.dir-a .score span{
+  font-family:"Special Elite",serif;color:#1a120c;text-shadow:none;
+}
+.dir-a .pv-quiet{background:transparent;color:#f6f1e8}
+.dir-a .pv-note,.dir-a .pv-note b{color:#f6f1e8}
+.dir-a .pv-shelves a,.dir-a .shelflink.o1-pill{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#c81018;color:#f6f1e8;text-decoration:none;
+  font-family:Bungee,sans-serif;font-size:12px;font-weight:400;
+  border:2px solid #111;border-radius:0;min-height:44px;
+  padding:8px 10px;margin:4px;box-shadow:3px 3px 0 #111;
+}
+.dir-a .pv-shelves a + a::before{content:none}
+.dir-a .today{
+  background-color:#f4efe2;color:#1a120c;text-align:left;
+  background-image:radial-gradient(rgba(0,0,0,.13) .5px, transparent .65px);
+  background-size:3px 3px;
+  border:3px solid #1a120c;box-shadow:5px 5px 0 #c81018;
+  padding:16px 16px 24px;
+}
+.dir-a .today h2,.dir-a .today-k{
+  font-family:Bungee,sans-serif;color:#c81018;text-shadow:2px 2px 0 #1a120c;
+}
+.dir-a .today-when,.dir-a .gotd-meta,.dir-a .otd-list span{color:#3a3028}
+.dir-a .gotd-link h3,.dir-a .otd-list a,.dir-a .otd-list b,.dir-a .newest-t{color:#1a120c}
+.dir-a .gotd-link img,.dir-a .guess-frame{
+  background:#fff;border:3px solid #111;box-shadow:4px 4px 0 #1a120c;
+}
+.dir-a .guess-choices button{
+  font-family:Bungee,sans-serif;background:#fff;color:#1a120c;
+  border:2px solid #111;min-height:48px;margin-top:8px;box-shadow:3px 3px 0 #111;
+}
+.dir-a .hp-cons-row a{
+  background:#ffe14a;color:#1a120c;border:2px solid #111;border-left-width:8px;
+  border-radius:0;font-family:Bungee,sans-serif;box-shadow:2px 2px 0 #111;
+}
 html,body{overflow-x:clip;max-width:100%}
 </style>
 </head>

@@ -136,48 +136,80 @@
   .empty{padding:44px 0;color:var(--dim)}
   .note{font-size:13px;color:var(--dim);margin-top:30px;max-width:62ch}
 
-  /* Video rental night. Original ticket, not a copied mark. */
-  body{background:#0c2f78;color:#f6e27a}
+  /* Rental wall. Carpet, awning, printed ticket, shelf edges. */
+  body{
+    background-color:#0c2f78;color:#f6e7a8;
+    background-image:
+      linear-gradient(45deg, rgba(0,0,0,.16) 25%, transparent 25%),
+      linear-gradient(-45deg, rgba(0,0,0,.16) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, rgba(255,255,255,.05) 75%),
+      linear-gradient(-45deg, transparent 75%, rgba(255,255,255,.05) 75%);
+    background-size:16px 16px;
+    background-position:0 0, 0 8px, 8px -8px, -8px 0;
+  }
   body::before{display:none}
   header{padding-top:0}
   .wordmark{
-    background:
-      repeating-linear-gradient(90deg,#0b2f86 0 26px,#f2c14d 26px 34px);
+    background:repeating-linear-gradient(90deg,#123a8c 0 20px,#f2c14d 20px 26px);
     width:100vw;max-width:100vw;
-    margin:0 calc(50% - 50vw);padding:18px 16px 16px;
-    border-bottom:14px solid #0b2f86;
-    box-shadow:0 12px 0 #f2c14d;
+    margin:0 calc(50% - 50vw);padding:16px 16px 22px;
+    border-bottom:12px solid #f2c14d;
+    box-shadow:0 8px 0 #071433;
   }
   .wordmark img{
-    width:min(520px,86vw);margin:0 auto;display:block;
-    background:#071a44;padding:8px 12px;mix-blend-mode:normal;
+    width:min(480px,88vw);margin:0 auto;display:block;
+    background:transparent;mix-blend-mode:normal;
+    filter:drop-shadow(3px 3px 0 #071433);
   }
-  h1{color:#f6e27a;font-family:Impact,"Arial Narrow",sans-serif;font-size:clamp(28px,5vw,48px);letter-spacing:.04em;line-height:1}
-  .standfirst{color:#f3e7b0}
+  h1{color:#f6e7a8;font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(28px,5vw,46px);letter-spacing:.02em;line-height:1;text-shadow:3px 3px 0 #071433}
+  .standfirst{color:#f3e7b0;font-family:"Special Elite",serif}
   .ticket{
-    width:min(560px,100%);margin:16px auto 0;padding:16px 36px;
-    background:#f2c14d;color:#0c2f78;text-align:center;
-    font-family:Impact,"Arial Narrow",sans-serif;font-size:clamp(28px,5vw,46px);
-    letter-spacing:.08em;text-transform:uppercase;line-height:1;
+    width:min(560px,100%);margin:16px auto 0;padding:18px 40px;
+    background-color:#f2c14d;color:#0c2f78;text-align:center;
+    background-image:radial-gradient(rgba(0,0,0,.16) .55px, transparent .7px);
+    background-size:3px 3px;
+    font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(26px,5vw,44px);
+    letter-spacing:.04em;text-transform:uppercase;line-height:1;
+    border:3px solid #071433;box-shadow:4px 4px 0 #071433;
     -webkit-mask:
-      radial-gradient(circle at 0 50%, transparent 16px, #000 17px) left / 51% 100% no-repeat,
-      radial-gradient(circle at 100% 50%, transparent 16px, #000 17px) right / 51% 100% no-repeat;
+      radial-gradient(circle at 0 50%, transparent 14px, #000 15px) left / 51% 100% no-repeat,
+      radial-gradient(circle at 100% 50%, transparent 14px, #000 15px) right / 51% 100% no-repeat;
     mask:
-      radial-gradient(circle at 0 50%, transparent 16px, #000 17px) left / 51% 100% no-repeat,
-      radial-gradient(circle at 100% 50%, transparent 16px, #000 17px) right / 51% 100% no-repeat;
+      radial-gradient(circle at 0 50%, transparent 14px, #000 15px) left / 51% 100% no-repeat,
+      radial-gradient(circle at 100% 50%, transparent 14px, #000 15px) right / 51% 100% no-repeat;
   }
-  .navbtn{min-height:44px;border-color:#f2c14d;color:#f6e27a}
-  .navbtn.here{background:#f2c14d;border-color:#f2c14d;color:#0c2f78}
-  #q{background:#071a44;color:#fff;border-color:#f2c14d}
-  .scores{border-color:#f2c14d}
-  .score{background:#071a44}
-  .shelfhead{background:#f2c14d}
-  .shelfhead h2,.shelfhead p{color:#0c2f78}
-  ol.items{border-color:#f2c14d}
-  ol.items li{background:#12398c;border-bottom-color:#0c2f78}
-  .title,.yr{color:#f6e27a}
+  .navbtn{
+    min-height:44px;border:2px solid #071433;border-radius:0;
+    background:#f2c14d;color:#0c2f78;
+    font-family:"Alfa Slab One",serif;font-weight:400;font-size:12px;
+    box-shadow:2px 2px 0 #071433;
+  }
+  .navbtn.here{background:#0c2f78;border-color:#f2c14d;color:#f2c14d}
+  #q{
+    background:#f6f1e4;color:#1a120c;border:3px solid #f2c14d;border-radius:0;
+    font-family:"Special Elite",serif;box-shadow:3px 3px 0 #071433;
+  }
+  .scores{
+    background-color:#f6f1e4;color:#1a120c;border:2px solid #1a120c;border-radius:0;
+    background-image:radial-gradient(rgba(0,0,0,.14) .5px, transparent .65px);
+    background-size:3px 3px;box-shadow:4px 4px 0 #f2c14d;
+  }
+  .score{background:transparent;border-color:#1a120c}
+  .score b,.score span{color:#1a120c;font-family:"Special Elite",serif}
+  .shelfhead{
+    background:#102a62;border-radius:0;border-top:10px solid #f2c14d;border-bottom:4px solid #071433;
+  }
+  .shelfhead h2{font-family:"Alfa Slab One",serif;font-weight:400;color:#f2c14d;font-size:20px}
+  .shelfhead p{color:#f6e7a8;font-family:"Special Elite",serif}
+  ol.items{border:4px solid #071433;border-top:none;background:#0a2458}
+  ol.items li{background:#12306e;border-bottom:1px solid #071433;border-left:12px solid var(--c,#f2c14d)}
+  .title,.yr{color:#f6e7a8}
+  .title{font-family:"Special Elite",serif}
   html,body{overflow-x:clip;max-width:100%}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Special+Elite&display=swap" rel="stylesheet">
 </head>
 <body>
 <script src="/eras.js"></script>

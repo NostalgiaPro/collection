@@ -35,6 +35,9 @@
 <link rel="canonical" href="https://thenostalgiapro.com/music.html">
 <title>The Nostalgia Pro | Music</title>
 <link rel="stylesheet" href="/fonts/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Special+Elite&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
 <link rel="stylesheet" href="/eras.css">
@@ -135,37 +138,65 @@
   .empty{padding:44px 0;color:var(--dim)}
   .note{font-size:13px;color:var(--dim);margin-top:30px;max-width:62ch}
 
-  /* Record bins. Original condensed lettering on yellow and red. */
-  body{background:#ffe14a;color:#1a120c}
-  body::before{display:none}
-  .wrap{background:#ffe14a}
-  .wordmark{background:#c8102e;padding:8px 10px;overflow:hidden}
-  .wordmark img{width:min(520px,88vw);margin:0 auto;display:block;background:#111;padding:6px 10px;mix-blend-mode:normal}
-  h1,.bin-sign{
-    font-family:Impact,"Arial Narrow",sans-serif;
-    font-stretch:condensed;letter-spacing:.04em;text-transform:uppercase;
-    color:#c8102e;line-height:.9;
+  /* Record bins. Yellow printed wall, condensed sign, wood crates. */
+  body{
+    background-color:#ffe14a;color:#1a120c;
+    background-image:radial-gradient(rgba(0,0,0,.14) .6px, transparent .75px);
+    background-size:4px 4px;
   }
-  h1{font-size:clamp(36px,7vw,72px);margin:8px 0 0}
+  body::before{display:none}
+  .wrap{background:transparent}
+  .wordmark{background:transparent;padding:10px 10px 0;overflow:visible}
+  .wordmark img{
+    width:min(480px,88vw);margin:0 auto;display:block;
+    background:transparent;mix-blend-mode:normal;
+    filter:drop-shadow(3px 3px 0 #7a1020);
+  }
+  h1,.bin-sign{
+    font-family:Anton,sans-serif;font-weight:400;
+    letter-spacing:.03em;text-transform:uppercase;
+    color:#c8102e;line-height:.85;
+  }
   .bin-sign{
     display:block;width:100vw;max-width:100vw;
-    margin:0 calc(50% - 50vw);padding:8px 10px 12px;
-    background:#ffe14a;color:#c8102e;
-    font-size:clamp(44px,12vw,128px);
-    letter-spacing:-.03em;line-height:.8;text-align:center;
-    border-top:12px solid #c8102e;border-bottom:12px solid #c8102e;
+    margin:0 calc(50% - 50vw);padding:4px 8px 8px;
+    background:transparent;color:#c8102e;
+    font-size:clamp(52px,13vw,148px);
+    text-align:center;
+    text-shadow:4px 4px 0 #1a120c, -2px 0 0 #fff4c2;
+    border-top:8px solid #c8102e;border-bottom:8px solid #c8102e;
   }
-  h1{font-size:clamp(28px,5vw,48px)}
-  .standfirst{color:#1a120c}
-  .navbtn{min-height:44px;border-color:#1a120c;color:#1a120c;background:#fff}
-  .navbtn.here{background:#c8102e;border-color:#c8102e;color:#ffe14a}
-  #q{background:#fff;color:#1a120c;border:3px solid #1a120c}
-  .scores{border-color:#1a120c}
-  .score{background:#fff8d6}
-  .shelfhead{background:#f4efe4;border-bottom:4px solid #1a120c;border-radius:0}
-  .shelfhead h2{font-family:Impact,"Arial Narrow",sans-serif;letter-spacing:.12em;text-transform:uppercase}
-  ol.items{border-color:#5c3a22;background:repeating-linear-gradient(90deg,#6b4428 0 14px,#8a5a34 14px 16px)}
-  ol.items li{background:#f7f1e4;margin:0 8px;border-bottom:1px solid #1a120c}
+  h1{font-size:clamp(28px,5vw,44px);margin:10px 0 0;text-shadow:2px 2px 0 #1a120c}
+  .standfirst{color:#1a120c;font-family:"Special Elite",serif}
+  .navbtn{
+    min-height:44px;border:2px solid #1a120c;border-radius:0;
+    color:#1a120c;background:#f6f0e4;
+    font-family:Anton,sans-serif;font-size:15px;letter-spacing:.06em;
+    box-shadow:2px 2px 0 #1a120c;
+  }
+  .navbtn.here{background:#c8102e;border-color:#1a120c;color:#ffe14a}
+  #q{background:#f6f0e4;color:#1a120c;border:3px solid #1a120c;border-radius:0;font-family:"Special Elite",serif}
+  .scores{
+    border:2px solid #1a120c;background-color:#f6f0e4;border-radius:0;
+    background-image:radial-gradient(rgba(0,0,0,.12) .5px, transparent .65px);
+    background-size:3px 3px;box-shadow:4px 4px 0 #c8102e;
+  }
+  .score{background:transparent}
+  .score b,.score span{font-family:"Special Elite",serif;color:#1a120c}
+  .shelfhead{
+    background:#f6f0e4;border:2px solid #1a120c;border-radius:0;
+    width:max-content;min-width:160px;margin:10px 0 0 12px;
+    box-shadow:3px 0 0 #c8102e;
+  }
+  .shelfhead h2{font-family:Anton,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1a120c}
+  .shelfhead p{font-family:"Special Elite",serif;color:#1a120c}
+  ol.items{
+    border:6px solid #3d2614;border-radius:0;
+    background:repeating-linear-gradient(90deg,#6b4428 0 14px,#8a5a34 14px 16px,#4a2e1a 16px 28px);
+    padding-top:4px;
+  }
+  ol.items li{background:#f7f1e4;margin:0 10px;border-bottom:1px solid #1a120c}
+  .title{font-family:"Special Elite",serif}
   html,body{overflow-x:clip;max-width:100%}
 </style>
 </head>

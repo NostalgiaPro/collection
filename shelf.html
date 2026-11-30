@@ -29,6 +29,9 @@
 <title>Virtual shelf: tap a shelf, see the games | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/fonts/fredoka.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/type.css">
 <link rel="stylesheet" href="/eras.css">
 <style>
@@ -105,32 +108,42 @@ footer{margin:56px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
 
 /* Game aisle. Original multicolor letters and plain star stamps. */
 body{
-  color:#142033;
-  background:
+  color:#1a120c;
+  background-color:#d7f1ff;
+  background-image:
     linear-gradient(#e11d48,#e11d48) left / 22px 100% no-repeat,
     linear-gradient(#1d4ed8,#1d4ed8) right / 22px 100% no-repeat,
-    #7ec8ff;
+    radial-gradient(rgba(0,0,0,.12) .6px, transparent .75px);
+  background-size:22px 100%, 22px 100%, 4px 4px;
 }
 .wrap{padding-left:34px;padding-right:34px}
 header{
-  display:block;background:#ffe14a;
+  display:block;
+  background-color:#ffe14a;
+  background-image:radial-gradient(rgba(0,0,0,.16) .6px, transparent .75px);
+  background-size:4px 4px;
   width:100vw;max-width:100vw;
-  margin:0 calc(50% - 50vw) 16px;padding:12px 28px 16px;
+  margin:0 calc(50% - 50vw) 16px;padding:12px 28px 18px;
   border-bottom:12px solid #e11d48;
-  box-shadow:0 10px 0 #1d4ed8;
+  box-shadow:0 8px 0 #1d4ed8;
 }
-.wordmark{margin:0 auto 4px;line-height:0;background:#111;width:min(460px,100%);padding:8px 12px 4px}
-.wordmark img{width:100%;height:auto;display:block;mix-blend-mode:normal;background:#111}
+.wordmark{margin:0 auto 4px;line-height:0;background:transparent;width:min(420px,100%);padding:0}
+.wordmark img{
+  width:100%;height:auto;display:block;mix-blend-mode:normal;background:transparent;
+  filter:drop-shadow(3px 3px 0 #1a120c);
+}
 h1.aisle{
-  display:flex;flex-wrap:wrap;justify-content:center;gap:2px 4px;
-  margin:8px auto;font-size:clamp(52px,13vw,112px) !important;
-  letter-spacing:0;line-height:.8;font-weight:700;
-  font-family:Fredoka,"Arial Rounded MT Bold",sans-serif;
-  transform:rotate(-2deg);
+  display:flex;flex-wrap:wrap;justify-content:center;gap:0 2px;
+  margin:6px auto 0;font-size:clamp(48px,12vw,108px) !important;
+  letter-spacing:0;line-height:.82;font-weight:400;
+  font-family:"Lilita One",sans-serif;
+  transform:rotate(-1.5deg);
 }
 .aisle span{
-  font-family:Fredoka,"Arial Rounded MT Bold",sans-serif;
-  font-weight:700;display:inline-block;line-height:.85;
+  font-family:"Lilita One",sans-serif;
+  font-weight:400;display:inline-block;line-height:.85;
+  -webkit-text-stroke:5px #1a120c;paint-order:stroke fill;
+  text-shadow:4px 4px 0 #1a120c;
 }
 .aisle span:nth-child(odd){transform:rotate(-7deg)}
 .aisle span:nth-child(even){transform:rotate(6deg)}
@@ -150,11 +163,23 @@ h1.aisle{
 }
 .stamp.b{background:#1d4ed8}
 .stamp.c{background:#16a34a}
-header a{color:#1d4ed8;min-height:44px;display:inline-flex;align-items:center;font-weight:700}
+header{text-align:center}
+header a{
+  color:#1a120c;min-height:44px;display:inline-flex;align-items:center;
+  font-family:"Lilita One",sans-serif;font-weight:400;text-decoration:none;
+  background:#fff;border:2px solid #1a120c;padding:6px 12px;margin-top:8px;
+  box-shadow:3px 3px 0 #1a120c;
+}
 .tip-line,nav.crumbs,.tip-line{color:#1e3a5f}
 nav.crumbs button,nav.crumbs .here{color:#1e3a5f}
 .elsewhere a{min-height:44px;display:inline-flex;align-items:center;color:#1e3a5f;border-color:#1d4ed8}
-.photo-stage{border:6px solid #1d4ed8;background:#fff}
+.photo-stage{border:8px solid #e11d48;background:#fff;box-shadow:8px 8px 0 #1d4ed8}
+button.act,.elsewhere a{
+  background:#ffe14a;color:#1a120c;
+  font-family:"Lilita One",sans-serif;font-size:16px;letter-spacing:0;
+  border:2px solid #1a120c;border-radius:2px;
+  box-shadow:3px 3px 0 #1a120c;min-height:44px;
+}
 html,body{overflow-x:clip;max-width:100%}
 
 /* Time Machine picker (eras.css / eras.js). This page has its own skin, so
