@@ -159,12 +159,12 @@
   h1{color:#f6e7a8;font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(28px,5vw,46px);letter-spacing:.02em;line-height:1;text-shadow:3px 3px 0 #071433}
   .standfirst{color:#f3e7b0;font-family:"Special Elite",serif}
   .ticket{
-    width:min(560px,100%);margin:16px auto 0;padding:18px 40px;
+    width:min(820px,96vw);margin:16px auto 0;padding:26px 64px;
     background-color:#f2c14d;color:#0c2f78;text-align:center;
     background-image:radial-gradient(rgba(0,0,0,.16) .55px, transparent .7px);
     background-size:3px 3px;
-    font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(26px,5vw,44px);
-    letter-spacing:.04em;text-transform:uppercase;line-height:1;
+    font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(32px,6vw,56px);
+    letter-spacing:.18em;text-transform:uppercase;line-height:1;
     border:3px solid #071433;box-shadow:4px 4px 0 #071433;
     -webkit-mask:
       radial-gradient(circle at 0 50%, transparent 14px, #000 15px) left / 51% 100% no-repeat,
@@ -181,16 +181,16 @@
   }
   .navbtn.here{background:#d4b15a;border-color:#d4b15a;color:#0c2148}
   #q{
-    background:#f6f1e4;color:#1a120c;border:2px solid #2a3a55;border-radius:0;
+    background:#0c2148;color:#f4efe2;border:2px solid #2a4068;border-radius:0;
     font-family:"Special Elite",serif;box-shadow:none;
   }
+  #q::placeholder{color:#9aa8c4}
   .scores{
-    background-color:#f6f1e4;color:#1a120c;border:2px solid #1a120c;border-radius:0;
-    background-image:radial-gradient(rgba(0,0,0,.14) .5px, transparent .65px);
-    background-size:3px 3px;box-shadow:none;
+    background:#0c2148;color:#f4efe2;border:1px solid #2a4068;border-radius:0;
+    background-image:none;box-shadow:none;
   }
-  .score{background:transparent;border-color:#1a120c}
-  .score b,.score span{color:#1a120c;font-family:"Special Elite",serif}
+  .score{background:transparent;border-color:#2a4068}
+  .score b,.score span{color:#f4efe2;font-family:"Special Elite",serif}
   .shelfhead{
     background:#0c2148;border-radius:0;border-top:2px solid #d4b15a;border-bottom:1px solid #071428;
   }
@@ -200,6 +200,9 @@
   ol.items li{background:#12306e;border-bottom:1px solid #071433;border-left:12px solid var(--c,#f2c14d)}
   .title,.yr{color:#f6e7a8}
   .title{font-family:"Special Elite",serif}
+  @media (max-width:480px){
+    .ticket{padding:20px 22px;letter-spacing:.1em;font-size:clamp(28px,10vw,40px)}
+  }
   html,body{overflow-x:clip;max-width:100%}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="/fonts/fredoka.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Luckiest+Guy&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/type.css">
 <link rel="stylesheet" href="/eras.css">
 <style>
@@ -112,7 +112,7 @@ body{
   background:#f7f7f5;
 }
 .wrap{padding:20px 20px 80px}
-body{background:#fff}
+body{background:#1240c8;color:#fff}
 header{
   display:block;text-align:center;
   background:#1240c8;
@@ -148,11 +148,11 @@ h1.aisle{
   display:flex;flex-wrap:wrap;justify-content:center;gap:0 2px;
   margin:6px auto 0;font-size:clamp(48px,12vw,108px) !important;
   letter-spacing:0;line-height:.82;font-weight:400;
-  font-family:"Lilita One",sans-serif;
+  font-family:"Luckiest Guy","Lilita One",sans-serif;
   transform:rotate(-1.5deg);
 }
 .aisle span{
-  font-family:"Lilita One",sans-serif;
+  font-family:"Luckiest Guy","Lilita One",sans-serif;
   font-weight:400;display:inline-block;line-height:.85;
   -webkit-text-stroke:7px #fff;paint-order:stroke fill;
   filter:drop-shadow(1.5px 0 0 #1a120c) drop-shadow(-1.5px 0 0 #1a120c) drop-shadow(0 1.5px 0 #1a120c) drop-shadow(0 -1.5px 0 #1a120c);
@@ -177,12 +177,21 @@ h1.aisle{
 .star.e{bottom:18px;right:6px;width:20px;height:20px;transform:rotate(-8deg)}
 header{text-align:center}
 header a{
-  color:#1240c8;min-height:44px;display:inline-flex;align-items:center;
+  color:#fff;min-height:44px;display:inline-flex;align-items:center;
   font-family:"Lilita One",sans-serif;font-weight:400;text-decoration:none;
-  background:#fff;border:2px solid #fff;padding:6px 12px;margin-top:10px;
+  background:transparent;border:2px solid #fff;padding:6px 12px;margin-top:10px;
   box-shadow:none;
 }
-.tip-line,nav.crumbs,.tip-line{color:#1e3a5f}
+.tip-line{display:none}
+nav.crumbs{color:#dbe7ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin:8px 0 20px}
+.gcard{display:flex;flex-direction:column;gap:6px;min-height:44px;padding:8px;background:#0d3196;color:#fff;text-decoration:none;border:2px solid #fff;border-top:8px solid #e11d48}
+.gcard:nth-child(3n){border-top-color:#f5d000}
+.gcard:nth-child(4n){border-top-color:#16a34a}
+.gcard img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#0a2578}
+.gcard b{font-family:"Lilita One",sans-serif;font-weight:400;font-size:15px;line-height:1.2}
+.gcard span{font-size:12px;color:#dbe7ff}
+.aisles button.on{outline:3px solid #f5d000;outline-offset:2px}
 nav.crumbs button,nav.crumbs .here{color:#1e3a5f}
 .elsewhere a{min-height:44px;display:inline-flex;align-items:center;color:#1e3a5f;border-color:#1d4ed8}
 .photo-stage{border:1px solid #e4e4e0;background:#fff;box-shadow:none}
@@ -246,12 +255,12 @@ body.npskin .elsewhere a:hover{border-color:var(--focus);color:var(--focus)}
   <a href="/">Back to the full collection list</a>
 </header>
 <nav class="aisles" aria-label="Aisles">
-  <button type="button" onclick="go('section','nes-1')"><small>AISLE</small><b>1</b><span>NES</span></button>
-  <button type="button" onclick="go('section','snes-1')"><small>AISLE</small><b>2</b><span>SNES</span></button>
-  <button type="button" onclick="go('section','n64-1')"><small>AISLE</small><b>3</b><span>N64</span></button>
-  <button type="button" onclick="go('section','genesis-1')"><small>AISLE</small><b>4</b><span>GENESIS</span></button>
-  <button type="button" onclick="go('section','ps1-1')"><small>AISLE</small><b>5</b><span>PLAYSTATION</span></button>
-  <button type="button" onclick="go('section','xbox-1')"><small>AISLE</small><b>6</b><span>XBOX</span></button>
+  <button type="button" data-aisle="NES" class="on"><small>AISLE</small><b>1</b><span>NES</span></button>
+  <button type="button" data-aisle="SNES"><small>AISLE</small><b>2</b><span>SNES</span></button>
+  <button type="button" data-aisle="N64"><small>AISLE</small><b>3</b><span>N64</span></button>
+  <button type="button" data-aisle="GENESIS"><small>AISLE</small><b>4</b><span>GENESIS</span></button>
+  <button type="button" data-aisle="PLAYSTATION"><small>AISLE</small><b>5</b><span>PLAYSTATION</span></button>
+  <button type="button" data-aisle="XBOX"><small>AISLE</small><b>6</b><span>XBOX</span></button>
 </nav>
 
 <nav class="crumbs" id="crumbs"></nav>
@@ -458,7 +467,7 @@ function renderCrumbs(){
   crumbs.textContent = "";
   const top = () => el("button",{onclick:()=>go("top")},"The shelf");
   if(state.view === "top"){
-    crumbs.append(el("span",{class:"here"},"The shelf"));
+    crumbs.textContent = "";
   } else if(state.view === "section"){
     const s = section(state.sectionId);
     crumbs.append(top(), el("span",{class:"sep"},"/"), el("span",{class:"here"}, s.label));
@@ -492,19 +501,47 @@ function hotspots(src, spots, onPick, labelOf){
   return holder;
 }
 
-function viewTop(){
-  if(!WIDE.src || !WIDE.spots.length){
-    return el("div",{class:"setup"},
-      "No shelves mapped yet. Open mapper.html, load ",
-      el("code",{}, WIDE.src || "the wide shot"),
-      ", drag a box around each shelf cube, then paste the output into the DATA block at the top of this file."
+var aisleKey = "NES";
+var shelfPack = null;
+function aisleMatch(name, key){
+  var n = String(name || "").toLowerCase();
+  if(key === "NES") return n === "nes";
+  if(key === "SNES") return n === "snes";
+  if(key === "N64") return n === "nintendo 64";
+  if(key === "GENESIS") return n === "sega genesis";
+  if(key === "PLAYSTATION") return n.indexOf("playstation") === 0 || n === "psp";
+  if(key === "XBOX") return n.indexOf("xbox") === 0;
+  return false;
+}
+function fillGrid(box){
+  box.textContent = "";
+  if(!shelfPack){ box.append(el("p",{}, "Loading this aisle.")); return; }
+  var rows = shelfPack.games.filter(function(g){
+    return aisleMatch(shelfPack.systems[g.s] && shelfPack.systems[g.s].n, aisleKey);
+  });
+  if(!rows.length){ box.append(el("p",{}, "Nothing on this aisle.")); return; }
+  rows.forEach(function(g){
+    var sys = shelfPack.systems[g.s] ? shelfPack.systems[g.s].n : "";
+    var card = el("a",{class:"gcard", href:"/game/" + g.k + ".html"},
+      el("img",{src:"/" + g.i, alt:"", loading:"lazy", width:"140", height:"186"}),
+      el("b",{}, g.d || g.t),
+      el("span",{}, sys)
     );
+    box.append(card);
+  });
+}
+function viewTop(){
+  tipline.textContent = "";
+  var box = el("div",{class:"grid"});
+  if(shelfPack) fillGrid(box);
+  else {
+    box.append(el("p",{}, "Loading this aisle."));
+    fetch("/data/shelf-games.json").then(function(r){ return r.json(); }).then(function(d){
+      shelfPack = d;
+      fillGrid(box);
+    }).catch(function(){ box.textContent = "The aisle did not load."; });
   }
-  tipline.textContent = "Click a shelf to move in.";
-  return hotspots(WIDE.src, WIDE.spots,
-    sp => go("section", sp.section),
-    sp => (section(sp.section)||{}).label || sp.section
-  );
+  return box;
 }
 
 function viewSection(){
@@ -574,6 +611,14 @@ function render(){
   else stage.append(viewGame());
 }
 
+document.querySelectorAll(".aisles button").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    aisleKey = btn.getAttribute("data-aisle") || "NES";
+    document.querySelectorAll(".aisles button").forEach(function(b){ b.classList.toggle("on", b === btn); });
+    if(state.view !== "top") go("top");
+    else render();
+  });
+});
 document.addEventListener("keydown", e => {
   if(e.key !== "Escape") return;
   if(state.view === "game") go("section", state.sectionId);

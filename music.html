@@ -140,8 +140,11 @@
 
   /* Record bins. Yellow printed wall, condensed sign, wood crates. */
   body{
-    background-color:#1a120c;color:#f4efe2;
-    background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.015) 0 2px,transparent 2px 14px);
+    background-color:#6a1418;color:#f6efe6;
+    background-image:
+      radial-gradient(rgba(0,0,0,.18) .7px, transparent .9px),
+      linear-gradient(#5a0f12,#7a1418);
+    background-size:4px 4px, auto;
   }
   body::before{display:none}
   .wrap{background:transparent}
@@ -168,34 +171,34 @@
   h1{font-size:clamp(26px,4vw,36px);margin:10px 0 0;text-shadow:none;color:#f4efe2}
   .standfirst{color:#d9d0c4;font-family:"Special Elite",serif}
   .navbtn{
-    min-height:44px;border:2px solid #3a2a22;border-radius:0;
-    color:#f4efe2;background:#241810;
+    min-height:44px;border:2px solid #3a080a;border-radius:0;
+    color:#f6efe6;background:#4a0c10;
     font-family:Anton,sans-serif;font-size:15px;letter-spacing:.06em;
     box-shadow:none;
   }
   .navbtn.here{background:#ffe14a;border-color:#ffe14a;color:#1a120c}
-  #q{background:#241810;color:#f4efe2;border:2px solid #3a2a22;border-radius:0;font-family:"Special Elite",serif}
-  #q::placeholder{color:#a89888}
+  #q{background:#4a0c10;color:#f6efe6;border:2px solid #3a080a;border-radius:0;font-family:"Special Elite",serif}
+  #q::placeholder{color:#e7c8c4}
   .scores{
-    border:1px solid #3a2a22;background:#241810;border-radius:0;
+    border:1px solid #3a080a;background:#4a0c10;border-radius:0;
     background-image:none;box-shadow:none;
   }
   .score{background:transparent}
-  .score b,.score span{font-family:"Special Elite",serif;color:#f4efe2}
+  .score b,.score span{font-family:"Special Elite",serif;color:#f6efe6}
   .shelfhead{
-    background:#241810;border:2px solid #3a2a22;border-radius:0;
+    background:#4a0c10;border:2px solid #3a080a;border-radius:0;
     width:max-content;min-width:160px;margin:10px 0 0 12px;
     box-shadow:none;
   }
-  .shelfhead h2{font-family:Anton,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f4efe2}
-  .shelfhead p{font-family:"Special Elite",serif;color:#d9d0c4}
+  .shelfhead h2{font-family:Anton,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f6efe6}
+  .shelfhead p{font-family:"Special Elite",serif;color:#f0d0cc}
   ol.items{
     border:6px solid #3d2614;border-radius:0;
     background:repeating-linear-gradient(90deg,#6b4428 0 14px,#8a5a34 14px 16px,#4a2e1a 16px 28px);
     padding-top:4px;
   }
-  ol.items li{background:#2a1c14;margin:0 10px;border-bottom:1px solid #1a120c}
-  .title,.yr{color:#f4efe2}
+  ol.items li{background:#4a0c10;margin:0 10px;border-bottom:1px solid #3a080a}
+  .title,.yr{color:#f6efe6}
   .title{font-family:"Special Elite",serif}
   html,body{overflow-x:clip;max-width:100%}
 </style>
@@ -205,8 +208,7 @@
 <div class="wrap">
 <header>
   <p class="wordmark"><img src="/images/np-script-music.webp" width="1800" height="748" alt="The Nostalgia Pro"></p>
-  <p class="bin-sign">Record bins</p>
-  <h1>Music</h1>
+  <h1 class="bin-sign">Record bins</h1>
   <p class="standfirst">Records, tapes and discs. 187 of them.</p>
   <div class="navrow">
     <a class="navbtn" href="/">Games</a>
