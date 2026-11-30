@@ -35,6 +35,9 @@
 <link rel="canonical" href="https://thenostalgiapro.com/music.html">
 <title>The Nostalgia Pro | Music</title>
 <link rel="stylesheet" href="/fonts/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Special+Elite&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
 <link rel="stylesheet" href="/eras.css">
@@ -134,6 +137,70 @@
   }
   .empty{padding:44px 0;color:var(--dim)}
   .note{font-size:13px;color:var(--dim);margin-top:30px;max-width:62ch}
+
+  /* Record bins. Yellow printed wall, condensed sign, wood crates. */
+  body{
+    background-color:#6a1418;color:#f6efe6;
+    background-image:
+      radial-gradient(rgba(0,0,0,.18) .7px, transparent .9px),
+      linear-gradient(#5a0f12,#7a1418);
+    background-size:4px 4px, auto;
+  }
+  body::before{display:none}
+  .wrap{background:transparent}
+  .wordmark{background:transparent;padding:10px 10px 0;overflow:visible}
+  .wordmark img{
+    width:min(480px,88vw);margin:0 auto;display:block;
+    background:transparent;mix-blend-mode:normal;
+    filter:drop-shadow(2px 2px 0 rgba(0,0,0,.28));
+  }
+  h1,.bin-sign{
+    font-family:Anton,sans-serif;font-weight:400;
+    letter-spacing:.03em;text-transform:uppercase;
+    color:#c8102e;line-height:.85;
+  }
+  .bin-sign{
+    display:block;width:min(860px,calc(100% - 8px));
+    margin:8px auto;padding:8px 12px 10px;
+    background:#ffe14a;color:#c8102e;
+    font-size:clamp(48px,11vw,120px);
+    text-align:center;
+    text-shadow:3px 3px 0 #1a120c;
+    border:3px solid #1a120c;
+  }
+  h1{font-size:clamp(26px,4vw,36px);margin:10px 0 0;text-shadow:none;color:#f4efe2}
+  .standfirst{color:#d9d0c4;font-family:"Special Elite",serif}
+  .navbtn{
+    min-height:44px;border:2px solid #3a080a;border-radius:0;
+    color:#f6efe6;background:#4a0c10;
+    font-family:Anton,sans-serif;font-size:15px;letter-spacing:.06em;
+    box-shadow:none;
+  }
+  .navbtn.here{background:#ffe14a;border-color:#ffe14a;color:#1a120c}
+  #q{background:#4a0c10;color:#f6efe6;border:2px solid #3a080a;border-radius:0;font-family:"Special Elite",serif}
+  #q::placeholder{color:#e7c8c4}
+  .scores{
+    border:1px solid #3a080a;background:#4a0c10;border-radius:0;
+    background-image:none;box-shadow:none;
+  }
+  .score{background:transparent}
+  .score b,.score span{font-family:"Special Elite",serif;color:#f6efe6}
+  .shelfhead{
+    background:#4a0c10;border:2px solid #3a080a;border-radius:0;
+    width:max-content;min-width:160px;margin:10px 0 0 12px;
+    box-shadow:none;
+  }
+  .shelfhead h2{font-family:Anton,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f6efe6}
+  .shelfhead p{font-family:"Special Elite",serif;color:#f0d0cc}
+  ol.items{
+    border:6px solid #3d2614;border-radius:0;
+    background:repeating-linear-gradient(90deg,#6b4428 0 14px,#8a5a34 14px 16px,#4a2e1a 16px 28px);
+    padding-top:4px;
+  }
+  ol.items li{background:#4a0c10;margin:0 10px;border-bottom:1px solid #3a080a}
+  .title,.yr{color:#f6efe6}
+  .title{font-family:"Special Elite",serif}
+  html,body{overflow-x:clip;max-width:100%}
 </style>
 </head>
 <body>
@@ -141,7 +208,7 @@
 <div class="wrap">
 <header>
   <p class="wordmark"><img src="/images/np-script-music.webp" width="1800" height="748" alt="The Nostalgia Pro"></p>
-  <h1>Music</h1>
+  <h1 class="bin-sign">Record bins</h1>
   <p class="standfirst">Records, tapes and discs. 187 of them.</p>
   <div class="navrow">
     <a class="navbtn" href="/">Games</a>

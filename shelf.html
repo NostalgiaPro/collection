@@ -28,6 +28,10 @@
 <meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
 <title>Virtual shelf: tap a shelf, see the games | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
+<link rel="stylesheet" href="/fonts/fredoka.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Luckiest+Guy&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/type.css">
 <link rel="stylesheet" href="/eras.css">
 <style>
@@ -102,6 +106,106 @@ footer{margin:56px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
+/* Game aisle. Original multicolor letters and plain star stamps. */
+body{
+  color:#1a120c;
+  background:#f7f7f5;
+}
+.wrap{padding:20px 20px 80px}
+body{background:#1240c8;color:#fff}
+header{
+  display:block;text-align:center;
+  background:#1240c8;
+  width:100vw;max-width:100vw;
+  margin:0 calc(50% - 50vw) 0;padding:14px 16px 16px;
+  border-top:6px solid #fff;border-bottom:8px solid #e11d48;
+  box-shadow:0 5px 0 #fff;
+}
+.aisles{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:12px 14px;
+  margin:16px 0 14px;padding:0 4px;
+}
+.aisles button{
+  position:relative;min-width:92px;min-height:72px;padding:8px 8px 6px;
+  background:#1240c8;color:#fff;border:3px solid #fff;border-radius:2px;
+  box-shadow:0 7px 0 #e11d48;cursor:pointer;
+  font-family:"Lilita One",sans-serif;line-height:1;
+}
+.aisles button::before{
+  content:"";position:absolute;top:-16px;left:50%;width:3px;height:16px;background:#9a9a9a;
+}
+.aisles small{display:block;font-size:11px;letter-spacing:.08em}
+.aisles b{display:block;font-size:28px;font-weight:400}
+.aisles span{display:block;font-size:13px}
+.signboard{position:relative;display:block;max-width:760px;margin:0 auto;padding:6px 36px 4px}
+header a{margin-left:auto;margin-right:auto}
+.wordmark{margin:0 auto 4px;line-height:0;background:transparent;width:min(420px,100%);padding:0}
+.wordmark img{
+  width:100%;height:auto;display:block;mix-blend-mode:normal;background:transparent;
+  filter:drop-shadow(2px 2px 0 rgba(0,0,0,.2));
+}
+h1.aisle{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:0 2px;
+  margin:6px auto 0;font-size:clamp(48px,12vw,108px) !important;
+  letter-spacing:0;line-height:.82;font-weight:400;
+  font-family:"Luckiest Guy","Lilita One",sans-serif;
+  transform:rotate(-1.5deg);
+}
+.aisle span{
+  font-family:"Luckiest Guy","Lilita One",sans-serif;
+  font-weight:400;display:inline-block;line-height:.85;
+  -webkit-text-stroke:7px #fff;paint-order:stroke fill;
+  filter:drop-shadow(1.5px 0 0 #1a120c) drop-shadow(-1.5px 0 0 #1a120c) drop-shadow(0 1.5px 0 #1a120c) drop-shadow(0 -1.5px 0 #1a120c);
+}
+.aisle span:nth-child(odd){transform:rotate(-8deg)}
+.aisle span:nth-child(even){transform:rotate(7deg)}
+.aisle span:nth-child(1){color:#e11d48}
+.aisle span:nth-child(2){color:#f5a000}
+.aisle span:nth-child(3){color:#f5d000}
+.aisle span:nth-child(4){color:#16a34a}
+.aisle span:nth-child(5){color:#db2777}
+.star{
+  position:absolute;width:26px;height:26px;
+  clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
+}
+.star.red{background:#e11d48}
+.star.blue{background:#fff}
+.star.a{top:6px;left:-6px;width:22px;height:22px;transform:rotate(-14deg)}
+.star.b{top:18px;right:-4px;width:30px;height:30px;transform:rotate(10deg)}
+.star.c{bottom:8px;left:8px;width:18px;height:18px}
+.star.d{top:-4px;right:28%;width:16px;height:16px;transform:rotate(18deg)}
+.star.e{bottom:18px;right:6px;width:20px;height:20px;transform:rotate(-8deg)}
+header{text-align:center}
+header a{
+  color:#fff;min-height:44px;display:inline-flex;align-items:center;
+  font-family:"Lilita One",sans-serif;font-weight:400;text-decoration:none;
+  background:transparent;border:2px solid #fff;padding:6px 12px;margin-top:10px;
+  box-shadow:none;
+}
+.tip-line{display:none}
+nav.crumbs{color:#dbe7ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin:8px 0 20px}
+.gcard{display:flex;flex-direction:column;gap:6px;min-height:44px;padding:8px;background:#0d3196;color:#fff;text-decoration:none;border:2px solid #fff;border-top:8px solid #e11d48}
+.gcard:nth-child(3n){border-top-color:#f5d000}
+.gcard:nth-child(4n){border-top-color:#16a34a}
+.gcard img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#0a2578}
+.gcard b{font-family:"Lilita One",sans-serif;font-weight:400;font-size:15px;line-height:1.2}
+.gcard span{font-size:12px;color:#dbe7ff}
+.aisles button.on{outline:3px solid #f5d000;outline-offset:2px}
+nav.crumbs button,nav.crumbs .here{color:#1e3a5f}
+.elsewhere a{min-height:44px;display:inline-flex;align-items:center;color:#1e3a5f;border-color:#1d4ed8}
+.photo-stage{border:1px solid #e4e4e0;background:#fff;box-shadow:none}
+button.act,.elsewhere a{
+  background:#fff;color:#1a120c;
+  font-family:"Lilita One",sans-serif;font-size:16px;letter-spacing:0;
+  border:2px solid #1a120c;border-top:7px solid #e11d48;border-radius:2px;
+  box-shadow:none;min-height:44px;
+}
+.elsewhere a:nth-child(2n){border-top-color:#1d4ed8}
+.elsewhere a:nth-child(3n){border-top-color:#16a34a}
+.elsewhere a:nth-child(4n){border-top-color:#f5a000}
+html,body{overflow-x:clip;max-width:100%}
+
 /* Time Machine picker (eras.css / eras.js). This page has its own skin, so
    the picker and the photo stage get a local pass rather than retro.css. */
 #npErasWrap{margin:22px 0 0;max-width:100%}
@@ -139,9 +243,25 @@ body.npskin .elsewhere a:hover{border-color:var(--focus);color:var(--focus)}
 <div class="wrap">
 
 <header>
-  <h1>Virtual shelf</h1>
+  <div class="signboard">
+    <i class="star red a" aria-hidden="true"></i>
+    <i class="star blue b" aria-hidden="true"></i>
+    <i class="star red c" aria-hidden="true"></i>
+    <i class="star blue d" aria-hidden="true"></i>
+    <i class="star red e" aria-hidden="true"></i>
+    <p class="wordmark"><img src="/images/np-script.webp" width="1800" height="748" alt="The Nostalgia Pro"></p>
+    <h1 class="aisle" aria-label="Games"><span>G</span><span>a</span><span>m</span><span>e</span><span>s</span></h1>
+  </div>
   <a href="/">Back to the full collection list</a>
 </header>
+<nav class="aisles" aria-label="Aisles">
+  <button type="button" data-aisle="NES" class="on"><small>AISLE</small><b>1</b><span>NES</span></button>
+  <button type="button" data-aisle="SNES"><small>AISLE</small><b>2</b><span>SNES</span></button>
+  <button type="button" data-aisle="N64"><small>AISLE</small><b>3</b><span>N64</span></button>
+  <button type="button" data-aisle="GENESIS"><small>AISLE</small><b>4</b><span>GENESIS</span></button>
+  <button type="button" data-aisle="PLAYSTATION"><small>AISLE</small><b>5</b><span>PLAYSTATION</span></button>
+  <button type="button" data-aisle="XBOX"><small>AISLE</small><b>6</b><span>XBOX</span></button>
+</nav>
 
 <nav class="crumbs" id="crumbs"></nav>
 <p class="tip-line" id="tipline"></p>
@@ -347,7 +467,7 @@ function renderCrumbs(){
   crumbs.textContent = "";
   const top = () => el("button",{onclick:()=>go("top")},"The shelf");
   if(state.view === "top"){
-    crumbs.append(el("span",{class:"here"},"The shelf"));
+    crumbs.textContent = "";
   } else if(state.view === "section"){
     const s = section(state.sectionId);
     crumbs.append(top(), el("span",{class:"sep"},"/"), el("span",{class:"here"}, s.label));
@@ -381,19 +501,47 @@ function hotspots(src, spots, onPick, labelOf){
   return holder;
 }
 
-function viewTop(){
-  if(!WIDE.src || !WIDE.spots.length){
-    return el("div",{class:"setup"},
-      "No shelves mapped yet. Open mapper.html, load ",
-      el("code",{}, WIDE.src || "the wide shot"),
-      ", drag a box around each shelf cube, then paste the output into the DATA block at the top of this file."
+var aisleKey = "NES";
+var shelfPack = null;
+function aisleMatch(name, key){
+  var n = String(name || "").toLowerCase();
+  if(key === "NES") return n === "nes";
+  if(key === "SNES") return n === "snes";
+  if(key === "N64") return n === "nintendo 64";
+  if(key === "GENESIS") return n === "sega genesis";
+  if(key === "PLAYSTATION") return n.indexOf("playstation") === 0 || n === "psp";
+  if(key === "XBOX") return n.indexOf("xbox") === 0;
+  return false;
+}
+function fillGrid(box){
+  box.textContent = "";
+  if(!shelfPack){ box.append(el("p",{}, "Loading this aisle.")); return; }
+  var rows = shelfPack.games.filter(function(g){
+    return aisleMatch(shelfPack.systems[g.s] && shelfPack.systems[g.s].n, aisleKey);
+  });
+  if(!rows.length){ box.append(el("p",{}, "Nothing on this aisle.")); return; }
+  rows.forEach(function(g){
+    var sys = shelfPack.systems[g.s] ? shelfPack.systems[g.s].n : "";
+    var card = el("a",{class:"gcard", href:"/game/" + g.k + ".html"},
+      el("img",{src:"/" + g.i, alt:"", loading:"lazy", width:"140", height:"186"}),
+      el("b",{}, g.d || g.t),
+      el("span",{}, sys)
     );
+    box.append(card);
+  });
+}
+function viewTop(){
+  tipline.textContent = "";
+  var box = el("div",{class:"grid"});
+  if(shelfPack) fillGrid(box);
+  else {
+    box.append(el("p",{}, "Loading this aisle."));
+    fetch("/data/shelf-games.json").then(function(r){ return r.json(); }).then(function(d){
+      shelfPack = d;
+      fillGrid(box);
+    }).catch(function(){ box.textContent = "The aisle did not load."; });
   }
-  tipline.textContent = "Click a shelf to move in.";
-  return hotspots(WIDE.src, WIDE.spots,
-    sp => go("section", sp.section),
-    sp => (section(sp.section)||{}).label || sp.section
-  );
+  return box;
 }
 
 function viewSection(){
@@ -463,6 +611,14 @@ function render(){
   else stage.append(viewGame());
 }
 
+document.querySelectorAll(".aisles button").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    aisleKey = btn.getAttribute("data-aisle") || "NES";
+    document.querySelectorAll(".aisles button").forEach(function(b){ b.classList.toggle("on", b === btn); });
+    if(state.view !== "top") go("top");
+    else render();
+  });
+});
 document.addEventListener("keydown", e => {
   if(e.key !== "Escape") return;
   if(state.view === "game") go("section", state.sectionId);

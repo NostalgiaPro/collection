@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>5 · Arcade · Nostalgia Pro</title>
+<style>
+  :root { --era: transparent; }
+  html[data-era="1984"] { --era: #39ff14; }
+  html[data-era="1996"] { --era: #ff4fa3; }
+  html[data-era="1999"] { --era: #3d7eff; }
+  html[data-era="2004"] { --era: #7ec8ff; }
+  html[data-era="2007"] { --era: #c6ff4a; }
+  html[data-era="2011"] { --era: #fff; }
+  * { box-sizing: border-box; }
+  html { overflow-x: clip; }
+  body {
+    margin: 0;
+    color: #1a0b24;
+    font-family: Impact, "Arial Black", system-ui, sans-serif;
+    letter-spacing: .02em;
+    background-color: #2a0f55;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><rect width='220' height='220' fill='%23240d4a'/><path d='M-10 46c40-48 60 36 100-8s48 18 90-24' stroke='%23ff3df0' stroke-width='8' fill='none'/><path d='M-8 150c46-52 64 42 108-16s42 28 90-12' stroke='%233dfff2' stroke-width='7' fill='none'/><path d='M24 210c22-74 86-48 74-120' stroke='%23ffe14a' stroke-width='6' fill='none'/><circle cx='48' cy='78' r='11' fill='%23ff5a1f'/><circle cx='168' cy='46' r='7' fill='%237dff6a'/><circle cx='186' cy='168' r='13' fill='%23ffd23a'/><path d='M104 104l16 9-16 9-16-9z' fill='%23ff2d8a'/><circle cx='86' cy='186' r='4' fill='%23fff'/><circle cx='18' cy='124' r='3' fill='%23fff'/><path d='M146 112c22 8 8 40-14 28s-18-40 14-28z' fill='%235b8cff'/></svg>");
+    background-size: 220px 220px;
+  }
+  img { max-width: 100%; height: auto; }
+  button, input, a { font: inherit; }
+  .cab { max-width: 920px; margin: 0 auto; padding: 14px 12px 32px; }
+  .np-era-name { margin: 0 0 8px; padding: 8px; background: var(--era); color: #140c08; }
+  .np-era-name[hidden] { display: none; }
+  .marquee {
+    background: #140814;
+    color: #fff;
+    text-align: center;
+    padding: 12px 10px 16px;
+    border: 6px solid #ffd23a;
+    box-shadow: 0 0 0 6px #ff2d8a, 0 0 22px #3dfff2;
+    position: relative;
+  }
+  .marquee::before {
+    content: "";
+    display: block;
+    height: 14px;
+    margin-bottom: 8px;
+    background: radial-gradient(circle, #ffe14a 45%, #140814 50%) 0 0 / 18px 14px repeat-x;
+  }
+  .marquee img { width: min(520px, 90%); }
+  .marquee p { margin: 6px 0 0; color: #3dfff2; font-size: clamp(22px, 4vw, 36px); text-shadow: 0 0 8px #3dfff2; }
+  .num { position: absolute; left: 10px; top: 28px; background: #ff2d8a; color: #fff; padding: 2px 8px; }
+  .panel { margin-top: 12px; padding: 12px; background: #fff36b; border: 4px solid #1a0b24; box-shadow: 6px 6px 0 #ff2d8a; }
+  .panel.cyan { background: #7af6ff; box-shadow: 6px 6px 0 #5b8cff; }
+  .panel.pink { background: #ffd0ea; box-shadow: 6px 6px 0 #7dff6a; }
+  .panel h1, .panel h2 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 44px); line-height: .95; }
+  .np-search { display: flex; flex-wrap: wrap; gap: 8px; }
+  #np-q { flex: 1 1 200px; min-height: 52px; border: 4px solid #1a0b24; padding: 8px; background: #fff; color: #1a0b24; }
+  .np-search button, .js-tm, .np-choices button, .np-copy, .np-foot a {
+    min-height: 52px; border: 4px solid #1a0b24; padding: 8px 12px; background: #ff2d8a; color: #fff; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center;
+  }
+  #np-lucky { background: #5b8cff; }
+  #np-what { background: #1a0b24; color: #ffe14a; }
+  .np-verdict[hidden], .np-tm-panel[hidden] { display: none !important; }
+  .np-k { font-size: 14px; letter-spacing: .14em; text-transform: uppercase; }
+  .np-hits { list-style: none; margin: 8px 0 0; padding: 0; }
+  .np-hits a, .np-hit { display: flex; gap: 8px; align-items: center; text-decoration: none; color: #1a0b24; }
+  .np-hits img, .np-hit img { width: 52px; background: #111; }
+  .score { display: flex; justify-content: space-between; gap: 8px; align-items: end; }
+  .np-crop { width: min(260px, 80%); aspect-ratio: 1; overflow: hidden; margin: 8px auto; background: #111; border: 4px solid #1a0b24; }
+  .np-crop img { width: 100%; height: 100%; object-fit: cover; transform: scale(2.6); }
+  .np-crop.is-open img { transform: none; object-fit: contain; }
+  .np-choices { display: grid; gap: 8px; }
+  .np-choices button { text-align: left; background: #fff; color: #1a0b24; }
+  .np-choices button.is-yes { background: #1f8a4c; color: #fff; }
+  .np-choices button.is-no { background: #c81d18; color: #fff; }
+  .np-count { font-size: 20px; }
+  .np-gotd-link { display: grid; grid-template-columns: 150px 1fr; gap: 10px; text-decoration: none; color: #1a0b24; align-items: center; }
+  .np-gotd-link img { width: 150px; aspect-ratio: 3/4; object-fit: contain; background: #1a0b24; border: 4px solid #1a0b24; }
+  .np-gotd-copy strong { display: block; font-size: clamp(28px, 4vw, 42px); line-height: .9; }
+  .np-gotd-copy em { font-style: normal; }
+  .np-go { display: inline-block; margin-top: 6px; background: #1a0b24; color: #ffe14a; padding: 4px 8px; }
+  .np-otd, .np-new { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .np-otd a, .np-new a { display: grid; grid-template-columns: 64px 1fr; gap: 8px; text-decoration: none; color: #1a0b24; align-items: center; background: rgba(255,255,255,.45); padding: 4px; }
+  .np-otd img, .np-new img { width: 64px; height: 84px; object-fit: cover; background: #111; }
+  .np-otd b, .np-new b, .np-otd em, .np-otd i, .np-new em { display: block; }
+  .np-otd em, .np-otd i, .np-new em { font-weight: 400; font-family: "Arial Narrow", Arial, sans-serif; letter-spacing: 0; }
+  .np-foot { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .np-foot a:nth-child(4n+2) { background: #ffe14a; color: #1a0b24; }
+  .np-foot a:nth-child(4n+3) { background: #3dfff2; color: #1a0b24; }
+  .np-foot a:nth-child(4n) { background: #7dff6a; color: #1a0b24; }
+  .np-tm-panel {
+    position: fixed; z-index: 40; left: 50%; bottom: 12px; transform: translateX(-50%);
+    display: flex; flex-wrap: wrap; gap: 6px; width: min(640px, calc(100% - 16px));
+    background: #fff36b; border: 4px solid #1a0b24; padding: 8px;
+  }
+  .np-tm-panel button { min-height: 44px; border: 3px solid #1a0b24; background: #ff2d8a; color: #fff; }
+  .np-tm-panel button[aria-pressed="true"] { background: #1a0b24; color: #ffe14a; }
+  @media (max-width: 700px) { .np-gotd-link { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="cab">
+  <p class="np-era-name" id="np-era-name" hidden></p>
+  <header class="marquee">
+    <b class="num">5</b>
+    <img src="/images/np-script.webp" alt="Nostalgia Pro" width="780" height="324">
+    <p>INSERT COIN · <span data-np-date></span></p>
+  </header>
+  <section class="panel" id="np-guess" aria-label="Guess the Game"></section>
+  <section class="panel cyan">
+    <h1>Is it on the shelf?</h1>
+    <form class="np-search" id="np-search" role="search">
+      <label class="np-k" for="np-q">Player search</label>
+      <input id="np-q" type="search" placeholder="Type a game" autocomplete="off">
+      <button type="button" id="np-lucky">Random game</button>
+      <button type="button" id="np-what">What should I play?</button>
+      <button class="js-tm" type="button" aria-expanded="false" aria-controls="np-tm-panel">Time Machine</button>
+    </form>
+    <div id="np-verdict" class="np-verdict" hidden></div>
+  </section>
+  <section class="panel pink" id="np-gotd"></section>
+  <section class="panel">
+    <h2 id="np-otd-k">On This Day</h2>
+    <ul id="np-otd"></ul>
+  </section>
+  <section class="panel cyan">
+    <h2>Newest additions</h2>
+    <ul id="np-new"></ul>
+  </section>
+  <footer class="np-foot">
+    <a href="/arcade/">Arcade</a>
+    <a href="/play/">Play the game</a>
+    <a href="https://nostalgiapro-shop.fourthwall.com/" target="_blank" rel="noopener">Merch</a>
+    <a href="/shelf.html">Shelves</a>
+    <a href="/movies.html">Movies</a>
+    <a href="/tv.html">TV</a>
+    <a href="/music.html">Music</a>
+    <a class="js-tm" href="#np-tm">Time Machine</a>
+    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
+  </footer>
+</div>
+<div id="np-tm-panel" class="np-tm-panel" hidden></div>
+<script src="/proto.js"></script>
+</body>
+</html>
