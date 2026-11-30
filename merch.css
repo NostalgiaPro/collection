@@ -206,6 +206,23 @@ body:not(.npskin):not(.y1996) .npmerch-items img,
 body:not(.npskin):not(.y1996) .mrB-pair img{
   width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;
 }
+/* Narrow phones: the photo's offset shadow and the buy button were
+   painting on top of the Front / Back captions. Size the photo from
+   its aspect ratio so the caption stays in the flow, then leave a gap. */
+@media (max-width:430px){
+  body:not(.npskin):not(.y1996) .mrB-pair{
+    align-items:start;
+  }
+  body:not(.npskin):not(.y1996) .mrB-pair img{
+    height:auto;
+  }
+  body:not(.npskin):not(.y1996) .mrB-pair figcaption{
+    margin:14px 0 0;
+  }
+  body:not(.npskin):not(.y1996) .mrB-feat .mrB-buy{
+    margin-top:8px;
+  }
+}
 body:not(.npskin):not(.y1996) ol.items .shot{
   width:42px;height:56px;aspect-ratio:3/4;object-fit:cover;
   background:#12131a;border:2px solid #F6E1C6;border-radius:0;
