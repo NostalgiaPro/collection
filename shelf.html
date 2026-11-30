@@ -59,6 +59,7 @@ nav.crumbs .sep{padding:0 8px;color:var(--line)}
 nav.crumbs .here{color:var(--text)}
 
 .tip-line{font-size:13px;color:var(--dim);margin:0 0 16px;min-height:20px}
+nav.crumbs:empty,.tip-line:empty{display:none}
 
 .photo-stage{position:relative;display:block;width:100%;border:1px solid var(--line);background:var(--panel)}
 .photo-stage img{display:block;width:100%;height:auto}
@@ -351,7 +352,7 @@ function renderCrumbs(){
   crumbs.textContent = "";
   const top = () => el("button",{onclick:()=>go("top")},"The shelf");
   if(state.view === "top"){
-    crumbs.append(el("span",{class:"here"},"The shelf"));
+    /* the banner already names the shelf */
   } else if(state.view === "section"){
     const s = section(state.sectionId);
     crumbs.append(top(), el("span",{class:"sep"},"/"), el("span",{class:"here"}, s.label));
@@ -393,7 +394,7 @@ function viewTop(){
       ", drag a box around each shelf cube, then paste the output into the DATA block at the top of this file."
     );
   }
-  tipline.textContent = "Click a shelf to move in.";
+  tipline.textContent = "";
   return hotspots(WIDE.src, WIDE.spots,
     sp => go("section", sp.section),
     sp => (section(sp.section)||{}).label || sp.section
