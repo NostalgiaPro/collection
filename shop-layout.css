@@ -16,9 +16,14 @@ body:not(.npskin):not(.y1996) header.shophead .wordmark img{
   display:flex;align-items:center;gap:14px;flex-wrap:wrap;
   padding:12px 0 14px;
 }
+.shopmenu{display:flex;align-items:center;margin-left:auto}
+.shopmenu summary{display:none}
+@media (min-width:801px){
+  .shopmenu > .shopnav{display:flex !important;flex-wrap:nowrap;width:max-content}
+}
 .shopnav{
   display:flex;flex-wrap:wrap;align-items:center;gap:4px;
-  margin-left:auto;
+  margin-left:0;
 }
 .shopnav > a,
 body:not(.npskin):not(.y1996) .shopnav .ht-tmbtn{
@@ -117,34 +122,48 @@ body:not(.npskin):not(.y1996) .shophero .hp-qhint{
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
 }
 .featcard{
-  display:flex;flex-direction:column;justify-content:flex-end;gap:8px;
-  min-height:240px;padding:22px 20px 20px;
+  position:relative;display:block;height:260px;overflow:hidden;
   background:#12131a;color:#F6E1C6;text-decoration:none;
   border:3px solid #F6E1C6;border-radius:0;
   box-shadow:6px 6px 0 #A81622;
-  position:relative;
 }
-.featcard::before{
-  content:"";position:absolute;left:10px;top:12px;bottom:12px;width:7px;
-  background:repeating-linear-gradient(#A81622 0 4px, #F6E1C6 4px 7px);
+.featcard img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;display:block;
+}
+.featcap{
+  position:absolute;left:0;right:0;bottom:0;
+  display:flex;flex-direction:column;gap:4px;
+  padding:36px 16px 14px;
+  background:linear-gradient(transparent, rgba(21,22,27,.94) 58%);
 }
 .featcard b{
   font-family:"Graduate","Righteous",sans-serif;
-  font-size:clamp(22px, 2vw, 30px);font-weight:400;line-height:1.15;
-  text-transform:uppercase;letter-spacing:.03em;padding-left:16px;
+  font-size:clamp(22px, 2vw, 28px);font-weight:400;line-height:1.1;
+  text-transform:uppercase;letter-spacing:.03em;color:#F6E1C6;
 }
-.featcard span{padding-left:16px;color:#cbb89a;font-size:16px;line-height:1.4}
-.featcard:hover{background:#0B1533;color:#F6E1C6}
+.featcard .featcap span{color:#cbb89a;font-size:15px;line-height:1.35}
 .featcard:focus-visible{outline:3px solid #F6E1C6;outline-offset:3px}
 
-.ht-latest, .ht-anniv{display:flex;flex-direction:column;gap:8px}
-.ht-latest a, .ht-anniv a{
-  display:flex;align-items:center;gap:10px;min-height:44px;
-  color:#F6E1C6;text-decoration:none;
-  background:#12131a;border:2px solid #3d342c;padding:8px 12px;
+.ht-latest{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px 12px;
 }
-.ht-latest a:hover, .ht-anniv a:hover{border-color:#A81622}
-.ht-latest img{width:36px;height:48px;object-fit:cover;border:2px solid #F6E1C6;background:#0B1533}
+.ht-latest a{
+  display:flex;flex-direction:column;min-width:0;
+  color:#F6E1C6;text-decoration:none;background:transparent;border:0;padding:0;
+}
+.ht-latest .ph{
+  display:block;position:relative;aspect-ratio:3/4;width:100%;overflow:hidden;
+  background:#12131a;border:3px solid #F6E1C6;
+  box-shadow:4px 4px 0 #0B1533, 8px 8px 0 #A81622;
+}
+.ht-latest .ph::before{content:"";display:block;padding-top:133.333%}
+.ht-latest img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;border:0}
+.ht-latest a > span{
+  display:block;margin-top:8px;
+  font-family:"Titillium Web",sans-serif;font-weight:600;font-size:14px;line-height:1.3;
+}
+.ht-latest a:hover .ph{border-color:#A81622}
 
 .lv{display:flex;flex-direction:column;gap:28px}
 .lv > .hp-sign{order:0}
@@ -173,20 +192,115 @@ body:not(.npskin):not(.y1996) .lv-plat h3{
 .shoptiles a:focus-visible{outline:3px solid #F6E1C6;outline-offset:3px}
 
 @media (max-width:800px){
-  .shopbar{align-items:stretch}
-  .shopbar .wordmark{flex:1 0 100%}
-  .shopnav{margin-left:0;width:100%}
-  .shopnav > a, body:not(.npskin):not(.y1996) .shopnav .ht-tmbtn{font-size:14px;padding:8px 10px}
-  .shopbar .ht-social{width:100%}
-  .shopnav .ht-tmpanel{left:0;right:auto;width:min(300px,92vw)}
+  .shopbar{flex-wrap:nowrap;align-items:center;position:relative}
+  .shopbar .wordmark{flex:1 1 auto;width:auto}
+  .shopmenu{display:block;margin-left:auto;position:relative}
+  .shopmenu summary{
+    display:flex;align-items:center;justify-content:center;
+    min-height:44px;padding:8px 16px;cursor:pointer;
+    color:#F6E1C6;background:#15161B;
+    border:2px solid #F6E1C6;box-shadow:3px 3px 0 #0B1533;
+    font-family:"Graduate","Righteous",sans-serif;font-size:15px;
+    letter-spacing:.06em;text-transform:uppercase;list-style:none;
+  }
+  .shopmenu summary::-webkit-details-marker{display:none}
+  .shopmenu:not([open]) .shopnav{display:none}
+  .shopmenu[open] .shopnav{
+    position:absolute;right:0;top:calc(100% + 6px);z-index:60;
+    display:flex;flex-direction:column;align-items:stretch;
+    width:min(260px,78vw);margin:0;padding:6px;
+    background:#15161B;border:2px solid #F6E1C6;box-shadow:4px 4px 0 #A81622;
+  }
+  .shopnav > a, body:not(.npskin):not(.y1996) .shopnav .ht-tmbtn{
+    font-size:15px;padding:8px 12px;width:100%;justify-content:flex-start;
+  }
+  .shopnav .ht-tmpanel{left:0;right:auto;width:min(260px,78vw)}
+  .shopbar .ht-social{display:none}
   .shopfeats-row{grid-template-columns:1fr}
-  .featcard{min-height:160px}
+  .featcard{height:260px}
+  .ht-latest{grid-template-columns:repeat(2,minmax(0,1fr))}
   .shoptiles{grid-template-columns:1fr 1fr}
   .shophero{min-height:0}
-  .shophero-copy{padding:36px 16px 28px}
+  .shophero-copy{padding:28px 16px 24px}
   body:not(.npskin):not(.y1996) .shophero .searchbar{grid-template-columns:1fr !important}
   .shophero .btn{min-height:48px}
 }
 @media (max-width:420px){
   .shoptiles{grid-template-columns:1fr}
+}
+
+/* Collection pages: same bar, a shorter box-art banner, framed tiles. */
+body.np-sub{background:#15161B;color:#F6E1C6}
+.shopbar-site{max-width:1220px;margin:0 auto;padding:0 22px 12px;flex-wrap:wrap}
+body.np-sub .shopbar-site::before{
+  content:"On the shelf. Physical media, no download required.";
+  flex:1 0 100%;box-sizing:border-box;
+  background:#0B1533;color:#F6E1C6;
+  font-family:"Titillium Web",sans-serif;font-size:13px;font-weight:600;
+  letter-spacing:.08em;text-transform:uppercase;text-align:center;line-height:1.35;
+  padding:9px 16px;margin:0 -22px 10px;width:calc(100% + 44px);
+  border-bottom:4px solid #A81622;
+}
+body.np-sub header::before{content:none !important;display:none !important}
+.shopbar-site .wordmark{margin:0;width:auto;line-height:0}
+.shopbar-site .wordmark img{width:min(170px,42vw);height:auto;display:block}
+.shopbar-site .ht-soc{
+  font-family:"Graduate","Righteous",sans-serif;font-size:12px;
+  text-decoration:none;color:#F6E1C6;
+}
+body.np-sub header.pagehead{
+  position:relative;overflow:hidden;
+  margin:0 calc(50% - 50vw) 28px;padding:22px 22px 26px;
+  border-bottom:4px solid #A81622;
+  background-color:#15161B;
+  background-image:
+    linear-gradient(180deg, rgba(21,22,27,.78), rgba(21,22,27,.9)),
+    url(/images/strip/super-mario-bros-3-nes.webp),
+    url(/images/strip/legend-of-zelda-nes.webp),
+    url(/images/strip/goldeneye-007-nintendo-64.webp),
+    url(/images/strip/final-fantasy-vii-playstation-1.webp),
+    url(/images/strip/halo-combat-evolved-xbox.webp),
+    url(/images/strip/contra-nes.webp);
+  background-repeat:no-repeat;
+  background-size:auto, 100px 134px, 100px 134px, 100px 134px, 100px 134px, 100px 134px, 100px 134px;
+  background-position:0 0, 4% 18px, 18% 36px, 34% 12px, 50% 40px, 66% 16px, 82% 34px;
+}
+body.np-sub header.pagehead .wordmark{display:none}
+body.np-sub header.pagehead h1,
+body.np-sub header.pagehead .standfirst{text-align:center}
+body.np-sub header.pagehead .standfirst{color:#F6E1C6;margin-left:auto;margin-right:auto}
+body.np-sub header.pagehead .searchbar,
+body.np-sub header.pagehead #q{max-width:640px;margin-left:auto;margin-right:auto}
+body.np-sub header.pagehead .navrow{justify-content:center;margin-top:14px}
+body.np-sub ol.items,
+body.np-sub ol.games{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));
+  gap:14px 12px;border:0;background:transparent;
+}
+body.np-sub ol.items li,
+body.np-sub ol.games li{
+  display:flex;flex-direction:column;align-items:stretch;gap:6px;
+  padding:0 0 10px;background:#12131a;
+  border:3px solid #F6E1C6;border-radius:0;
+  box-shadow:4px 4px 0 #0B1533, 8px 8px 0 #A81622;
+}
+body.np-sub ol.items .shot,
+body.np-sub ol.items img,
+body.np-sub ol.games img{
+  width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;
+  border:0;box-shadow:none;border-radius:0;
+}
+body.np-sub ol.items .title,
+body.np-sub ol.games .title{padding:0 8px;font-size:14px}
+body.np-sub ol.items .yr,
+body.np-sub ol.items .seal{margin:0 8px}
+body.np-sub .photo-stage,
+body.np-sub .photo{
+  border:3px solid #F6E1C6;
+  box-shadow:6px 6px 0 #A81622;
+}
+body.np-play .shopbar-site{position:relative;z-index:60;background:#15161B}
+@media (max-width:800px){
+  body.np-sub ol.items,
+  body.np-sub ol.games{grid-template-columns:repeat(2,minmax(0,1fr))}
 }

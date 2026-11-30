@@ -1572,6 +1572,8 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://thenostalgiapro.com/#website","name":"The Nostalgia Pro","url":"https://thenostalgiapro.com/","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://thenostalgiapro.com/?find={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://thenostalgiapro.com/#org","name":"The Nostalgia Pro","url":"https://thenostalgiapro.com/","logo":"https://thenostalgiapro.com/icon-512.png","sameAs":["https://www.youtube.com/@TheNostalgiaPro","https://www.tiktok.com/@rc.the.nostalgia.pro","https://www.instagram.com/thenostalgiapro/","https://x.com/NostalgiaPro","https://nostalgiapro.substack.com","https://thenostalgiapro.itch.io","https://nostalgiapro-shop.fourthwall.com/"]}]}</script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<script src="/site-chrome.js" defer></script>
+<link rel="stylesheet" href="/shop-layout.css">
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -1628,6 +1630,8 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
   <header class="o1 ht-head shophead">
     <div class="shopbar">
       <p class="wordmark"><a href="/"><img src="/images/np-script.webp" width="1800" height="748" alt="The Nostalgia Pro" fetchpriority="high"></a></p>
+      <details class="shopmenu">
+      <summary>Menu</summary>
       <nav class="shopnav" aria-label="Primary">
         <a href="#theshelf">Shelf</a>
         <a href="/arcade/">Arcade</a>
@@ -1636,6 +1640,7 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
         <a href="#videos">Videos</a>
         <div class="ht-tm ht-tm-a"><button type="button" class="ht-tmbtn" aria-expanded="false" aria-controls="htTmPanel"><svg class="ht-px" viewBox="0 0 8 7" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="0" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="0" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="6" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="6" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="6" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="5" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="2" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="6" width="1" height="1" fill="#eceae2" class="w"/></svg><span>Time Machine</span><b class="ht-tmcur">Now</b></button><div class="ht-tmpanel" id="htTmPanel" hidden role="group" aria-label="Pick an era"></div></div>
       </nav>
+      </details>
       <div class="ht-social shop-soc" role="navigation" aria-label="Nostalgia Pro on social">
       <a class="ht-tmbtn ht-soc" href="https://x.com/NostalgiaPro" target="_blank" rel="noopener" aria-label="Nostalgia Pro on X. Opens in a new tab."><svg class="ht-px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 3H18l-5.4 6.2L19.5 21h-4.7l-3.7-4.8L6.8 21H3.4l5.8-6.6L3 3h4.8l3.3 4.4L14.7 3zm-1 16.2h1.6L8.2 4.7H6.5l7.2 14.5z"/></svg><span class="ht-soclbl">X</span><b class="ht-soch" aria-hidden="true">Now</b></a>
       <a class="ht-tmbtn ht-soc" href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener" aria-label="Nostalgia Pro on Substack. Opens in a new tab."><svg class="ht-px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 3h20v3H2zm0 5h20v3H2zm0 5h20l-10 8L2 13z"/></svg><span class="ht-soclbl">Substack</span><b class="ht-soch" aria-hidden="true">Now</b></a>
@@ -1645,6 +1650,16 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
     </div>
     </div>
   </header>
+  <script>
+  (function(){
+    var d = document.querySelector(".shopmenu");
+    if (!d || !window.matchMedia) return;
+    var mq = window.matchMedia("(min-width:801px)");
+    function sync(){ if (mq.matches) d.open = true; else d.open = false; }
+    sync();
+    if (mq.addEventListener) mq.addEventListener("change", sync);
+  })();
+  </script>
 
   <section class="shophero" aria-label="Is it on the shelf?">
     <div class="o1-strip" aria-hidden="true">
@@ -1721,9 +1736,9 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 
     <section class="shopsec shopfeats" aria-label="Start here">
       <div class="shopfeats-row">
-        <a class="featcard" href="/arcade/"><b>Play the Arcade</b><span>Free games. No ads. No login.</span></a>
-        <a class="featcard" href="#npGame"><b>Nostalgia Pro game</b><span>One Saturday, $100, every yard sale in town.</span></a>
-        <a class="featcard" href="#merchH"><b>Merch</b><span>Shirts and more from the shop.</span></a>
+        <a class="featcard" href="/arcade/"><img src="/arcade/og-hub.jpg" alt="" width="1200" height="630"><span class="featcap"><b>Play the Arcade</b><span>Free games. No ads. No login.</span></span></a>
+        <a class="featcard" href="#npGame"><img src="/images/np-game/tv.webp" alt="" width="720" height="451"><span class="featcap"><b>Nostalgia Pro game</b><span>One Saturday, $100, every yard sale in town.</span></span></a>
+        <a class="featcard" href="#merchH"><img src="/images/merch-fw-nostalgia-pro-games-logo-hat-a.webp" alt="" width="320" height="320"><span class="featcap"><b>Merch</b><span>Shirts and more from the shop.</span></span></a>
       </div>
     </section>
 
@@ -1735,8 +1750,8 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 /* Newest shelf adds, from /data/new-this-week.json. A purchase, or a site item
    whose link is a game page, unless its url is listed in excludeFromPurchases
    (catalog adds that are not new buys). Newest first, three at most. No
-   seven-day cutoff, so the card keeps the latest ones after they leave
-   Latest Game Purchases. */
+   seven-day cutoff, so the row keeps the latest ones after they leave
+   Latest Game Purchases. Shown as box-art tiles. */
 (function(){
   var box = document.getElementById("htLatest");
   if (!box || !window.fetch) return;
@@ -1772,20 +1787,26 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       rows.push({ it: it, href: href, n: n });
     });
     rows.sort(function(a, b){ return b.n - a.n; });
-    rows = rows.slice(0, 3);
+    rows = rows.slice(0, 8);
     rows.forEach(function(e){
       var a = document.createElement("a");
       a.href = e.href;
-      var imgUrl = link(e.it.image);
+      var fromPage = /^\/game\//.test(e.href) ? e.href.replace(/^\/game\//, "/images/").replace(/\.html$/, ".webp") : "";
+      var imgUrl = fromPage || link(e.it.image);
+      var ph = document.createElement("span");
+      ph.className = "ph";
       if (imgUrl){
         var img = document.createElement("img");
         img.alt = "";
-        img.width = 28; img.height = 36;
         img.loading = "lazy"; img.decoding = "async";
-        img.addEventListener("error", function(){ img.classList.add("bad"); });
+        img.addEventListener("error", function(){
+          if (fromPage && img.getAttribute("src") !== fromPage) img.src = fromPage;
+          else ph.classList.add("nopic");
+        });
         img.src = imgUrl;
-        a.appendChild(img);
+        ph.appendChild(img);
       }
+      a.appendChild(ph);
       var s = document.createElement("span");
       s.textContent = e.it.title;
       a.appendChild(s);
@@ -1795,12 +1816,7 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 })();
 </script>
 
-    <section class="shopsec" id="anniversaries" aria-labelledby="annivH">
-      <div class="hp-sign"><h2 class="ht-sh" id="annivH">Gaming anniversaries</h2></div>
-      <div class="ht-anniv" id="htAnniv"></div>
-    </section>
-
-    <!-- TODAY / ON THIS DAY (the old YouTube/TikTok players are replaced by Latest Videos above) -->
+    <!-- TODAY / ON THIS DAY. The short anniversary list used to sit above this and repeated it. -->
     <div class="hp-band hp-dates" id="hpDates">
       <div class="hp-tune">
         <div class="hp-dates-head">
