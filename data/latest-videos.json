@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:43:38Z",
+ "updated": "2026-11-30T09:57:24Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -8,7 +8,7 @@
   {
    "id": "ocOzdyNzGQo",
    "kind": "video",
-   "title": "The LEGO Penguin Quoted Batman Returns and Frank Reynolds",
+   "title": "LEGO Batman - Penguin Quoted Batman Returns and Frank Reynolds",
    "url": "https://www.youtube.com/watch?v=ocOzdyNzGQo",
    "thumb": "https://i.ytimg.com/vi/ocOzdyNzGQo/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/ocOzdyNzGQo/hqdefault.jpg",
@@ -60,6 +60,33 @@
    "published": "2026-11-26T20:00:02Z"
   },
   {
+   "id": "Rh-WDe8fWKk",
+   "kind": "short",
+   "title": "Doom on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/Rh-WDe8fWKk",
+   "thumb": "https://i.ytimg.com/vi/Rh-WDe8fWKk/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/Rh-WDe8fWKk/hqdefault.jpg",
+   "published": "2026-11-30T04:00:17Z"
+  },
+  {
+   "id": "zPsS2YmrX0Y",
+   "kind": "short",
+   "title": "LEGO Batman - The polar bear was not happy",
+   "url": "https://www.youtube.com/shorts/zPsS2YmrX0Y",
+   "thumb": "https://i.ytimg.com/vi/zPsS2YmrX0Y/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/zPsS2YmrX0Y/hqdefault.jpg",
+   "published": "2026-11-30T02:30:13Z"
+  },
+  {
+   "id": "ibxS3frjpgY",
+   "kind": "short",
+   "title": "Picking an X-wing in Rogue Squadron on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/ibxS3frjpgY",
+   "thumb": "https://i.ytimg.com/vi/ibxS3frjpgY/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/ibxS3frjpgY/hqdefault.jpg",
+   "published": "2026-11-30T01:00:14Z"
+  },
+  {
    "id": "GC1rIS2Ypfs",
    "kind": "short",
    "title": "Quake II, Mission 1 on a real N64 and CRT",
@@ -67,15 +94,6 @@
    "thumb": "https://i.ytimg.com/vi/GC1rIS2Ypfs/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/GC1rIS2Ypfs/hqdefault.jpg",
    "published": "2026-11-29T22:00:18Z"
-  },
-  {
-   "id": "I4dgtg-hIz8",
-   "kind": "short",
-   "title": "Jaws, cart in, title, then the map on my NES",
-   "url": "https://www.youtube.com/shorts/I4dgtg-hIz8",
-   "thumb": "https://i.ytimg.com/vi/I4dgtg-hIz8/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/I4dgtg-hIz8/hqdefault.jpg",
-   "published": "2026-11-29T20:30:31Z"
   },
   {
    "id": "dx8wgR-bWHw",
@@ -87,15 +105,6 @@
    "published": "2026-11-29T19:00:22Z"
   },
   {
-   "id": "uIIg4zJytqA",
-   "kind": "short",
-   "title": "Ready 2 Rumble Boxing, Fight on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/uIIg4zJytqA",
-   "thumb": "https://i.ytimg.com/vi/uIIg4zJytqA/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/uIIg4zJytqA/hqdefault.jpg",
-   "published": "2026-11-29T17:30:20Z"
-  },
-  {
    "id": "1rrzVY8xnnY",
    "kind": "short",
    "title": "Doom, cart in and boot on a real SNES and CRT",
@@ -103,65 +112,56 @@
    "thumb": "https://i.ytimg.com/vi/1rrzVY8xnnY/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/1rrzVY8xnnY/hqdefault.jpg",
    "published": "2026-11-28T21:30:03Z"
-  },
-  {
-   "id": "Z4NY7gjSkcg",
-   "kind": "short",
-   "title": "Retro Cartridge Clicks ASMR (NES, SNES, N64)",
-   "url": "https://www.youtube.com/shorts/Z4NY7gjSkcg",
-   "thumb": "https://i.ytimg.com/vi/Z4NY7gjSkcg/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/Z4NY7gjSkcg/hqdefault.jpg",
-   "published": "2026-11-28T18:09:40Z"
   }
  ],
  "tiktok": [
   {
+   "id": "7713730621419425037",
+   "title": "NARC on a real NES and CRT",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713730621419425037",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYPrAiyOBAEeBVWIgIFDDrSDhf3KZUKEDCBoMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796202000&x-signature=UC7OAcqQJkQSqUeVF263CkiwhQk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796202000,
+   "published": "2026-11-29T22:54:25Z"
+  },
+  {
+   "id": "7713702310685248782",
+   "title": "The GoldenEye 007 intro on my N64. How many hours did you lose to this game?",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713702310685248782",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ooB3VuDkDkJfMRvLMlXQSt4EBE2FICrlDIgA3f~tplv-tiktokx-origin.image?dr=9636&x-expires=1796202000&x-signature=is7oZk8uKQ1%2BctgCNpGAYbD0v2c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796202000,
+   "published": "2026-11-29T21:04:33Z"
+  },
+  {
    "id": "7713700941513411854",
    "title": "Opened my boxed SNES copy of College Slam from 1996, then started a game on a CRT.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713700941513411854",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osfrbFVgC6DDKM9EKkFGjItkDNZvIgBfJbBS5A~tplv-tiktokx-origin.image?dr=9636&x-expires=1796162400&x-signature=vfMp%2BPceCzWLP%2Fk2n5YWkCh5u6c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796162400,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osfrbFVgC6DDKM9EKkFGjItkDNZvIgBfJbBS5A~tplv-tiktokx-origin.image?dr=9636&x-expires=1796202000&x-signature=EfL%2BZJIWEvhoIzzGPsSVH764KOk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796202000,
    "published": "2026-11-29T20:59:15Z"
   },
   {
    "id": "7713318365879684365",
    "title": "Double Dragon II: The Revenge on NES",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713318365879684365",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMUr2BKIi3YH9MBZN1BLBlAhIwIpsZfwAtiIK~tplv-tiktokx-origin.image?dr=9636&x-expires=1796162400&x-signature=rFanmxk7jV9Vx9r8HFl%2Bj7cWAaI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796162400,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMUr2BKIi3YH9MBZN1BLBlAhIwIpsZfwAtiIK~tplv-tiktokx-origin.image?dr=9636&x-expires=1796202000&x-signature=1FHbDeEi%2B6zlcci88B%2FnsHcjCKc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796202000,
    "published": "2026-11-28T20:14:39Z"
-  },
-  {
-   "id": "7713149604526673166",
-   "title": "I still have Bram Stoker's Dracula for the SNES. Sony Imagesoft put this one out in 1993.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713149604526673166",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIAIAnqh0iYpdBUAI1iB8OfrIycHw5wFBpKLbK~tplv-tiktokx-origin.image?dr=9636&x-expires=1796162400&x-signature=KRNTSB566%2BnOI5sx8x0AnLKNFf0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796162400,
-   "published": "2026-11-28T09:19:47Z"
   },
   {
    "id": "7713149128066223373",
    "title": "Cliffhanger on my SNES and a CRT. The snow stage in Cliffhanger.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713149128066223373",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIESIAIB4PAKIiwgaIn4qASAa0lzzHciqiUUa~tplv-tiktokx-origin.image?dr=9636&x-expires=1796162400&x-signature=IgZ8Dpesx6CYSUWhGZuxe%2BTebCg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796162400,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIESIAIB4PAKIiwgaIn4qASAa0lzzHciqiUUa~tplv-tiktokx-origin.image?dr=9636&x-expires=1796202000&x-signature=8J%2Frh2AIoIpKKvMgqKIL992udyc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796202000,
    "published": "2026-11-28T09:17:56Z"
   },
   {
    "id": "7713148379324271885",
    "title": "Getting a tracker on an angry polar bear in Arctic World. Would you sneak up from behind too?",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713148379324271885",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o806WVuEpsQiCW6rAtCQVNIFMfQe2mCSDDYBgM~tplv-tiktokx-origin.image?dr=9636&x-expires=1796162400&x-signature=TW%2FJZHrbkWgPxeW%2FRp1NGihiXS4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796162400,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o806WVuEpsQiCW6rAtCQVNIFMfQe2mCSDDYBgM~tplv-tiktokx-origin.image?dr=9636&x-expires=1796202000&x-signature=npVQt%2F0vmNqZGJA78c9fJOj%2BYoQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796202000,
    "published": "2026-11-28T09:15:01Z"
-  },
-  {
-   "id": "7713147974708251917",
-   "title": "Hudson's Adventure Island on a real NES and CRT",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713147974708251917",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okXHBf5LDDYrFc9CLKEmpEI4CBSIOePgphVXtA~tplv-tiktokx-origin.image?dr=9636&x-expires=1796162400&x-signature=ag2sbelkWtgs24RZ37c7MJxPBlY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796162400,
-   "published": "2026-11-28T09:13:27Z"
   }
  ]
 }
