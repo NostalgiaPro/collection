@@ -16,99 +16,101 @@
   img { max-width: 100%; height: auto; }
   button, input { font: inherit; font-size: 16px; }
   a { color: inherit; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 12px 32px; }
-  .np-logo { width: min(380px, 78vw); height: auto; background: #000; display: block; margin: 8px auto; }
-  h1 { font-size: clamp(28px, 5vw, 44px); line-height: .95; margin: 0 0 8px; }
-  h2 { margin: 0 0 8px; font-size: 26px; }
-  .panel { margin-top: 12px; padding: 12px; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 12px 36px; }
+  .np-logo { width: min(440px, 72vw); height: auto; display: block; background: transparent; mix-blend-mode: screen; }
+  h1 { font-size: clamp(28px, 5vw, 46px); line-height: .95; margin: 0 0 8px; }
+  h2 { margin: 0 0 8px; }
   .np-search { display: flex; flex-wrap: wrap; gap: 8px; }
   .np-search label { flex: 1 0 100%; font-weight: 800; }
-  #np-q { flex: 1 1 200px; min-height: 48px; padding: 8px 10px; }
-  .np-search button, .js-tm, .np-choices button, .np-copy, .shelves a, .drawers a {
+  #np-q { flex: 1 1 180px; min-height: 48px; padding: 8px 10px; }
+  .np-search button, .js-tm, .np-choices button, .np-copy, .shelves a {
     min-height: 48px; padding: 8px 12px; font-weight: 800; cursor: pointer;
-    text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+    text-decoration: none; display: inline-flex; align-items: center; justify-content: center; border: 0;
   }
-  .np-verdict { margin-top: 8px; }
-  .np-k { font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 12px; }
-  .np-hits, .np-otd, .np-new { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .np-k { font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 12px; }
+  .np-hits, .np-otd, .np-new { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
   .np-hits a, .np-hit, .np-otd a, .np-new a {
-    display: grid; grid-template-columns: 64px 1fr; gap: 8px; align-items: center;
+    display: grid; grid-template-columns: 72px 1fr; gap: 8px; align-items: center;
     text-decoration: none; min-height: 48px;
   }
-  .np-hits img, .np-hit img, .np-otd img, .np-new img { width: 64px; height: 84px; object-fit: cover; background: #111; }
-  .np-otd b, .np-new b, .np-hits b, .np-otd em, .np-otd i, .np-new em, .np-hits i { display: block; font-style: normal; }
-  #np-strip img { height: 124px; width: auto; object-fit: contain; display: block; }
-  .marquee { overflow: hidden; min-width: 0; }
-  .np-gotd-link { display: grid; grid-template-columns: 160px 1fr; gap: 12px; text-decoration: none; align-items: end; }
-  .np-gotd-link img { width: 160px; aspect-ratio: 3/4; object-fit: contain; background: #111; }
-  .np-gotd-copy strong { display: block; font-size: clamp(28px, 4vw, 48px); line-height: .9; }
+  .np-hits img, .np-hit img, .np-otd img, .np-new img { width: 72px; height: 96px; object-fit: cover; }
+  .np-otd b, .np-new b, .np-hits b { display: block; }
+  .np-otd i, .np-otd em, .np-new em, .np-hits i { display: block; font-style: normal; }
+  .marquee, #np-strip { overflow: hidden; min-width: 0; max-width: 100%; }
+  #np-strip img { height: 132px; width: auto; object-fit: contain; display: block; }
+  .np-gotd-link { display: grid; grid-template-columns: 170px 1fr; gap: 12px; text-decoration: none; align-items: end; }
+  .np-gotd-link img { width: 170px; aspect-ratio: 3/4; object-fit: contain; }
+  .np-gotd-copy strong { display: block; font-size: clamp(28px, 5vw, 52px); line-height: .9; }
   .np-gotd-copy em { font-style: normal; }
-  .np-go { font-weight: 800; border-bottom: 3px solid currentColor; }
-  .np-crop { width: min(220px, 80%); aspect-ratio: 1; overflow: hidden; background: #111; margin: 8px 0; }
+  .np-go { font-weight: 800; }
+  .np-crop { width: min(240px, 86%); aspect-ratio: 1; overflow: hidden; margin: 8px 0; }
   .np-crop img { width: 100%; height: 100%; object-fit: cover; transform: scale(2.4); }
   .np-crop.is-open img { transform: none; object-fit: contain; }
   .np-choices { display: grid; gap: 8px; }
   .np-choices button { text-align: left; }
-  .shelves { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .shelves { display: flex; flex-wrap: wrap; gap: 8px; }
   .np-era-name { margin: 0; padding: 8px 12px; font-weight: 800; }
   .np-tm-panel {
-    position: fixed; z-index: 40; left: 50%; bottom: 10px; transform: translateX(-50%);
-    display: flex; flex-wrap: wrap; gap: 6px; width: min(640px, calc(100vw - 16px)); padding: 8px;
+    position: fixed; z-index: 50; left: 50%; bottom: 8px; transform: translateX(-50%);
+    display: flex; flex-wrap: wrap; gap: 6px; width: min(620px, calc(100vw - 16px)); padding: 8px;
   }
   .np-tm-panel button { min-height: 44px; font-weight: 800; }
   @media (max-width: 700px) {
     .np-gotd-link { grid-template-columns: 1fr; }
-    .np-gotd-link img { width: min(200px, 70%); }
-    .shelves a { flex: 1 1 42%; }
+    .np-gotd-link img { width: min(210px, 74%); }
+    .shelves a { flex: 1 1 44%; }
   }
 
 
-      body { background: #0033A0; color: #fff; font-family: Anton, Impact, sans-serif; }
-      .ticket {
-        width: min(760px, 96vw); margin: 18px auto 6px; background: #0033A0; color: #FFD100;
-        border: 5px solid #FFD100; padding: 16px 26px 12px 40px; position: relative; transform: rotate(-3.5deg);
-        clip-path: polygon(0 0, 76% 0, 80% 7%, 85% 0, 90% 8%, 95% 0, 100% 5%, 100% 95%, 95% 100%, 90% 92%, 85% 100%, 80% 93%, 76% 100%, 0 100%, 0 64%, 16px 50%, 0 36%);
-      }
-      .bb { margin: 0; font-size: clamp(40px, 8vw, 78px); letter-spacing: .02em; line-height: .85; }
-      .vid { margin: 2px 0 0; text-align: right; letter-spacing: .42em; font-size: clamp(16px, 3vw, 28px); }
-      .cardline { margin: 8px 0 0; font-family: "Arial Narrow", Arial, sans-serif; letter-spacing: .28em; font-size: 13px; color: #fff; border-top: 2px solid #FFD100; padding-top: 6px; }
-      .wall { background: #FFD100; color: #0033A0; margin-top: 16px; padding: 8px 0 0; }
-      .wall h2 { text-align: center; letter-spacing: .22em; margin: 4px 0 8px; font-size: clamp(22px, 4vw, 36px); }
-      .lip { height: 16px; background: #e4d3ae; border-top: 4px solid #8d7044; }
-      #np-strip img { background: #f7f1e4; border: 2px solid #0033A0; }
-      .rewind { display: inline-block; margin: 10px 12px; background: #FFD100; color: #0033A0; padding: 4px 8px; transform: rotate(-2deg); font-family: "Arial Narrow", Arial, sans-serif; letter-spacing: .08em; }
-      .panel, .find, .shelves { background: #fff; color: #14110e; border: 4px solid #FFD100; }
-      #np-q, .np-search button, .js-tm, .np-choices button, .np-copy, .shelves a { border: 3px solid #0033A0; background: #FFD100; color: #0033A0; }
-      #np-what { background: #0033A0; color: #FFD100; }
-      .np-choices button { background: #fff; }
-      .np-choices button.is-yes { background: #146c36; color: #fff; }
-      .np-choices button.is-no { background: #8d2430; color: #fff; }
-      .np-era-name, .np-tm-panel { background: #FFD100; color: #0033A0; }
-      .np-tm-panel { border: 4px solid #0033A0; }
-      .np-tm-panel button { background: #0033A0; color: #FFD100; border: 0; }
-    
+  body { background: #0033A0; color: #fff; font-family: Anton, Impact, sans-serif;
+    background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.15) 0 3px, transparent 3px 7px); }
+  .awning { text-align: center; padding: 12px 8px 0; }
+  .ticket { width: min(760px, 88vw); margin: 8px auto; } background: #0033A0; color: #FFD100;
+    border: 6px solid #FFD100; padding: 14px 22px 10px 36px; transform: rotate(-2deg);
+    clip-path: polygon(0 8%, 4% 0, 10% 6%, 16% 0, 100% 0, 100% 88%, 96% 100%, 90% 94%, 84% 100%, 0 100%, 0 62%, 14px 50%, 0 38%); }
+  .bb { margin: 0; font-size: clamp(42px, 8vw, 84px); line-height: .82; letter-spacing: .02em; }
+  .vid { margin: 0; text-align: right; letter-spacing: .45em; font-size: clamp(16px, 3vw, 28px); }
+  .mem { margin: 6px 0 0; font-family: "Arial Narrow", Arial, sans-serif; color: #fff; letter-spacing: .28em; font-size: 13px; border-top: 2px solid #FFD100; padding-top: 4px; }
+  .banner { background: #00246e; margin: 10px auto; padding: 4px 8px 0; width: min(520px, 90vw); }
+  .wall { background: #FFD100; color: #0033A0; margin: 0 -12px; padding: 8px 12px 0; }
+  .wall h2, .sign { letter-spacing: .18em; text-align: center; color: #0033A0; font-size: 28px; }
+  .wire { background-color: #0b2f86; background-image: linear-gradient(rgba(220,230,255,.45) 1px, transparent 1px), linear-gradient(90deg, rgba(220,230,255,.45) 1px, transparent 1px); background-size: 16px 32px; padding: 8px 0 4px; }
+  #np-strip img, .np-gotd-link img, .np-otd img, .np-new img { background: #111; border: 8px solid #14110e; border-bottom-width: 18px; }
+  .lip { height: 18px; background: #d9c39a; border-top: 5px solid #8a6840; margin: 0 -12px; }
+  .rewind { display: inline-block; background: #FFD100; color: #0033A0; padding: 4px 8px; transform: rotate(-3deg); font-family: "Arial Narrow", Arial, sans-serif; letter-spacing: .06em; margin: 8px; }
+  .find, .guess, .otd, .newest { background: #002878; border: 5px solid #FFD100; margin: 14px 0; padding: 12px; color: #fff; }
+  .find .sign, .guess .sign, .otd .sign, .newest .sign { color: #FFD100; text-align: left; letter-spacing: .16em; }
+  .spot { background: #fff8dc; color: #14110e; margin: 8px 12px 12px; padding: 10px; }
+  #np-q { border: 3px solid #FFD100; background: #fff; color: #14110e; }
+  .np-search button, .js-tm, .shelves a { background: #FFD100; color: #0033A0; }
+  #np-what { background: #fff; color: #0033A0; }
+  .np-choices button { background: #FFD100; color: #0033A0; }
+  .np-choices button.is-yes { background: #146c36; color: #fff; }
+  .np-choices button.is-no { background: #8d2430; color: #fff; }
+  .shelves { margin: 8px 0 20px; }
+  .np-era-name, .np-tm-panel { background: #FFD100; color: #0033A0; }
+  .np-tm-panel button { background: #0033A0; color: #FFD100; }
+
 </style>
 </head>
 <body>
 <p class="np-era-name" id="np-era-name" hidden></p>
+
 <div class="wrap">
-
-      <div class="ticket">
-        <p class="bb">BLOCKBUSTER</p>
-        <p class="vid">VIDEO</p>
-        <p class="cardline">MEMBERSHIP CARD</p>
-      </div>
-      <img class="np-logo" src="/images/np-script.webp" alt="Nostalgia Pro" width="780" height="324">
-      <p class="rewind">BE KIND, REWIND</p>
-      <section class="wall">
-        <h2>NEW RELEASES</h2>
-        <div class="marquee" aria-label="New releases"><div id="np-strip"></div></div>
-        <div class="lip"></div>
-        <section class="panel spot" id="np-gotd"></section>
-      </section>
-    
-
-    <section class="panel find">
+  <header class="awning">
+    <div class="ticket"><p class="bb">BLOCKBUSTER</p><p class="vid">VIDEO</p><p class="mem">MEMBERSHIP CARD</p></div>
+    <div class="banner"><img class="np-logo" src="/images/np-script.webp" alt="Nostalgia Pro" width="780" height="324"></div>
+  </header>
+  <section class="wall">
+    <h2>NEW RELEASES</h2>
+    <div class="wire marquee" aria-label="New release wall"><div id="np-strip"></div></div>
+    <p class="rewind">BE KIND, REWIND</p>
+    <div class="spot" id="np-gotd"></div>
+  </section>
+  <div class="lip"></div>
+  
+    <section class="find" id="find">
+      <h2 class="sign">CHECKOUT</h2>
       <h1>Is it on the shelf?</h1>
       <form class="np-search" id="np-search" role="search">
         <label for="np-q">Search the collection</label>
@@ -119,20 +121,23 @@
       </form>
       <div id="np-verdict" hidden></div>
     </section>
-    <section class="panel" id="np-guess"></section>
-    <section class="panel">
-      <h2 id="np-otd-k">On This Day</h2>
+    <section class="guess" id="guess">
+      <h2 class="sign">GUESS</h2>
+      <div id="np-guess"></div>
+    </section>
+    <section class="otd" id="otd">
+      <h2 class="sign" id="np-otd-k">On This Day</h2>
       <ul id="np-otd"></ul>
     </section>
-    <section class="panel newest">
-      <h2>Newest additions</h2>
+    <section class="newest" id="newest">
+      <h2 class="sign">NEWEST</h2>
       <ul id="np-new"></ul>
     </section>
     <nav class="shelves" aria-label="Shelves and shows">
       <a href="/shelf.html">Games</a>
       <a href="/movies.html">Movies</a>
       <a href="/tv.html">TV</a>
-      <a href="/music.html">Music</a>
+      <a href="/music.html">Records</a>
       <a href="/consoles.html">Consoles</a>
       <a href="/arcade/">Arcade</a>
       <a href="/play/">Play the game</a>
@@ -142,6 +147,7 @@
     </nav>
 
 </div>
+
 <div id="np-tm-panel" class="np-tm-panel" hidden></div>
 <script src="/proto.js"></script>
 <script src="/store.js"></script>

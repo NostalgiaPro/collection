@@ -16,144 +16,149 @@
   img { max-width: 100%; height: auto; }
   button, input { font: inherit; font-size: 16px; }
   a { color: inherit; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 12px 32px; }
-  .np-logo { width: min(380px, 78vw); height: auto; background: #000; display: block; margin: 8px auto; }
-  h1 { font-size: clamp(28px, 5vw, 44px); line-height: .95; margin: 0 0 8px; }
-  h2 { margin: 0 0 8px; font-size: 26px; }
-  .panel { margin-top: 12px; padding: 12px; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 12px 36px; }
+  .np-logo { width: min(440px, 72vw); height: auto; display: block; background: transparent; mix-blend-mode: screen; }
+  h1 { font-size: clamp(28px, 5vw, 46px); line-height: .95; margin: 0 0 8px; }
+  h2 { margin: 0 0 8px; }
   .np-search { display: flex; flex-wrap: wrap; gap: 8px; }
   .np-search label { flex: 1 0 100%; font-weight: 800; }
-  #np-q { flex: 1 1 200px; min-height: 48px; padding: 8px 10px; }
-  .np-search button, .js-tm, .np-choices button, .np-copy, .shelves a, .drawers a {
+  #np-q { flex: 1 1 180px; min-height: 48px; padding: 8px 10px; }
+  .np-search button, .js-tm, .np-choices button, .np-copy, .shelves a {
     min-height: 48px; padding: 8px 12px; font-weight: 800; cursor: pointer;
-    text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+    text-decoration: none; display: inline-flex; align-items: center; justify-content: center; border: 0;
   }
-  .np-verdict { margin-top: 8px; }
-  .np-k { font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 12px; }
-  .np-hits, .np-otd, .np-new { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .np-k { font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 12px; }
+  .np-hits, .np-otd, .np-new { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
   .np-hits a, .np-hit, .np-otd a, .np-new a {
-    display: grid; grid-template-columns: 64px 1fr; gap: 8px; align-items: center;
+    display: grid; grid-template-columns: 72px 1fr; gap: 8px; align-items: center;
     text-decoration: none; min-height: 48px;
   }
-  .np-hits img, .np-hit img, .np-otd img, .np-new img { width: 64px; height: 84px; object-fit: cover; background: #111; }
-  .np-otd b, .np-new b, .np-hits b, .np-otd em, .np-otd i, .np-new em, .np-hits i { display: block; font-style: normal; }
-  #np-strip img { height: 124px; width: auto; object-fit: contain; display: block; }
-  .marquee { overflow: hidden; min-width: 0; }
-  .np-gotd-link { display: grid; grid-template-columns: 160px 1fr; gap: 12px; text-decoration: none; align-items: end; }
-  .np-gotd-link img { width: 160px; aspect-ratio: 3/4; object-fit: contain; background: #111; }
-  .np-gotd-copy strong { display: block; font-size: clamp(28px, 4vw, 48px); line-height: .9; }
+  .np-hits img, .np-hit img, .np-otd img, .np-new img { width: 72px; height: 96px; object-fit: cover; }
+  .np-otd b, .np-new b, .np-hits b { display: block; }
+  .np-otd i, .np-otd em, .np-new em, .np-hits i { display: block; font-style: normal; }
+  .marquee, #np-strip { overflow: hidden; min-width: 0; max-width: 100%; }
+  #np-strip img { height: 132px; width: auto; object-fit: contain; display: block; }
+  .np-gotd-link { display: grid; grid-template-columns: 170px 1fr; gap: 12px; text-decoration: none; align-items: end; }
+  .np-gotd-link img { width: 170px; aspect-ratio: 3/4; object-fit: contain; }
+  .np-gotd-copy strong { display: block; font-size: clamp(28px, 5vw, 52px); line-height: .9; }
   .np-gotd-copy em { font-style: normal; }
-  .np-go { font-weight: 800; border-bottom: 3px solid currentColor; }
-  .np-crop { width: min(220px, 80%); aspect-ratio: 1; overflow: hidden; background: #111; margin: 8px 0; }
+  .np-go { font-weight: 800; }
+  .np-crop { width: min(240px, 86%); aspect-ratio: 1; overflow: hidden; margin: 8px 0; }
   .np-crop img { width: 100%; height: 100%; object-fit: cover; transform: scale(2.4); }
   .np-crop.is-open img { transform: none; object-fit: contain; }
   .np-choices { display: grid; gap: 8px; }
   .np-choices button { text-align: left; }
-  .shelves { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .shelves { display: flex; flex-wrap: wrap; gap: 8px; }
   .np-era-name { margin: 0; padding: 8px 12px; font-weight: 800; }
   .np-tm-panel {
-    position: fixed; z-index: 40; left: 50%; bottom: 10px; transform: translateX(-50%);
-    display: flex; flex-wrap: wrap; gap: 6px; width: min(640px, calc(100vw - 16px)); padding: 8px;
+    position: fixed; z-index: 50; left: 50%; bottom: 8px; transform: translateX(-50%);
+    display: flex; flex-wrap: wrap; gap: 6px; width: min(620px, calc(100vw - 16px)); padding: 8px;
   }
   .np-tm-panel button { min-height: 44px; font-weight: 800; }
   @media (max-width: 700px) {
     .np-gotd-link { grid-template-columns: 1fr; }
-    .np-gotd-link img { width: min(200px, 70%); }
-    .shelves a { flex: 1 1 42%; }
+    .np-gotd-link img { width: min(210px, 74%); }
+    .shelves a { flex: 1 1 44%; }
   }
 
 
-      body { background: #fff; color: #14110e; font-family: "Arial Narrow", Arial, sans-serif;
-        background-image: linear-gradient(#E31837, #E31837); background-size: 100% 8px; background-repeat: no-repeat; background-position: center 0; }
-      .floor { box-shadow: inset 0 8px 0 #E31837; }
-      .pa { background: #E31837; color: #fff; overflow: hidden; border-bottom: 4px solid #14110e; }
-      .pa-track { display: flex; width: max-content; animation: pa 22s linear infinite; }
-      .pa span { padding: 8px 32px; font-weight: 800; letter-spacing: .08em; white-space: nowrap; text-transform: uppercase; }
-      @keyframes pa { to { transform: translateX(-50%); } }
-      .kwrap { position: relative; width: min(420px, 86vw); margin: 8px auto 0; text-align: center; }
-      .bigk { font-family: "Archivo Black", Impact, sans-serif; font-size: clamp(140px, 28vw, 240px); color: #E31837; line-height: .78; display: block; }
-      .mart { position: absolute; left: 44%; top: 46%; font-family: Pacifico, cursive; color: #fff; background: #E31837; line-height: .9; padding: 0 4px 2px; font-size: clamp(26px, 5.5vw, 44px); transform: rotate(-18deg); }
-      .deal { display: flex; align-items: center; justify-content: center; gap: 10px; background: #102a6b; color: #fff; margin: 8px 12px 0; padding: 8px; border: 4px solid #14110e; }
-      .lamp { width: 36px; height: 36px; border-radius: 50%; border: 3px solid #fff; flex: 0 0 auto;
-        background: conic-gradient(#dbeafe, #1d4ed8 30%, #93c5fd 45%, #1e3a8a 70%, #dbeafe); animation: spin 1s linear infinite; }
-      @keyframes spin { to { transform: rotate(360deg); } }
-      .deal strong { display: block; font-family: "Arial Black", Impact, sans-serif; font-size: clamp(16px, 3vw, 26px); }
-      .aisles { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 10px; }
-      .aisles a { background: #E31837; color: #fff; min-width: 72px; min-height: 64px; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 3px solid #14110e; font-weight: 800; }
-      .aisles b { font-family: "Arial Black", Impact, sans-serif; font-size: 26px; line-height: 1; }
-      .aisles i { font-style: normal; font-size: 11px; letter-spacing: .08em; }
-      #np-strip img { background: #fff; border: 2px solid #E31837; }
-      .lane { background: #E31837; color: #fff; display: inline-block; padding: 2px 8px; font-weight: 800; letter-spacing: .14em; }
-      .panel { border: 3px solid #14110e; }
-      .newest, .np-otd, .np-new { }
-      .np-new a, .np-otd a { border: 2px solid #E31837; background: #fff; padding: 6px; position: relative; }
-      #np-q, .np-choices button { border: 3px solid #14110e; background: #fff; }
-      .np-search button, .js-tm, .shelves a { border: 3px solid #14110e; background: #E31837; color: #fff; }
-      .np-choices button.is-yes { background: #146c36; color: #fff; }
-      .np-choices button.is-no { background: #14110e; color: #fff; }
-      .np-era-name, .np-tm-panel { background: #E31837; color: #fff; }
-      .np-tm-panel button { background: #fff; color: #E31837; border: 0; }
-      @media (max-width: 700px) { .deal .lamp:last-of-type { display: none; } }
-      @media (prefers-reduced-motion: reduce) { .lamp, .pa-track { animation: none; } }
-    
+  body { background-color: #f2f0ea; color: #14110e; font-family: "Arial Narrow", Arial, sans-serif;
+    background-image: linear-gradient(#d9d4c8 1px, transparent 1px), linear-gradient(90deg, #d9d4c8 1px, transparent 1px);
+    background-size: 56px 56px; }
+  .pa { background: #E31837; color: #fff; overflow: hidden; }
+  .pa-track { display: flex; width: max-content; animation: pa 24s linear infinite; }
+  .pa span { padding: 8px 28px; letter-spacing: .08em; font-weight: 800; white-space: nowrap; text-transform: uppercase; }
+  @keyframes pa { to { transform: translateX(-50%); } }
+  .krow { display: flex; align-items: center; justify-content: center; gap: 8px; background: #fff; }
+  .lines { width: 54px; height: 70px; background: repeating-linear-gradient(#E31837 0 6px, transparent 6px 12px); }
+  .kwrap { position: relative; line-height: .8; }
+  .bigk { font-family: "Archivo Black", Impact, sans-serif; font-size: clamp(120px, 24vw, 210px); color: #E31837; }
+  .mart { position: absolute; left: 46%; top: 48%; transform: rotate(-16deg); font-family: Pacifico, cursive; color: #fff; background: #E31837; font-size: clamp(22px, 4vw, 40px); line-height: 1; padding: 0 4px; }
+  .deal { display: flex; gap: 10px; align-items: center; justify-content: center; background: #102a6b; color: #fff; margin: 0; padding: 8px; }
+  .lamp { width: 34px; height: 34px; border-radius: 50%; border: 3px solid #fff; background: conic-gradient(#dbeafe, #1d4ed8 30%, #fff 48%, #1e3a8a 70%, #dbeafe); animation: spin .9s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .deal strong { display: block; font-family: "Arial Black", Impact, sans-serif; font-size: clamp(18px, 3vw, 28px); }
+  .redbanner { background: #E31837; text-align: center; padding: 4px 0 0; }
+  .aisle { margin: 18px 0; position: relative; padding-top: 8px; }
+  .hang { display: inline-flex; flex-direction: column; align-items: center; background: #E31837; color: #fff; min-width: 84px; padding: 6px 10px; position: relative; font-weight: 800; }
+  .hang::before { content: ""; position: absolute; top: -14px; left: 50%; width: 3px; height: 14px; background: #8a8a8a; }
+  .hang b { font-family: "Arial Black", Impact, sans-serif; font-size: 26px; line-height: 1; }
+  .hang i { font-style: normal; letter-spacing: .08em; font-size: 11px; }
+  .gondola { background: #fff; border-top: 8px solid #E31837; padding: 8px; }
+  #np-strip img { background: #fff; border: 2px solid #E31837; }
+  .np-gotd-copy em, .np-otd em, .np-new em { background: #E31837; color: #fff; display: inline-block; padding: 3px 7px; font-weight: 800; }
+  .find { background: #E31837; color: #fff; padding: 12px; }
+  .find .hang { background: #fff; color: #E31837; }
+  .guess { background: #102a6b; color: #fff; padding: 12px; }
+  .guess .hang { background: #1d4ed8; }
+  .otd { padding: 8px 0; }
+  .paper { background: #f6f1e4; color: #14110e; padding: 12px; font-family: "Times New Roman", serif;
+    background-image: radial-gradient(#222 0.5px, transparent 0.6px); background-size: 3px 3px; border: 1px solid #222; }
+  .paper .hang { font-family: "Arial Narrow", Arial, sans-serif; }
+  #np-q { border: 3px solid #fff; background: #fff; color: #14110e; }
+  .np-search button, .js-tm, .shelves a { background: #fff; color: #E31837; }
+  .guess .np-choices button, .guess .np-copy { background: #1d4ed8; color: #fff; }
+  .np-choices button.is-yes { background: #146c36; color: #fff; }
+  .np-choices button.is-no { background: #E31837; color: #fff; }
+  .shelves a { background: #E31837; color: #fff; }
+  .np-era-name, .np-tm-panel { background: #E31837; color: #fff; }
+  .np-tm-panel button { background: #fff; color: #E31837; }
+  @media (prefers-reduced-motion: reduce) { .lamp, .pa-track { animation: none; } }
+  @media (max-width: 700px) { .lines { display: none; } .deal .lamp:last-child { display: none; } }
+
 </style>
 </head>
 <body>
 <p class="np-era-name" id="np-era-name" hidden></p>
+
+<div class="pa"><div class="pa-track"><span>Attention shoppers. Blue Light Special, aisle 4.</span><span>Attention shoppers. Blue Light Special, aisle 4.</span></div></div>
+<div class="krow"><i class="lines" aria-hidden="true"></i><div class="kwrap" aria-label="Kmart"><span class="bigk">K</span><span class="mart">mart</span></div><i class="lines" aria-hidden="true"></i></div>
+<div class="deal"><i class="lamp" aria-hidden="true"></i><p>AISLE 4<strong>Blue Light Special</strong></p><i class="lamp" aria-hidden="true"></i></div>
 <div class="wrap">
-
-      <div class="pa" aria-label="Store announcement"><div class="pa-track">
-        <span>Attention shoppers. Blue light special in aisle 4.</span>
-        <span>Attention shoppers. Blue light special in aisle 4.</span>
-      </div></div>
-      <div class="kwrap" aria-label="Kmart"><span class="bigk">K</span><span class="mart">mart</span></div>
-      <div class="deal"><i class="lamp" aria-hidden="true"></i><p><span>AISLE 4</span><strong>Blue Light Special</strong></p><i class="lamp" aria-hidden="true"></i></div>
-      <img class="np-logo" src="/images/np-script.webp" alt="Nostalgia Pro" width="780" height="324">
-      <nav class="aisles" aria-label="Aisles">
-        <a href="#np-gotd"><b>4</b><i>TODAY</i></a>
-        <a href="#np-guess"><b>7</b><i>GUESS</i></a>
-        <a href="#np-otd"><b>9</b><i>THIS DAY</i></a>
-        <a href="#np-new"><b>12</b><i>CIRCULAR</i></a>
-        <a href="/shelf.html"><b>14</b><i>GAMES</i></a>
-      </nav>
-      <div class="marquee" aria-label="Aisle"><div id="np-strip"></div></div>
-      <section class="panel spot" id="np-gotd"></section>
-    
-
-    <section class="panel find">
-      <h1>Is it on the shelf?</h1>
-      <form class="np-search" id="np-search" role="search">
-        <label for="np-q">Search the collection</label>
-        <input id="np-q" type="search" placeholder="Type a game" autocomplete="off" enterkeyhint="search">
-        <button type="button" id="np-lucky">Random game</button>
-        <button type="button" id="np-what">What should I play?</button>
-        <button class="js-tm" type="button" aria-expanded="false" aria-controls="np-tm-panel">Time Machine</button>
-      </form>
-      <div id="np-verdict" hidden></div>
-    </section>
-    <section class="panel" id="np-guess"></section>
-    <section class="panel">
-      <h2 id="np-otd-k">On This Day</h2>
-      <ul id="np-otd"></ul>
-    </section>
-    <section class="panel newest">
-      <h2>Newest additions</h2>
-      <ul id="np-new"></ul>
-    </section>
-    <nav class="shelves" aria-label="Shelves and shows">
-      <a href="/shelf.html">Games</a>
-      <a href="/movies.html">Movies</a>
-      <a href="/tv.html">TV</a>
-      <a href="/music.html">Music</a>
-      <a href="/consoles.html">Consoles</a>
-      <a href="/arcade/">Arcade</a>
-      <a href="/play/">Play the game</a>
-      <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
-      <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
-    </nav>
-
+  <div class="redbanner"><img class="np-logo" src="/images/np-script.webp" alt="Nostalgia Pro" width="780" height="324"></div>
+  <section class="aisle">
+    <p class="hang"><b>4</b><i>TODAY</i></p>
+    <div class="gondola">
+      <div class="marquee" aria-label="Aisle 4"><div id="np-strip"></div></div>
+      <div id="np-gotd"></div>
+    </div>
+  </section>
+  <section class="aisle find" id="find">
+    <p class="hang"><b>2</b><i>REGISTER</i></p>
+    <h1>Is it on the shelf?</h1>
+    <form class="np-search" id="np-search" role="search">
+      <label for="np-q">Search the collection</label>
+      <input id="np-q" type="search" placeholder="Type a game" autocomplete="off" enterkeyhint="search">
+      <button type="button" id="np-lucky">Random game</button>
+      <button type="button" id="np-what">What should I play?</button>
+      <button class="js-tm" type="button" aria-expanded="false" aria-controls="np-tm-panel">Time Machine</button>
+    </form>
+    <div id="np-verdict" hidden></div>
+  </section>
+  <section class="aisle guess">
+    <p class="hang"><b>7</b><i>GUESS</i></p>
+    <div id="np-guess"></div>
+  </section>
+  <section class="aisle otd">
+    <p class="hang"><b>9</b><i>THIS DAY</i></p>
+    <h2 id="np-otd-k">On This Day</h2>
+    <ul id="np-otd"></ul>
+  </section>
+  <section class="aisle paper">
+    <p class="hang"><b>12</b><i>CIRCULAR</i></p>
+    <h2>This week's ad</h2>
+    <ul id="np-new"></ul>
+  </section>
+  <nav class="shelves" aria-label="Shelves and shows">
+    <a href="/shelf.html">Games</a><a href="/movies.html">Movies</a><a href="/tv.html">TV</a>
+    <a href="/music.html">Records</a><a href="/consoles.html">Consoles</a><a href="/arcade/">Arcade</a>
+    <a href="/play/">Play the game</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
+  </nav>
 </div>
+
 <div id="np-tm-panel" class="np-tm-panel" hidden></div>
 <script src="/proto.js"></script>
 <script src="/store.js"></script>

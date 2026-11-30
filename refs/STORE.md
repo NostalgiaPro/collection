@@ -55,6 +55,21 @@ Peak-era look, roughly 1985–2000. Logos on the pages are drawn in SVG and CSS 
 - Nearest free font: Fredoka (stand-in for Thymesans).
 - Sources: [Logopedia, 1996–1999 Thymesans wordmark](https://logos.fandom.com/wiki/Babbage%27s), [Ars Technica, 1990s store](https://arstechnica.com/gadgets/2013/01/how-i-launched-3-consoles-and-found-true-love-at-babbages-store-no-9/), [1997 mall footage note](https://www.metaljesusrocks.com/metal-jesus-likes/babbages-1997-mall-store-footage-pc-software-video-games/).
 
+## What the pages match, checked against the references
+
+Each page was screenshotted and set next to the sources above. The whole page is the shop, not a white card under a logo.
+
+- Blockbuster. The shot shows a tilted blue ticket with yellow `BLOCKBUSTER` / `VIDEO`, a yellow New Release wall, black VHS-style frames on a wire grid, blue carpet, and a rewind sticker. That matches the 1996 walk-through and the ticket description. The real stores also had beige A-frame library shelves in the middle of the floor; this page keeps the yellow wall and the blue rental counter instead of building a second beige gondola.
+- RadioShack. Red italic wordmark, the questions line, a black Battery Club card, pegboard, and red-and-black catalog tags. That matches the 1972–1995 wordmark and the catalog archive. A real store also had glass peghook packages; the covers here sit on a red hook rail.
+- Toys “R” Us. Colored letters with no boxes, a backwards R inside a blue star, a giraffe at the entrance, a rainbow band, and a red-and-yellow end cap. That matches the 1998–2007 star logo and the bright store. The giraffe is a flat drawing of the entrance cutout, not a copy of an official character file.
+- Fry’s. Red `FRY'S` sign, green circuit-board floor, and yellow and red newspaper blocks. That matches the Sunnyvale computer interior and the eight-page weekly ad. Tags use the real shelf date.
+- Tower. Yellow field, red condensed `TOWER`, red rules, `NO MUSIC, NO LIFE.`, wooden bins with divider cards, and flyer pillars. Red and yellow match the Sunset sign and the bags. Official hex codes were not published.
+- Sam Goody. Fuchsia script on a mall facade, silver pillars, and covers in jewel-case frames under a listening bar. That matches the early-90s pink mall concept.
+- Babbage’s. Red striped awning, a demo screen, and face-out boxes on a beige shelf with a red price rail. That matches the narrow mall software store. Thymesans is stood in for with Fredoka.
+- Kmart. Red K with white script “mart” and red speed lines, a spinning blue light, a PA strip, white tile with grout, a hanging red aisle marker over the shelf, and a newsprint circular. That matches the 1990 logo and the 1988–1995 remodel (red markers, white floor). The floor line in the photos is a red stripe in the tile; here the grout grid carries that job.
+
+Reference photos used for the check: [Blockbuster 1996](https://www.retro-daze.org/site/article/id/276), [RadioShack catalogs](https://www.radioshackcatalogs.com/), [Toys “R” Us storefront timeline](http://thecaldorrainbow.blogspot.com/2007/03/toys-r-us-design-timeline-part-i-1978.html), [Fry’s computer store, Wired 1994](https://www.wired.com/1994/01/geek-disneyland/), [Tower Sunset sign](https://laist.com/news/entertainment/tower-records-sunset-strip-history), [Sam Goody fuchsia facade](https://www.pittsburghmagazine.com/colliers-weekly-the-next-to-last-sam-goody-location/), [Babbage’s 1990s store](https://arstechnica.com/gadgets/2013/01/how-i-launched-3-consoles-and-found-true-love-at-babbages-store-no-9/), [Kmart 1990s remodel](https://www.bluepageswiki.org/wiki/Kmart_Corporation_store_remodels).
+
 ## Kmart
 
 - 1990–2004 mark: a big red block K with “mart” in white script set into the letter. Red and white replaced the older red-and-turquoise logo in September 1990. Official hex was not in the sources; page red is `#E31837`.
