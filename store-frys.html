@@ -4,107 +4,111 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Weekend circular · Nostalgia Pro</title>
+<title>Fry's Electronics · Nostalgia Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Fredoka:wght@600;700&family=Lobster&family=Nunito:ital,wght@1,800;1,900&family=Pacifico&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#14110e;--bg:#f3e2b0;--panel:#fff8dc;--text:#14110e;--accent:#ffd100;--hot:#c41230;--onhot:#fff; }
-  
+
   * { box-sizing: border-box; }
   html { overflow-x: clip; }
-  body { margin: 0; color: var(--text); background: var(--bg); font-family: "Arial Narrow", Arial, sans-serif; }
+  body { margin: 0; }
   img { max-width: 100%; height: auto; }
   button, input { font: inherit; font-size: 16px; }
   a { color: inherit; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 12px 12px 28px; }
-  .logo { width: min(680px, calc(100vw - 36px)); height: auto; background: #000; display: block; }
-  .mast { text-align: center; }
-  .when { margin: 6px 0 0; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
-  .marquee { overflow: hidden; min-width: 0; margin-top: 12px; padding: 10px 0; }
-  #np-strip img { height: 118px; width: auto; object-fit: contain; background: #111; border: 3px solid var(--ink); display: block; }
-  h1 { font-family: Impact, "Arial Black", sans-serif; font-size: clamp(32px, 6vw, 54px); line-height: .92; margin: 0 0 8px; letter-spacing: .01em; }
-  h2 { font-family: Impact, "Arial Black", sans-serif; margin: 0 0 8px; font-size: 28px; letter-spacing: .03em; }
-  .panel { margin-top: 12px; padding: 12px; background: var(--panel); color: var(--text); border: 4px solid var(--ink); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 12px 32px; }
+  .np-logo { width: min(380px, 78vw); height: auto; background: #000; display: block; margin: 8px auto; }
+  h1 { font-size: clamp(28px, 5vw, 44px); line-height: .95; margin: 0 0 8px; }
+  h2 { margin: 0 0 8px; font-size: 26px; }
+  .panel { margin-top: 12px; padding: 12px; }
   .np-search { display: flex; flex-wrap: wrap; gap: 8px; }
   .np-search label { flex: 1 0 100%; font-weight: 800; }
-  #np-q { flex: 1 1 200px; min-height: 48px; border: 3px solid var(--ink); padding: 8px 10px; background: #fff; color: #14110e; }
-  .np-search button, .js-tm, .np-choices button, .np-copy, .shelves a {
-    min-height: 48px; border: 3px solid var(--ink); padding: 8px 12px; background: var(--accent); color: var(--ink);
-    font-weight: 800; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+  #np-q { flex: 1 1 200px; min-height: 48px; padding: 8px 10px; }
+  .np-search button, .js-tm, .np-choices button, .np-copy, .shelves a, .drawers a {
+    min-height: 48px; padding: 8px 12px; font-weight: 800; cursor: pointer;
+    text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
   }
-  #np-what { background: var(--hot); color: var(--onhot); }
   .np-verdict { margin-top: 8px; }
-  .np-k { font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; }
+  .np-k { font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 12px; }
   .np-hits, .np-otd, .np-new { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
   .np-hits a, .np-hit, .np-otd a, .np-new a {
-    display: grid; grid-template-columns: 64px 1fr; gap: 8px; align-items: center; text-decoration: none; color: inherit; min-height: 48px;
+    display: grid; grid-template-columns: 64px 1fr; gap: 8px; align-items: center;
+    text-decoration: none; min-height: 48px;
   }
-  .np-hits img, .np-hit img, .np-otd img, .np-new img { width: 64px; height: 84px; object-fit: cover; background: #111; border: 3px solid var(--ink); }
-  .np-otd b, .np-new b, .np-hits b { display: block; }
-  .np-otd em, .np-otd i, .np-new em, .np-hits i { display: block; font-style: normal; }
-  .np-gotd-link { display: grid; grid-template-columns: 180px 1fr; gap: 12px; text-decoration: none; color: inherit; align-items: end; }
-  .np-gotd-link img { width: 180px; aspect-ratio: 3/4; object-fit: contain; background: #111; border: 3px solid var(--ink); }
-  .np-gotd-copy strong { display: block; font-family: Impact, sans-serif; font-size: clamp(32px, 5vw, 58px); line-height: .9; }
+  .np-hits img, .np-hit img, .np-otd img, .np-new img { width: 64px; height: 84px; object-fit: cover; background: #111; }
+  .np-otd b, .np-new b, .np-hits b, .np-otd em, .np-otd i, .np-new em, .np-hits i { display: block; font-style: normal; }
+  #np-strip img { height: 124px; width: auto; object-fit: contain; display: block; }
+  .marquee { overflow: hidden; min-width: 0; }
+  .np-gotd-link { display: grid; grid-template-columns: 160px 1fr; gap: 12px; text-decoration: none; align-items: end; }
+  .np-gotd-link img { width: 160px; aspect-ratio: 3/4; object-fit: contain; background: #111; }
+  .np-gotd-copy strong { display: block; font-size: clamp(28px, 4vw, 48px); line-height: .9; }
   .np-gotd-copy em { font-style: normal; }
-  .np-go { border-bottom: 3px solid currentColor; font-weight: 800; }
-  .np-crop { width: min(240px, 86%); aspect-ratio: 1; overflow: hidden; background: #111; border: 3px solid var(--ink); margin: 8px 0; }
+  .np-go { font-weight: 800; border-bottom: 3px solid currentColor; }
+  .np-crop { width: min(220px, 80%); aspect-ratio: 1; overflow: hidden; background: #111; margin: 8px 0; }
   .np-crop img { width: 100%; height: 100%; object-fit: cover; transform: scale(2.4); }
   .np-crop.is-open img { transform: none; object-fit: contain; }
   .np-choices { display: grid; gap: 8px; }
-  .np-choices button { text-align: left; background: #fff; color: #14110e; }
-  .np-choices button.is-yes { background: #1f7a45; color: #fff; }
-  .np-choices button.is-no { background: #8d2430; color: #fff; }
-  .shelves { display: flex; flex-wrap: wrap; gap: 8px; }
-  .np-era-name { margin: 0 0 8px; padding: 8px; background: var(--accent); color: var(--ink); font-weight: 800; }
+  .np-choices button { text-align: left; }
+  .shelves { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .np-era-name { margin: 0; padding: 8px 12px; font-weight: 800; }
   .np-tm-panel {
     position: fixed; z-index: 40; left: 50%; bottom: 10px; transform: translateX(-50%);
-    display: flex; flex-wrap: wrap; gap: 6px; width: min(640px, calc(100vw - 16px));
-    background: var(--panel); border: 4px solid var(--ink); padding: 8px;
+    display: flex; flex-wrap: wrap; gap: 6px; width: min(640px, calc(100vw - 16px)); padding: 8px;
   }
-  .np-tm-panel button { min-height: 44px; border: 3px solid var(--ink); background: var(--accent); color: var(--ink); font-weight: 800; }
-  .np-tm-panel button[aria-pressed="true"] { background: var(--hot); color: var(--onhot); }
+  .np-tm-panel button { min-height: 44px; font-weight: 800; }
   @media (max-width: 700px) {
     .np-gotd-link { grid-template-columns: 1fr; }
-    .np-gotd-link img { width: min(220px, 72%); }
-    .shelves a { flex: 1 1 45%; }
+    .np-gotd-link img { width: min(200px, 70%); }
+    .shelves a { flex: 1 1 42%; }
   }
 
-  
-      body { background-image: radial-gradient(#14110e 0.7px, transparent 0.85px); background-size: 4px 4px; }
-      .circ { margin: 0; background: #c41230; color: #fff; display: inline-block; padding: 4px 10px; font-family: Impact, sans-serif; letter-spacing: .14em; border: 3px solid #14110e; }
-      .burstrow { display: flex; justify-content: center; gap: 8px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
-      .burstrow b {
-        background: #ffd100; color: #14110e; border: 4px solid #14110e;
-        min-width: 92px; min-height: 64px; display: grid; place-items: center;
-        font-family: Impact, sans-serif; font-size: 28px; position: relative;
+
+      body { background: #e7efe4; color: #14110e; font-family: Anton, Impact, sans-serif; }
+      .frys {
+        background: #ED1C24; color: #fff; text-align: center; font-size: clamp(56px, 12vw, 120px);
+        line-height: .8; margin: 0; padding: 8px 8px 4px; letter-spacing: .04em; border-bottom: 8px solid #14110e;
       }
-      .burstrow b::after {
-        content: ""; position: absolute; left: 50%; bottom: -16px; transform: translateX(-50%);
-        border-left: 14px solid transparent; border-right: 14px solid transparent; border-top: 16px solid #14110e;
+      .chip {
+        background-color: #14301c;
+        background-image: repeating-linear-gradient(90deg, transparent 0 22px, #7CFF6A 22px 24px), repeating-linear-gradient(0deg, transparent 0 22px, #7CFF6A 22px 24px);
+        color: #d8ffd0; text-align: center; padding: 8px; letter-spacing: .16em;
       }
-      .rocket { width: 70px; height: auto; }
-      .marquee { background: #fff; border: 4px dashed #c41230; }
-      .panel { background: #fff8dc; }
-      h1 { font-size: clamp(36px, 7vw, 64px); }
+      .paper { background: #f6f1e4; color: #14110e; margin-top: 12px; padding: 10px; border: 1px solid #14110e;
+        background-image: radial-gradient(#14110e 0.6px, transparent 0.7px); background-size: 3px 3px; }
+      .paper h2 { font-family: "Times New Roman", serif; font-weight: 700; text-align: center; border-bottom: 3px double #14110e; }
+      #np-strip img { background: #fff; border: 1px solid #14110e; height: 100px; }
+      .adtag { font-family: "Times New Roman", serif; font-size: 13px; text-align: center; }
+      .panel { background: #fffef8; border: 2px solid #14110e; font-family: "Times New Roman", serif; }
+      .panel h1, .panel h2 { font-family: "Times New Roman", serif; }
+      .newest { column-count: 2; column-gap: 16px; }
+      .np-new { display: block; }
+      .np-new li { break-inside: avoid; margin: 0 0 8px; border-bottom: 1px dashed #14110e; }
+      #np-q, .np-choices button { border: 2px solid #14110e; background: #fff; font-family: "Times New Roman", serif; }
+      .np-search button, .js-tm, .shelves a { border: 2px solid #14110e; background: #ED1C24; color: #fff; font-family: Anton, Impact, sans-serif; }
+      .np-choices button.is-yes { background: #146c36; color: #fff; }
+      .np-choices button.is-no { background: #14110e; color: #fff; }
+      .np-era-name, .np-tm-panel { background: #fff; border: 3px solid #ED1C24; }
+      .np-tm-panel button { background: #ED1C24; color: #fff; border: 0; }
+      @media (max-width: 700px) { .newest { column-count: 1; } }
     
 </style>
 </head>
-<body class="store-circ">
+<body>
 <p class="np-era-name" id="np-era-name" hidden></p>
 <div class="wrap">
-  <header class="mast">
-    <p class="circ">WEEKEND CIRCULAR</p>
-      <img class="logo" src="/images/np-script.webp" alt="Nostalgia Pro" width="780" height="324">
-      <div class="burstrow"><svg class="rocket" viewBox="0 0 90 130" aria-hidden="true">
-  <path d="M45 6 l22 46 H23 z" fill="#c41230" stroke="#14110e" stroke-width="4"/>
-  <rect x="27" y="52" width="36" height="40" fill="#ffd100" stroke="#14110e" stroke-width="4"/>
-  <circle cx="45" cy="70" r="8" fill="#14110e"/>
-  <path d="M27 92 l-16 26 h20 z M63 92 l16 26 h-20 z" fill="#c41230" stroke="#14110e" stroke-width="3"/>
-</svg><b>NEW</b><b>HOT</b><b>WOW</b></div>
-      <p class="when"><span data-np-date></span></p>
-  </header>
-  <div class="marquee" aria-label="Game box art"><div id="np-strip"></div></div>
-  <main>
+
+      <p class="frys">FRY'S</p>
+      <p class="chip">THIS STORE: INSIDE A COMPUTER</p>
+      <img class="np-logo" src="/images/np-script.webp" alt="Nostalgia Pro" width="780" height="324">
+      <section class="paper">
+        <h2>WEEKLY CIRCULAR · 8 PAGES ON THE WALL</h2>
+        <p class="adtag">Shelf date on each tag. No made-up sale price.</p>
+        <div class="marquee" aria-label="Ad wall"><div id="np-strip"></div></div>
+      </section>
+      <section class="panel spot" id="np-gotd"></section>
     
-    <section class="panel counter">
+
+    <section class="panel find">
       <h1>Is it on the shelf?</h1>
       <form class="np-search" id="np-search" role="search">
         <label for="np-q">Search the collection</label>
@@ -115,31 +119,28 @@
       </form>
       <div id="np-verdict" hidden></div>
     </section>
-    <section class="panel gotd" id="np-gotd"></section>
-    
     <section class="panel" id="np-guess"></section>
     <section class="panel">
       <h2 id="np-otd-k">On This Day</h2>
       <ul id="np-otd"></ul>
     </section>
-    <section class="panel">
+    <section class="panel newest">
       <h2>Newest additions</h2>
       <ul id="np-new"></ul>
     </section>
-    
-  <nav class="shelves panel" aria-label="Shelves and shows">
-    <a href="/shelf.html">Games</a>
-    <a href="/movies.html">Movies</a>
-    <a href="/tv.html">TV</a>
-    <a href="/music.html">Music</a>
-    <a href="/consoles.html">Consoles</a>
-    <a href="/arcade/">Arcade</a>
-    <a href="/play/">Play the game</a>
-    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
-    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
-    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
-  </nav>
-  </main>
+    <nav class="shelves" aria-label="Shelves and shows">
+      <a href="/shelf.html">Games</a>
+      <a href="/movies.html">Movies</a>
+      <a href="/tv.html">TV</a>
+      <a href="/music.html">Music</a>
+      <a href="/consoles.html">Consoles</a>
+      <a href="/arcade/">Arcade</a>
+      <a href="/play/">Play the game</a>
+      <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+      <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
+    </nav>
+
 </div>
 <div id="np-tm-panel" class="np-tm-panel" hidden></div>
 <script src="/proto.js"></script>
