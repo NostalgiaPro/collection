@@ -591,7 +591,7 @@ a.score:hover::after,a.score:focus-visible::after{opacity:1}
 .hp-band-slat{background-image:repeating-linear-gradient(180deg,transparent 0 26px,rgba(0,0,0,.2) 26px 28px)}   /* slatwall */
 .hp-band-peg{background-image:radial-gradient(circle,rgba(0,0,0,.34) 0 1.5px,transparent 2px);background-size:22px 22px} /* pegboard */
 
-/* --- Latest purchases (games, movies & TV, music) + Latest Posts: box art standing on a shelf --- */
+/* --- Latest purchases (movies & TV, music) + Latest Posts: box art standing on a shelf --- */
 .ht-new{margin:0}
 .ht-purchases{margin:0 0 28px}
 .ht-purchases[hidden]{display:none}
@@ -1749,9 +1749,9 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 <script>
 /* Newest shelf adds, from /data/new-this-week.json. A purchase, or a site item
    whose link is a game page, unless its url is listed in excludeFromPurchases
-   (catalog adds that are not new buys). Newest first, three at most. No
-   seven-day cutoff, so the row keeps the latest ones after they leave
-   Latest Game Purchases. Shown as box-art tiles. */
+   (catalog adds that are not new buys). Newest first, eight at most. No
+   seven-day cutoff. Shown as box-art tiles. Movie, TV, and music purchases
+   stay in their own rows further down. */
 (function(){
   var box = document.getElementById("htLatest");
   if (!box || !window.fetch) return;
@@ -1897,12 +1897,9 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
     @media (prefers-reduced-motion:reduce){.npsc-cta:active{transform:none}}
     </style>
 
-    <!-- LATEST GAME PURCHASES + LATEST POSTS + the monthly / seasonal slot (/theme.js fills #themeSlot) -->
+    <!-- LATEST MOVIE & TV + MUSIC PURCHASES + LATEST POSTS + the monthly / seasonal slot (/theme.js fills #themeSlot).
+         Game purchases are the Latest games row near the top, not a second shelf here. -->
     <div class="hp-band hp-band-slat">
-      <section class="ht-new ht-purchases" id="htBuy" aria-labelledby="htBuyH" hidden>
-        <div class="hp-sign"><h2 class="ht-sh" id="htBuyH">Latest Game Purchases</h2></div>
-        <div class="ht-row" id="htBuyRow"></div>
-      </section>
       <section class="ht-new ht-purchases" id="htMovieBuy" aria-labelledby="htMovieBuyH" hidden>
         <div class="hp-sign"><h2 class="ht-sh" id="htMovieBuyH">Latest Movie &amp; TV Purchases</h2></div>
         <div class="ht-row" id="htMovieBuyRow"></div>
@@ -1914,13 +1911,14 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       <section class="ht-new" aria-labelledby="htNewH">
         <div class="hp-sign"><h2 class="ht-sh" id="htNewH">Latest Posts</h2></div>
         <!-- Filled from /data/new-this-week.json by the script right under this section.
-             Purchase cards go in the three sections above: /game/ urls (and type
-             "purchase") in Latest Game Purchases, /movies.html and /tv.html in
+             Purchase cards go in the two sections above: /movies.html and /tv.html in
              Latest Movie & TV Purchases, /music.html in Latest Music Purchases.
-             An explicit category of game, movie, or music wins over the url.
+             An explicit category of movie or music wins over the url.
+             Game purchases stay out of this band. The Latest games row near the top
+             of the page already shows them.
              Latest Posts keeps X posts, Substack, and other site news such as
              trading cards, books, and comics. A url in excludeFromPurchases is
-             left out of every purchase row, even if it is still in items.
+             left out of every purchase row and out of Latest Posts, even if it is still in items.
              The Daily Shelf card below is the evergreen fallback: it stays if the file is missing or no posts are fresh. -->
         <div class="ht-row" id="htRow">
           <a class="ht-card ht-daily" href="/daily.html"><span class="ht-cm ht-dailypix" aria-hidden="true"><i style="--c:#ff4b3e"></i><i style="--c:#5a8fd6"></i><i style="--c:#e0a33a"></i><i style="--c:#3a3f52"></i><i style="--c:#ff4b3e"></i><i style="--c:#3fbf6a"></i><i style="--c:#3a3f52"></i><i style="--c:#e0a33a"></i><i style="--c:#8f6fd6"></i><i style="--c:#ff4b3e"></i><i style="--c:#5a8fd6"></i><i style="--c:#3a3f52"></i><i style="--c:#3fbf6a"></i><i style="--c:#e0a33a"></i><i style="--c:#3a3f52"></i><i style="--c:#ff4b3e"></i></span><span class="ht-ctxt"><span class="ht-ck" id="htDailyKick">Daily Shelf</span><b class="ht-ch">Guess the game</b><span class="ht-cs">One pixelated photo off my shelf a day. Six guesses.</span></span></a>
@@ -1928,8 +1926,10 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       </section>
       <script>
 /* ============================================================================
-   LATEST PURCHASES (GAMES, MOVIES & TV, MUSIC) + LATEST POSTS
-   All four rows are drawn from /data/new-this-week.json
+   LATEST PURCHASES (MOVIES & TV, MUSIC) + LATEST POSTS
+   These rows are drawn from /data/new-this-week.json.
+   Game purchases are not drawn here. The Latest games row near the top of
+   the page already shows them, with no seven-day cutoff.
 
    The file looks like this:
      {"items":[{"type":"substack","title":"...","text":"...","url":"...","image":"","date":"2026-11-11","category":"movie"}]}
@@ -1944,21 +1944,21 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
      category  optional, game | movie | music. When set, it chooses the purchase row.
 
    A new shelf add goes into a purchase row when:
-     - category is "game", "movie", or "music" (aliases: games, tv, movies, film, album), or
-     - type is "purchase" (treated as a game, for older items), or
-     - the url path starts with /game/, or is /movies.html, /tv.html, or /music.html
+     - category is "movie" or "music" (aliases: tv, movies, film, album), or
+     - the url path is /movies.html, /tv.html, or /music.html
        (or /movies/, /movie/, /tv/, /music/ if those pages are added later).
-   Other site news (cards, books, comics, shelf updates), X posts, Substack posts,
-   and game announcements stay in Latest Posts. A url listed in excludeFromPurchases
-   is left out of every purchase row and out of Latest Posts, even if it is still
-   in items. The Start here "Latest games" card stays games-only and also honors
-   that exclusion list.
+   category "game" (aliases: games), type "purchase", or a /game/ url is a game
+   purchase. Those stay out of this band. Other site news (cards, books, comics,
+   shelf updates), X posts, Substack posts, and game announcements stay in
+   Latest Posts. A url listed in excludeFromPurchases is left out of every
+   purchase row and out of Latest Posts, even if it is still in items. The
+   Latest games row also honors that exclusion list.
 
    Newest first, six at most in each section. An item shows for 7 days after
    its date and then drops off by itself (dated Nov 8: still there Nov 15,
    gone Nov 16). A date that has not come yet stays hidden until that day.
    Days are counted in Arizona time (UTC-7 all year). A purchase section with
-   nothing fresh stays hidden, same as Latest Game Purchases always has.
+   nothing fresh stays hidden.
 
    Anything still set to TODO is treated as blank: a TODO url makes a card
    with no link, a TODO text is left off.
@@ -1982,13 +1982,11 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
   var FILL = { w: "#eceae2", r: "#ff4b3e", b: "#5a8fd6", g: "#3fbf6a", y: "#ffd23f" };
 
   var row = document.getElementById("htRow");
-  var buySec = document.getElementById("htBuy");
-  var buyRow = document.getElementById("htBuyRow");
   var movieSec = document.getElementById("htMovieBuy");
   var movieRow = document.getElementById("htMovieBuyRow");
   var musicSec = document.getElementById("htMusicBuy");
   var musicRow = document.getElementById("htMusicBuyRow");
-  if ((!row && !buyRow && !movieRow && !musicRow) || !window.fetch) return;
+  if ((!row && !movieRow && !musicRow) || !window.fetch) return;
 
   var DAY = 864e5;
   var az = new Date(Date.now() - 7 * 3600e3);      /* Arizona wall clock, read with the UTC getters */
@@ -2117,9 +2115,10 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       fresh.push({ it: it, d: d, i: i, title: title, type: String(it.type || "").toLowerCase() });
     });
     fresh.sort(function(a, b){ return (b.d.n - a.d.n) || (a.i - b.i); });
-    var buckets = { game: [], movie: [], music: [], post: [] };
+    var buckets = { movie: [], music: [], post: [] };
     fresh.forEach(function(e){
       var kind = purchaseKind(e.it);
+      if (kind === "game") return; /* already on the Latest games row */
       if (kind && buckets[kind]) buckets[kind].push(e);
       else if (kind) buckets.post.push(e);
       else if (!isExcluded(e.it)) buckets.post.push(e);
@@ -2130,7 +2129,6 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
         sec.hidden = false;
       }
     }
-    show(buySec, buyRow, buckets.game);
     show(movieSec, movieRow, buckets.movie);
     show(musicSec, musicRow, buckets.music);
     if (buckets.post.length) fill(row, buckets.post); /* no fresh posts: the Daily Shelf card stays */
@@ -2155,6 +2153,16 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       <div class="lv-grp">
         <div class="lv-plat"><h3><svg class="lv-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="4" y="0" width="1" height="6" fill="#eceae2"/><rect x="5" y="1" width="2" height="1" fill="#25f4ee"/><rect x="6" y="2" width="1" height="1" fill="#fe2c55"/><rect x="2" y="4" width="2" height="1" fill="#eceae2"/><rect x="1" y="5" width="1" height="2" fill="#25f4ee"/><rect x="2" y="7" width="2" height="1" fill="#eceae2"/><rect x="4" y="5" width="1" height="2" fill="#fe2c55"/></svg>TikTok</h3><a class="lv-all" href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">See all</a></div>
         <div class="lv-row lv-tall" id="lvTT"><a class="lv-empty" href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">Watch on TikTok</a></div>
+      </div>
+      <!-- No reel feed in the repo, so this is a follow card. No third-party embed. -->
+      <div class="lv-grp lv-ig">
+        <a class="ig-card" href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="noopener">
+          <span class="ig-copy">
+            <span class="ig-k">On Instagram: @thenostalgiapro</span>
+            <span class="ig-s">The same shorts, as Reels. Shelf photos from the shop.</span>
+          </span>
+          <span class="ig-btn">Follow</span>
+        </a>
       </div>
     </section>
     <script src="/latest-videos.js" defer></script>
