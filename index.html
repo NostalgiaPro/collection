@@ -1362,7 +1362,7 @@ body.y1996 .ptile .psub{color:#000}
 /* ===== CRT power-on intro (first visit only; the page is already rendered underneath) ===== */
 #crt{position:fixed;inset:0;z-index:2147483000;background:#000;overflow:hidden;cursor:pointer;
   display:flex;align-items:center;justify-content:center;transition:opacity .35s ease}
-#crt.out{opacity:0;pointer-events:none}
+#crt.out{opacity:0;pointer-events:none;display:none}
 #crt .crt-line{position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:#fff;
   box-shadow:0 0 18px 4px rgba(255,255,255,.85),0 0 60px 10px rgba(160,190,255,.45);
   transform:scaleX(0);animation:crtLine .9s cubic-bezier(.2,.7,.2,1) forwards}
@@ -1797,46 +1797,73 @@ a.pv-label:hover{color:var(--hot)}
 </style>
 
 <style>
-/* Parts counter. Original lettering. No third-party mark. */
-html body{background:#141414;color:#f6f3ee}
-html body::before{
-  background-color:#d2d2d2;
-  background-image:radial-gradient(#6d6d6d 1.5px, transparent 1.7px);
-  background-size:18px 18px;
-  opacity:1;
-}
+/* Parts counter. Original lettering. The logo sits on a black plate so it cannot bleed into the sign. */
+html body{background:#111;color:#f6f3ee}
+html body::before{display:none}
 .wrap{position:relative;z-index:1}
+.dir-a .da-nav{background:#111}
+.dir-a .da-links > a,.dir-a .ht-soc,.dir-a .ht-tmbtn,.dir-a .hp-qhint{color:#f6f3ee}
+.dir-a .da-links > a:hover{color:#ffd0d0}
+.dir-a .da-hero{
+  background:#e10600;
+  width:100vw;max-width:100vw;
+  margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);
+  padding:14px 16px 18px;
+  box-shadow:inset 0 -14px 0 #111;
+}
+.dir-a .hp-hero-mid{width:min(860px,100%);position:relative;z-index:2}
+.dir-a .wordmark,.dir-a .hp-hero-mid .wordmark{
+  background:#111;line-height:0;overflow:hidden;
+  width:min(560px,100%);margin:0 auto;padding:10px 16px 6px;
+  position:relative;z-index:2;
+}
+.dir-a .wordmark img,.dir-a .hp-hero-mid .wordmark img{
+  mix-blend-mode:normal;background:#111;
+  display:block;width:100%;max-width:100%;height:auto;
+  position:relative;z-index:2;
+}
+.pc-board{
+  background:#111;margin:12px auto 0;padding:12px 14px 14px;
+  width:min(720px,100%);position:relative;z-index:3;
+}
 .pc-sign,.dir-a .hp-hero-mid h1{
-  margin:0;
+  margin:0;position:relative;z-index:3;
   font-family:"Arial Black",Impact,sans-serif;
-  font-style:italic;
-  font-weight:900;
-  letter-spacing:-.02em;
-  color:#e10600;
-  text-shadow:none;
-  line-height:.9;
+  font-style:italic;font-weight:900;letter-spacing:-.03em;
+  color:#e10600;text-shadow:none;line-height:.88;background:transparent;
 }
-.pc-sign{font-size:clamp(18px,3vw,28px);text-transform:uppercase}
-.dir-a .hp-hero-mid h1{font-size:clamp(34px,6vw,68px);margin:6px 0 0}
+.pc-sign{font-size:clamp(26px,4.5vw,44px);text-transform:uppercase}
+.dir-a .hp-hero-mid h1{font-size:clamp(32px,6vw,64px);margin:4px 0 0}
 .pc-card{
-  display:grid;gap:4px;width:min(420px,100%);margin:12px auto 0;padding:12px 14px;
-  background:#e10600;color:#fff;text-align:left;
-  border-left:14px solid #111;
+  display:grid;gap:4px;width:min(440px,100%);margin:14px auto 0;padding:12px 14px 14px;
+  background:#f7f1e6;color:#111;text-align:left;
+  border:3px solid #111;border-top:14px solid #e10600;
+  box-shadow:7px 8px 0 #111;transform:rotate(-1.5deg);position:relative;z-index:3;
 }
-.pc-card b{font-family:"Arial Black",Impact,sans-serif;font-style:italic;font-size:22px;letter-spacing:.02em}
+.pc-card b{font-family:"Arial Black",Impact,sans-serif;font-style:italic;font-size:clamp(22px,4vw,30px);color:#e10600}
 .pc-card span{font-size:15px;line-height:1.35}
-.dir-a .wordmark img{mix-blend-mode:screen;background:transparent}
-.dir-a .da-links > a,.dir-a .pv-note,.dir-a .pv-note b,.dir-a .hp-qhint,.dir-a .ht-soc{color:#141414}
-.dir-a .da-links > a:hover{color:#e10600}
+.dir-a .searchbar{
+  background:#2a2a2a;
+  border-top:16px solid #9a9a9a;
+  box-shadow:inset 0 12px 0 #111;
+  width:100vw;max-width:100vw;
+  margin:0 calc(50% - 50vw);padding:22px 16px 16px;
+  position:relative;z-index:2;
+}
 .dir-a .searchbar #q,.dir-a #q{
-  background:#fff;color:#141414;border:3px solid #111;border-bottom-color:#e10600;
+  background:#fff;color:#141414;border:3px solid #111;
 }
 .dir-a .searchbar .btn,.dir-a #lucky,.dir-a #whatnext{
-  background:#e10600;color:#fff;border:0;min-height:48px;
+  background:#e10600;color:#fff;border:3px solid #111;min-height:48px;
 }
-.dir-a .da-strip{background:#111}
-.hp-counter,.pv-quiet{background:#141414;color:#f6f3ee}
-.dir-a .pv-shelves a,.pv-shelves a{color:#f6f3ee}
+.dir-a .da-strip{
+  background-color:#d0d0d0;
+  background-image:radial-gradient(#5c5c5c 1.6px, transparent 1.8px);
+  background-size:16px 16px;
+  border-top:8px solid #e10600;height:150px;
+}
+.hp-counter,.pv-quiet{background:#111;color:#f6f3ee}
+.dir-a .pv-note,.dir-a .pv-note b,.dir-a .pv-shelves a,.pv-shelves a{color:#f6f3ee}
 html,body{overflow-x:clip;max-width:100%}
 </style>
 </head>
@@ -1912,9 +1939,11 @@ html,body{overflow-x:clip;max-width:100%}
     <div class="o1-hero da-hero">
       <div class="hp-hero-mid">
         <p class="wordmark"><img src="/images/np-script.webp" width="1800" height="748" alt="The Nostalgia Pro" fetchpriority="high"></p>
-        <p class="pc-sign">Parts counter</p>
-        <h1>Is it on the shelf?</h1>
-        <aside class="pc-card"><b>Catalog card</b><span>Show this at the counter. The shelf number is on the back.</span></aside>
+        <div class="pc-board">
+          <p class="pc-sign">Parts counter</p>
+          <h1>Is it on the shelf?</h1>
+          <aside class="pc-card"><b>Catalog card</b><span>Show this at the counter. The shelf number is on the back.</span></aside>
+        </div>
         </div>
       <div class="searchbar">
       <input id="q" type="search" placeholder="Try “Turtles in Time”" autocomplete="off" spellcheck="false" aria-label="Search the collection" aria-describedby="qHint">

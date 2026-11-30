@@ -139,15 +139,23 @@
   body{background:#ffe14a;color:#1a120c}
   body::before{display:none}
   .wrap{background:#ffe14a}
-  .wordmark{background:#c8102e;padding:8px 10px}
-  .wordmark img{width:min(560px,88vw);mix-blend-mode:screen}
+  .wordmark{background:#c8102e;padding:8px 10px;overflow:hidden}
+  .wordmark img{width:min(520px,88vw);margin:0 auto;display:block;background:#111;padding:6px 10px;mix-blend-mode:normal}
   h1,.bin-sign{
     font-family:Impact,"Arial Narrow",sans-serif;
     font-stretch:condensed;letter-spacing:.04em;text-transform:uppercase;
     color:#c8102e;line-height:.9;
   }
   h1{font-size:clamp(36px,7vw,72px);margin:8px 0 0}
-  .bin-sign{margin:12px 0 0;font-size:clamp(18px,3vw,26px)}
+  .bin-sign{
+    display:block;width:100vw;max-width:100vw;
+    margin:0 calc(50% - 50vw);padding:8px 10px 12px;
+    background:#ffe14a;color:#c8102e;
+    font-size:clamp(44px,12vw,128px);
+    letter-spacing:-.03em;line-height:.8;text-align:center;
+    border-top:12px solid #c8102e;border-bottom:12px solid #c8102e;
+  }
+  h1{font-size:clamp(28px,5vw,48px)}
   .standfirst{color:#1a120c}
   .navbtn{min-height:44px;border-color:#1a120c;color:#1a120c;background:#fff}
   .navbtn.here{background:#c8102e;border-color:#c8102e;color:#ffe14a}
