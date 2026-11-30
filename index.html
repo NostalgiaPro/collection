@@ -51,8 +51,8 @@
    One stylesheet, inlined in the page. Replaces the live inline <style>
    block and /home.css for this page. Order:
      1. Tokens and base            (carried over from the live inline block)
-     2. Photo strip                (KEEP EXACTLY, copied from the live rules)
-     3. New look below the strip   (the redesign)
+     2. Photo strip                (short and dim, so it stays in the background)
+     3. New look below the strip   (logo and search first, tiles under them)
      4. Collection chrome          (carried over, light visual pass)
      5. CRT intro, leftovers       (carried over unchanged)
      6. Time Machine eras, 1996, reduced motion
@@ -117,39 +117,36 @@ h1{
 .ht-px .r{fill:var(--hot)}
 
 /* ---------- 2. Photo strip ---------- */
-/* ===== KEEP EXACTLY: home header box-art strip (RC wants this unchanged) ===== */
-/* Option 1: box-art marquee. Real box photos from images/ drift past above a warmer welcome. */
+/* A short, dim band of real box photos. It sets the shelf and then gets out of the way. */
 html{overflow-x:clip}
 header.o1{padding-top:0}
 .o1-strip{
-  position:relative;margin:0 calc(50% - 50vw);height:190px;overflow:hidden;
-  -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent);
-          mask-image:linear-gradient(to bottom,#000 55%,transparent);
+  position:relative;margin:0 calc(50% - 50vw);height:84px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,#000 35%,transparent 100%);
+          mask-image:linear-gradient(to bottom,#000 35%,transparent 100%);
 }
-.o1-strip::after{ /* warm red glow + a hint of scanlines over the photos */
+.o1-strip::after{
   content:"";position:absolute;inset:0;pointer-events:none;
   background:
-    linear-gradient(90deg,var(--bg) 0,transparent 12%,transparent 88%,var(--bg) 100%),
-    radial-gradient(ellipse at 50% 120%,rgba(255,75,62,.22),transparent 60%),
-    repeating-linear-gradient(to bottom,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);
+    linear-gradient(90deg,var(--bg) 0,transparent 7%,transparent 93%,var(--bg) 100%),
+    linear-gradient(to bottom,transparent 20%,var(--bg));
 }
 .o1-track{
-  display:flex;gap:14px;width:max-content;padding:22px 7px 0;
-  animation:o1drift 140s linear infinite;
+  display:flex;gap:10px;width:max-content;padding:8px 6px 0;
+  animation:o1drift 180s linear infinite;
 }
 .o1-track img{
-  width:132px;height:176px;object-fit:cover;flex:none;border-radius:3px;
+  width:64px;height:86px;object-fit:cover;flex:none;border-radius:2px;
   border:1px solid rgba(255,255,255,.08);
-  box-shadow:0 10px 24px rgba(0,0,0,.55);filter:saturate(1.05) brightness(.92);
+  box-shadow:none;filter:saturate(.85) brightness(.7);
 }
-.o1-track img:nth-child(odd){transform:translateY(10px)}
 @keyframes o1drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .o1-strip:hover .o1-track{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){.o1-track{animation:none}}
 @media (max-width:560px){
-  .o1-strip{height:150px}
-  .o1-track{gap:10px;padding-top:14px}
-  .o1-track img{width:92px;height:123px}
+  .o1-strip{height:60px}
+  .o1-track{gap:8px;padding-top:6px}
+  .o1-track img{width:46px;height:62px}
 }
 /* 1996 mode still hides the strip on purpose; that rule sits with the other 1996 rules in section 6 */
 
@@ -158,7 +155,8 @@ header.o1{padding-top:0}
 /* --- Time Machine button (same hooks, LED readout look) --- */
 .ht .ht-head{position:relative}
 .ht-tm{position:relative;z-index:5}
-.ht-a .ht-tm-a{position:absolute;top:8px;right:-6px}
+.ht-chrome{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;margin:10px 0 0;position:relative;z-index:6}
+.ht-a .ht-tm-a{position:relative;top:auto;right:auto;flex:none}
 .ht-tmbtn{display:inline-flex;align-items:center;gap:8px;cursor:pointer;padding:6px 7px 6px 10px;border-radius:999px;
   background:rgba(16,18,25,.9);border:1px solid var(--line);color:var(--text);box-shadow:0 6px 16px rgba(0,0,0,.45);
   font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
@@ -167,14 +165,15 @@ header.o1{padding-top:0}
   padding:5px 7px 4px;background:var(--hp-well);border-radius:999px}
 .ht-tmbtn:hover,.ht-tmbtn[aria-expanded="true"]{border-color:var(--hot)}
 .ht-tmbtn:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
-/* Social pills sit in the opposite corner of the strip, same button as Time Machine. */
-.ht-a .ht-social{position:absolute;top:8px;left:-6px;z-index:5;display:flex;align-items:center;gap:6px;margin:0;padding:0;overflow:visible}
+/* Social links share one quiet row with Time Machine, under the photo strip. */
+.ht-a .ht-social{position:relative;top:auto;left:auto;z-index:5;display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0;padding:0;overflow:visible;min-width:0}
 .ht-soc{position:relative;margin:0;text-decoration:none;white-space:nowrap;line-height:normal}
 a.ht-soc:visited{color:var(--text)}
 .ht-soc .ht-px{width:14px;height:14px;flex:none}
 .ht-tmbtn.ht-soc b.ht-soch{width:0;min-width:0;max-width:0;overflow:hidden;visibility:hidden;margin-left:-8px;padding-left:0;padding-right:0}
 @media (max-width:639px){
-  .ht-a .ht-social{gap:3px;left:0}
+  .ht-chrome{gap:6px;margin-top:8px}
+  .ht-a .ht-social{gap:4px}
   .ht-soc{padding-left:6px;padding-right:6px;justify-content:center}
   .ht-soc .ht-soclbl{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
 }
@@ -270,20 +269,20 @@ a.ht-soc:visited{color:var(--text)}
 }
 
 /* --- Hero --- */
-.o1-hero{position:relative;margin-top:-30px;text-align:center}
+.o1-hero{position:relative;margin:28px auto 0;text-align:center}
 .o1 .wordmark{
-  display:inline-block;margin:0 auto 12px;padding:0;background:none;border:none;line-height:0;
+  display:block;margin:0 auto 16px;padding:0;background:none;border:none;line-height:0;
 }
-.o1 .wordmark img{width:min(420px,86vw);height:auto;margin:0 auto;filter:drop-shadow(0 4px 0 rgba(0,0,0,.55))}
+.o1 .wordmark img{width:min(560px,88vw);height:auto;margin:0 auto;filter:drop-shadow(0 6px 0 rgba(0,0,0,.45))}
 .o1 h1{font-size:clamp(15px,4.2vw,40px);line-height:1.5;text-shadow:0 0 26px rgba(255,75,62,.45),0 3px 0 #000}
 .ht-a .o1-hero h1{margin-bottom:0}
-.o1 .standfirst{max-width:50ch;text-wrap:balance;margin:12px auto 0;color:var(--dim);font-size:15px;line-height:1.45}
+.o1 .standfirst{max-width:46ch;text-wrap:balance;margin:14px auto 0;color:var(--dim);font-size:17px;line-height:1.5}
 @supports (color:color-mix(in srgb,red,blue)){
   .o1 .standfirst{color:color-mix(in srgb,var(--text) 68%,var(--dim))}
 }
 
 /* --- The counter: search, verdict, scoreboard. Full width of the column, same edges as the game card. --- */
-.hp-counter{max-width:none;width:100%;min-width:0;margin:56px auto 0}
+.hp-counter{max-width:none;width:100%;min-width:0;margin:26px auto 0}
 .searchbar,.o1 .searchbar{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;row-gap:24px;max-width:none;margin:0}
 #q{
   grid-column:1 / -1;width:100%;min-width:0;scroll-margin-top:90px;
@@ -465,122 +464,35 @@ a.score:hover::after,a.score:focus-visible::after{opacity:1}
 .hp-shelflinks a:hover{border-color:var(--a);color:var(--a)}
 .hp-shelflinks a:focus-visible{outline:2px solid var(--a);outline-offset:2px}
 
-/* Start here moves up beside the logo. On a phone the six cards sit in a grid under the headline. */
-.hp-hero-top{
-  display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:stretch;
-  margin:0 auto 8px;text-align:left;
-}
-.hp-hero-mid{grid-column:1 / -1;order:-1;text-align:center;min-width:0}
-.hp-hero-mid .wordmark{display:block;margin:0 auto 8px}
-.hp-hero-mid .wordmark img{width:min(420px,78vw)}
-.hp-hero-mid h1{margin:0}
-.hp-hero-mid .standfirst{margin:10px auto 24px}
-.hp-hero-top .ht-acts{display:contents}
-.hp-hero-top .ht-act,
-.hp-hero-top .ht-act-arcade{
-  flex-direction:row;align-items:flex-start;gap:8px;min-width:0;min-height:72px;
-  padding:10px;box-shadow:none;text-align:left;
-}
-.hp-hero-top .ht-act::before{content:none;display:none}
-.hp-hero-top .ht-actico,
-.hp-hero-top .ht-act-arcade .ht-actico{width:36px;height:36px;padding:5px}
-.hp-hero-top .ht-actgo{display:none}
-.hp-hero-top .ht-acttxt{flex:1 1 auto;gap:3px;min-width:0}
-.hp-hero-top .ht-acttxt b{white-space:normal !important;font-size:15px !important;line-height:1.2 !important}
+/* Anniversary lines and the newest games. The tile grid that holds them is .hp-tiles, below. */
 .ht-nobr{white-space:nowrap}
-.hp-hero-top .ht-act-play .ht-acttxt > b .ht-nobr{font-size:1em;line-height:inherit;letter-spacing:inherit;color:inherit}
-.hp-hero-top .ht-act-play .ht-acttxt{container-type:inline-size}
-.hp-hero-top .ht-act-play .ht-acttxt > b{font-size:12px !important;letter-spacing:0 !important}
-@container (min-width:100px){
-  .hp-hero-top .ht-act-play .ht-acttxt > b{font-size:13px !important}
-}
-@container (min-width:120px){
-  .hp-hero-top .ht-act-play .ht-acttxt > b{font-size:15px !important}
-}
-.hp-hero-top .ht-acttxt span{overflow-wrap:break-word}
-.hp-hero-top .ht-act-shelves,
-.hp-hero-top .ht-act-latest,
-.hp-hero-top .ht-act-anniv{flex-direction:column;align-items:stretch;flex-wrap:nowrap}
-.hp-hero-top .ht-act-shelves .ht-acttxt,
-.hp-hero-top .ht-act-latest .ht-acttxt{display:flex;flex-direction:column;width:100%}
-.hp-hero-top .ht-act-shelves .ht-acttxt>b{flex:none}
-.hp-hero-top .hp-shelflinks{grid-template-columns:1fr;gap:4px;width:100%}
-.hp-hero-top .hp-shelflinks a{
-  display:block;min-width:0;min-height:36px;padding:6px 8px;font-size:13px;
-  white-space:normal;overflow-wrap:break-word;
-}
-.hp-hero-top .hp-shelflinks i{float:right;margin-left:6px}
 .ht-act-merch{--a:var(--hot)}
 .ht-act-latest{--a:var(--hp-gold);cursor:default}
 .ht-act-latest:hover,.ht-act-latest:active{transform:none}
 .ht-act-anniv{--a:var(--hp-green);cursor:default}
 .ht-act-anniv:hover,.ht-act-anniv:active{transform:none}
-.hp-hero-top .ht-act-anniv .ht-acttxt>b a{color:inherit;text-decoration:none}
-.hp-hero-top .ht-act-anniv .ht-acttxt>b a:hover{color:var(--a)}
-.ht-anniv{display:flex;flex-direction:column;gap:4px;width:100%;margin-top:2px}
+.ht-act-anniv .ht-acttxt>b a{color:inherit;text-decoration:none}
+.ht-act-anniv .ht-acttxt>b a:hover{color:var(--a)}
+.ht-anniv{display:flex;flex-direction:column;gap:6px;width:100%;margin-top:4px}
 .ht-anniv a{
-  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
-  min-height:36px;color:inherit;text-decoration:none;font-weight:600;font-size:13px;line-height:1.25;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  min-height:44px;color:var(--text);text-decoration:none;font-weight:600;font-size:16px;line-height:1.35;
 }
 .ht-anniv a:hover{color:var(--a)}
 .ht-anniv a:focus-visible{outline:2px solid var(--a);outline-offset:2px}
-.ht-latest{display:flex;flex-direction:column;gap:4px;width:100%;margin-top:2px}
+.ht-latest{display:flex;flex-direction:column;gap:8px;width:100%;margin-top:4px}
 .ht-latest a{
-  display:grid;grid-template-columns:28px minmax(0,1fr);gap:6px;align-items:center;
-  min-height:36px;color:inherit;text-decoration:none;font-weight:600;font-size:13px;line-height:1.2;
+  display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;
+  min-height:52px;color:var(--text);text-decoration:none;font-weight:600;font-size:16px;line-height:1.3;
 }
 .ht-latest a:hover{color:var(--a)}
 .ht-latest a:focus-visible{outline:2px solid var(--a);outline-offset:2px}
 .ht-latest img{
-  display:block;width:28px;height:36px;object-fit:cover;border-radius:2px;
+  display:block;width:44px;height:58px;object-fit:cover;border-radius:3px;
   background:#0a0c11;border:1px solid var(--line);
 }
 .ht-latest img.bad{visibility:hidden}
 .ht-latest span{min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-@media (min-width:1100px){
-  .hp-hero-top{
-    grid-template-columns:minmax(0,1fr) minmax(260px,340px) minmax(0,1fr);
-    gap:14px;align-items:start;margin-bottom:4px;
-  }
-  .hp-hero-mid{grid-column:auto;order:0}
-  .hp-hero-mid .wordmark img{width:min(320px,26vw)}
-  .hp-hero-top .ht-acts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
-  .hp-hero-top .ht-act,
-  .hp-hero-top .ht-act-arcade{flex-direction:column;align-items:stretch;padding:10px 8px 12px}
-  .hp-hero-top .ht-acts{grid-template-rows:1fr}
-  .hp-hero-top .ht-act,
-  .hp-hero-top .ht-act-arcade{height:100%}
-  .hp-hero-top .hp-shelflinks a{font-size:12.5px;min-height:32px}
-}
-@media (min-width:1280px){
-  /* The page column stays 1220px. From here the hero breaks out of it so the
-     six cards reach toward the viewport edges. The script logo is 512px (1.6x
-     the old 320px mark) at 1280px and 640px (2x) from 1920px up. */
-  .hp-hero-top{
-    width:min(1680px, calc(100vw - 32px));
-    margin-left:calc(50% - min(840px, 50vw - 16px));
-    margin-right:calc(50% - min(840px, 50vw - 16px));
-    grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
-    column-gap:clamp(14px, 1.4vw, 28px);
-    align-items:start;
-  }
-  .o1 .hp-hero-mid{
-    justify-self:center;min-width:0;
-    width:clamp(512px, calc(20vw + 256px), 640px);
-  }
-  .o1 .hp-hero-mid .wordmark{display:block;width:100%;margin:0 auto 14px}
-  .o1 .hp-hero-mid .wordmark img{width:100%;max-width:none;height:auto}
-  .o1 .hp-hero-mid h1{margin:0;text-wrap:balance}
-  .o1 .hp-hero-mid .standfirst{max-width:38ch;margin:12px auto 0}
-  .hp-hero-top .ht-acts{gap:clamp(8px, 0.8vw, 12px);width:100%}
-  .hp-hero-top .ht-act,
-  .hp-hero-top .ht-act-arcade{padding:12px 10px 14px}
-}
-@media (max-width:699px){
-  .hp-hero-top .hp-shelflinks a,
-  .hp-hero-top .ht-latest a,
-  .hp-hero-top .ht-anniv a{min-height:44px}
-}
 
 /* --- Full-width bays: a change of wall behind every other section --- */
 .hp-band{
@@ -1206,12 +1118,10 @@ footer p a{color:var(--text)}
   .npmerch-items .pr{font-size:8px;padding:5px 6px 4px}
 }
 @media (min-width:561px){
-  .o1-hero{margin-top:-56px}
-  .o1 .wordmark{margin-bottom:16px}
-  .o1 .standfirst{margin-top:16px;font-size:17px}
-  .ht-a .ht-tm-a{top:10px;right:0}
-  .ht-a .ht-social{top:10px;left:0}
-  .hp-counter{margin-top:64px}
+  .o1-hero{margin-top:36px}
+  .o1 .wordmark{margin-bottom:18px}
+  .o1 .standfirst{margin-top:16px;font-size:18px}
+  .hp-counter{margin-top:28px}
   .btn,.o1 .btn{padding:18px 12px 16px;min-height:58px}
   .vhead{font-size:15px}
   .ht-sh{font-size:11px}
@@ -1415,8 +1325,9 @@ body.y1996 .o1-strip{display:none}
 body.y1996 .o1-hero{margin-top:0}
 body.y1996 .o1 .wordmark{background:none;border:none}
 body.y1996 .o1 .wordmark img{filter:sepia(1) saturate(6) hue-rotate(70deg) brightness(1.25)}
-body.y1996 .ht-a .ht-tm-a{position:relative;top:auto;right:auto;display:flex;justify-content:center;margin:0 0 10px}
-body.y1996 .ht-a .ht-social{position:relative;top:auto;left:auto;justify-content:center;flex-wrap:wrap;margin:0 0 8px}
+body.y1996 .ht-chrome{flex-wrap:wrap;justify-content:center;gap:8px}
+body.y1996 .ht-a .ht-tm-a{position:relative;top:auto;right:auto;display:flex;justify-content:center;margin:0}
+body.y1996 .ht-a .ht-social{position:relative;top:auto;left:auto;justify-content:center;flex-wrap:wrap;margin:0}
 body.y1996 .ht-soc .ht-soclbl{position:static;width:auto;height:auto;margin:0;overflow:visible;clip:auto;clip-path:none}
 /* the panel must hang off the button, not the whole header */
 body.y1996 .ht-a .ht-tmpanel{left:50%;right:auto;transform:translateX(-50%)}
@@ -1565,8 +1476,67 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
   .hp-cons-row a span{white-space:nowrap}
 }
 @media (min-width:1100px){
-  /* Side cards stay under the photo strip, in the open space beside the logo. */
-  .o1-hero{margin-top:6px}
+  .o1-hero{margin-top:40px}
+}
+
+/* ---------- Start here: six tiles under the search ----------
+   One column on a phone, two from 720px, three from 1100px.
+   These rules sit last so they win over the older cartridge layout. */
+.hp-tiles{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:14px;
+  margin:32px 0 8px;text-align:left;align-items:start;
+}
+.hp-tiles .ht-act,
+.hp-tiles .ht-act-arcade{
+  display:block;position:relative;height:auto;min-height:112px;
+  margin:0;padding:18px 18px 16px;box-shadow:none;text-align:left;
+}
+.hp-tiles .ht-act::before{content:none;display:none}
+.hp-tiles .ht-act .ht-actico,
+.hp-tiles .ht-act-arcade .ht-actico{
+  position:absolute;top:18px;left:18px;width:48px;height:48px;margin:0;padding:8px;
+}
+.hp-tiles .ht-acttxt,
+.hp-tiles .ht-act-shelves .ht-acttxt,
+.hp-tiles .ht-act-latest .ht-acttxt,
+.hp-tiles .ht-act-anniv .ht-acttxt{
+  display:flex;flex-direction:column;gap:6px;width:auto;min-width:0;
+  padding:4px 28px 0 62px;
+}
+.hp-tiles .ht-act-shelves .ht-acttxt>b,
+.hp-tiles .ht-act-latest .ht-acttxt>b,
+.hp-tiles .ht-act-anniv .ht-acttxt>b{flex:none}
+.hp-tiles .ht-acttxt > b,
+.hp-tiles .ht-act-arcade .ht-acttxt b,
+.hp-tiles .ht-act-play .ht-acttxt > b{
+  font-size:20px !important;line-height:1.25 !important;letter-spacing:.01em !important;white-space:normal !important;
+}
+.hp-tiles .ht-acttxt > span{font-size:16px;line-height:1.45;color:var(--dim);overflow-wrap:break-word}
+.hp-tiles .ht-actgo{
+  display:block;position:absolute;top:30px;right:16px;margin:0;font-size:14px;
+}
+.hp-tiles .ht-anniv,
+.hp-tiles .ht-latest,
+.hp-tiles .hp-shelflinks{
+  margin-left:-62px;width:calc(100% + 90px);
+}
+.hp-tiles .hp-shelflinks{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:4px;padding:0;
+}
+.hp-tiles .hp-shelflinks a{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  min-height:44px;padding:8px 12px;font-size:16px;line-height:1.3;
+  white-space:normal;overflow-wrap:break-word;
+}
+.hp-tiles .hp-shelflinks i{float:none;margin:0;font-size:14px;line-height:1;flex:none}
+.hp-tiles .ht-act-arcade,
+.hp-tiles .ht-act-play,
+.hp-tiles .ht-act-merch{cursor:pointer}
+@media (min-width:720px){
+  .hp-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:36px}
+}
+@media (min-width:1100px){
+  .hp-tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://thenostalgiapro.com/#website","name":"The Nostalgia Pro","url":"https://thenostalgiapro.com/","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://thenostalgiapro.com/?find={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://thenostalgiapro.com/#org","name":"The Nostalgia Pro","url":"https://thenostalgiapro.com/","logo":"https://thenostalgiapro.com/icon-512.png","sameAs":["https://www.youtube.com/@TheNostalgiaPro","https://www.tiktok.com/@rc.the.nostalgia.pro","https://www.instagram.com/thenostalgiapro/","https://x.com/NostalgiaPro","https://nostalgiapro.substack.com","https://thenostalgiapro.itch.io","https://nostalgiapro-shop.fourthwall.com/"]}]}</script>
@@ -1624,7 +1594,7 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 <div class="wrap ht ht-a hp">
 
   <header class="o1 ht-head">
-    <!-- KEEP EXACTLY: the scrolling photo strip. 18 real shelf photos, listed twice (36) so the 140s loop is seamless. -->
+    <!-- Quiet box-art strip. 18 real shelf photos, listed twice (36) so the loop is seamless. -->
     <div class="o1-strip" aria-hidden="true">
       <div class="o1-track">
         <img src="/images/strip/super-mario-bros-3-nes.webp" alt="" width="120" height="160" decoding="async">
@@ -1665,6 +1635,7 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
         <img src="/images/strip/super-mario-64-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
       </div>
     </div>
+    <div class="ht-chrome">
     <div class="ht-social" role="navigation" aria-label="Nostalgia Pro on social">
       <a class="ht-tmbtn ht-soc" href="https://x.com/NostalgiaPro" target="_blank" rel="noopener" aria-label="Nostalgia Pro on X. Opens in a new tab."><svg class="ht-px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 3H18l-5.4 6.2L19.5 21h-4.7l-3.7-4.8L6.8 21H3.4l5.8-6.6L3 3h4.8l3.3 4.4L14.7 3zm-1 16.2h1.6L8.2 4.7H6.5l7.2 14.5z"/></svg><span class="ht-soclbl">X</span><b class="ht-soch" aria-hidden="true">Now</b></a>
       <a class="ht-tmbtn ht-soc" href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener" aria-label="Nostalgia Pro on Substack. Opens in a new tab."><svg class="ht-px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 3h20v3H2zm0 5h20v3H2zm0 5h20l-10 8L2 13z"/></svg><span class="ht-soclbl">Substack</span><b class="ht-soch" aria-hidden="true">Now</b></a>
@@ -1673,26 +1644,34 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
       <a class="ht-tmbtn ht-soc" href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener" aria-label="Nostalgia Pro on Instagram. Opens in a new tab."><svg class="ht-px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7.2A4.8 4.8 0 1 0 16.8 12 4.8 4.8 0 0 0 12 7.2zm0 7.9A3.1 3.1 0 1 1 15.1 12 3.1 3.1 0 0 1 12 15.1zM17.5 6.9a1.1 1.1 0 1 1-1.1-1.1 1.1 1.1 0 0 1 1.1 1.1zM12 3c-2.3 0-2.6 0-3.5.1-1.2 0-2 .2-2.7.5a5.3 5.3 0 0 0-1.9 1.2 5.3 5.3 0 0 0-1.2 1.9c-.3.7-.5 1.5-.5 2.7C2.1 9.4 2 9.7 2 12s.1 2.6.2 3.5c0 1.2.2 2 .5 2.7a5.3 5.3 0 0 0 1.2 1.9 5.3 5.3 0 0 0 1.9 1.2c.7.3 1.5.5 2.7.5 0.9.1 1.2.1 3.5.1s2.6 0 3.5-.1c1.2 0 2-.2 2.7-.5a5.3 5.3 0 0 0 1.9-1.2 5.3 5.3 0 0 0 1.2-1.9c.3-.7.5-1.5.5-2.7.1-.9.2-1.2.2-3.5s-.1-2.6-.2-3.5c0-1.2-.2-2-.5-2.7a5.3 5.3 0 0 0-1.2-1.9 5.3 5.3 0 0 0-1.9-1.2c-.7-.3-1.5-.5-2.7-.5C14.6 3 14.3 3 12 3zm0 1.8c2.2 0 2.5 0 3.4.1.8 0 1.3.2 1.6.3.4.1.7.3 1 .6s.5.6.6 1c.1.3.3.8.3 1.6.1.9.1 1.2.1 3.4s0 2.5-.1 3.4c0 .8-.2 1.3-.3 1.6-.1.4-.3.7-.6 1s-.6.5-1 .6c-.3.1-.8.3-1.6.3-.9.1-1.2.1-3.4.1s-2.5 0-3.4-.1c-.8 0-1.3-.2-1.6-.3-.4-.1-.7-.3-1-.6s-.5-.6-.6-1c-.1-.3-.3-.8-.3-1.6-.1-.9-.1-1.2-.1-3.4s0-2.5.1-3.4c0-.8.2-1.3.3-1.6.1-.4.3-.7.6-1s.6-.5 1-.6c.3-.1.8-.3 1.6-.3.9-.1 1.2-.1 3.4-.1z"/></svg><span class="ht-soclbl">Instagram</span><b class="ht-soch" aria-hidden="true">Now</b></a>
     </div>
     <div class="ht-tm ht-tm-a"><button type="button" class="ht-tmbtn" aria-expanded="false" aria-controls="htTmPanel"><svg class="ht-px" viewBox="0 0 8 7" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="0" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="0" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="6" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="6" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="6" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="5" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="2" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="6" width="1" height="1" fill="#eceae2" class="w"/></svg><span>Time Machine</span><b class="ht-tmcur">Now</b></button><div class="ht-tmpanel" id="htTmPanel" hidden role="group" aria-label="Pick an era"></div></div>
+    </div>
 
     <!-- HERO -->
     <div class="o1-hero">
-      <div class="hp-hero-top">
-        <div class="ht-acts ht-acts-l" role="group" aria-label="Start here">
-          <a class="ht-act ht-act-arcade" href="/arcade/" data-act="arcade"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="3" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="3" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="5" width="1" height="1" fill="#3a3f52"/><rect x="2" y="5" width="1" height="1" fill="#3a3f52"/><rect x="3" y="5" width="1" height="1" fill="#3a3f52"/><rect x="4" y="5" width="1" height="1" fill="#3a3f52"/><rect x="5" y="5" width="1" height="1" fill="#3a3f52"/><rect x="6" y="5" width="1" height="1" fill="#3a3f52"/><rect x="0" y="6" width="1" height="1" fill="#3a3f52"/><rect x="1" y="6" width="1" height="1" fill="#ffd23f"/><rect x="2" y="6" width="1" height="1" fill="#3a3f52"/><rect x="3" y="6" width="1" height="1" fill="#3a3f52"/><rect x="4" y="6" width="1" height="1" fill="#3a3f52"/><rect x="5" y="6" width="1" height="1" fill="#3a3f52"/><rect x="6" y="6" width="1" height="1" fill="#5a8fd6"/><rect x="7" y="6" width="1" height="1" fill="#3a3f52"/><rect x="0" y="7" width="1" height="1" fill="#3a3f52"/><rect x="1" y="7" width="1" height="1" fill="#3a3f52"/><rect x="2" y="7" width="1" height="1" fill="#3a3f52"/><rect x="3" y="7" width="1" height="1" fill="#3a3f52"/><rect x="4" y="7" width="1" height="1" fill="#3a3f52"/><rect x="5" y="7" width="1" height="1" fill="#3a3f52"/><rect x="6" y="7" width="1" height="1" fill="#3a3f52"/><rect x="7" y="7" width="1" height="1" fill="#3a3f52"/></svg></span><span class="ht-acttxt"><b>Play the Arcade</b><span>Free games. No ads. No login.</span></span><span class="ht-actgo" aria-hidden="true">&#9654;</span></a>
-          <a class="ht-act ht-act-play" href="/play/" data-act="play"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 6 6" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="0" width="1" height="1" fill="#ffd23f"/><rect x="1" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="0" width="1" height="1" fill="#3a3f52"/><rect x="3" y="0" width="1" height="1" fill="#3a3f52"/><rect x="4" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="0" width="1" height="1" fill="#ffd23f"/><rect x="0" y="1" width="1" height="1" fill="#ffd23f"/><rect x="1" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="1" width="1" height="1" fill="#3a3f52"/><rect x="3" y="1" width="1" height="1" fill="#3a3f52"/><rect x="4" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="1" width="1" height="1" fill="#ffd23f"/><rect x="0" y="2" width="1" height="1" fill="#ffd23f"/><rect x="1" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="2" width="1" height="1" fill="#3a3f52"/><rect x="3" y="2" width="1" height="1" fill="#3a3f52"/><rect x="4" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="2" width="1" height="1" fill="#ffd23f"/><rect x="0" y="3" width="1" height="1" fill="#ffd23f"/><rect x="1" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="3" width="1" height="1" fill="#3a3f52"/><rect x="3" y="3" width="1" height="1" fill="#3a3f52"/><rect x="4" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="3" width="1" height="1" fill="#ffd23f"/><rect x="0" y="4" width="1" height="1" fill="#ffd23f"/><rect x="1" y="4" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="4" width="1" height="1" fill="#3a3f52"/><rect x="3" y="4" width="1" height="1" fill="#3a3f52"/><rect x="4" y="4" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="4" width="1" height="1" fill="#ffd23f"/><rect x="0" y="5" width="1" height="1" fill="#ffd23f"/><rect x="1" y="5" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="5" width="1" height="1" fill="#3a3f52"/><rect x="3" y="5" width="1" height="1" fill="#3a3f52"/><rect x="4" y="5" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="5" width="1" height="1" fill="#ffd23f"/></svg></span><span class="ht-acttxt"><b>Play <span class="ht-nobr">Nostalgia Pro</span></b><span>One Saturday, $100, every yard sale in town.</span></span><span class="ht-actgo" aria-hidden="true">&#9654;</span></a>
-          <a class="ht-act ht-act-merch" href="https://nostalgiapro-shop.fourthwall.com/" target="_blank" rel="noopener" data-act="merch" aria-label="Merch. Shirts and more from the shop. Opens in a new tab."><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="1" y="1" width="6" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="2" width="8" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="3" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="3" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="4" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="4" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="5" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="5" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="6" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="6" width="3" height="1" fill="#ff4b3e" class="r"/></svg></span><span class="ht-acttxt"><b>Merch</b><span>Shirts and more from the shop.</span></span></a>
-        </div>
-        <div class="hp-hero-mid">
+      <div class="hp-hero-mid">
         <p class="wordmark"><img src="/images/np-script.webp" width="1800" height="748" alt="The Nostalgia Pro" fetchpriority="high"></p>
         <h1>Is it on the shelf?</h1>
         <p class="standfirst">My whole physical collection: <b id="gamecount">861</b> games across <b data-syscount>30</b> systems, plus movies, TV, music, board games, comics, books, and trading cards. Type a title and find out.</p>
-        </div>
-        <div class="ht-acts ht-acts-r" role="group" aria-label="Start here">
-          <div class="ht-act ht-act-anniv" data-act="anniv"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="0" width="8" height="1" fill="#3fbf6a"/><rect x="1" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="5" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="2" width="8" height="1" fill="#3fbf6a"/><rect x="1" y="4" width="2" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="6" width="2" height="1" fill="#eceae2" class="w"/><rect x="6" y="6" width="1" height="1" fill="#eceae2" class="w"/></svg></span><div class="ht-acttxt"><b><a href="/anniversaries.html">Gaming anniversaries</a></b><span class="ht-anniv" id="htAnniv"></span></div></div>
-          <div class="ht-act ht-act-latest" data-act="latest"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="1" width="5" height="1" fill="#ffd23f"/><rect x="1" y="3" width="5" height="1" fill="#ff4b3e" class="r"/><rect x="1" y="5" width="5" height="1" fill="#5a8fd6"/></svg></span><div class="ht-acttxt"><b>Latest games</b><span>New on the shelf.</span><span class="ht-latest" id="htLatest"></span></div></div>
-          <div class="ht-act ht-act-shelves" role="group" aria-labelledby="hpShelvesH"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="2" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="5" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="6" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="7" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="2" width="1" height="1" fill="#3a3f52"/><rect x="2" y="2" width="1" height="1" fill="#3a3f52"/><rect x="3" y="2" width="1" height="1" fill="#3a3f52"/><rect x="4" y="2" width="1" height="1" fill="#3a3f52"/><rect x="5" y="2" width="1" height="1" fill="#3a3f52"/><rect x="6" y="2" width="1" height="1" fill="#3a3f52"/><rect x="7" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="3" width="1" height="1" fill="#3a3f52"/><rect x="2" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="3" y="3" width="1" height="1" fill="#3a3f52"/><rect x="4" y="3" width="1" height="1" fill="#3a3f52"/><rect x="5" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="6" y="3" width="1" height="1" fill="#3a3f52"/><rect x="7" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="4" width="1" height="1" fill="#3a3f52"/><rect x="2" y="4" width="1" height="1" fill="#3a3f52"/><rect x="3" y="4" width="1" height="1" fill="#5a8fd6"/><rect x="4" y="4" width="1" height="1" fill="#5a8fd6"/><rect x="5" y="4" width="1" height="1" fill="#3a3f52"/><rect x="6" y="4" width="1" height="1" fill="#3a3f52"/><rect x="7" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="5" width="1" height="1" fill="#3a3f52"/><rect x="2" y="5" width="1" height="1" fill="#3a3f52"/><rect x="3" y="5" width="1" height="1" fill="#3a3f52"/><rect x="4" y="5" width="1" height="1" fill="#3a3f52"/><rect x="5" y="5" width="1" height="1" fill="#3a3f52"/><rect x="6" y="5" width="1" height="1" fill="#3a3f52"/><rect x="7" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="2" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="5" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="6" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="7" y="6" width="1" height="1" fill="#eceae2" class="w"/></svg></span><div class="ht-acttxt"><b id="hpShelvesH">Other shelves</b><ul class="hp-shelflinks"><li><a href="/movies.html">Movies <i data-media="film">239</i></a></li><li><a href="/tv.html">TV shows <i data-media="tv">40</i></a></li><li><a href="/music.html">Music <i data-media="music">187</i></a></li><li><a href="/boardgames.html">Board games <i data-media="board game">2</i></a></li><li><a href="/comics.html">Comics &amp; magazines <i data-media="comics &amp; books">27</i></a></li><li><a href="/books.html">Books <i data-media="book">7</i></a></li><li><a href="/cards.html">Trading cards <i data-media="trading card">127</i></a></li></ul></div></div>
-        </div>
       </div>
+    </div>
+
+    <!-- THE COUNTER: search, verdict, scoreboard, console grid. Same width as the game card. -->
+    <div class="hp-counter">
+    <div class="searchbar">
+      <input id="q" type="search" placeholder="Try “Turtles in Time”" autocomplete="off" spellcheck="false" aria-label="Search the collection" aria-describedby="qHint">
+      <p class="hp-qhint" id="qHint">Finds games, consoles, movies, TV, music, board games, comics, books, and trading cards.</p>
+      <button class="btn" id="lucky" type="button">Random game</button>
+      <button class="btn" id="whatnext" type="button">What should I play?</button>
+    </div>
+    <div id="verdict" role="status" aria-live="polite"></div>
+    <div class="hp-tiles" role="group" aria-label="Start here">
+      <a class="ht-act ht-act-arcade" href="/arcade/" data-act="arcade"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="3" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="3" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="5" width="1" height="1" fill="#3a3f52"/><rect x="2" y="5" width="1" height="1" fill="#3a3f52"/><rect x="3" y="5" width="1" height="1" fill="#3a3f52"/><rect x="4" y="5" width="1" height="1" fill="#3a3f52"/><rect x="5" y="5" width="1" height="1" fill="#3a3f52"/><rect x="6" y="5" width="1" height="1" fill="#3a3f52"/><rect x="0" y="6" width="1" height="1" fill="#3a3f52"/><rect x="1" y="6" width="1" height="1" fill="#ffd23f"/><rect x="2" y="6" width="1" height="1" fill="#3a3f52"/><rect x="3" y="6" width="1" height="1" fill="#3a3f52"/><rect x="4" y="6" width="1" height="1" fill="#3a3f52"/><rect x="5" y="6" width="1" height="1" fill="#3a3f52"/><rect x="6" y="6" width="1" height="1" fill="#5a8fd6"/><rect x="7" y="6" width="1" height="1" fill="#3a3f52"/><rect x="0" y="7" width="1" height="1" fill="#3a3f52"/><rect x="1" y="7" width="1" height="1" fill="#3a3f52"/><rect x="2" y="7" width="1" height="1" fill="#3a3f52"/><rect x="3" y="7" width="1" height="1" fill="#3a3f52"/><rect x="4" y="7" width="1" height="1" fill="#3a3f52"/><rect x="5" y="7" width="1" height="1" fill="#3a3f52"/><rect x="6" y="7" width="1" height="1" fill="#3a3f52"/><rect x="7" y="7" width="1" height="1" fill="#3a3f52"/></svg></span><span class="ht-acttxt"><b>Play the Arcade</b><span>Free games. No ads. No login.</span></span><span class="ht-actgo" aria-hidden="true">&#9654;</span></a>
+      <a class="ht-act ht-act-play" href="/play/" data-act="play"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 6 6" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="0" width="1" height="1" fill="#ffd23f"/><rect x="1" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="0" width="1" height="1" fill="#3a3f52"/><rect x="3" y="0" width="1" height="1" fill="#3a3f52"/><rect x="4" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="0" width="1" height="1" fill="#ffd23f"/><rect x="0" y="1" width="1" height="1" fill="#ffd23f"/><rect x="1" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="1" width="1" height="1" fill="#3a3f52"/><rect x="3" y="1" width="1" height="1" fill="#3a3f52"/><rect x="4" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="1" width="1" height="1" fill="#ffd23f"/><rect x="0" y="2" width="1" height="1" fill="#ffd23f"/><rect x="1" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="2" width="1" height="1" fill="#3a3f52"/><rect x="3" y="2" width="1" height="1" fill="#3a3f52"/><rect x="4" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="2" width="1" height="1" fill="#ffd23f"/><rect x="0" y="3" width="1" height="1" fill="#ffd23f"/><rect x="1" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="3" width="1" height="1" fill="#3a3f52"/><rect x="3" y="3" width="1" height="1" fill="#3a3f52"/><rect x="4" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="3" width="1" height="1" fill="#ffd23f"/><rect x="0" y="4" width="1" height="1" fill="#ffd23f"/><rect x="1" y="4" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="4" width="1" height="1" fill="#3a3f52"/><rect x="3" y="4" width="1" height="1" fill="#3a3f52"/><rect x="4" y="4" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="4" width="1" height="1" fill="#ffd23f"/><rect x="0" y="5" width="1" height="1" fill="#ffd23f"/><rect x="1" y="5" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="2" y="5" width="1" height="1" fill="#3a3f52"/><rect x="3" y="5" width="1" height="1" fill="#3a3f52"/><rect x="4" y="5" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="5" width="1" height="1" fill="#ffd23f"/></svg></span><span class="ht-acttxt"><b>Play <span class="ht-nobr">Nostalgia Pro</span></b><span>One Saturday, $100, every yard sale in town.</span></span><span class="ht-actgo" aria-hidden="true">&#9654;</span></a>
+      <a class="ht-act ht-act-merch" href="https://nostalgiapro-shop.fourthwall.com/" target="_blank" rel="noopener" data-act="merch" aria-label="Merch. Shirts and more from the shop. Opens in a new tab."><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="0" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="1" y="1" width="6" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="2" width="8" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="3" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="3" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="4" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="4" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="5" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="5" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="0" y="6" width="3" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="6" width="3" height="1" fill="#ff4b3e" class="r"/></svg></span><span class="ht-acttxt"><b>Merch</b><span>Shirts and more from the shop.</span></span></a>
+      <div class="ht-act ht-act-anniv" data-act="anniv"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="0" width="8" height="1" fill="#3fbf6a"/><rect x="1" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="5" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="2" width="8" height="1" fill="#3fbf6a"/><rect x="1" y="4" width="2" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="6" width="2" height="1" fill="#eceae2" class="w"/><rect x="6" y="6" width="1" height="1" fill="#eceae2" class="w"/></svg></span><div class="ht-acttxt"><b><a href="/anniversaries.html">Gaming anniversaries</a></b><span class="ht-anniv" id="htAnniv"></span></div></div>
+      <div class="ht-act ht-act-latest" data-act="latest"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="1" width="5" height="1" fill="#ffd23f"/><rect x="1" y="3" width="5" height="1" fill="#ff4b3e" class="r"/><rect x="1" y="5" width="5" height="1" fill="#5a8fd6"/></svg></span><div class="ht-acttxt"><b>Latest games</b><span>New on the shelf.</span><span class="ht-latest" id="htLatest"></span></div></div>
+      <div class="ht-act ht-act-shelves" role="group" aria-labelledby="hpShelvesH"><span class="ht-actico"><svg class="ht-px" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="2" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="5" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="6" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="7" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="2" width="1" height="1" fill="#3a3f52"/><rect x="2" y="2" width="1" height="1" fill="#3a3f52"/><rect x="3" y="2" width="1" height="1" fill="#3a3f52"/><rect x="4" y="2" width="1" height="1" fill="#3a3f52"/><rect x="5" y="2" width="1" height="1" fill="#3a3f52"/><rect x="6" y="2" width="1" height="1" fill="#3a3f52"/><rect x="7" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="3" width="1" height="1" fill="#3a3f52"/><rect x="2" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="3" y="3" width="1" height="1" fill="#3a3f52"/><rect x="4" y="3" width="1" height="1" fill="#3a3f52"/><rect x="5" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="6" y="3" width="1" height="1" fill="#3a3f52"/><rect x="7" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="4" width="1" height="1" fill="#3a3f52"/><rect x="2" y="4" width="1" height="1" fill="#3a3f52"/><rect x="3" y="4" width="1" height="1" fill="#5a8fd6"/><rect x="4" y="4" width="1" height="1" fill="#5a8fd6"/><rect x="5" y="4" width="1" height="1" fill="#3a3f52"/><rect x="6" y="4" width="1" height="1" fill="#3a3f52"/><rect x="7" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="5" width="1" height="1" fill="#3a3f52"/><rect x="2" y="5" width="1" height="1" fill="#3a3f52"/><rect x="3" y="5" width="1" height="1" fill="#3a3f52"/><rect x="4" y="5" width="1" height="1" fill="#3a3f52"/><rect x="5" y="5" width="1" height="1" fill="#3a3f52"/><rect x="6" y="5" width="1" height="1" fill="#3a3f52"/><rect x="7" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="2" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="5" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="6" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="7" y="6" width="1" height="1" fill="#eceae2" class="w"/></svg></span><div class="ht-acttxt"><b id="hpShelvesH">Other shelves</b><ul class="hp-shelflinks"><li><a href="/movies.html">Movies <i data-media="film">239</i></a></li><li><a href="/tv.html">TV shows <i data-media="tv">40</i></a></li><li><a href="/music.html">Music <i data-media="music">187</i></a></li><li><a href="/boardgames.html">Board games <i data-media="board game">2</i></a></li><li><a href="/comics.html">Comics &amp; magazines <i data-media="comics &amp; books">27</i></a></li><li><a href="/books.html">Books <i data-media="book">7</i></a></li><li><a href="/cards.html">Trading cards <i data-media="trading card">127</i></a></li></ul></div></div>
+    </div>
       <script>
 /* Newest shelf adds, from /data/new-this-week.json. A purchase, or a site item
    whose link is a game page, unless its url is listed in excludeFromPurchases
@@ -1756,17 +1735,7 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
   }).catch(function(){});
 })();
 </script>
-    </div>
 
-    <!-- THE COUNTER: search, verdict, scoreboard, console grid. Same width as the game card. -->
-    <div class="hp-counter">
-    <div class="searchbar">
-      <input id="q" type="search" placeholder="Try “Turtles in Time”" autocomplete="off" spellcheck="false" aria-label="Search the collection" aria-describedby="qHint">
-      <p class="hp-qhint" id="qHint">Finds games, consoles, movies, TV, music, board games, comics, books, and trading cards.</p>
-      <button class="btn" id="lucky" type="button">Random game</button>
-      <button class="btn" id="whatnext" type="button">What should I play?</button>
-    </div>
-    <div id="verdict" role="status" aria-live="polite"></div>
     <div class="hp-board">
       <div class="scores" id="scores"></div>
       <!-- Other shelves. The numbers below are the 27 Nov 2026 snapshot and only a fallback:
@@ -4944,25 +4913,6 @@ if ("serviceWorker" in navigator)
       document.getElementById("matchPct").textContent = (p < 1 ? "<1" : Math.round(p)) + "%";
     }
   } catch (e) {}
-})();
-</script>
-<script>
-/* The logo column is taller than the cards, so the two card rows do not share a height.
-   On a wide screen, grow the shorter row until it matches the other. */
-(function(){
-  var l = document.querySelector(".ht-acts-l"), r = document.querySelector(".ht-acts-r");
-  if (!l || !r) return;
-  var mq = window.matchMedia("(min-width:1100px)");
-  function sync(){
-    if (!mq.matches) { l.style.minHeight = ""; return; }
-    l.style.minHeight = "0px";
-    var lh = l.getBoundingClientRect().height, rh = r.getBoundingClientRect().height;
-    l.style.minHeight = Math.max(lh, rh) + "px";
-  }
-  if (window.ResizeObserver) new ResizeObserver(sync).observe(r);
-  window.addEventListener("resize", sync);
-  if (mq.addEventListener) mq.addEventListener("change", sync);
-  sync();
 })();
 </script>
 <script src="/growth.js" data-rate="visit"></script>
