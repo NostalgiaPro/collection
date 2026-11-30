@@ -150,3 +150,44 @@
   function onReady(fn){ if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn); else fn(); }
   onReady(function(){ themeP.then(strip); });
 })();
+
+/* Shared red footer band. Pages that already list the social links keep them.
+   Pages with no footer get one, so the collection matches the shop. */
+(function(){
+  var LINKS = [
+    ["https://x.com/NostalgiaPro", "X", "noopener", "X"],
+    ["https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1", "YouTube", "noopener", "YT"],
+    ["https://nostalgiapro.substack.com/", "Substack", "noopener", "Sub"],
+    ["https://www.tiktok.com/@rc.the.nostalgia.pro", "TikTok", "noopener", "Tik"],
+    ["https://www.instagram.com/thenostalgiapro/", "Instagram", "me noopener", "IG"]
+  ];
+  function boot(){
+    if (document.querySelector("footer .elsewhere, footer .np-soc")) return;
+    var foot = document.querySelector("footer");
+    if (!foot) {
+      foot = document.createElement("footer");
+      var home = document.querySelector(".wrap") || document.body;
+      home.appendChild(foot);
+      var note = document.createElement("p");
+      note.textContent = "The Nostalgia Pro.";
+      foot.appendChild(note);
+    }
+    var nav = document.createElement("nav");
+    nav.className = "np-soc";
+    nav.setAttribute("aria-label", "Nostalgia Pro elsewhere");
+    LINKS.forEach(function(item){
+      var a = document.createElement("a");
+      a.href = item[0];
+      a.target = "_blank";
+      a.rel = item[2];
+      a.setAttribute("aria-label", item[1]);
+      var b = document.createElement("b");
+      b.textContent = item[3];
+      a.appendChild(b);
+      nav.appendChild(a);
+    });
+    foot.appendChild(nav);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();

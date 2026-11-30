@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<title>Time Machine | The Nostalgia Pro</title>
+<meta name="description" content="See the Nostalgia Pro the way the web looked in 1984, 1996, 1999, 2004, 2007, and 2011.">
+<link rel="canonical" href="https://thenostalgiapro.com/time-machine.html">
+<link rel="stylesheet" href="/fonts/site.css">
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/eras.css">
+<script src="/site-chrome.js" defer></script>
+</head>
+<body class="np-tm">
+<div class="wrap">
+<header>
+  <h1>Time Machine</h1>
+  <p class="standfirst">The same collection, dressed like the web of 1984, 1996, 1999, 2004, 2007, or 2011.</p>
+  <div id="tmSlot"></div>
+</header>
+<div class="tm-body">
+<p class="tm-note">Pick a year. The look stays on this device until you come back to Now. <a href="/">Back to the shelf</a>.</p>
+<div class="tm-previews" id="tmPreviews">
+  <button type="button" class="tm-card" data-era="1984"><span class="tm-swatch tm-1984" aria-hidden="true"><i></i><i></i><i></i></span><b>1984</b><span>BBS</span></button>
+  <button type="button" class="tm-card" data-era="1996"><span class="tm-swatch tm-1996" aria-hidden="true"><i></i><i></i><i></i></span><b>1996</b><span>Homepage</span></button>
+  <button type="button" class="tm-card" data-era="1999"><span class="tm-swatch tm-1999" aria-hidden="true"><i></i><i></i><i></i></span><b>1999</b><span>Portal</span></button>
+  <button type="button" class="tm-card" data-era="2004"><span class="tm-swatch tm-2004" aria-hidden="true"><i></i><i></i><i></i></span><b>2004</b><span>Profile</span></button>
+  <button type="button" class="tm-card" data-era="2007"><span class="tm-swatch tm-2007" aria-hidden="true"><i></i><i></i><i></i></span><b>2007</b><span>Web 2.0</span></button>
+  <button type="button" class="tm-card" data-era="2011"><span class="tm-swatch tm-2011" aria-hidden="true"><i></i><i></i><i></i></span><b>2011</b><span>Shelves</span></button>
+</div>
+</div>
+<footer>
+  <form class="npsub npsub-foot" action="https://nostalgiapro.substack.com/subscribe" method="get" target="_blank">
+    <p class="npsub-txt"><b>Get the weekly roundup.</b>Every review and ranking I post, once a week.</p>
+    <div class="npsub-row">
+      <input type="email" name="email" required placeholder="Your email" autocomplete="email" aria-label="Your email address">
+      <button type="submit">Subscribe</button>
+    </div>
+    <p class="npsub-note">Opens my Substack in a new tab to confirm.</p>
+  </form>
+  <div class="elsewhere" role="navigation" aria-label="Nostalgia Pro elsewhere">
+    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
+    <a href="https://nostalgiapro-shop.fourthwall.com/" target="_blank" rel="noopener">Merch</a>
+  </div>
+  <p>The Nostalgia Pro.</p>
+</footer>
+</div>
+<script src="/eras.js"></script>
+<script>
+(function(){
+  function place(){
+    var slot = document.getElementById("tmSlot");
+    var picker = document.getElementById("npErasWrap");
+    if (slot && picker && picker.parentNode !== slot) slot.appendChild(picker);
+  }
+  place();
+  document.addEventListener("DOMContentLoaded", place);
+  setTimeout(place, 50);
+  document.getElementById("tmPreviews").addEventListener("click", function(e){
+    var b = e.target.closest(".tm-card");
+    if (!b || !window.npEra) return;
+    window.npEra.set(b.getAttribute("data-era"));
+    mark();
+  });
+  function mark(){
+    var cur = "now";
+    try { cur = localStorage.getItem("np-era") || "now"; } catch (e) {}
+    document.querySelectorAll(".tm-card").forEach(function(c){
+      c.classList.toggle("on", c.getAttribute("data-era") === cur);
+    });
+  }
+  mark();
+})();
+</script>
+</body>
+</html>

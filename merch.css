@@ -1,0 +1,330 @@
+/* Shop palette plus a retro shelf.
+   Charcoal #15161B, red #A81622, cream #F6E1C6, navy #0B1533.
+   Graduate for signs, Titillium Web for reading.
+   Time Machine eras (body.npskin / body.y1996) are left alone. */
+
+:root{
+  --bg:#15161B;
+  --bg2:#1c1e27;
+  --panel:#12131a;
+  --text:#F6E1C6;
+  --dim:#cbb89a;
+  --line:#3d342c;
+  --hot:#A81622;
+  --ink:#F6E1C6;
+  --hp-on-hot:#F6E1C6;
+  --navy:#0B1533;
+}
+
+html{background:#15161B;overflow-x:clip}
+body:not(.npskin):not(.y1996){
+  background-color:#15161B;
+  background-image:radial-gradient(rgba(246,225,198,.045) .7px, transparent .8px);
+  background-size:4px 4px;
+  color:#F6E1C6;
+  font-family:"Titillium Web",system-ui,sans-serif;
+}
+body:not(.npskin):not(.y1996)::before{
+  content:"";
+  position:fixed;inset:0;z-index:40;pointer-events:none;
+  background:
+    repeating-linear-gradient(to bottom, rgba(0,0,0,.22) 0 1px, transparent 1px 3px),
+    radial-gradient(circle at 50% 0, rgba(168,22,34,.16), transparent 46%);
+}
+
+/* Navy announcement, then a solid logo bar with a thin rule. */
+body:not(.npskin):not(.y1996) header{padding-top:0}
+body:not(.npskin):not(.y1996) header::before{
+  content:"On the shelf. Physical media, no download required.";
+  display:block;
+  background:#0B1533;
+  color:#F6E1C6;
+  font-family:"Titillium Web",sans-serif;
+  font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  text-align:center;line-height:1.35;
+  padding:9px 16px;
+  margin:0 calc(50% - 50vw);
+  width:100vw;box-sizing:border-box;
+  border-bottom:4px solid #A81622;
+}
+body:not(.npskin):not(.y1996) header .wordmark{
+  display:block;text-align:center;
+  background:#15161B;
+  border-top:1px solid rgba(246,225,198,.55);
+  border-bottom:1px solid rgba(246,225,198,.55);
+  margin:0 calc(50% - 50vw) 18px;
+  padding:16px 16px 14px;
+  width:100vw;box-sizing:border-box;line-height:0;
+}
+body:not(.npskin):not(.y1996) header .wordmark img{
+  display:block;margin:0 auto;width:min(300px,72vw);height:auto;
+  filter:drop-shadow(0 3px 0 rgba(0,0,0,.7));
+}
+body:not(.npskin):not(.y1996) .o1-hero{margin-top:10px}
+/* Social chips sit on the box-art strip, under the announcement bar. */
+body:not(.npskin):not(.y1996) .ht-a .ht-social,
+body:not(.npskin):not(.y1996) .ht-a .ht-tm-a{top:48px}
+@media (max-width:700px){
+  body:not(.npskin):not(.y1996) .ht-a .ht-social,
+  body:not(.npskin):not(.y1996) .ht-a .ht-tm-a{top:64px}
+}
+
+/* Signs: college-block Graduate, uppercase, cartridge notch. */
+body:not(.npskin):not(.y1996) h1,
+body:not(.npskin):not(.y1996) h2,
+body:not(.npskin):not(.y1996) h3,
+body:not(.npskin):not(.y1996) .ht-sh,
+body:not(.npskin):not(.y1996) .o1-lbl,
+body:not(.npskin):not(.y1996) .barlabel,
+body:not(.npskin):not(.y1996) .npss-k,
+body:not(.npskin):not(.y1996) .npmerch-k{
+  font-family:"Graduate","Righteous",sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  color:#F6E1C6;
+}
+body:not(.npskin):not(.y1996) .ht-sh{
+  background:#0B1533;
+  color:#F6E1C6;
+  clip-path:none;
+  border:3px solid #F6E1C6;
+  box-shadow:4px 4px 0 #A81622;
+  padding:8px 14px 8px 18px;
+  position:relative;
+}
+body:not(.npskin):not(.y1996) .ht-sh::before{
+  content:"";
+  position:absolute;left:6px;top:6px;bottom:6px;width:5px;
+  background:repeating-linear-gradient(#A81622 0 3px, #F6E1C6 3px 5px);
+}
+body:not(.npskin):not(.y1996) .shelfhead{
+  background:#0B1533;
+  color:#F6E1C6;
+  border:3px solid #F6E1C6;
+  border-left:12px solid var(--c, #A81622);
+  border-radius:0;
+  box-shadow:5px 5px 0 #A81622;
+}
+body:not(.npskin):not(.y1996) .shelfhead h2,
+body:not(.npskin):not(.y1996) .shelfhead p{
+  color:#F6E1C6;
+  font-family:"Graduate","Righteous",sans-serif;
+  text-transform:uppercase;
+}
+body:not(.npskin):not(.y1996) .sysname,
+body:not(.npskin):not(.y1996) .seal{
+  font-family:"Graduate","Righteous",sans-serif;
+  text-transform:uppercase;
+  background:#0B1533;
+  color:#F6E1C6;
+  border:2px solid #F6E1C6;
+  box-shadow:3px 3px 0 #A81622;
+  border-radius:0;
+}
+
+/* Era buttons: chunky, flat, offset like a rental sticker. */
+body:not(.npskin):not(.y1996) .btn,
+body:not(.npskin):not(.y1996) .mrB-buy,
+body:not(.npskin):not(.y1996) .npmerch-btn,
+body:not(.npskin):not(.y1996) .ht-donbtn,
+body:not(.npskin):not(.y1996) .hp-news-cta,
+body:not(.npskin):not(.y1996) .npsub button,
+body:not(.npskin):not(.y1996) .navbtn.here{
+  font-family:"Graduate","Righteous",sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.05em;
+  background:#A81622;
+  color:#F6E1C6;
+  border:3px solid #F6E1C6;
+  border-radius:0;
+  box-shadow:4px 4px 0 #0B1533;
+}
+body:not(.npskin):not(.y1996) .btn:hover,
+body:not(.npskin):not(.y1996) .mrB-buy:hover,
+body:not(.npskin):not(.y1996) .npmerch-btn:hover,
+body:not(.npskin):not(.y1996) .ht-donbtn:hover,
+body:not(.npskin):not(.y1996) .npsub button:hover{
+  background:#c41c2a;
+  color:#F6E1C6;
+}
+body:not(.npskin):not(.y1996) .navbtn,
+body:not(.npskin):not(.y1996) .o1-pill,
+body:not(.npskin):not(.y1996) .shelflink,
+body:not(.npskin):not(.y1996) .mrB-tabs label,
+body:not(.npskin):not(.y1996) .links a{
+  font-family:"Graduate","Righteous",sans-serif;
+  text-transform:uppercase;
+  background:#12131a;
+  color:#F6E1C6;
+  border:2px solid #F6E1C6;
+  border-radius:0;
+  box-shadow:3px 3px 0 #0B1533;
+}
+body:not(.npskin):not(.y1996) .navbtn:hover,
+body:not(.npskin):not(.y1996) .o1-pill:hover,
+body:not(.npskin):not(.y1996) .shelflink:hover{
+  border-color:#A81622;
+  color:#F6E1C6;
+}
+body:not(.npskin):not(.y1996) .ht-tmbtn{
+  border-radius:0;
+  border:2px solid #F6E1C6;
+  background:#15161B;
+  color:#F6E1C6;
+  box-shadow:3px 3px 0 #0B1533;
+}
+body:not(.npskin):not(.y1996) #q,
+body:not(.npskin):not(.y1996) input[type="search"],
+body:not(.npskin):not(.y1996) input[type="email"],
+body:not(.npskin):not(.y1996) select{
+  background:#12131a;
+  color:#F6E1C6;
+  border:3px solid #F6E1C6;
+  border-radius:0;
+  box-shadow:inset 0 0 0 2px #0B1533;
+}
+body:not(.npskin):not(.y1996) #q::placeholder,
+body:not(.npskin):not(.y1996) input::placeholder{color:#a89078}
+
+/* Box-art and product tiles: dark 3:4 cards, thick matte frame. */
+body:not(.npskin):not(.y1996) #results .shelfgrid .ph,
+body:not(.npskin):not(.y1996) .photo,
+body:not(.npskin):not(.y1996) .mrB-grid .ph,
+body:not(.npskin):not(.y1996) .mrB-pair img,
+body:not(.npskin):not(.y1996) .npmerch-items img{
+  background:#12131a;
+  border:3px solid #F6E1C6;
+  border-radius:0;
+  box-shadow:4px 4px 0 #0B1533, 8px 8px 0 #A81622;
+  aspect-ratio:3/4;
+}
+body:not(.npskin):not(.y1996) .mrB-grid .ph{
+  display:block;overflow:hidden;position:relative;border-top:3px solid #F6E1C6;
+}
+body:not(.npskin):not(.y1996) .mrB-grid .ph img,
+body:not(.npskin):not(.y1996) .npmerch-items img,
+body:not(.npskin):not(.y1996) .mrB-pair img{
+  width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;
+}
+body:not(.npskin):not(.y1996) ol.items .shot{
+  width:42px;height:56px;aspect-ratio:3/4;object-fit:cover;
+  background:#12131a;border:2px solid #F6E1C6;border-radius:0;
+  box-shadow:2px 2px 0 #A81622;
+}
+body:not(.npskin):not(.y1996) .o1-track img{
+  border:2px solid #F6E1C6;border-radius:2px;
+  box-shadow:4px 4px 0 rgba(11,21,51,.8);
+}
+body:not(.npskin):not(.y1996) .ht-act,
+body:not(.npskin):not(.y1996) .score,
+body:not(.npskin):not(.y1996) .scores,
+body:not(.npskin):not(.y1996) .npss,
+body:not(.npskin):not(.y1996) .mrB-feat,
+body:not(.npskin):not(.y1996) .ht-donate,
+body:not(.npskin):not(.y1996) .o1-group,
+body:not(.npskin):not(.y1996) .todaybar,
+body:not(.npskin):not(.y1996) .xpost,
+body:not(.npskin):not(.y1996) .vbox{
+  background:#12131a;
+  border:3px solid #3d342c;
+  border-radius:0;
+  box-shadow:4px 4px 0 #0B1533;
+  color:#F6E1C6;
+}
+body:not(.npskin):not(.y1996) .mrB-feat{
+  border-color:#F6E1C6;
+  background:
+    linear-gradient(#15161B, #15161B),
+    repeating-linear-gradient(90deg, #A81622 0 10px, #0B1533 10px 20px);
+  background-size:auto, 100% 8px;
+  background-repeat:no-repeat;
+  background-position:0 0, 0 0;
+  padding-top:20px;
+}
+body:not(.npskin):not(.y1996) .mrB-neon{color:#F6E1C6;text-shadow:none}
+body:not(.npskin):not(.y1996) .mrB-buy{background:#A81622;color:#F6E1C6}
+
+/* Red footer band, edge to edge, with monogram social badges. */
+body:not(.npskin):not(.y1996) footer{
+  background:#A81622;
+  color:#F6E1C6;
+  margin:48px calc(50% - 50vw) 0;
+  padding:28px 22px 64px;
+  width:100vw;box-sizing:border-box;
+  border:0;border-top:6px solid #0B1533;
+  position:relative;
+}
+body:not(.npskin):not(.y1996) footer::before{
+  content:"";
+  position:absolute;left:0;right:0;top:0;height:6px;
+  background:repeating-linear-gradient(90deg, #F6E1C6 0 14px, #0B1533 14px 22px, #15161B 22px 30px);
+  box-shadow:none;
+}
+body:not(.npskin):not(.y1996) footer a{color:#F6E1C6}
+body:not(.npskin):not(.y1996) footer .npsub{
+  background:#0B1533;
+  color:#F6E1C6;
+  border:3px solid #F6E1C6;
+  box-shadow:5px 5px 0 #15161B;
+  border-radius:0;
+  padding:14px;
+}
+body:not(.npskin):not(.y1996) footer .elsewhere,
+body:not(.npskin):not(.y1996) footer .np-soc{
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:center;
+  margin:8px 0 16px;
+}
+body:not(.npskin):not(.y1996) footer .np-soc a,
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="x.com"],
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="youtube.com"],
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="substack.com"],
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="tiktok.com"],
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="instagram.com"],
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="fourthwall"]{
+  width:48px;height:48px;min-height:48px;padding:0;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#0B1533;color:#F6E1C6;
+  border:2px solid #F6E1C6;border-radius:0;
+  box-shadow:3px 3px 0 #15161B;
+  font-family:"Graduate",sans-serif;font-size:0;letter-spacing:0;text-decoration:none;
+}
+body:not(.npskin):not(.y1996) footer .np-soc a b{
+  font-size:13px;font-weight:400;letter-spacing:.02em;line-height:1;
+}
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="x.com"]::after{content:"X"}
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="youtube.com"]::after{content:"YT"}
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="substack.com"]::after{content:"Sub"}
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="tiktok.com"]::after{content:"Tik"}
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="instagram.com"]::after{content:"IG"}
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="fourthwall"]::after{content:"Merch"}
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="x.com"]::after,
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="youtube.com"]::after,
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="substack.com"]::after,
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="tiktok.com"]::after,
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="instagram.com"]::after,
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="fourthwall"]::after{
+  font-size:13px;font-family:"Graduate",sans-serif;letter-spacing:.02em;
+  text-decoration:none;line-height:1;
+}
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="play.google"],
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="media.html"]{
+  width:auto;height:auto;min-height:44px;padding:8px 12px;font-size:13px;
+  background:#0B1533;border:2px solid #F6E1C6;border-radius:0;
+  box-shadow:3px 3px 0 #15161B;
+}
+
+@media (max-width:480px){
+  body:not(.npskin):not(.y1996) header::before{
+    letter-spacing:.04em;font-size:12px;padding:8px 10px;
+  }
+  body:not(.npskin):not(.y1996) header .wordmark img{width:min(240px,70vw)}
+  body:not(.npskin):not(.y1996) .navbtn,
+  body:not(.npskin):not(.y1996) .btn{
+    min-height:44px;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  body:not(.npskin):not(.y1996)::before{
+    background:radial-gradient(circle at 50% 0, rgba(168,22,34,.12), transparent 46%);
+  }
+}
