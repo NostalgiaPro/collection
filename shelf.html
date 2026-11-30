@@ -102,6 +102,43 @@ footer{margin:56px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
+/* Game aisle. Original multicolor letters and plain star stamps. */
+body{
+  color:#142033;
+  background:
+    linear-gradient(#e11d48,#e11d48) left / 14px 100% no-repeat,
+    linear-gradient(#1d4ed8,#1d4ed8) right / 14px 100% no-repeat,
+    linear-gradient(#8fd4ff,#e7f6ff);
+}
+.wrap{padding-left:28px;padding-right:28px}
+.wordmark{margin:0 0 8px;line-height:0}
+.wordmark img{width:min(480px,86vw);height:auto;display:block;mix-blend-mode:screen}
+.aisle{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;margin:0;font-size:clamp(32px,7vw,64px);line-height:1}
+.aisle span{font-family:"Arial Rounded MT Bold","Trebuchet MS",sans-serif;font-weight:800}
+.aisle span:nth-child(1){color:#1d4ed8}
+.aisle span:nth-child(2){color:#f59e0b}
+.aisle span:nth-child(3){color:#16a34a}
+.aisle span:nth-child(4){color:#db2777}
+.aisle span:nth-child(5){color:#7c3aed;margin-left:10px}
+.aisle span:nth-child(6){color:#ea580c}
+.aisle span:nth-child(7){color:#0891b2}
+.aisle span:nth-child(8){color:#65a30d}
+.aisle span:nth-child(9){color:#e11d48}
+.stamps{display:flex;gap:8px;margin:8px 0 0}
+.stamp{
+  width:44px;height:44px;background:#f2c14d;
+  clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
+}
+.stamp.b{background:#1d4ed8}
+.stamp.c{background:#16a34a}
+header{border-bottom:8px solid #f59e0b;align-items:center}
+header a{color:#1d4ed8;min-height:44px;display:inline-flex;align-items:center}
+.tip-line,nav.crumbs,.tip-line{color:#1e3a5f}
+nav.crumbs button,nav.crumbs .here{color:#1e3a5f}
+.elsewhere a{min-height:44px;display:inline-flex;align-items:center;color:#1e3a5f;border-color:#1d4ed8}
+.photo-stage{border:6px solid #1d4ed8;background:#fff}
+html,body{overflow-x:clip;max-width:100%}
+
 /* Time Machine picker (eras.css / eras.js). This page has its own skin, so
    the picker and the photo stage get a local pass rather than retro.css. */
 #npErasWrap{margin:22px 0 0;max-width:100%}
@@ -139,7 +176,9 @@ body.npskin .elsewhere a:hover{border-color:var(--focus);color:var(--focus)}
 <div class="wrap">
 
 <header>
-  <h1>Virtual shelf</h1>
+  <p class="wordmark"><img src="/images/np-script.webp" width="1800" height="748" alt="The Nostalgia Pro"></p>
+  <h1 class="aisle" aria-label="Game aisle"><span>G</span><span>a</span><span>m</span><span>e</span><span class="gap">a</span><span>i</span><span>s</span><span>l</span><span>e</span></h1>
+  <p class="stamps" aria-hidden="true"><i class="stamp"></i><i class="stamp b"></i><i class="stamp c"></i></p>
   <a href="/">Back to the full collection list</a>
 </header>
 

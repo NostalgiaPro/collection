@@ -134,6 +134,31 @@
   }
   .empty{padding:44px 0;color:var(--dim)}
   .note{font-size:13px;color:var(--dim);margin-top:30px;max-width:62ch}
+
+  /* Record bins. Original condensed lettering on yellow and red. */
+  body{background:#ffe14a;color:#1a120c}
+  body::before{display:none}
+  .wrap{background:#ffe14a}
+  .wordmark{background:#c8102e;padding:8px 10px}
+  .wordmark img{width:min(560px,88vw);mix-blend-mode:screen}
+  h1,.bin-sign{
+    font-family:Impact,"Arial Narrow",sans-serif;
+    font-stretch:condensed;letter-spacing:.04em;text-transform:uppercase;
+    color:#c8102e;line-height:.9;
+  }
+  h1{font-size:clamp(36px,7vw,72px);margin:8px 0 0}
+  .bin-sign{margin:12px 0 0;font-size:clamp(18px,3vw,26px)}
+  .standfirst{color:#1a120c}
+  .navbtn{min-height:44px;border-color:#1a120c;color:#1a120c;background:#fff}
+  .navbtn.here{background:#c8102e;border-color:#c8102e;color:#ffe14a}
+  #q{background:#fff;color:#1a120c;border:3px solid #1a120c}
+  .scores{border-color:#1a120c}
+  .score{background:#fff8d6}
+  .shelfhead{background:#f4efe4;border-bottom:4px solid #1a120c;border-radius:0}
+  .shelfhead h2{font-family:Impact,"Arial Narrow",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+  ol.items{border-color:#5c3a22;background:repeating-linear-gradient(90deg,#6b4428 0 14px,#8a5a34 14px 16px)}
+  ol.items li{background:#f7f1e4;margin:0 8px;border-bottom:1px solid #1a120c}
+  html,body{overflow-x:clip;max-width:100%}
 </style>
 </head>
 <body>
@@ -141,6 +166,7 @@
 <div class="wrap">
 <header>
   <p class="wordmark"><img src="/images/np-script-music.webp" width="1800" height="748" alt="The Nostalgia Pro"></p>
+  <p class="bin-sign">Record bins</p>
   <h1>Music</h1>
   <p class="standfirst">Records, tapes and discs. 187 of them.</p>
   <div class="navrow">

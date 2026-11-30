@@ -135,6 +135,37 @@
   }
   .empty{padding:44px 0;color:var(--dim)}
   .note{font-size:13px;color:var(--dim);margin-top:30px;max-width:62ch}
+
+  /* Video rental night. Original ticket, not a copied mark. */
+  body{background:#0c2f78;color:#f6e27a}
+  body::before{display:none}
+  .wordmark{background:#071a44;padding:8px 10px}
+  .wordmark img{width:min(560px,88vw);mix-blend-mode:screen}
+  h1{color:#f6e27a;font-family:Impact,"Arial Narrow",sans-serif;font-size:clamp(28px,5vw,48px);letter-spacing:.04em;line-height:1}
+  .standfirst{color:#f3e7b0}
+  .ticket{
+    width:min(560px,100%);margin:16px auto 0;padding:16px 36px;
+    background:#f2c14d;color:#0c2f78;text-align:center;
+    font-family:Impact,"Arial Narrow",sans-serif;font-size:clamp(28px,5vw,46px);
+    letter-spacing:.08em;text-transform:uppercase;line-height:1;
+    -webkit-mask:
+      radial-gradient(circle at 0 50%, transparent 16px, #000 17px) left / 51% 100% no-repeat,
+      radial-gradient(circle at 100% 50%, transparent 16px, #000 17px) right / 51% 100% no-repeat;
+    mask:
+      radial-gradient(circle at 0 50%, transparent 16px, #000 17px) left / 51% 100% no-repeat,
+      radial-gradient(circle at 100% 50%, transparent 16px, #000 17px) right / 51% 100% no-repeat;
+  }
+  .navbtn{min-height:44px;border-color:#f2c14d;color:#f6e27a}
+  .navbtn.here{background:#f2c14d;border-color:#f2c14d;color:#0c2f78}
+  #q{background:#071a44;color:#fff;border-color:#f2c14d}
+  .scores{border-color:#f2c14d}
+  .score{background:#071a44}
+  .shelfhead{background:#f2c14d}
+  .shelfhead h2,.shelfhead p{color:#0c2f78}
+  ol.items{border-color:#f2c14d}
+  ol.items li{background:#12398c;border-bottom-color:#0c2f78}
+  .title,.yr{color:#f6e27a}
+  html,body{overflow-x:clip;max-width:100%}
 </style>
 </head>
 <body>
@@ -142,6 +173,7 @@
 <div class="wrap">
 <header>
   <p class="wordmark"><img src="/images/np-script-movies.webp" width="1800" height="748" alt="The Nostalgia Pro"></p>
+  <p class="ticket">New releases</p>
   <h1>Movies</h1>
   <p class="standfirst">Every film on the shelf, by format.</p>
   <div class="navrow">
