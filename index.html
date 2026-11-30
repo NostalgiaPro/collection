@@ -1837,98 +1837,78 @@ html body::before{
   content:"";display:block;height:12px;margin:0 0 10px;
   background:radial-gradient(circle,#ff5a4a 3px, transparent 3.4px) center / 16px 12px repeat-x;
 }
-.pc-sign,.dir-a .hp-hero-mid h1{
+.dir-a .hp-hero-mid h1{
   margin:0;position:relative;z-index:3;
   font-family:Bungee,sans-serif;font-style:normal;font-weight:400;
   letter-spacing:.01em;color:#ff3b2e;line-height:.95;background:transparent;
   text-shadow:2px 0 0 #5a100c, -2px 0 0 #ffd2c2;
+  font-size:clamp(26px,5.2vw,52px);
 }
-.pc-sign{font-size:clamp(22px,4vw,40px);text-transform:uppercase}
-.dir-a .hp-hero-mid h1{font-size:clamp(26px,5.2vw,52px);margin:6px 0 0}
-.pc-card{
-  display:grid;gap:4px;width:min(420px,100%);margin:14px auto 0;padding:14px 14px 16px;
-  background-color:#f4efe2;color:#1a120c;text-align:left;
-  background-image:radial-gradient(rgba(0,0,0,.16) .55px, transparent .7px);
-  background-size:3px 3px;
-  border:2px solid #1a120c;
-  box-shadow:4px 4px 0 rgba(0,0,0,.18);transform:rotate(-1.2deg);position:relative;z-index:3;
-}
-.pc-card b{font-family:Bungee,sans-serif;font-style:normal;font-weight:400;font-size:clamp(18px,3.4vw,26px);color:#c81018;text-shadow:none}
-.pc-card span{font-family:"Special Elite",serif;font-size:16px;line-height:1.35}
 .dir-a .searchbar{
-  background:#f4efe2;
-  background-image:radial-gradient(rgba(0,0,0,.08) .5px, transparent .65px);
-  background-size:3px 3px;
-  border-top:1px solid #d9d3c6;
-  box-shadow:none;
-  width:100vw;max-width:100vw;
-  margin:12px calc(50% - 50vw) 0;padding:18px 16px 16px;
+  background:#1a1a1a;background-image:none;border:0;box-shadow:none;
+  width:100%;max-width:none;margin:14px 0 0;padding:0;
   position:relative;z-index:2;
 }
 .dir-a .searchbar #q,.dir-a #q{
-  background:#f6f1e8;color:#1a120c;border:3px solid #111;border-radius:0;
-  box-shadow:3px 3px 0 #c81018;font-family:"Special Elite",serif;
+  background:#2a2a2a;color:#f4efe2;border:2px solid #3a3a3a;border-radius:0;
+  box-shadow:none;font-family:"Special Elite",serif;
 }
+.dir-a .searchbar #q::placeholder{color:#9a9a9a}
+.dir-a .searchbar .hp-qhint{color:#bdbdbd}
 .dir-a .searchbar .btn,.dir-a #lucky,.dir-a #whatnext{
   background:#c81018;color:#f6f1e8;border:3px solid #111;border-radius:0;
   min-height:48px;font-family:Bungee,sans-serif;font-weight:400;font-size:13px;
   box-shadow:3px 3px 0 #111;
 }
 .dir-a .da-strip{
-  background-color:#c8c8c8;
-  background-image:radial-gradient(#6a6a6a 1.5px, transparent 1.7px);
+  background-color:#141414;
+  background-image:radial-gradient(#3a3a3a 1.5px, transparent 1.7px);
   background-size:18px 18px;
   border-top:1px solid #2a2a2a;height:168px;padding-top:10px;
 }
 .dir-a .da-strip .o1-track img{
-  background:#f6f1e8;border:3px solid #111;padding:3px;
-  box-shadow:0 8px 0 #111;height:120px;width:auto;object-fit:contain;
+  background:#1a1a1a;border:2px solid #3a3a3a;padding:3px;
+  box-shadow:none;height:120px;width:auto;object-fit:contain;
 }
 .dir-a .hp-counter{background:transparent}
 .dir-a .hp-board,.dir-a .scores{
-  background-color:#f4efe2;color:#1a120c;
-  background-image:radial-gradient(rgba(0,0,0,.14) .5px, transparent .65px);
-  background-size:3px 3px;
-  border:2px solid #1a120c;border-radius:0;
-  box-shadow:none;
+  background:#141414;color:#f4efe2;background-image:none;
+  border:1px solid #2a2a2a;border-radius:0;box-shadow:none;
 }
 .dir-a .score,.dir-a .hp-mscores .score{
-  background:transparent;color:#1a120c;border-color:#1a120c;
+  background:transparent;color:#f4efe2;border-color:#2a2a2a;
 }
 .dir-a .score b,.dir-a .score span{
-  font-family:"Special Elite",serif;color:#1a120c;text-shadow:none;
+  font-family:"Special Elite",serif;color:#f4efe2;text-shadow:none;
 }
 .dir-a .pv-quiet{background:transparent;color:#f6f1e8}
 .dir-a .pv-note,.dir-a .pv-note b{color:#f6f1e8}
 .dir-a .pv-shelves a,.dir-a .shelflink.o1-pill{
   display:inline-flex;align-items:center;justify-content:center;
-  background:#f4efe2;color:#1a120c;text-decoration:none;
+  background:#242424;color:#f4efe2;text-decoration:none;
   font-family:Bungee,sans-serif;font-size:12px;font-weight:400;
   border:2px solid #111;border-radius:0;min-height:44px;
   padding:8px 10px;margin:4px;box-shadow:3px 3px 0 #111;
 }
 .dir-a .pv-shelves a + a::before{content:none}
 .dir-a .today{
-  background-color:#f4efe2;color:#1a120c;text-align:left;
-  background-image:radial-gradient(rgba(0,0,0,.13) .5px, transparent .65px);
-  background-size:3px 3px;
-  border:2px solid #1a120c;box-shadow:none;
-  padding:16px 16px 24px;
+  background:#141414;color:#f4efe2;text-align:left;background-image:none;
+  border:1px solid #2a2a2a;box-shadow:none;padding:16px 16px 24px;
 }
 .dir-a .today h2,.dir-a .today-k{
-  font-family:Bungee,sans-serif;color:#1a120c;text-shadow:none;
+  font-family:Bungee,sans-serif;color:#f4efe2;text-shadow:none;
 }
-.dir-a .today-when,.dir-a .gotd-meta,.dir-a .otd-list span{color:#3a3028}
-.dir-a .gotd-link h3,.dir-a .otd-list a,.dir-a .otd-list b,.dir-a .newest-t{color:#1a120c}
+.dir-a .today-when,.dir-a .gotd-meta,.dir-a .otd-list span{color:#bdbdbd}
+.dir-a .gotd-link h3,.dir-a .otd-list a,.dir-a .otd-list b,.dir-a .newest-t{color:#f4efe2}
 .dir-a .gotd-link img,.dir-a .guess-frame{
-  background:#fff;border:3px solid #111;box-shadow:4px 4px 0 #1a120c;
+  background:#1a1a1a;border:2px solid #3a3a3a;box-shadow:none;
 }
 .dir-a .guess-choices button{
-  font-family:Bungee,sans-serif;background:#fff;color:#1a120c;
-  border:2px solid #111;min-height:48px;margin-top:8px;box-shadow:3px 3px 0 #111;
+  font-family:Bungee,sans-serif;background:#242424;color:#f4efe2;
+  border:2px solid #3a3a3a;min-height:48px;margin-top:8px;box-shadow:none;
 }
 .dir-a .hp-cons-row a{
-  background:#f4efe2;color:#1a120c;border:2px solid #111;border-left-width:3px;
+  background:#242424;color:#f4efe2;border:2px solid #3a3a3a;border-left-width:3px;
   border-radius:0;font-family:Bungee,sans-serif;box-shadow:2px 2px 0 #111;
 }
 html,body{overflow-x:clip;max-width:100%}
@@ -2007,9 +1987,7 @@ html,body{overflow-x:clip;max-width:100%}
       <div class="hp-hero-mid">
         <p class="wordmark"><img src="/images/np-script.webp" width="1800" height="748" alt="The Nostalgia Pro" fetchpriority="high"></p>
         <div class="pc-board">
-          <p class="pc-sign">Parts counter</p>
           <h1>Is it on the shelf?</h1>
-          <aside class="pc-card"><b>Catalog card</b><span>Show this at the counter. The shelf number is on the back.</span></aside>
         </div>
         </div>
       <div class="searchbar">
