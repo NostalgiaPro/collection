@@ -8,6 +8,15 @@
   ],
   "items": [
     {
+      "type": "site",
+      "category": "movie",
+      "title": "Terminator 2: Judgment Day",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/terminator-2-judgment-day-4k-ultra-hd.webp",
+      "date": "2026-11-30"
+    },
+    {
       "type": "x",
       "title": "My game of the year, 1991 to 2026",
       "text": "My game of the year for every year from 1991 to 2026. Picking these was easy until 2018. After that, the quality of games really dropped off.",
