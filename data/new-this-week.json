@@ -8,6 +8,22 @@
   ],
   "items": [
     {
+      "type": "x",
+      "title": "My game of the year, 1991 to 2026",
+      "text": "My game of the year for every year from 1991 to 2026. Picking these was easy until 2018. After that, the quality of games really dropped off.",
+      "url": "https://x.com/NostalgiaPro/status/2127551796449325424",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "substack",
+      "title": "Reviews and Rankings: Nov 23 to Nov 30",
+      "text": "Everything I posted on X this week, in one place.",
+      "url": "https://nostalgiapro.substack.com/p/reviews-and-rankings-nov-23-to-nov",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
       "type": "site",
       "category": "movie",
       "title": "National Lampoon's Christmas Vacation",
