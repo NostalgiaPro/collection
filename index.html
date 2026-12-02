@@ -1005,7 +1005,7 @@ body.y1996 .mrB-wall{background:#c0c0c0;border:2px outset #fff;box-shadow:none;b
 .chip:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 
 .cols{display:grid;grid-template-columns:236px 1fr;gap:40px;margin:24px 0 0;align-items:start;min-width:0}
-nav{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow-y:auto;padding-right:4px}
+.cols > nav{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow-y:auto;padding-right:4px}
 nav ul{list-style:none;margin:0;padding:0}
 nav a{
   display:flex;justify-content:space-between;gap:10px;align-items:center;
@@ -1179,7 +1179,7 @@ footer p a{color:var(--text)}
 /* ---------- Layout steps (mobile first) ---------- */
 @media (max-width:880px){
   .cols{grid-template-columns:1fr;gap:16px}
-  nav{position:static;max-height:none}
+  .cols > nav{position:static;max-height:none}
   .cols > nav{overflow:hidden;padding-right:0;min-width:0;max-width:100%}
   #rail{max-width:100%;min-width:0}
   nav ul{display:flex;flex-wrap:wrap;gap:5px}
@@ -1575,6 +1575,46 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 <link rel="stylesheet" href="/shop-layout.css">
 <script src="/site-chrome.js" defer></script>
 <link rel="stylesheet" href="/shop-layout.css">
+<style>
+/* Directory groups are menus. merch.css paints every .shelflink as a cream box,
+   which left these lists open on top of the console grid. Keep them closed
+   until hover (desktop) or a tap on the label (phone). */
+.o1-nav{overflow:visible}
+.o1-nav details.o1-group{position:relative;min-width:0}
+.o1-nav details.o1-group:hover,
+.o1-nav details.o1-group:focus-within,
+.o1-nav details.o1-group[open]{z-index:40}
+.o1-nav details.o1-group > .o1-lbl{
+  cursor:pointer;list-style:none;
+}
+.o1-nav details.o1-group > .o1-lbl::-webkit-details-marker{display:none}
+.o1-nav details.o1-group > .o1-lbl::marker{content:""}
+.o1-nav details.o1-group > .o1-lbl::after{
+  content:"";flex:none;width:7px;height:7px;margin-left:auto;
+  border-right:2px solid #F6E1C6;border-bottom:2px solid #F6E1C6;
+  transform:translateY(-2px) rotate(45deg);
+}
+.o1-nav details.o1-group > .o1-links{
+  display:none;position:absolute;z-index:40;top:calc(100% + 6px);left:0;
+  min-width:min(260px,78vw);margin:0;padding:8px;
+  background:#15161B;border:2px solid #F6E1C6;box-shadow:4px 4px 0 #A81622;
+  grid-template-columns:minmax(0,1fr);
+}
+.o1-nav details.o1-group:hover > .o1-links,
+.o1-nav details.o1-group:focus-within > .o1-links,
+.o1-nav details.o1-group[open] > .o1-links{display:grid}
+body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill{
+  min-height:40px;padding:6px 10px;background:transparent;border:0;box-shadow:none;
+  font-family:"Titillium Web",sans-serif;font-weight:600;font-size:15px;
+  letter-spacing:0;text-transform:none;color:#F6E1C6;white-space:nowrap;
+}
+body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
+  background:#A81622;color:#F6E1C6;padding-left:10px;
+}
+@media (max-width:800px){
+  .o1-nav details.o1-group > .o1-links{position:static;width:100%;min-width:0;margin-top:8px}
+}
+</style>
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -2317,11 +2357,11 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 
     <!-- SITE DIRECTORY -->
     <div class="sitenav o1-nav">
-      <div class="o1-group"><span class="o1-lbl">Games</span><div class="o1-links"><a class="shelflink o1-pill" href="/shelf.html">Virtual shelf</a><a class="shelflink o1-pill" href="/digital.html">Digital</a><a class="shelflink o1-pill" href="/consoles.html">Consoles</a><a class="shelflink o1-pill" href="/gaps.html">The gaps</a><a class="shelflink o1-pill" href="/stats.html">The numbers</a><a class="shelflink o1-pill" href="/daily.html">Daily Shelf</a><a class="shelflink o1-pill" href="/match.html">Shelf vs. Mine</a><a class="shelflink o1-pill" href="/first.html">Which Came First?</a><a class="shelflink o1-pill" href="/streaks.html">Streaks &amp; badges</a><a class="shelflink o1-pill" href="/spines.html">Spine shelf</a><a class="shelflink o1-pill" href="/tonight.html">Play tonight</a></div></div>
-      <div class="o1-group"><span class="o1-lbl">Reviews &amp; lists</span><div class="o1-links"><a class="shelflink o1-pill" href="/reviews.html">Reviews</a><a class="shelflink o1-pill" href="/lists.html">Lists</a><a class="shelflink o1-pill" href="/rankings.html">Rankings</a><a class="shelflink o1-pill" href="/overrated.html">Overrated</a><a class="shelflink o1-pill" href="/rank.html">Rank games</a></div></div>
-      <div class="o1-group"><span class="o1-lbl">Other shelves</span><div class="o1-links"><a class="shelflink o1-pill" href="/movies.html">Movies</a><a class="shelflink o1-pill" href="/tv.html">TV</a><a class="shelflink o1-pill" href="/music.html">Music</a><a class="shelflink o1-pill" href="/boardgames.html">Board games</a><a class="shelflink o1-pill" href="/comics.html">Comics</a><a class="shelflink o1-pill" href="/books.html">Books</a><a class="shelflink o1-pill" href="/cards.html">Trading cards</a></div></div>
+      <details class="o1-group"><summary class="o1-lbl">Games</summary><div class="o1-links"><a class="shelflink o1-pill" href="/shelf.html">Virtual shelf</a><a class="shelflink o1-pill" href="/digital.html">Digital</a><a class="shelflink o1-pill" href="/consoles.html">Consoles</a><a class="shelflink o1-pill" href="/gaps.html">The gaps</a><a class="shelflink o1-pill" href="/stats.html">The numbers</a><a class="shelflink o1-pill" href="/daily.html">Daily Shelf</a><a class="shelflink o1-pill" href="/match.html">Shelf vs. Mine</a><a class="shelflink o1-pill" href="/first.html">Which Came First?</a><a class="shelflink o1-pill" href="/streaks.html">Streaks &amp; badges</a><a class="shelflink o1-pill" href="/spines.html">Spine shelf</a><a class="shelflink o1-pill" href="/tonight.html">Play tonight</a></div></details>
+      <details class="o1-group"><summary class="o1-lbl">Reviews &amp; lists</summary><div class="o1-links"><a class="shelflink o1-pill" href="/reviews.html">Reviews</a><a class="shelflink o1-pill" href="/lists.html">Lists</a><a class="shelflink o1-pill" href="/rankings.html">Rankings</a><a class="shelflink o1-pill" href="/overrated.html">Overrated</a><a class="shelflink o1-pill" href="/rank.html">Rank games</a></div></details>
+      <details class="o1-group"><summary class="o1-lbl">Other shelves</summary><div class="o1-links"><a class="shelflink o1-pill" href="/movies.html">Movies</a><a class="shelflink o1-pill" href="/tv.html">TV</a><a class="shelflink o1-pill" href="/music.html">Music</a><a class="shelflink o1-pill" href="/boardgames.html">Board games</a><a class="shelflink o1-pill" href="/comics.html">Comics</a><a class="shelflink o1-pill" href="/books.html">Books</a><a class="shelflink o1-pill" href="/cards.html">Trading cards</a></div></details>
       <div class="o1-col">
-        <div class="o1-group"><span class="o1-lbl">Dates</span><div class="o1-links"><a class="shelflink o1-pill" href="/anniversaries.html">Anniversaries</a><a class="shelflink o1-pill" href="/onthisday.html">On this day</a></div></div>
+        <details class="o1-group"><summary class="o1-lbl">Dates</summary><div class="o1-links"><a class="shelflink o1-pill" href="/anniversaries.html">Anniversaries</a><a class="shelflink o1-pill" href="/onthisday.html">On this day</a></div></details>
         <div class="o1-group o1-shopgrp"><div class="o1-shopcopy"><span class="o1-lbl">Store</span><span class="o1-shoptxt">Hats, tees, a hoodie and desk stuff.</span></div><div class="o1-links"><a class="shelflink o1-pill o1-shop" href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop merch <span aria-hidden="true">&#8599;</span></a></div></div>
       </div>
     </div>
