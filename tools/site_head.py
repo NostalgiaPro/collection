@@ -3,7 +3,7 @@
 
     python3 tools/site_head.py
 
-* favicon (/favicon.ico?v=2, the 16/32 PNGs, and the 192px PNG icon)
+* favicon (/favicon.ico?v=3, the 16/32 PNGs, and the 192px PNG icon)
 * the self-hosted fonts (/fonts/site.css) in place of the Google Fonts
   link, with the two most-used faces preloaded
 * the GoatCounter page view (/count.js) on every page that doesn't already
@@ -33,10 +33,10 @@ FRED_FONTS = '<link rel="stylesheet" href="/fonts/fredoka.css">'
 
 def block(fonts=True, count=True):
     out = [START,
-           '<link rel="icon" href="/favicon.ico?v=2" sizes="any">',
-           '<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">',
-           '<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2">',
-           '<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=2">']
+           '<link rel="icon" href="/favicon.ico?v=3" sizes="any">',
+           '<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">',
+           '<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">',
+           '<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">']
     if fonts:
         out.append(FONT_PRELOAD.rstrip("\n"))
     if count:
