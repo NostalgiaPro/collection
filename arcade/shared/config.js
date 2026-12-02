@@ -6,7 +6,7 @@ window.NP_CONFIG = {
   // Paste the Fourthwall donations page URL here (see the brief, Appendix A).
   // While this still says "DONATE_URL", donate links fall back to the merch shop
   // so nothing on the live site points at a dead link.
-  DONATE_URL: "https://nostalgiapro-shop.fourthwall.com/pages/donate",
+  DONATE_URL: "https://shop.thenostalgiapro.com/pages/donate",
 
   // GoatCounter, same counter and same pixel method as /play/. Page views are
   // counted by the small snippet in each page's <head>; this adds one anonymous
@@ -16,7 +16,7 @@ window.NP_CONFIG = {
 
   SITE_URL: "https://thenostalgiapro.com/",
   COLLECTION_URL: "https://thenostalgiapro.com/",
-  MERCH_URL: "https://nostalgiapro-shop.fourthwall.com/",
+  MERCH_URL: "https://shop.thenostalgiapro.com/",
   FEEDBACK_URL: "https://tally.so/r/rDDJJl",
 
   // If the Android app adds its own word to its user agent, put that word here; every donate link then hides in the app.
