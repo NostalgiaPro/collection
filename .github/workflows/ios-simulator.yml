@@ -1,0 +1,114 @@
+name: iOS Simulator
+
+# Unsigned iPhone simulator build for Nostalgia Pro: Retro Arcade.
+# No certificates, profiles, or App Store Connect keys.
+# Xcode 26 is required for a later App Store upload. The app still targets iOS 16.
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ios-simulator-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  simulator:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 26
+        run: |
+          set -euo pipefail
+          if [ -d /Applications/Xcode_26.6.app ]; then
+            sudo xcode-select -s /Applications/Xcode_26.6.app
+          elif [ -d /Applications/Xcode_26.app ]; then
+            sudo xcode-select -s /Applications/Xcode_26.app
+          else
+            sudo xcode-select -s /Applications/Xcode.app
+          fi
+          xcodebuild -version
+          xcodebuild -version | grep -q "^Xcode 26"
+
+      - name: Use Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: ios-app/package-lock.json
+
+      - name: Install Capacitor
+        working-directory: ios-app
+        run: npm ci
+
+      - name: Check app flags
+        working-directory: ios-app
+        run: node scripts/check-app-flags.mjs
+
+      - name: Assemble bundled site
+        working-directory: ios-app
+        run: node scripts/assemble-www.mjs
+
+      - name: Sync iOS project
+        working-directory: ios-app
+        run: npx cap sync ios
+
+      - name: Build unsigned simulator app
+        working-directory: ios-app/ios
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project App/App.xcodeproj \
+            -scheme App \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$PWD/build" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+          APP="$(find build/Build/Products -name 'App.app' -type d | head -1)"
+          test -n "$APP"
+          test -d "$APP"
+          mkdir -p "$RUNNER_TEMP/simulator-zip"
+          cp -R "$APP" "$RUNNER_TEMP/simulator-zip/App.app"
+          DSYM="$(find build/Build/Products -name 'App.app.dSYM' -type d | head -1 || true)"
+          if [ -n "${DSYM:-}" ]; then
+            cp -R "$DSYM" "$RUNNER_TEMP/simulator-zip/App.app.dSYM"
+          fi
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' "$APP/Info.plist"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist"
+          /usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$APP/Info.plist"
+
+      - name: Upload simulator app
+        uses: actions/upload-artifact@v4
+        with:
+          name: NostalgiaPro-RetroArcade-simulator
+          path: ${{ runner.temp }}/simulator-zip/
+          if-no-files-found: error
+
+      - name: Capture simulator screenshots
+        working-directory: ios-app
+        run: |
+          set -euo pipefail
+          APP="$(find ios/build/Build/Products -name 'App.app' -type d | head -1)"
+          bash scripts/simulator-capture.sh "" "$APP" "$RUNNER_TEMP/simulator-media"
+
+      - name: Upload simulator media
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: NostalgiaPro-RetroArcade-simulator-media
+          path: ${{ runner.temp }}/simulator-media/
+          if-no-files-found: warn

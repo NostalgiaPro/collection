@@ -1,0 +1,20 @@
+{
+  "name": "nostalgia-pro-ios",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Nostalgia Pro: Retro Arcade iOS shell (Capacitor). Home-screen name is Nostalgia Pro.",
+  "scripts": {
+    "assemble": "node scripts/assemble-www.mjs",
+    "sync": "npm run assemble && npx cap sync ios",
+    "check": "node scripts/check-app-flags.mjs"
+  },
+  "dependencies": {
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "@capacitor/share": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2"
+  }
+}

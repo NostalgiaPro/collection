@@ -42,12 +42,22 @@
   /* ---------- where are we? ---------- */
   var q = /[?&]forceapp=([01])/.exec(location.search);
   var force = q && q[1] === "1";
-  if (q) sset(TAB, force ? "1" : null);
-  /* The app opens the site with an android-app:// referrer on its first load;
-     the tab remembers it for the rest of the session. (Not localStorage: the
-     app shares storage with Chrome, so that would leak into normal browsing.) */
+  if (q) { sset(TAB, force ? "1" : null); if (!force) sset("np-ios-app", null); }
+  /* The Android app opens the site with ?app=android (and an android-app:// referrer
+     on its first load). The iOS app opens with ?app=ios and a NostalgiaProShelf
+     user-agent token. The tab remembers it for the rest of the session.
+     (Not localStorage: the Android app shares storage with Chrome, so that would
+     leak into normal browsing.) */
   if ((document.referrer || "").indexOf("android-app://" + PKG) === 0) sset(TAB, "1");
+  if (/[?&]app=android\b/i.test(location.search)) sset(TAB, "1");
+  if (/[?&]app=ios\b/i.test(location.search) || /NostalgiaProShelf/.test(navigator.userAgent || "")) {
+    sset(TAB, "1");
+    sset("np-ios-app", "1");
+  }
+  if (sget("np-ios-app") === "1") sset(TAB, "1");
   var inApp = sget(TAB) === "1";
+  var iosApp = sget("np-ios-app") === "1";
+  if (iosApp) root.classList.add("np-ios-app");
   var standalone = !!(window.matchMedia && (matchMedia("(display-mode: standalone)").matches ||
                      matchMedia("(display-mode: fullscreen)").matches || matchMedia("(display-mode: minimal-ui)").matches));
   var ua = navigator.userAgent || "";
@@ -202,7 +212,27 @@
     addEventListener("pageshow", function(e){ if (e.persisted) maybeCard(cameBack()); });
   }
 
+  /* iOS app: the paid itch.io game is a separate product. Send those links to the free demo. */
+  function scrubStoreLinks(rootNode){
+    if (!iosApp || !rootNode || !rootNode.querySelectorAll) return;
+    var links = rootNode.querySelectorAll('a[href*="itch.io"]');
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      a.href = "/play/?app=ios";
+      a.removeAttribute("target");
+      if (/itch|\$1|full game/i.test(a.getAttribute("aria-label") || "")) a.setAttribute("aria-label", "Play the free demo");
+      var tag = a.querySelector(".promo-tag");
+      if (tag) tag.textContent = "FREE DEMO";
+      var price = a.querySelector("i");
+      if (price && /\$|itch/i.test(price.textContent || "")) price.textContent = "Free demo";
+      if (!a.querySelector("img") && /\$1|itch|full game|get the game|get it/i.test(a.textContent || "")) {
+        a.textContent = "Play the free demo";
+      }
+    }
+  }
+
   function init(){
+    scrubStoreLinks(document);
     if (STORE_LIVE) {
       var al = document.querySelectorAll("[data-np-applink]");
       for (var i = 0; i < al.length; i++) al[i].hidden = false;

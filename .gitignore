@@ -3,3 +3,8 @@ __pycache__/
 
 # On this day build cache (big raw Wikidata/Wikipedia downloads)
 tools/.otd-cache
+
+# Capacitor iOS shell. The Xcode project is committed; the web bundle is rebuilt by CI.
+ios-app/node_modules/
+ios-app/www/
+ios-app/ios/build/

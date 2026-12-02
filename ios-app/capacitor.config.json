@@ -1,0 +1,18 @@
+{
+  "appId": "com.thenostalgiapro.shelf",
+  "appName": "Nostalgia Pro",
+  "webDir": "www",
+  "backgroundColor": "#101219",
+  "appendUserAgent": "NostalgiaProShelf/1.0",
+  "ios": {
+    "backgroundColor": "#101219",
+    "preferredContentMode": "mobile",
+    "contentInset": "never",
+    "appendUserAgent": "NostalgiaProShelf/1.0"
+  },
+  "server": {
+    "appStartPath": "arcade/index.html",
+    "errorPath": "offline.html",
+    "allowNavigation": []
+  }
+}

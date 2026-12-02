@@ -100,10 +100,13 @@ body.era-2007 #npRate,body.era-2011 #npRate{border-radius:12px}
 body.era-2007 .nprate-go,body.era-2011 .nprate-go{color:#fff}
 body.era-2007 .nprate-btns a,body.era-2007 .nprate-btns button{border-radius:999px}
 
-/* ---------- inside the app: no donation asks (Google Play payments policy) ---------- */
+/* ---------- inside the app: no donation asks (store payments policy) ---------- */
 html.np-twa [data-donate],
 html.np-twa .support-strip:not(.feedback-strip),
-html.np-twa .nav .support{display:none!important}
+html.np-twa .nav .support,
+html.np-twa a[href*="/pages/donate"]{display:none!important}
+/* iOS app: no link out to buy the separate digital game. Physical merch stays. */
+html.np-ios-app a[href*="itch.io"]{display:none!important}
 body.era-1984 .npgp-tm{display:none}
 
 /* ---------- iPhone and iPad in Safari: "Add to Home Screen" tip, same spots as the badge ---------- */

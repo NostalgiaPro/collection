@@ -20,6 +20,12 @@
     var fq = /[?&]forceapp=([01])/.exec(location.search);
     if (fq) { if (fq[1] === "1") sessionStorage.setItem("np-twa", "1"); else sessionStorage.removeItem("np-twa"); }
     if ((document.referrer || "").indexOf("android-app://com.thenostalgiapro.shelf") === 0) sessionStorage.setItem("np-twa", "1");
+    if (/[?&]app=(android|ios)\b/i.test(location.search)) sessionStorage.setItem("np-twa", "1");
+    if (/[?&]app=ios\b/i.test(location.search) || /NostalgiaProShelf/.test(navigator.userAgent || "")) {
+      sessionStorage.setItem("np-twa", "1");
+      sessionStorage.setItem("np-ios-app", "1");
+      document.documentElement.classList.add("np-ios-app");
+    }
   } catch (e) { }
   try { if (sessionStorage.getItem("np-twa") === "1") { var dl = document.querySelectorAll("[data-donate]"); for (var di = 0; di < dl.length; di++) dl[di].hidden = true; } } catch (e) { }
   var siteLinks = document.querySelectorAll("[data-site]");
