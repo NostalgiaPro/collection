@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#081234"/>
+<circle cx="256" cy="256" r="224" fill="#a81622"/>
+
+<g transform="translate(256,256) scale(0.7) translate(-222.0,-160.0)">
+<g fill="#f6e1c6" stroke="#081234" stroke-width="16" stroke-linejoin="miter" stroke-miterlimit="2" paint-order="stroke fill"><g>
+      <clipPath id="nclip"><rect x="0" y="0" width="176" height="320"/></clipPath>
+      <polygon points="-6.0,-34.3 125.5,372.5 182.0,354.3 50.5,-52.5" clip-path="url(#nclip)"/>
+      <rect x="0" y="0" width="54" height="320"/>
+      <rect x="122" y="0" width="54" height="320"/></g><g transform="translate(264,0)"><path fill-rule="evenodd" d="
+      M 0,0 H 54
+      A 126,126 0 0 1 54,252
+      V 320 H 0 Z
+      M 54,54
+      A 72,72 0 0 1 54,198
+      Z"/></g></g>
+</g></svg>
