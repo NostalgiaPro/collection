@@ -41,6 +41,25 @@ NP.CONFIG = {
   LOCKED_LOOK: { hat: ['npcap', 'bucket'], glasses: ['3d'], shirt: ['hawaii'] }
 };
 
+// The iOS app keeps the free demo and does not link out to the paid itch.io game.
+(function () {
+  var ios = false;
+  try {
+    ios = /[?&]app=ios\b/i.test(location.search) ||
+      sessionStorage.getItem('np-ios-app') === '1' ||
+      /NostalgiaProShelf/.test(navigator.userAgent || '');
+    if (ios) {
+      sessionStorage.setItem('np-ios-app', '1');
+      sessionStorage.setItem('np-twa', '1');
+      document.documentElement.classList.add('np-ios-app', 'np-twa');
+    }
+  } catch (e) {}
+  if (ios) {
+    NP.CONFIG.HIDE_STORE = true;
+    NP.CONFIG.FULL_GAME_URL = '';
+  }
+})();
+
 // Which site are we on? Used for analytics tags and for platform rules.
 NP.platform = (function () {
   var forced = NP.CONFIG.PLATFORM;

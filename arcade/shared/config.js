@@ -25,19 +25,28 @@ window.NP_CONFIG = {
 
 /* ---- Helpers below this line. No need to edit. ---- */
 (function (C) {
-  // Inside the Android app every donate link is hidden. Live signals are explicit only: ?app=android (or
-  // ?inapp=1 / ?forceapp=1), the app's own android-app://com.thenostalgiapro.shelf referrer, APP_UA_TOKEN, or the
-  // existing "np-twa" session flag. A generic Android WebView check is left out on purpose: social app in-app
-  // browsers are WebViews too, and they should keep the donate links and the Play badge.
+  // Inside the Android or iOS app every donate link is hidden. Live signals are explicit only:
+  // ?app=android, ?app=ios (or ?inapp=1 / ?forceapp=1), the Android app's android-app:// referrer,
+  // the iOS app's NostalgiaProShelf user-agent token, APP_UA_TOKEN, or the existing "np-twa" session flag.
+  // A generic WebView check is left out on purpose: social app in-app browsers are WebViews too.
   C.inApp = function () {
-    var ua = navigator.userAgent || "", hit = false;
-    if (/[?&]forceapp=0\b/.test(location.search)) { try { sessionStorage.removeItem("npInApp"); } catch (e) { } return false; }
-    try { if (sessionStorage.getItem("npInApp") === "1" || sessionStorage.getItem("np-twa") === "1") return true; } catch (e) { /* storage blocked */ }
-    if (/[?&](app=android|inapp=1|forceapp=1)\b/i.test(location.search)) hit = true;
+    var ua = navigator.userAgent || "", hit = false, ios = false;
+    if (/[?&]forceapp=0\b/.test(location.search)) {
+      try { sessionStorage.removeItem("npInApp"); sessionStorage.removeItem("np-twa"); sessionStorage.removeItem("np-ios-app"); } catch (e) { }
+      return false;
+    }
+    try { if (sessionStorage.getItem("np-ios-app") === "1") ios = true; } catch (e) { /* storage blocked */ }
+    if (/[?&]app=ios\b/i.test(location.search) || /NostalgiaProShelf/.test(ua)) ios = true;
+    if (ios) {
+      hit = true;
+      try { sessionStorage.setItem("np-ios-app", "1"); document.documentElement.classList.add("np-ios-app"); } catch (e) { /* storage blocked */ }
+    }
+    try { if (sessionStorage.getItem("npInApp") === "1" || sessionStorage.getItem("np-twa") === "1") hit = true; } catch (e) { /* storage blocked */ }
+    if (/[?&](app=android|app=ios|inapp=1|forceapp=1)\b/i.test(location.search)) hit = true;
     if ((document.referrer || "").indexOf("android-app://com.thenostalgiapro.shelf") === 0) hit = true;   // the Play Store app (TWA)
     if (C.APP_UA_TOKEN && ua.indexOf(C.APP_UA_TOKEN) >= 0) hit = true;
     // Also set the site-wide "np-twa" flag so the hub (seasonal.js), shell.js and the Trophy Shelf hide donate links too.
-    if (hit) { try { sessionStorage.setItem("npInApp", "1"); sessionStorage.setItem("np-twa", "1"); } catch (e) { /* storage blocked */ } }
+    if (hit) { try { sessionStorage.setItem("npInApp", "1"); sessionStorage.setItem("np-twa", "1"); document.documentElement.classList.add("np-twa"); } catch (e) { /* storage blocked */ } }
     return hit;
   };
   C.inApp();   // run once on load so the flag is set before the hub and shell read it
@@ -67,4 +76,31 @@ window.NP_CONFIG = {
       links[i].hidden = !href;
     }
   };
+  // iOS app: no link out to buy the separate itch.io game. The free demo stays.
+  C.scrubIosLinks = function (root) {
+    var ios = document.documentElement.classList.contains("np-ios-app");
+    try { if (sessionStorage.getItem("np-ios-app") === "1") ios = true; } catch (e) { /* storage blocked */ }
+    if (!ios) return;
+    var scope = root || document;
+    var ps = scope.querySelectorAll("p");
+    for (var p = 0; p < ps.length; p++) {
+      if (/Get it for \$1/i.test(ps[p].textContent || "")) {
+        ps[p].innerHTML = ps[p].innerHTML.replace(/Get it for \$1\.?/i, "The free demo is in this app.");
+      }
+    }
+    var links = scope.querySelectorAll('a[href*="itch.io"]');
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      a.href = "/play/?app=ios";
+      a.removeAttribute("target");
+      if (/itch|\$1|full game/i.test(a.getAttribute("aria-label") || "")) a.setAttribute("aria-label", "Play the free demo");
+      var tag = a.querySelector(".promo-tag");
+      if (tag) tag.textContent = "FREE DEMO";
+      var price = a.querySelector("i");
+      if (price && /\$|itch/i.test(price.textContent || "")) price.textContent = "Free demo";
+      if (!a.querySelector("img") && /\$1|itch|full game|get the game|get it/i.test(a.textContent || "")) a.textContent = "Play the free demo";
+    }
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { C.scrubIosLinks(document); });
+  else C.scrubIosLinks(document);
 })(window.NP_CONFIG);

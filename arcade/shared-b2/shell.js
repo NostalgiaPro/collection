@@ -38,6 +38,11 @@
       var q = /[?&]forceapp=([01])/.exec(location.search);
       if (q) { if (q[1] === "1") sessionStorage.setItem("np-twa", "1"); else sessionStorage.removeItem("np-twa"); }
       if ((document.referrer || "").indexOf("android-app://com.thenostalgiapro.shelf") === 0) sessionStorage.setItem("np-twa", "1");
+      if (/[?&]app=(android|ios)\b/i.test(location.search)) sessionStorage.setItem("np-twa", "1");
+      if (/[?&]app=ios\b/i.test(location.search) || /NostalgiaProShelf/.test(navigator.userAgent || "")) {
+        sessionStorage.setItem("np-twa", "1");
+        sessionStorage.setItem("np-ios-app", "1");
+      }
       return sessionStorage.getItem("np-twa") === "1";
     } catch (e) { return false; }
   })();

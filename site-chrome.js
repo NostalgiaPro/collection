@@ -44,7 +44,7 @@
           '<a href="/arcade/trophies/">Trophies</a>' +
           '<a href="https://tally.so/r/rDDJJl" target="_blank" rel="noopener">Feedback</a>' +
           '<a href="/privacy.html">Privacy</a>' +
-          '<a href="https://shop.thenostalgiapro.com/pages/donate" target="_blank" rel="noopener">Support</a>' +
+          '<a href="https://shop.thenostalgiapro.com/pages/donate" data-donate target="_blank" rel="noopener">Support</a>' +
         '</nav>';
       anchor.insertBefore(banner, anchor.firstChild);
     }

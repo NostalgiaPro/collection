@@ -1,0 +1,96 @@
+#!/bin/bash
+# Launch the app and screenshot Arcade, Shelf, Lists, and Demo.
+# Usage: simulator-capture.sh <udid> <App.app> <output-dir>
+set -euo pipefail
+
+UDID="${1:?udid}"
+APP="${2:?app}"
+OUT="${3:-simulator-media}"
+mkdir -p "$OUT"
+BUNDLE="com.thenostalgiapro.shelf"
+CONSOLE="$OUT/app-console.txt"
+: > "$CONSOLE"
+
+echo "Boot $UDID"
+xcrun simctl boot "$UDID" || true
+xcrun simctl bootstatus "$UDID" -b
+xcrun simctl install "$UDID" "$APP"
+xcrun simctl terminate "$UDID" "$BUNDLE" || true
+
+LAUNCH_PID=0
+cleanup() {
+  if [ "$LAUNCH_PID" -gt 0 ] && kill -0 "$LAUNCH_PID" 2>/dev/null; then
+    kill "$LAUNCH_PID" || true
+    wait "$LAUNCH_PID" || true
+  fi
+}
+trap cleanup EXIT
+
+start_app() {
+  local route="${1:-}"
+  if [ "$LAUNCH_PID" -gt 0 ] && kill -0 "$LAUNCH_PID" 2>/dev/null; then
+    kill "$LAUNCH_PID" || true
+    wait "$LAUNCH_PID" || true
+  fi
+  xcrun simctl terminate "$UDID" "$BUNDLE" || true
+  : > "$CONSOLE"
+  echo "Launch $BUNDLE ${route:-}"
+  if [ -n "$route" ]; then
+    xcrun simctl launch --console --terminate-running-process "$UDID" "$BUNDLE" "$route" > "$CONSOLE" 2>&1 &
+  else
+    xcrun simctl launch --console --terminate-running-process "$UDID" "$BUNDLE" > "$CONSOLE" 2>&1 &
+  fi
+  LAUNCH_PID=$!
+}
+
+wait_loaded() {
+  local needle="$1"
+  local i line=""
+  for i in $(seq 1 60); do
+    line="$(grep "ShelfShell loaded" "$CONSOLE" | tail -1 || true)"
+    case "$line" in
+      *offline.html*)
+        echo "Offline fallback while waiting for $needle"
+        echo "$line"
+        cat "$CONSOLE"
+        return 1
+        ;;
+      *"$needle"*)
+        echo "ready $line"
+        return 0
+        ;;
+    esac
+    if ! kill -0 "$LAUNCH_PID" 2>/dev/null; then
+      echo "App process exited before $needle"
+      cat "$CONSOLE"
+      return 1
+    fi
+    sleep 1
+  done
+  echo "Timed out waiting for $needle. Last: ${line:-none}"
+  cat "$CONSOLE"
+  return 1
+}
+
+shot() {
+  xcrun simctl io "$UDID" screenshot "$OUT/$1"
+  echo "saved $1"
+}
+
+start_app
+wait_loaded "/arcade/"
+sleep 2
+shot "01-arcade.png"
+start_app "nostalgiapro://shelf"
+wait_loaded "loaded /index.html"
+sleep 2
+shot "02-shelf.png"
+start_app "nostalgiapro://lists"
+wait_loaded "lists.html"
+sleep 2
+shot "03-lists.png"
+start_app "nostalgiapro://demo"
+wait_loaded "/play/"
+sleep 2
+shot "04-demo.png"
+ls -lh "$OUT"
