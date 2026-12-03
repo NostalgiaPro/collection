@@ -1,0 +1,19 @@
+name: ReviewUITests
+options:
+  bundleIdPrefix: com.thenostalgiapro.reviewtest
+targets:
+  UITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [UITests]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.thenostalgiapro.reviewtest.uitests
+        CODE_SIGNING_ALLOWED: NO
+        SWIFT_VERSION: "5.0"
+schemes:
+  ReviewUITests:
+    build: { targets: { UITests: all } }
+    test: { targets: [UITests] }
