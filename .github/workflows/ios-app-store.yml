@@ -122,6 +122,8 @@ jobs:
         working-directory: ios-app/ios
         run: |
           set -euo pipefail
+          # Archive unsigned: a dev profile needs a registered device, which the team has none of.
+          # The export step below signs with an App Store distribution profile instead.
           # Unique build number so TestFlight accepts each run. Marketing version stays 1.0.
           BUILD_NUMBER="${{ github.run_number }}"
           xcodebuild \
@@ -130,12 +132,10 @@ jobs:
             -configuration Release \
             -destination 'generic/platform=iOS' \
             -archivePath "$PWD/build/NostalgiaPro.xcarchive" \
-            -authenticationKeyPath "$AUTH_KEY_PATH" \
-            -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
-            -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID" \
-            -allowProvisioningUpdates \
             DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
-            CODE_SIGN_STYLE=Automatic \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
             MARKETING_VERSION=1.0 \
             archive
