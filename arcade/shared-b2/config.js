@@ -80,13 +80,12 @@ window.NP_CONFIG = {
     var ios = document.documentElement.classList.contains("np-ios-app");
     try { if (sessionStorage.getItem("np-ios-app") === "1") ios = true; } catch (e) { /* storage blocked */ }
     if (!ios) return;
-    var links = (root || document).querySelectorAll('a[href*="itch.io"]');
+    var links = (root || document).querySelectorAll('a[href*="itch.io"], .promo-game, .sp-game');
     for (var i = 0; i < links.length; i++) {
-      var a = links[i];
-      a.href = "/play/?app=ios";
-      a.removeAttribute("target");
-      if (/itch|\$1|full game/i.test(a.getAttribute("aria-label") || "")) a.setAttribute("aria-label", "Play the free demo");
-      if (!a.querySelector("img") && /\$1|itch|full game|get the game|get it/i.test(a.textContent || "")) a.textContent = "Play the free demo";
+      var el = links[i];
+      var box = (el.closest && el.closest(".promo-game, .promo, .sp-game, li")) || el;
+      box.classList.add("np-ios-hide-itch");
+      box.hidden = true;
     }
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { C.scrubIosLinks(document); });

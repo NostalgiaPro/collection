@@ -76,29 +76,18 @@ window.NP_CONFIG = {
       links[i].hidden = !href;
     }
   };
-  // iOS app: no link out to buy the separate itch.io game. The free demo stays.
+  // iOS app: hide the paid itch.io game (including the arcade tile). The free demo stays.
   C.scrubIosLinks = function (root) {
     var ios = document.documentElement.classList.contains("np-ios-app");
     try { if (sessionStorage.getItem("np-ios-app") === "1") ios = true; } catch (e) { /* storage blocked */ }
     if (!ios) return;
     var scope = root || document;
-    var ps = scope.querySelectorAll("p");
-    for (var p = 0; p < ps.length; p++) {
-      if (/Get it for \$1/i.test(ps[p].textContent || "")) {
-        ps[p].innerHTML = ps[p].innerHTML.replace(/Get it for \$1\.?/i, "The free demo is in this app.");
-      }
-    }
-    var links = scope.querySelectorAll('a[href*="itch.io"]');
+    var links = scope.querySelectorAll('a[href*="itch.io"], .promo-game, .sp-game');
     for (var i = 0; i < links.length; i++) {
-      var a = links[i];
-      a.href = "/play/?app=ios";
-      a.removeAttribute("target");
-      if (/itch|\$1|full game/i.test(a.getAttribute("aria-label") || "")) a.setAttribute("aria-label", "Play the free demo");
-      var tag = a.querySelector(".promo-tag");
-      if (tag) tag.textContent = "FREE DEMO";
-      var price = a.querySelector("i");
-      if (price && /\$|itch/i.test(price.textContent || "")) price.textContent = "Free demo";
-      if (!a.querySelector("img") && /\$1|itch|full game|get the game|get it/i.test(a.textContent || "")) a.textContent = "Play the free demo";
+      var el = links[i];
+      var box = (el.closest && el.closest(".promo-game, .promo, .sp-game, li")) || el;
+      box.classList.add("np-ios-hide-itch");
+      box.hidden = true;
     }
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { C.scrubIosLinks(document); });

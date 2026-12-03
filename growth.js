@@ -1,5 +1,5 @@
-/* Android app growth: the "Get it on Google Play" badge for website visitors,
-   and a small "Rate it" card inside the app (Trusted Web Activity).
+/* Store badges for website visitors (Google Play, plus App Store when live),
+   and a small "Rate it" card inside the Android app (Trusted Web Activity).
    Everything is kept on this device. No analytics, no requests.
 
    Include near the end of <body>:
@@ -12,23 +12,22 @@
    Preview in a browser: ?forceapp=1 acts as the app for this tab and shows
    the card now; ?forceapp=0 goes back to normal.
 
+   The App Store badge reads "coming soon" until APP_STORE_URL is set.
    iPhone and iPad in Safari get an "Add to Home Screen" tip in the same
-   spots instead (there is no iPhone app). Not shown in other iOS browsers,
-   in-app browsers, or once opened from the home screen. data-offline="0"
-   on the script tag drops the "offline too" part (pages the service worker
-   doesn't cache on their own, like the arcade hub). Preview: ?forceios=1. */
+   spots only when the Play badge is off. data-offline="0" on the script tag
+   drops the "offline too" part (pages the service worker doesn't cache on
+   their own, like the arcade hub). Preview: ?forceios=1. */
 (function(){
   "use strict";
-  /* The app is unpublished on Google Play for now (Nov 15, 2026), so its store
-     page is a 404. While STORE_LIVE is false: no Play badge, no "Rate it" card,
-     and the plain "Get the Android app" links ([data-np-applink], hidden in the
-     HTML) stay hidden. iPhone visitors still get the Add to Home Screen tip.
-     When the app is back on Play, set STORE_LIVE to true and everything returns. */
-  var STORE_LIVE = false;
+  /* Play listing is live (Nostalgia Pro: Retro Arcade). STORE_LIVE turns on
+     the retro store badges, the "Rate it" card, and the [data-np-applink] links.
+     When the iOS app ships, set APP_STORE_URL to the App Store link; the
+     "coming soon" badge then becomes a real Download on the App Store button. */
+  var STORE_LIVE = true;
   var PKG = "com.thenostalgiapro.shelf";
   var WEB = "https://play.google.com/store/apps/details?id=" + PKG;
   var MARKET = "market://details?id=" + PKG;
-  var BADGE = "/images/google-play-badge-en.png";
+  var APP_STORE_URL = "";
   var KEY = "np-rate-v1", TAB = "np-twa";
   var root = document.documentElement;
   var me = document.currentScript;
@@ -75,8 +74,8 @@
   if (iOS) root.classList.add("np-ios-any");
   if (inApp) root.classList.add("np-twa");
   if (rateMode === "game-return") root.classList.add("np-arcade");
-  var showBadge = STORE_LIVE && !inApp && !standalone && !iOS && !forceIos;
-  var showTip = !inApp && (forceIos || (iOS && safari && !homeScreen));
+  var showBadge = STORE_LIVE && !inApp && !standalone;
+  var showTip = !showBadge && !inApp && (forceIos || (iOS && safari && !homeScreen));
   var offline = !(me && me.getAttribute("data-offline") === "0");
 
   /* Arizona calendar day, same as the rest of the site */
@@ -85,23 +84,40 @@
 
   /* ---------- badge ---------- */
   function badge(where){
-    var a = document.createElement("a");
-    a.className = "npgp-badge";
-    a.href = WEB;
-    a.target = "_blank";
-    a.rel = "noopener";
-    a.innerHTML = '<img src="' + BADGE + '" width="646" height="250" alt="Get it on Google Play" decoding="async">' +
-                  '<span class="npgp-txt">[G] GET THE ANDROID APP</span>';
     var box = document.createElement("div");
     box.className = "npgp npgp-" + where;
     if (where === "home" || where === "arcade") {
-      box.innerHTML = '<p class="npgp-line"><b>Nostalgia Pro: Retro Arcade</b><span>The collection and the arcade, as an Android app.</span></p>';
+      box.innerHTML = '<p class="npgp-line"><b>Nostalgia Pro: Retro Arcade</b><span>The collection and the arcade, as an app.</span></p>';
     }
-    box.appendChild(a);
+    var row = document.createElement("div");
+    row.className = "npgp-stores";
+    var play = document.createElement("a");
+    play.className = "npgp-btn npgp-play";
+    play.href = WEB;
+    play.target = "_blank";
+    play.rel = "noopener";
+    play.textContent = "Get it on Google Play";
+    row.appendChild(play);
+    if (APP_STORE_URL) {
+      var iosBtn = document.createElement("a");
+      iosBtn.className = "npgp-btn npgp-appstore";
+      iosBtn.href = APP_STORE_URL;
+      iosBtn.target = "_blank";
+      iosBtn.rel = "noopener";
+      iosBtn.textContent = "Download on the App Store";
+      row.appendChild(iosBtn);
+    } else {
+      var soon = document.createElement("span");
+      soon.className = "npgp-btn npgp-appstore is-soon";
+      soon.setAttribute("aria-disabled", "true");
+      soon.textContent = "App Store: coming soon";
+      row.appendChild(soon);
+    }
+    box.appendChild(row);
     if (where === "foot") {
       var tm = document.createElement("p");
       tm.className = "npgp-tm";
-      tm.textContent = "Google Play and the Google Play logo are trademarks of Google LLC.";
+      tm.textContent = "Google Play and the Google Play logo are trademarks of Google LLC. App Store is a trademark of Apple Inc.";
       box.appendChild(tm);
     }
     return box;
@@ -148,7 +164,7 @@
     if (s.last !== TODAY) { s.days = (s.days || 0) + 1; s.last = TODAY; save(s); }
   }
   function eligible(){
-    if (!STORE_LIVE) return false;                             /* nothing to rate while the app is off Play */
+    if (!STORE_LIVE) return false;                             /* nothing to rate while the Play listing is off */
     if (!rateMode) return false;                              /* only pages that opt in */
     if (force) return true;
     if (!inApp) return false;
@@ -212,21 +228,30 @@
     addEventListener("pageshow", function(e){ if (e.persisted) maybeCard(cameBack()); });
   }
 
-  /* iOS app: the paid itch.io game is a separate product. Send those links to the free demo. */
+  /* iOS app: hide the paid itch.io game (including the arcade tile) and stop
+     YouTube embeds from loading. "Watch on YouTube" links stay. */
+  function isYtSrc(url){
+    return /youtube\.com|youtube-nocookie\.com|youtu\.be/i.test(url || "");
+  }
   function scrubStoreLinks(rootNode){
     if (!iosApp || !rootNode || !rootNode.querySelectorAll) return;
-    var links = rootNode.querySelectorAll('a[href*="itch.io"]');
-    for (var i = 0; i < links.length; i++) {
-      var a = links[i];
-      a.href = "/play/?app=ios";
-      a.removeAttribute("target");
-      if (/itch|\$1|full game/i.test(a.getAttribute("aria-label") || "")) a.setAttribute("aria-label", "Play the free demo");
-      var tag = a.querySelector(".promo-tag");
-      if (tag) tag.textContent = "FREE DEMO";
-      var price = a.querySelector("i");
-      if (price && /\$|itch/i.test(price.textContent || "")) price.textContent = "Free demo";
-      if (!a.querySelector("img") && /\$1|itch|full game|get the game|get it/i.test(a.textContent || "")) {
-        a.textContent = "Play the free demo";
+    var itch = rootNode.querySelectorAll("a[href*='itch.io'], .promo-game, .sp-game, .npsc");
+    for (var i = 0; i < itch.length; i++) {
+      var el = itch[i];
+      var box = (el.closest && el.closest(".promo-game, .promo, .sp-game, .npsc, li")) || el;
+      box.classList.add("np-ios-hide-itch");
+      box.hidden = true;
+    }
+    var frames = rootNode.querySelectorAll("iframe");
+    for (var f = 0; f < frames.length; f++) {
+      var frame = frames[f];
+      var src = frame.getAttribute("src") || frame.getAttribute("data-src") || "";
+      if (isYtSrc(src) || isYtSrc(frame.src)) {
+        frame.classList.add("np-ios-hide-yt");
+        try { frame.src = "about:blank"; } catch (e) {}
+        frame.removeAttribute("src");
+        frame.removeAttribute("data-src");
+        frame.hidden = true;
       }
     }
   }
