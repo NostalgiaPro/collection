@@ -123,50 +123,100 @@ jobs:
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/rec"
           APP="$(find ios/build/Build/Products -name 'App.app' -type d | head -1)"
+          test -n "$APP"
+
+          # Drop the screenshot step's iPhone 17 / iOS 26.2 sim (and anything else)
+          # so only the review device is booted when we record.
+          xcrun simctl shutdown all || true
+          xcrun simctl delete np-review-26-5 || true
           UDID="$(xcrun simctl create np-review-26-5 'iPhone 17 Pro' com.apple.CoreSimulator.SimRuntime.iOS-26-5)"
+          test -n "$UDID"
           LINE="np-review-26-5 iPhone 17 Pro on iOS 26.5 ($UDID)"
+
           brew install xcodegen
           (cd uitest && xcodegen generate)
           xcodebuild build-for-testing -project uitest/ReviewUITests.xcodeproj -scheme ReviewUITests \
             -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/uitest-dd" CODE_SIGNING_ALLOWED=NO > "$RUNNER_TEMP/rec/build-for-testing.log" 2>&1 || { tail -50 "$RUNNER_TEMP/rec/build-for-testing.log"; exit 1; }
+
           xcrun simctl boot "$UDID" || true
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl list devices booted | tee "$RUNNER_TEMP/rec/devices.txt"
           xcrun simctl list runtimes | tee "$RUNNER_TEMP/rec/runtimes.txt"
+          # Fail if a second simulator is still booted.
+          BOOTED_COUNT="$(xcrun simctl list devices booted | grep -c '(Booted)' || true)"
+          if [ "$BOOTED_COUNT" -ne 1 ]; then
+            echo "expected exactly one booted simulator, found $BOOTED_COUNT" >&2
+            cat "$RUNNER_TEMP/rec/devices.txt" >&2
+            exit 1
+          fi
           xcrun simctl install "$UDID" "$APP"
+          xcrun simctl terminate "$UDID" com.thenostalgiapro.shelf || true
           xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 || true
 
-          # Start the UI test first, then begin recording when the test runner is
-          # up, so the video starts near app launch instead of minutes of SpringBoard.
+          # Handshake with the test: it terminates the app and waits on
+          # /tmp/np_recording, then relaunches so frame 0 is the launch.
+          rm -f /tmp/np_ready_to_launch /tmp/np_recording
           : > "$RUNNER_TEMP/rec/test.log"
           set +e
           xcodebuild test-without-building -project uitest/ReviewUITests.xcodeproj -scheme ReviewUITests \
             -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/uitest-dd" CODE_SIGNING_ALLOWED=NO > "$RUNNER_TEMP/rec/test.log" 2>&1 &
           XCB=$!
-          for i in $(seq 1 240); do
-            if grep -E -q "Running tests|Start Test|STEP [0-9]+ launch" "$RUNNER_TEMP/rec/test.log" 2>/dev/null; then
+          for i in $(seq 1 300); do
+            if [ -f /tmp/np_ready_to_launch ]; then
               break
             fi
-            if xcrun simctl spawn "$UDID" ps -A 2>/dev/null | grep -q '[U]ITests-Runner'; then
+            if ! kill -0 "$XCB" 2>/dev/null; then
+              echo "xcodebuild exited before the test was ready to launch" >&2
+              tail -80 "$RUNNER_TEMP/rec/test.log" >&2
+              exit 1
+            fi
+            sleep 0.2
+          done
+          if [ ! -f /tmp/np_ready_to_launch ]; then
+            echo "timed out waiting for the test to be ready to launch" >&2
+            tail -80 "$RUNNER_TEMP/rec/test.log" >&2
+            kill "$XCB" 2>/dev/null || true
+            exit 1
+          fi
+
+          # Always pass this device's UDID. Never use "booted".
+          xcrun simctl io "$UDID" recordVideo --codec h264 --force "$RUNNER_TEMP/rec/raw.mov" > "$RUNNER_TEMP/rec/rec.log" 2>&1 &
+          REC=$!
+          echo "REC_START $(date +%s) udid=$UDID rec_pid=$REC" > "$RUNNER_TEMP/rec/times.txt"
+          # Brief attach time so the first launch frames are actually captured.
+          sleep 0.5
+          touch /tmp/np_recording
+
+          # Stop recording the moment the test case finishes, not after
+          # xcodebuild's later teardown (which can take many minutes).
+          for i in $(seq 1 400); do
+            if grep -E -q "STEP [0-9]+ done|Test Case '.*testFlow' (passed|failed)|TEST EXECUTE (SUCCEEDED|FAILED)" "$RUNNER_TEMP/rec/test.log" 2>/dev/null; then
+              break
+            fi
+            if ! kill -0 "$XCB" 2>/dev/null; then
               break
             fi
             sleep 0.5
           done
-          xcrun simctl io "$UDID" recordVideo --codec h264 --force "$RUNNER_TEMP/rec/raw.mov" > "$RUNNER_TEMP/rec/rec.log" 2>&1 &
-          REC=$!
-          echo "REC_START $(date +%s)" > "$RUNNER_TEMP/rec/times.txt"
-          for i in $(seq 1 200); do
-            if xcrun simctl spawn "$UDID" ps -A 2>/dev/null | grep -E -q 'thenostalgiapro|[N]ostalgia Pro|[N]ostalgiaPro'; then
-              echo "APP_VISIBLE $(date +%s)" >> "$RUNNER_TEMP/rec/times.txt"
+          echo "REC_STOP $(date +%s)" >> "$RUNNER_TEMP/rec/times.txt"
+          kill -INT "$REC" 2>/dev/null || true
+          wait "$REC" 2>/dev/null
+          echo "REC_PID_EXIT $?" >> "$RUNNER_TEMP/rec/times.txt"
+          # Don't let xcodebuild teardown block the artifact upload.
+          for i in $(seq 1 30); do
+            if ! kill -0 "$XCB" 2>/dev/null; then
               break
             fi
-            sleep 0.2
+            sleep 1
           done
-          wait "$XCB"
+          if kill -0 "$XCB" 2>/dev/null; then
+            echo "XCB_HANG $(date +%s)" >> "$RUNNER_TEMP/rec/times.txt"
+            kill "$XCB" 2>/dev/null || true
+            sleep 2
+            kill -9 "$XCB" 2>/dev/null || true
+          fi
+          wait "$XCB" 2>/dev/null
           echo "TEST_EXIT $?" >> "$RUNNER_TEMP/rec/times.txt"
-          sleep 2
-          kill -INT "$REC"; wait "$REC" 2>/dev/null
-          sleep 2
           echo "$LINE" > "$RUNNER_TEMP/rec/device.txt"
           mkdir -p "$RUNNER_TEMP/rec/shots"; cp /tmp/np_shots/* "$RUNNER_TEMP/rec/shots/" || true
           ls -lh "$RUNNER_TEMP/rec"; grep -E "STEP|Test (Case|Suite)|error:" "$RUNNER_TEMP/rec/test.log" | head -50

@@ -84,6 +84,22 @@ final class ReviewFlow: XCTestCase {
     func testFlow() {
         continueAfterFailure = true
         app = XCUIApplication(bundleIdentifier: bundle)
+        // Terminate any leftover instance, then wait until CI has started
+        // recording so the first captured frames are this launch.
+        log("terminate")
+        app.terminate()
+        let readyFlag = "/tmp/np_ready_to_launch"
+        let recFlag = "/tmp/np_recording"
+        try? FileManager.default.removeItem(atPath: recFlag)
+        FileManager.default.createFile(atPath: readyFlag, contents: nil)
+        var waited = 0
+        while !FileManager.default.fileExists(atPath: recFlag) && waited < 90 {
+            wait(1)
+            waited += 1
+        }
+        if !FileManager.default.fileExists(atPath: recFlag) {
+            log("recording flag missing, launching anyway")
+        }
         log("launch")
         app.launch()
         _ = app.tabBars.buttons["Arcade"].waitForExistence(timeout: 20)
@@ -120,7 +136,7 @@ final class ReviewFlow: XCTestCase {
         }
         shot("lists-opened")
 
-        // DEMO
+        // DEMO: about 20 seconds of the game, then stop.
         tab("Demo")
         log("demo start")
         shot("demo")
@@ -128,9 +144,8 @@ final class ReviewFlow: XCTestCase {
         wait(4)
         shot("demo-started")
         tap(0.5, 0.55)
-        wait(3)
+        wait(16)
         shot("demo-played")
         log("done")
-        wait(2)
     }
 }
