@@ -157,10 +157,25 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
         ShelfRoutes.shell = self
         if !didOpenArcade {
             didOpenArcade = true
-            NSLog("ShelfShell started")
-            print("ShelfShell started")
-            loadLocal("/arcade/index.html")
+            let path = initialPath()
+            NSLog("ShelfShell started %@", path)
+            print("ShelfShell started \(path)")
+            loadLocal(path)
         }
+    }
+
+    /// simctl launch passes a nostalgiapro URL as an argument. openurl on the
+    /// simulator stops at a confirmation dialog and never reaches the app.
+    private func initialPath() -> String {
+        let args = ProcessInfo.processInfo.arguments
+        NSLog("ShelfShell args %@", args.joined(separator: " | "))
+        print("ShelfShell args \(args.joined(separator: " | "))")
+        for arg in args {
+            if let url = URL(string: arg), let path = ShelfRoutes.path(for: url) {
+                return path
+            }
+        }
+        return "/arcade/index.html"
     }
 
     private func layoutChrome() {

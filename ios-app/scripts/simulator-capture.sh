@@ -17,16 +17,31 @@ xcrun simctl bootstatus "$UDID" -b
 xcrun simctl install "$UDID" "$APP"
 xcrun simctl terminate "$UDID" "$BUNDLE" || true
 
-echo "Launch $BUNDLE"
-xcrun simctl launch --console "$UDID" "$BUNDLE" > "$CONSOLE" 2>&1 &
-LAUNCH_PID=$!
+LAUNCH_PID=0
 cleanup() {
-  if kill -0 "$LAUNCH_PID" 2>/dev/null; then
+  if [ "$LAUNCH_PID" -gt 0 ] && kill -0 "$LAUNCH_PID" 2>/dev/null; then
     kill "$LAUNCH_PID" || true
     wait "$LAUNCH_PID" || true
   fi
 }
 trap cleanup EXIT
+
+start_app() {
+  local route="${1:-}"
+  if [ "$LAUNCH_PID" -gt 0 ] && kill -0 "$LAUNCH_PID" 2>/dev/null; then
+    kill "$LAUNCH_PID" || true
+    wait "$LAUNCH_PID" || true
+  fi
+  xcrun simctl terminate "$UDID" "$BUNDLE" || true
+  : > "$CONSOLE"
+  echo "Launch $BUNDLE ${route:-}"
+  if [ -n "$route" ]; then
+    xcrun simctl launch --console --terminate-running-process "$UDID" "$BUNDLE" "$route" > "$CONSOLE" 2>&1 &
+  else
+    xcrun simctl launch --console --terminate-running-process "$UDID" "$BUNDLE" > "$CONSOLE" 2>&1 &
+  fi
+  LAUNCH_PID=$!
+}
 
 wait_loaded() {
   local needle="$1"
@@ -62,18 +77,19 @@ shot() {
   echo "saved $1"
 }
 
+start_app
 wait_loaded "/arcade/"
 sleep 2
 shot "01-arcade.png"
-xcrun simctl openurl "$UDID" "nostalgiapro://shelf"
+start_app "nostalgiapro://shelf"
 wait_loaded "loaded /index.html"
 sleep 2
 shot "02-shelf.png"
-xcrun simctl openurl "$UDID" "nostalgiapro://lists"
+start_app "nostalgiapro://lists"
 wait_loaded "lists.html"
 sleep 2
 shot "03-lists.png"
-xcrun simctl openurl "$UDID" "nostalgiapro://demo"
+start_app "nostalgiapro://demo"
 wait_loaded "/play/"
 sleep 2
 shot "04-demo.png"
