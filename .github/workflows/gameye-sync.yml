@@ -34,7 +34,7 @@ jobs:
           # Commit only when the shelf or tracking lists actually change.
           # Ignore gameye_sync_state.json alone (it always bumps last_run).
           if git diff --quiet -- index.html stats.html consoles.html \
-              data/shelf-games.json data/daily.json \
+              data/shelf-games.json \
               tools/data/gameye_baseline.json \
               tools/data/gameye_pending_new.json \
               tools/data/gameye_removed_flags.json; then
@@ -50,7 +50,7 @@ jobs:
           set -euo pipefail
           git config user.name "gameye-sync[bot]"
           git config user.email "gameye-sync[bot]@users.noreply.github.com"
-          git add index.html stats.html consoles.html data/shelf-games.json data/daily.json \
+          git add index.html stats.html consoles.html data/shelf-games.json \
             tools/data/gameye_baseline.json tools/data/gameye_pending_new.json \
             tools/data/gameye_removed_flags.json tools/data/gameye_sync_state.json
           msg="GameEye sync: update shelf from thenostalgiapro"
