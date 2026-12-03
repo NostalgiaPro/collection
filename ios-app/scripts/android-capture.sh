@@ -33,14 +33,18 @@ wait_loaded() {
 }
 
 wait_loaded "/arcade/"
+sleep 2
 adb exec-out screencap -p > android-media/01-arcade.png
 adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://shelf" -p com.thenostalgiapro.shelf
-wait_loaded "/index.html"
+wait_loaded "localhost/index.html"
+sleep 2
 adb exec-out screencap -p > android-media/02-shelf.png
 adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://lists" -p com.thenostalgiapro.shelf
 wait_loaded "/lists.html"
+sleep 2
 adb exec-out screencap -p > android-media/03-lists.png
 adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://demo" -p com.thenostalgiapro.shelf
 wait_loaded "/play/"
+sleep 2
 adb exec-out screencap -p > android-media/04-demo.png
 ls -lh android-media

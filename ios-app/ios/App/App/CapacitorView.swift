@@ -473,7 +473,8 @@ final class NavGate: NSObject, WKNavigationDelegate, WKUIDelegate {
             decisionHandler(.cancel)
             return
         }
-        if let forwardNav {
+        let actionSelector = Selector(("webView:decidePolicyForNavigationAction:decisionHandler:"))
+        if let forwardNav, forwardNav.responds(to: actionSelector) {
             forwardNav.webView?(webView, decidePolicyFor: navigationAction, decisionHandler: decisionHandler)
         } else {
             decisionHandler(.allow)
@@ -496,7 +497,8 @@ final class NavGate: NSObject, WKNavigationDelegate, WKUIDelegate {
     }
 
     func webView(_ webView: WKWebView, decidePolicyFor navigationResponse: WKNavigationResponse, decisionHandler: @escaping (WKNavigationResponsePolicy) -> Void) {
-        if let forwardNav {
+        let responseSelector = Selector(("webView:decidePolicyForNavigationResponse:decisionHandler:"))
+        if let forwardNav, forwardNav.responds(to: responseSelector) {
             forwardNav.webView?(webView, decidePolicyFor: navigationResponse, decisionHandler: decisionHandler)
         } else {
             decisionHandler(.allow)
@@ -515,7 +517,8 @@ final class NavGate: NSObject, WKNavigationDelegate, WKUIDelegate {
     }
 
     func webView(_ webView: WKWebView, runJavaScriptAlertPanelWithMessage message: String, initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping () -> Void) {
-        if let forwardUI {
+        let selector = Selector(("webView:runJavaScriptAlertPanelWithMessage:initiatedByFrame:completionHandler:"))
+        if let forwardUI, forwardUI.responds(to: selector) {
             forwardUI.webView?(webView, runJavaScriptAlertPanelWithMessage: message, initiatedByFrame: frame, completionHandler: completionHandler)
         } else {
             completionHandler()
@@ -523,7 +526,8 @@ final class NavGate: NSObject, WKNavigationDelegate, WKUIDelegate {
     }
 
     func webView(_ webView: WKWebView, runJavaScriptConfirmPanelWithMessage message: String, initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping (Bool) -> Void) {
-        if let forwardUI {
+        let selector = Selector(("webView:runJavaScriptConfirmPanelWithMessage:initiatedByFrame:completionHandler:"))
+        if let forwardUI, forwardUI.responds(to: selector) {
             forwardUI.webView?(webView, runJavaScriptConfirmPanelWithMessage: message, initiatedByFrame: frame, completionHandler: completionHandler)
         } else {
             completionHandler(false)
@@ -531,7 +535,8 @@ final class NavGate: NSObject, WKNavigationDelegate, WKUIDelegate {
     }
 
     func webView(_ webView: WKWebView, runJavaScriptTextInputPanelWithPrompt prompt: String, defaultText: String?, initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping (String?) -> Void) {
-        if let forwardUI {
+        let selector = Selector(("webView:runJavaScriptTextInputPanelWithPrompt:defaultText:initiatedByFrame:completionHandler:"))
+        if let forwardUI, forwardUI.responds(to: selector) {
             forwardUI.webView?(webView, runJavaScriptTextInputPanelWithPrompt: prompt, defaultText: defaultText, initiatedByFrame: frame, completionHandler: completionHandler)
         } else {
             completionHandler(nil)

@@ -63,14 +63,18 @@ shot() {
 }
 
 wait_loaded "/arcade/"
+sleep 2
 shot "01-arcade.png"
 xcrun simctl openurl "$UDID" "nostalgiapro://shelf"
-wait_loaded "/index.html"
+wait_loaded "loaded /index.html"
+sleep 2
 shot "02-shelf.png"
 xcrun simctl openurl "$UDID" "nostalgiapro://lists"
-wait_loaded "/lists.html"
+wait_loaded "lists.html"
+sleep 2
 shot "03-lists.png"
 xcrun simctl openurl "$UDID" "nostalgiapro://demo"
 wait_loaded "/play/"
+sleep 2
 shot "04-demo.png"
 ls -lh "$OUT"
