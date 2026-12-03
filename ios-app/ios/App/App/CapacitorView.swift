@@ -132,6 +132,7 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
     private var shareItem: UIBarButtonItem?
     private let lightHaptic = UIImpactFeedbackGenerator(style: .light)
     private let mediumHaptic = UIImpactFeedbackGenerator(style: .medium)
+    private var didOpenArcade = false
 
     override var preferredStatusBarStyle: UIStatusBarStyle { .lightContent }
 
@@ -154,6 +155,11 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         ShelfRoutes.shell = self
+        if !didOpenArcade {
+            didOpenArcade = true
+            NSLog("ShelfShell started")
+            loadLocal("/arcade/index.html")
+        }
     }
 
     private func layoutChrome() {
@@ -283,13 +289,17 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
 
     func webDidFinish(_ webView: WKWebView) {
         let path = webView.url?.path ?? ""
+        if path.contains("offline.html") {
+            NSLog("ShelfShell error %@", path)
+            return
+        }
         if let tab = ShelfTab.matching(path: path) {
             sectionLabel.text = tab.title
             tabBar.selectedItem = tabBar.items?.first { $0.tag == tab.rawValue }
         }
         navItem.leftBarButtonItem = webView.canGoBack ? backItem : nil
-        hideSplash()
         NSLog("ShelfShell loaded %@", path.isEmpty ? "/" : path)
+        hideSplash()
     }
 
     func hideSplash() {

@@ -1,15 +1,7 @@
 #!/bin/bash
-# Boot an iPhone simulator, install the unsigned debug app, and capture the
-# core flows plus an airplane-mode pass. Safe to re-run on a macOS runner.
-# Manual equivalent, if this script is too fragile on a given image:
-#   1. Open ios-app/ios/App/App.xcodeproj in Xcode 26.
-#   2. Pick an iPhone simulator (iOS 16 or newer; the project targets iOS 16).
-#   3. Run the App scheme. The first screen is Arcade, under a native tab bar.
-#   4. Visit Shelf, Lists, and Demo from the tab bar.
-#   5. Open a game from Arcade and tap to start.
-#   6. Turn on Airplane Mode and open Shelf, Lists, Anniversaries, and On This Day.
-#   7. Long-press the icon for Arcade and Shelf.
-#   8. Tap the share button on a list or a game page.
+# Launch the installed app and screenshot Arcade, Shelf, Lists, and Demo.
+# The app must already be installed. Usage:
+#   simulator-capture.sh <udid> <App.app> <output-dir>
 set -euo pipefail
 
 UDID="${1:-}"
@@ -17,90 +9,68 @@ APP="${2:-}"
 OUT="${3:-simulator-media}"
 mkdir -p "$OUT"
 
-if [ -z "$APP" ] || [ ! -d "$APP" ]; then
-  echo "Usage: simulator-capture.sh <udid-or-empty> <App.app> <output-dir>"
+if [ -z "$UDID" ] || [ -z "$APP" ] || [ ! -d "$APP" ]; then
+  echo "Usage: simulator-capture.sh <udid> <App.app> <output-dir>"
   exit 1
 fi
 
-if [ -z "$UDID" ]; then
-  pick() { xcrun simctl list devices available | grep -F "$1 (" | grep -v unavailable | head -1 || true; }
-  LINE="$(pick "iPhone 17")"
-  if [ -z "$LINE" ]; then LINE="$(pick "iPhone 16")"; fi
-  if [ -z "$LINE" ]; then LINE="$(xcrun simctl list devices available | grep "iPhone" | grep -v unavailable | head -1)"; fi
-  UDID="$(printf '%s\n' "$LINE" | sed -E 's/.*\(([A-F0-9-]+)\).*/\1/')"
-fi
+BUNDLE="com.thenostalgiapro.shelf"
 
-echo "Simulator $UDID"
+echo "Boot $UDID"
 xcrun simctl boot "$UDID" || true
 xcrun simctl bootstatus "$UDID" -b
-# Hide the software keyboard and the scroll indicator so screenshots show the page.
-xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 || true
-
 xcrun simctl install "$UDID" "$APP"
-xcrun simctl terminate "$UDID" com.thenostalgiapro.shelf || true
-xcrun simctl launch "$UDID" com.thenostalgiapro.shelf
+xcrun simctl terminate "$UDID" "$BUNDLE" || true
 
-REC="$OUT/tour.mp4"
-xcrun simctl io "$UDID" recordVideo --codec h264 --force "$REC" &
-REC_PID=$!
-cleanup() {
-  if kill -0 "$REC_PID" 2>/dev/null; then
-    kill -INT "$REC_PID" || true
-    wait "$REC_PID" || true
-  fi
-  sudo pfctl -d >/dev/null 2>&1 || true
-}
-trap cleanup EXIT
+echo "Launch $BUNDLE"
+xcrun simctl launch "$UDID" "$BUNDLE"
 
-sleep 6
-xcrun simctl io "$UDID" screenshot "$OUT/01-arcade.png"
-
-open_route() {
-  xcrun simctl openurl "$UDID" "$1"
-  sleep "${2:-3}"
+latest_load() {
+  xcrun simctl spawn "$UDID" log show --last 30s --style compact 2>/dev/null | grep "ShelfShell loaded" | tail -1 || true
 }
 
-open_route "nostalgiapro://game/shelf-links" 5
-xcrun simctl io "$UDID" screenshot "$OUT/02-arcade-game.png"
-open_route "nostalgiapro://shelf" 4
-xcrun simctl io "$UDID" screenshot "$OUT/03-shelf.png"
-open_route "nostalgiapro://lists" 4
-xcrun simctl io "$UDID" screenshot "$OUT/04-lists.png"
-open_route "nostalgiapro://demo" 4
-xcrun simctl io "$UDID" screenshot "$OUT/05-demo.png"
-open_route "nostalgiapro://anniversaries" 3
-xcrun simctl io "$UDID" screenshot "$OUT/07-anniversaries.png"
+wait_loaded() {
+  local needle="$1"
+  local i line=""
+  for i in $(seq 1 50); do
+    line="$(latest_load)"
+    case "$line" in
+      *offline.html*)
+        echo "Offline fallback while waiting for $needle"
+        echo "$line"
+        return 1
+        ;;
+      *"$needle"*)
+        echo "ready $line"
+        return 0
+        ;;
+    esac
+    sleep 1
+  done
+  echo "Timed out waiting for $needle. Last: ${line:-none}"
+  xcrun simctl spawn "$UDID" log show --last 30s --style compact 2>/dev/null | grep "ShelfShell" || true
+  return 1
+}
 
-echo "Blocking outbound network for the airplane-mode pass"
-sudo pfctl -e || true
-sudo pfctl -f - <<'EOF'
-set block-policy drop
-block drop out proto { tcp, udp } from any to any
-pass out quick on lo0 all
-pass out proto { tcp, udp } from any to 127.0.0.0/8
-pass out proto { tcp, udp } from any to ::1
-EOF
+shot() {
+  local name="$1"
+  xcrun simctl io "$UDID" screenshot "$OUT/$name"
+  echo "saved $name"
+}
 
-xcrun simctl terminate "$UDID" com.thenostalgiapro.shelf || true
-sleep 1
-xcrun simctl launch "$UDID" com.thenostalgiapro.shelf
-sleep 6
-xcrun simctl io "$UDID" screenshot "$OUT/08-offline-arcade.png"
-open_route "nostalgiapro://shelf" 4
-xcrun simctl io "$UDID" screenshot "$OUT/09-offline-shelf.png"
-open_route "nostalgiapro://lists" 3
-xcrun simctl io "$UDID" screenshot "$OUT/10-offline-lists.png"
-open_route "nostalgiapro://onthisday" 3
-xcrun simctl io "$UDID" screenshot "$OUT/11-offline-onthisday.png"
-open_route "nostalgiapro://anniversaries" 3
-xcrun simctl io "$UDID" screenshot "$OUT/13-offline-anniversaries.png"
+wait_loaded "/arcade/"
+shot "01-arcade.png"
 
-sudo pfctl -d || true
-sleep 1
-kill -INT "$REC_PID" || true
-wait "$REC_PID" || true
-REC_PID=""
+xcrun simctl openurl "$UDID" "nostalgiapro://shelf"
+wait_loaded "/index.html"
+shot "02-shelf.png"
 
-xcrun simctl spawn "$UDID" log show --last 3m --style compact 2>/dev/null | grep "ShelfShell loaded" | tee "$OUT/load-log.txt" || true
-echo "Captured media in $OUT"
+xcrun simctl openurl "$UDID" "nostalgiapro://lists"
+wait_loaded "/lists.html"
+shot "03-lists.png"
+
+xcrun simctl openurl "$UDID" "nostalgiapro://demo"
+wait_loaded "/play/"
+shot "04-demo.png"
+
 ls -lh "$OUT"

@@ -20,7 +20,8 @@ const checks = [
   ["play/js/game.js", /HIDE_STORE/, "demo title screen skips the buy line"],
   ["play/js/intro.js", /hideStore/, "demo ending skips the buy button"],
   ["ios-app/capacitor.config.json", /com\.thenostalgiapro\.shelf/, "bundle id matches Android"],
-  ["ios-app/capacitor.config.json", /arcade\/index\.html/, "first page is the arcade"],
+  ["ios-app/ios/App/App/CapacitorView.swift", /\/arcade\/index\.html/, "iOS opens the arcade"],
+  ["ios-app/android/app/src/main/java/com/thenostalgiapro/shelf/MainActivity.java", /loadLocal\("\/index\.html"\)/, "Android shelf route is the bundled home page"],
   ["ios-app/capacitor.config.json", /NostalgiaProShelf/, "user agent token is set"],
 ];
 

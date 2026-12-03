@@ -125,6 +125,7 @@ public class MainActivity extends BridgeActivity {
         column.addView(tabs);
 
         parent.addView(column);
+        webView.post(() -> loadLocal("/arcade/index.html"));
         ViewCompat.setOnApplyWindowInsetsListener(column, (view, insets) -> {
             Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             view.setPadding(0, bars.top, 0, bars.bottom);
@@ -157,6 +158,10 @@ public class MainActivity extends BridgeActivity {
     }
 
     private void syncTab(String url) {
+        if (url.contains("offline.html")) {
+            Log.i("ShelfShell", "error " + url);
+            return;
+        }
         int id = 0;
         String title = "Arcade";
         if (url.contains("/play")) {
