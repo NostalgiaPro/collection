@@ -2,15 +2,14 @@
 # Boot an iPhone simulator, install the unsigned debug app, and capture the
 # core flows plus an airplane-mode pass. Safe to re-run on a macOS runner.
 # Manual equivalent, if this script is too fragile on a given image:
-#   1. Open ios-app/ios/App/App.xcworkspace in Xcode 26.
+#   1. Open ios-app/ios/App/App.xcodeproj in Xcode 26.
 #   2. Pick an iPhone simulator (iOS 16 or newer; the project targets iOS 16).
 #   3. Run the App scheme. The first screen is Arcade, under a native tab bar.
-#   4. Visit Shelf, Daily Shelf, Lists, and Demo from the tab bar.
+#   4. Visit Shelf, Lists, and Demo from the tab bar.
 #   5. Open a game from Arcade and tap to start.
-#   6. Turn on Airplane Mode in the Simulator and open Shelf, Lists, Daily Shelf,
-#      Anniversaries, and On This Day. Those pages are in the app bundle.
-#   7. Long-press the icon for Arcade, Daily Shelf, and Shelf quick actions.
-#   8. Tap the share button on a list, Daily Shelf, or a game page.
+#   6. Turn on Airplane Mode and open Shelf, Lists, Anniversaries, and On This Day.
+#   7. Long-press the icon for Arcade and Shelf.
+#   8. Tap the share button on a list or a game page.
 set -euo pipefail
 
 UDID="${1:-}"
@@ -65,12 +64,10 @@ open_route "nostalgiapro://game/shelf-links" 5
 xcrun simctl io "$UDID" screenshot "$OUT/02-arcade-game.png"
 open_route "nostalgiapro://shelf" 4
 xcrun simctl io "$UDID" screenshot "$OUT/03-shelf.png"
-open_route "nostalgiapro://daily" 4
-xcrun simctl io "$UDID" screenshot "$OUT/04-daily.png"
 open_route "nostalgiapro://lists" 4
-xcrun simctl io "$UDID" screenshot "$OUT/05-lists.png"
+xcrun simctl io "$UDID" screenshot "$OUT/04-lists.png"
 open_route "nostalgiapro://demo" 4
-xcrun simctl io "$UDID" screenshot "$OUT/06-demo.png"
+xcrun simctl io "$UDID" screenshot "$OUT/05-demo.png"
 open_route "nostalgiapro://anniversaries" 3
 xcrun simctl io "$UDID" screenshot "$OUT/07-anniversaries.png"
 
@@ -93,10 +90,8 @@ open_route "nostalgiapro://shelf" 4
 xcrun simctl io "$UDID" screenshot "$OUT/09-offline-shelf.png"
 open_route "nostalgiapro://lists" 3
 xcrun simctl io "$UDID" screenshot "$OUT/10-offline-lists.png"
-open_route "nostalgiapro://daily" 3
-xcrun simctl io "$UDID" screenshot "$OUT/11-offline-daily.png"
 open_route "nostalgiapro://onthisday" 3
-xcrun simctl io "$UDID" screenshot "$OUT/12-offline-onthisday.png"
+xcrun simctl io "$UDID" screenshot "$OUT/11-offline-onthisday.png"
 open_route "nostalgiapro://anniversaries" 3
 xcrun simctl io "$UDID" screenshot "$OUT/13-offline-anniversaries.png"
 

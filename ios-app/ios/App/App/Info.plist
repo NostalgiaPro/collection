@@ -54,14 +54,6 @@
 		</dict>
 		<dict>
 			<key>UIApplicationShortcutItemIconSymbolName</key>
-			<string>calendar</string>
-			<key>UIApplicationShortcutItemTitle</key>
-			<string>Daily Shelf</string>
-			<key>UIApplicationShortcutItemType</key>
-			<string>com.thenostalgiapro.shelf.daily</string>
-		</dict>
-		<dict>
-			<key>UIApplicationShortcutItemIconSymbolName</key>
 			<string>square.stack.3d.up.fill</string>
 			<key>UIApplicationShortcutItemTitle</key>
 			<string>Shelf</string>

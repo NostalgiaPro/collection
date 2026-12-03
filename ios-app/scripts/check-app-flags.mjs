@@ -44,6 +44,24 @@ if (plist.includes("UIInterfaceOrientationLandscapeLeft")) {
   console.error("Info.plist still allows landscape; v1 is portrait iPhone");
   failed += 1;
 }
+if (plist.includes("Daily Shelf")) {
+  console.error("Info.plist still has a Daily Shelf quick action");
+  failed += 1;
+}
+const gradle = read("ios-app/android/app/build.gradle");
+if (!gradle.includes("versionCode 102")) {
+  console.error("Android versionCode must be 102, above the Play release 101");
+  failed += 1;
+}
+if (!gradle.includes('applicationId "com.thenostalgiapro.shelf"')) {
+  console.error("Android applicationId is not com.thenostalgiapro.shelf");
+  failed += 1;
+}
+const activity = read("ios-app/android/app/src/main/java/com/thenostalgiapro/shelf/MainActivity.java");
+if (activity.includes("Daily Shelf") || activity.includes('loadLocal("/daily.html")')) {
+  console.error("Android shell still opens Daily Shelf");
+  failed += 1;
+}
 
 const pbx = read("ios-app/ios/App/App.xcodeproj/project.pbxproj");
 if (!pbx.includes("com.thenostalgiapro.shelf")) {

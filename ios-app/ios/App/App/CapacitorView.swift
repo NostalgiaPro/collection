@@ -16,13 +16,12 @@ enum ShelfChrome {
 }
 
 enum ShelfTab: Int, CaseIterable {
-    case arcade, shelf, daily, lists, demo
+    case arcade, shelf, lists, demo
 
     var path: String {
         switch self {
         case .arcade: return "/arcade/index.html"
         case .shelf: return "/index.html"
-        case .daily: return "/daily.html"
         case .lists: return "/lists.html"
         case .demo: return "/play/index.html"
         }
@@ -32,7 +31,6 @@ enum ShelfTab: Int, CaseIterable {
         switch self {
         case .arcade: return "Arcade"
         case .shelf: return "Shelf"
-        case .daily: return "Daily Shelf"
         case .lists: return "Lists"
         case .demo: return "Demo"
         }
@@ -42,7 +40,6 @@ enum ShelfTab: Int, CaseIterable {
         switch self {
         case .arcade: return "gamecontroller.fill"
         case .shelf: return "square.stack.3d.up.fill"
-        case .daily: return "calendar"
         case .lists: return "list.bullet.rectangle"
         case .demo: return "play.rectangle.fill"
         }
@@ -52,7 +49,6 @@ enum ShelfTab: Int, CaseIterable {
         let p = path.lowercased()
         if p.hasPrefix("/arcade") { return .arcade }
         if p.hasPrefix("/play") { return .demo }
-        if p == "/daily.html" || p.hasPrefix("/daily") { return .daily }
         if p == "/lists.html" || p == "/reviews.html" || p == "/rankings.html" || p == "/rank.html" || p == "/overrated.html" {
             return .lists
         }
@@ -76,7 +72,6 @@ enum ShelfRoutes {
         switch host {
         case "arcade": return "/arcade/index.html"
         case "shelf": return "/index.html"
-        case "daily": return "/daily.html"
         case "lists": return "/lists.html"
         case "demo": return "/play/index.html"
         case "anniversaries": return "/anniversaries.html"
@@ -94,7 +89,6 @@ enum ShelfRoutes {
     static func path(for shortcut: UIApplicationShortcutItem) -> String? {
         switch shortcut.type {
         case "com.thenostalgiapro.shelf.arcade": return "/arcade/index.html"
-        case "com.thenostalgiapro.shelf.daily": return "/daily.html"
         case "com.thenostalgiapro.shelf.shelf": return "/index.html"
         default: return nil
         }
@@ -312,6 +306,10 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
         if !main && action.targetFrame != nil {
             return false
         }
+        if isRetired(url) {
+            loadLocal("/index.html")
+            return true
+        }
         if scheme == "nostalgiapro" {
             if let path = ShelfRoutes.path(for: url) { loadLocal(path) }
             return true
@@ -345,6 +343,11 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
             lightHaptic.impactOccurred()
             lightHaptic.prepare()
         }
+    }
+
+    private func isRetired(_ url: URL) -> Bool {
+        let path = url.path.lowercased()
+        return path.contains("daily.html") || path.hasSuffix("/data/daily.json") || path.hasSuffix("/daily.json")
     }
 
     private func isDonate(_ url: URL) -> Bool {
@@ -535,7 +538,7 @@ enum ShelfUserScript {
       var root = document.documentElement;
       root.classList.add("np-twa", "np-ios-app");
       var css = document.createElement("style");
-      css.textContent = "html.np-twa [data-donate],html.np-twa a[href*='/pages/donate'],html.np-ios-app a[href*='itch.io']{display:none!important}";
+      css.textContent = "html.np-twa [data-donate],html.np-twa a[href*='/pages/donate'],html.np-ios-app a[href*='itch.io'],a[href*='daily.html'],.ht-daily,.ht-act-daily{display:none!important}";
       root.appendChild(css);
       try {
         if (navigator.serviceWorker) {
@@ -576,6 +579,8 @@ enum ShelfUserScript {
         }
         var donate = node.querySelectorAll("[data-donate], a[href*='/pages/donate']");
         for (var j = 0; j < donate.length; j++) donate[j].hidden = true;
+        var daily = node.querySelectorAll("a[href*='daily.html'], .ht-daily, .ht-act-daily");
+        for (var d = 0; d < daily.length; d++) daily[d].remove();
       }
       document.addEventListener("DOMContentLoaded", function () { scrub(document); });
       try {

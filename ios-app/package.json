@@ -9,6 +9,7 @@
     "check": "node scripts/check-app-flags.mjs"
   },
   "dependencies": {
+    "@capacitor/android": "^9.0.0",
     "@capacitor/app": "^9.0.2",
     "@capacitor/cli": "^9.0.0",
     "@capacitor/core": "^9.0.0",

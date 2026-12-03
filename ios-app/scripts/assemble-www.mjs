@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -51,6 +51,39 @@ function statExists(p) {
 
 dropLegacy(path.join(www, "arcade"));
 cpSync(path.join(appRoot, "overlay", "offline.html"), path.join(www, "offline.html"));
+cpSync(path.join(appRoot, "overlay", "np-app.js"), path.join(www, "np-app.js"));
+
+for (const rel of ["daily.html", "data/daily.json"]) {
+  rmSync(path.join(www, rel), { force: true });
+}
+
+const hubPath = path.join(www, "arcade/hub-v2.js");
+const hub = readFileSync(hubPath, "utf8").replace(
+  /\n\s*\{"slug": "daily-shelf"[\s\S]*?"href": "\/daily\.html"\}/,
+  "",
+);
+if (hub.includes("daily-shelf")) {
+  console.error("Arcade hub still lists Daily Shelf");
+  process.exit(1);
+}
+writeFileSync(hubPath, hub);
+
+function injectAppScript(dir) {
+  for (const name of readdirSync(dir)) {
+    const full = path.join(dir, name);
+    const st = statSync(full);
+    if (st.isDirectory()) {
+      injectAppScript(full);
+      continue;
+    }
+    if (!name.endsWith(".html")) continue;
+    const html = readFileSync(full, "utf8");
+    if (html.includes("/np-app.js")) continue;
+    const next = html.replace(/<head([^>]*)>/i, '<head$1><script src="/np-app.js"></script>');
+    if (next !== html) writeFileSync(full, next);
+  }
+}
+injectAppScript(www);
 
 function measure(dir) {
   let files = 0;
@@ -73,8 +106,8 @@ function measure(dir) {
 const size = measure(www);
 const required = [
   "index.html",
-  "daily.html",
   "lists.html",
+  "np-app.js",
   "reviews.html",
   "anniversaries.html",
   "onthisday.html",
@@ -94,12 +127,18 @@ if (missing.length) {
   console.error("Bundle is missing:", missing.join(", "));
   process.exit(1);
 }
+for (const rel of ["daily.html", "data/daily.json"]) {
+  if (statExists(path.join(www, rel))) {
+    console.error("Bundle still contains", rel);
+    process.exit(1);
+  }
+}
 
 const info = {
   files: size.files,
   bytes: size.bytes,
   megabytes: Math.round((size.bytes / 1024 / 1024) * 10) / 10,
-  note: "Shelf, lists, dates, arcade games, demo, and photos are copied into the app. Test builds and legacy arcade copies are left out.",
+  note: "Shelf, lists, dates, arcade games, demo, and photos are copied into the app. Daily Shelf is omitted. Test builds and legacy arcade copies are left out.",
 };
 writeFileSync(path.join(www, "bundle-info.json"), JSON.stringify(info, null, 2));
 console.log(`Assembled ${info.files} files, ${info.megabytes} MB -> ${www}`);

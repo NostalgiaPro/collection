@@ -1,24 +1,25 @@
-name: iOS Simulator
+name: Native apps
 
-# Unsigned iPhone simulator build for Nostalgia Pro: Retro Arcade.
-# No certificates, profiles, or App Store Connect keys.
-# Xcode 26 is required for a later App Store upload. The app still targets iOS 16.
+# Unsigned iPhone simulator build and a debug Android APK.
+# No certificates, profiles, or keystores are created or stored here.
+# The Play upload key stays on the owner's machine. Release signing reads
+# ANDROID_KEYSTORE_PATH, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS,
+# and ANDROID_KEY_PASSWORD when those are present.
 
 on:
   workflow_dispatch:
   pull_request:
   push:
-    branches: [main]
 
 concurrency:
-  group: ios-simulator-${{ github.ref }}
+  group: native-apps-${{ github.event.pull_request.head.sha || github.sha }}
   cancel-in-progress: true
 
 permissions:
   contents: read
 
 jobs:
-  simulator:
+  ios:
     runs-on: macos-26
     timeout-minutes: 45
     steps:
@@ -86,10 +87,6 @@ jobs:
             cp -R "$DSYM" "$RUNNER_TEMP/simulator-zip/App.app.dSYM"
           fi
           /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist"
-          /usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' "$APP/Info.plist"
-          /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist"
-          /usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist"
-          /usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$APP/Info.plist"
 
       - name: Upload simulator app
         uses: actions/upload-artifact@v4
@@ -111,4 +108,109 @@ jobs:
         with:
           name: NostalgiaPro-RetroArcade-simulator-media
           path: ${{ runner.temp }}/simulator-media/
+          if-no-files-found: warn
+
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Use Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: ios-app/package-lock.json
+
+      - name: Use Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Capacitor
+        working-directory: ios-app
+        run: npm ci
+
+      - name: Check app flags
+        working-directory: ios-app
+        run: node scripts/check-app-flags.mjs
+
+      - name: Assemble bundled site
+        working-directory: ios-app
+        run: node scripts/assemble-www.mjs
+
+      - name: Sync Android project
+        working-directory: ios-app
+        run: npx cap sync android
+
+      - name: Build debug APK
+        working-directory: ios-app/android
+        run: |
+          set -euo pipefail
+          chmod +x ./gradlew
+          yes | sdkmanager --licenses >/dev/null || true
+          ./gradlew assembleDebug --stacktrace
+          test -f app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: NostalgiaPro-RetroArcade-android-debug
+          path: ios-app/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+
+      - name: Capture emulator screenshots
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-options: -no-snapshot -no-audio -no-boot-anim -gpu swiftshader_indirect
+          script: |
+            set -euo pipefail
+            OUT="$RUNNER_TEMP/android-media"
+            mkdir -p "$OUT"
+            adb install -r ios-app/android/app/build/outputs/apk/debug/app-debug.apk
+            adb shell am start -n com.thenostalgiapro.shelf/.MainActivity
+            sleep 15
+            adb exec-out screencap -p > "$OUT/01-arcade.png"
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://game/shelf-links"
+            sleep 6
+            adb exec-out screencap -p > "$OUT/02-arcade-game.png"
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://shelf"
+            sleep 5
+            adb exec-out screencap -p > "$OUT/03-shelf.png"
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://lists"
+            sleep 5
+            adb exec-out screencap -p > "$OUT/04-lists.png"
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://demo"
+            sleep 5
+            adb exec-out screencap -p > "$OUT/05-demo.png"
+            adb shell svc wifi disable || true
+            adb shell svc data disable || true
+            adb shell am force-stop com.thenostalgiapro.shelf
+            adb shell am start -n com.thenostalgiapro.shelf/.MainActivity
+            sleep 12
+            adb exec-out screencap -p > "$OUT/06-offline-arcade.png"
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://shelf"
+            sleep 5
+            adb exec-out screencap -p > "$OUT/07-offline-shelf.png"
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://lists"
+            sleep 5
+            adb exec-out screencap -p > "$OUT/08-offline-lists.png"
+            ls -lh "$OUT"
+
+      - name: Upload emulator media
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: NostalgiaPro-RetroArcade-android-media
+          path: ${{ runner.temp }}/android-media/
           if-no-files-found: warn
