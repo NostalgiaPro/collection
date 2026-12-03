@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-02T11:15:03Z",
+ "updated": "2026-12-03T15:16:55Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
  },
  "youtube": [
+  {
+   "id": "YTEHGHN_Rpw",
+   "kind": "video",
+   "title": "Super Mario Bros. – Super Mario All-Stars (SNES)",
+   "url": "https://www.youtube.com/watch?v=YTEHGHN_Rpw",
+   "thumb": "https://i.ytimg.com/vi/YTEHGHN_Rpw/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/YTEHGHN_Rpw/hqdefault.jpg",
+   "published": "2026-12-02T16:00:10Z"
+  },
   {
    "id": "ocOzdyNzGQo",
    "kind": "video",
@@ -51,117 +60,108 @@
    "published": "2026-11-27T20:00:34Z"
   },
   {
-   "id": "O4Bbzxb26WI",
-   "kind": "video",
-   "title": "Madden NFL 94 on a real SNES and CRT",
-   "url": "https://www.youtube.com/watch?v=O4Bbzxb26WI",
-   "thumb": "https://i.ytimg.com/vi/O4Bbzxb26WI/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/O4Bbzxb26WI/hqdefault.jpg",
-   "published": "2026-11-26T20:00:02Z"
+   "id": "OKuhnqeSsrQ",
+   "kind": "short",
+   "title": "California Speed",
+   "url": "https://www.youtube.com/shorts/OKuhnqeSsrQ",
+   "thumb": "https://i.ytimg.com/vi/OKuhnqeSsrQ/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/OKuhnqeSsrQ/hqdefault.jpg",
+   "published": "2026-12-03T05:30:35Z"
   },
   {
-   "id": "ZRHHY77NnPw",
+   "id": "j69wrlIC0Xs",
    "kind": "short",
-   "title": "1080° rider select inside the lodge on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/ZRHHY77NnPw",
-   "thumb": "https://i.ytimg.com/vi/ZRHHY77NnPw/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/ZRHHY77NnPw/hqdefault.jpg",
-   "published": "2026-12-02T05:30:16Z"
+   "title": "Duke Nukem Zero Hour opens in Nevada on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/j69wrlIC0Xs",
+   "thumb": "https://i.ytimg.com/vi/j69wrlIC0Xs/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/j69wrlIC0Xs/hqdefault.jpg",
+   "published": "2026-12-03T01:00:17Z"
   },
   {
-   "id": "gaPkhl1p0DY",
+   "id": "UP_9Ewym7qg",
    "kind": "short",
-   "title": "Mario is Missing on a real SNES and CRT",
-   "url": "https://www.youtube.com/shorts/gaPkhl1p0DY",
-   "thumb": "https://i.ytimg.com/vi/gaPkhl1p0DY/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/gaPkhl1p0DY/hqdefault.jpg",
-   "published": "2026-12-01T22:00:04Z"
+   "title": "Contra, my boxed NES copy",
+   "url": "https://www.youtube.com/shorts/UP_9Ewym7qg",
+   "thumb": "https://i.ytimg.com/vi/UP_9Ewym7qg/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/UP_9Ewym7qg/hqdefault.jpg",
+   "published": "2026-12-02T23:30:02Z"
   },
   {
-   "id": "LdwkXYdyVdg",
+   "id": "d9E9dWTDbKw",
    "kind": "short",
-   "title": "NARC, cart in to the first street",
-   "url": "https://www.youtube.com/shorts/LdwkXYdyVdg",
-   "thumb": "https://i.ytimg.com/vi/LdwkXYdyVdg/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/LdwkXYdyVdg/hqdefault.jpg",
-   "published": "2026-12-01T20:30:16Z"
+   "title": "WCW Mayhem, the Blockbuster cart in to the title on my N64",
+   "url": "https://www.youtube.com/shorts/d9E9dWTDbKw",
+   "thumb": "https://i.ytimg.com/vi/d9E9dWTDbKw/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/d9E9dWTDbKw/hqdefault.jpg",
+   "published": "2026-12-02T22:00:32Z"
   },
   {
-   "id": "5bg4Ow8p7yI",
+   "id": "62j_roRaiOU",
    "kind": "short",
-   "title": "Super Mario 64, cart in on my N64",
-   "url": "https://www.youtube.com/shorts/5bg4Ow8p7yI",
-   "thumb": "https://i.ytimg.com/vi/5bg4Ow8p7yI/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/5bg4Ow8p7yI/hqdefault.jpg",
-   "published": "2026-11-30T20:30:12Z"
+   "title": "Podracing in Star Wars: Episode I: Racer on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/62j_roRaiOU",
+   "thumb": "https://i.ytimg.com/vi/62j_roRaiOU/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/62j_roRaiOU/hqdefault.jpg",
+   "published": "2026-12-02T20:30:39Z"
   },
   {
-   "id": "_2KJ_rZnbgk",
+   "id": "VykT5DP-2pE",
    "kind": "short",
-   "title": "Army Men: Sarge's Heroes (N64)",
-   "url": "https://www.youtube.com/shorts/_2KJ_rZnbgk",
-   "thumb": "https://i.ytimg.com/vi/_2KJ_rZnbgk/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/_2KJ_rZnbgk/hqdefault.jpg",
-   "published": "2026-11-30T17:30:05Z"
-  },
-  {
-   "id": "Rh-WDe8fWKk",
-   "kind": "short",
-   "title": "Doom on a real SNES and CRT",
-   "url": "https://www.youtube.com/shorts/Rh-WDe8fWKk",
-   "thumb": "https://i.ytimg.com/vi/Rh-WDe8fWKk/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/Rh-WDe8fWKk/hqdefault.jpg",
-   "published": "2026-11-30T04:00:17Z"
+   "title": "Driving Diddy around the island hub on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/VykT5DP-2pE",
+   "thumb": "https://i.ytimg.com/vi/VykT5DP-2pE/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/VykT5DP-2pE/hqdefault.jpg",
+   "published": "2026-12-02T19:00:17Z"
   }
  ],
  "tiktok": [
   {
+   "id": "7714872043296083214",
+   "title": "This one's in the shop now. Insert Coin to Continue tee, $25. Shop link's in my bio if you want one.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714872043296083214",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owuEuEgDABFCjYcFfdWrHBAfIKQs1IIvXerAck~tplv-tiktokx-origin.image?dr=9636&x-expires=1796482800&x-signature=spDY1%2FNTuLoupq5KOqwLcbu81iQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796482800,
+   "published": "2026-12-03T00:43:43Z"
+  },
+  {
+   "id": "7714776018040392973",
+   "title": "College Slam on the SNES, boxed copy from 1996, on a real CRT. I post retro games on real hardware every day, so follow if that's your thing.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714776018040392973",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIqgdWfXIV0MAL0gjCkQ6AHxqrTICaGBEQfer9~tplv-tiktokx-origin.image?dr=9636&x-expires=1796482800&x-signature=jtYBmTMcPNc5kHeAKhNLZvcW29Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796482800,
+   "published": "2026-12-02T18:31:05Z"
+  },
+  {
+   "id": "7714591145845607693",
+   "title": "Carts going into a real NES, SNES and N64. Just the clicks. I post retro games on real hardware and CRTs every day, so follow if that's your thing.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714591145845607693",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oUkCHJNAw3PGIOhXCVYreLebETHLfdIWAgIgKo~tplv-tiktokx-origin.image?dr=9636&x-expires=1796482800&x-signature=GwAMUN8NSPZJ5R%2FKL6rjGB0UTKQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796482800,
+   "published": "2026-12-02T06:33:42Z"
+  },
+  {
    "id": "7714536525991660830",
    "title": "Donkey Kong 64 – Nintendo 64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714536525991660830",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8NqaAlw47gSYoA9AIPUIIodDuviO5iiS7Bia~tplv-tiktokx-origin.image?dr=9636&x-expires=1796382000&x-signature=CVWiWnk4ZmUgnos2PBcdM7fv%2FPk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796382000,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8NqaAlw47gSYoA9AIPUIIodDuviO5iiS7Bia~tplv-tiktokx-origin.image?dr=9636&x-expires=1796482800&x-signature=DlWFlzzrAuncU4I7t02ge%2FywI9I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796482800,
    "published": "2026-12-02T03:01:44Z"
   },
   {
-   "id": "7714070059060120846",
-   "title": "The Nostalgia Pro merch. https://nostalgiapro-shop.fourthwall.com/",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714070059060120846",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0OfeFG2Ae2rrDliQywHm5E5gQEEGWukABCbQQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796382000&x-signature=Ikq%2B0%2BOWLHzLgcBhKyBRmXW%2FmY0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796382000,
-   "published": "2026-11-30T20:51:37Z"
+   "id": "7713803974851251487",
+   "title": "GoldenEye 007 on a real N64 and CRT",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713803974851251487",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYBCsBA8aZe3fwgeQfifrDSYVfYOTAeCiIDf7QD~tplv-tiktokx-origin.image?dr=9636&x-expires=1796482800&x-signature=HIwQPDoGVlTWfhdMiomJWoeL%2BT0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796482800,
+   "published": "2026-11-30T03:39:04Z"
   },
   {
-   "id": "7714067891527748878",
-   "title": "The Nostalgia Pro merch. https://nostalgiapro-shop.fourthwall.com/",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714067891527748878",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYABbFaKfGxfDvMOrfkC7EE0AkEyHgEQxWDTQm~tplv-tiktokx-origin.image?dr=9636&x-expires=1796382000&x-signature=73AgBc5sZ7EH%2FHjbc4rn5IR%2Bvzc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796382000,
-   "published": "2026-11-30T20:43:12Z"
-  },
-  {
-   "id": "7713816951172156685",
-   "title": "Predator on a real NES and CRT. Activision, 1989.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713816951172156685",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMuDDfsXCEMSQ8eDmCrgFBJZQmVPAmbMYDXIKa~tplv-tiktokx-origin.image?dr=9636&x-expires=1796382000&x-signature=OhhSCQAmm26WtP70MtcsnniHvo8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796382000,
-   "published": "2026-11-30T04:29:25Z"
-  },
-  {
-   "id": "7713801294258900238",
-   "title": "Army Men: Sarge's Heroes on a real N64 and CRT",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713801294258900238",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIPRCetbGHgWLrhEPZI2deQwGCkQ7e4AJwrwqA~tplv-tiktokx-origin.image?dr=9636&x-expires=1796382000&x-signature=%2BJvgZf2fsZ%2Fk9BSVg5kmZfAYg6E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796382000,
-   "published": "2026-11-30T03:28:40Z"
-  },
-  {
-   "id": "7713800964435627278",
-   "title": "Captain America and the Avengers on a real SNES and CRT. Data East arcade port, released 1993.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713800964435627278",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owKBiACInBythsZMIBmTif9mp7hR1IADCBTKw8~tplv-tiktokx-origin.image?dr=9636&x-expires=1796382000&x-signature=lQt1XBHhTojmaYea29GXm%2FbzDow%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796382000,
-   "published": "2026-11-30T03:27:23Z"
+   "id": "7713803292991638815",
+   "title": "Star Wars Episode I: Racer on a real N64 and CRT. LucasArts, 1999.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713803292991638815",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oseMqdgDfAIxz8I5BDVrc1BA7EDSFC2yMOUI91~tplv-tiktokx-origin.image?dr=9636&x-expires=1796482800&x-signature=hK68HYwGVtpE1oOrxsTQ4iDbdSM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1796482800,
+   "published": "2026-11-30T03:36:25Z"
   }
  ]
 }
