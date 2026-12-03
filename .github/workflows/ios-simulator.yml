@@ -123,15 +123,15 @@ jobs:
           set -x
           mkdir -p "$RUNNER_TEMP/rec"
           APP="$(find ios/build/Build/Products -name 'App.app' -type d | head -1)"
-          LINE="$(xcrun simctl list devices available | grep -F 'iPhone 17 Pro (' | head -1)"
-          UDID="$(printf '%s\n' "$LINE" | sed -E 's/.*\(([A-F0-9-]{36})\).*/\1/')"
+          UDID="$(xcrun simctl create np-review-26-5 'iPhone 17 Pro' com.apple.CoreSimulator.SimRuntime.iOS-26-5)"
+          LINE="np-review-26-5 iPhone 17 Pro on iOS 26.5 ($UDID)"
           brew install xcodegen
           (cd uitest && xcodegen generate)
           xcodebuild build-for-testing -project uitest/ReviewUITests.xcodeproj -scheme ReviewUITests \
             -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/uitest-dd" CODE_SIGNING_ALLOWED=NO > "$RUNNER_TEMP/rec/build-for-testing.log" 2>&1 || { tail -50 "$RUNNER_TEMP/rec/build-for-testing.log"; exit 1; }
           xcrun simctl boot "$UDID" || true
           xcrun simctl bootstatus "$UDID" -b
-          xcrun simctl list devices | tee "$RUNNER_TEMP/rec/devices.txt"
+          xcrun simctl list devices booted | tee "$RUNNER_TEMP/rec/devices.txt"
           xcrun simctl list runtimes | tee "$RUNNER_TEMP/rec/runtimes.txt"
           xcrun simctl install "$UDID" "$APP"
           xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 || true
@@ -148,6 +148,7 @@ jobs:
           kill -INT "$REC"; wait "$REC" 2>/dev/null
           sleep 2
           echo "$LINE" > "$RUNNER_TEMP/rec/device.txt"
+          mkdir -p "$RUNNER_TEMP/rec/shots"; cp /tmp/np_shots/* "$RUNNER_TEMP/rec/shots/" || true
           ls -lh "$RUNNER_TEMP/rec"; grep -E "STEP|Test (Case|Suite)|error:" "$RUNNER_TEMP/rec/test.log" | head -50
           exit 0
       - uses: actions/upload-artifact@v4
