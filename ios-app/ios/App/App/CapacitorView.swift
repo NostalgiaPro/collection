@@ -158,6 +158,7 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
         if !didOpenArcade {
             didOpenArcade = true
             NSLog("ShelfShell started")
+            print("ShelfShell started")
             loadLocal("/arcade/index.html")
         }
     }
@@ -291,6 +292,7 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
         let path = webView.url?.path ?? ""
         if path.contains("offline.html") {
             NSLog("ShelfShell error %@", path)
+            print("ShelfShell error \(path)")
             return
         }
         if let tab = ShelfTab.matching(path: path) {
@@ -298,7 +300,9 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
             tabBar.selectedItem = tabBar.items?.first { $0.tag == tab.rawValue }
         }
         navItem.leftBarButtonItem = webView.canGoBack ? backItem : nil
-        NSLog("ShelfShell loaded %@", path.isEmpty ? "/" : path)
+        let shown = path.isEmpty ? "/" : path
+        NSLog("ShelfShell loaded %@", shown)
+        print("ShelfShell loaded \(shown)")
         hideSplash()
     }
 

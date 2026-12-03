@@ -51,6 +51,7 @@ public class MainActivity extends BridgeActivity {
                 public void onPageLoaded(WebView view) {
                     String url = view.getUrl() == null ? "" : view.getUrl();
                     Log.i("ShelfShell", "loaded " + url);
+                    System.out.println("ShelfShell loaded " + url);
                     runOnUiThread(() -> syncTab(url));
                 }
             });
@@ -160,6 +161,7 @@ public class MainActivity extends BridgeActivity {
     private void syncTab(String url) {
         if (url.contains("offline.html")) {
             Log.i("ShelfShell", "error " + url);
+            System.out.println("ShelfShell error " + url);
             return;
         }
         int id = 0;
