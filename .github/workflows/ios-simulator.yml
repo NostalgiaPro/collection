@@ -186,43 +186,42 @@ jobs:
           cores: 2
           emulator-options: -no-snapshot-save -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect
           script: |
-            set -euo pipefail
-            OUT="$RUNNER_TEMP/android-media"
-            mkdir -p "$OUT"
+            set -eu
+            mkdir -p android-media
             adb install -r ios-app/android/app/build/outputs/apk/debug/app-debug.apk
             adb shell am start -n com.thenostalgiapro.shelf/.MainActivity
             sleep 15
-            adb exec-out screencap -p > "$OUT/01-arcade.png"
-            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://game/shelf-links"
+            adb exec-out screencap -p > android-media/01-arcade.png
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://game/shelf-links" -p com.thenostalgiapro.shelf
             sleep 6
-            adb exec-out screencap -p > "$OUT/02-arcade-game.png"
-            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://shelf"
+            adb exec-out screencap -p > android-media/02-arcade-game.png
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://shelf" -p com.thenostalgiapro.shelf
             sleep 5
-            adb exec-out screencap -p > "$OUT/03-shelf.png"
-            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://lists"
+            adb exec-out screencap -p > android-media/03-shelf.png
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://lists" -p com.thenostalgiapro.shelf
             sleep 5
-            adb exec-out screencap -p > "$OUT/04-lists.png"
-            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://demo"
+            adb exec-out screencap -p > android-media/04-lists.png
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://demo" -p com.thenostalgiapro.shelf
             sleep 5
-            adb exec-out screencap -p > "$OUT/05-demo.png"
+            adb exec-out screencap -p > android-media/05-demo.png
             adb shell svc wifi disable || true
             adb shell svc data disable || true
             adb shell am force-stop com.thenostalgiapro.shelf
             adb shell am start -n com.thenostalgiapro.shelf/.MainActivity
             sleep 12
-            adb exec-out screencap -p > "$OUT/06-offline-arcade.png"
-            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://shelf"
+            adb exec-out screencap -p > android-media/06-offline-arcade.png
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://shelf" -p com.thenostalgiapro.shelf
             sleep 5
-            adb exec-out screencap -p > "$OUT/07-offline-shelf.png"
-            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://lists"
+            adb exec-out screencap -p > android-media/07-offline-shelf.png
+            adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://lists" -p com.thenostalgiapro.shelf
             sleep 5
-            adb exec-out screencap -p > "$OUT/08-offline-lists.png"
-            ls -lh "$OUT"
+            adb exec-out screencap -p > android-media/08-offline-lists.png
+            ls -lh android-media
 
       - name: Upload emulator media
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: NostalgiaPro-RetroArcade-android-media
-          path: ${{ runner.temp }}/android-media/
+          path: android-media/
           if-no-files-found: warn

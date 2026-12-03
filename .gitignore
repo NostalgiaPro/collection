@@ -8,3 +8,4 @@ tools/.otd-cache
 ios-app/node_modules/
 ios-app/www/
 ios-app/ios/build/
+android-media/
