@@ -160,6 +160,11 @@ body:not(.npskin):not(.y1996) .links a{
   border-radius:0;
   box-shadow:3px 3px 0 #0B1533;
 }
+body:not(.npskin):not(.y1996) .mrB-tabs input:checked+label{
+  background:#A81622;
+  color:#F6E1C6;
+  border-color:#F6E1C6;
+}
 body:not(.npskin):not(.y1996) .navbtn:hover,
 body:not(.npskin):not(.y1996) .o1-pill:hover,
 body:not(.npskin):not(.y1996) .shelflink:hover{
