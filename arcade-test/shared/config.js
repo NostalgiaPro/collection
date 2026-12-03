@@ -6,13 +6,13 @@ window.NP_CONFIG = {
   // Paste the Fourthwall donations page URL here (see the brief, Appendix A).
   // While this still says "DONATE_URL", donate links fall back to the merch shop
   // so nothing on the live site points at a dead link.
-  DONATE_URL: "https://nostalgiapro-shop.fourthwall.com/pages/donate",
+  DONATE_URL: "https://shop.thenostalgiapro.com/pages/donate",
 
   // Test copy: no analytics here (the live /arcade/ has its own setup).
 
   SITE_URL: "https://thenostalgiapro.com/",
   COLLECTION_URL: "https://thenostalgiapro.com/",
-  MERCH_URL: "https://nostalgiapro-shop.fourthwall.com/",
+  MERCH_URL: "https://shop.thenostalgiapro.com/",
 
   // Inside the Android app every donate link is hidden. The check below catches
   // a Trusted Web Activity, a plain Android WebView, and any page opened with

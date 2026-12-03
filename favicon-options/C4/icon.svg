@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#081234"/>
+<circle cx="256" cy="256" r="224" fill="#f6e1c6"/>
+<circle cx="256" cy="256" r="214" fill="#f6e1c6" stroke="#a81622" stroke-width="22"/>
+<g transform="translate(256,256) scale(0.7) translate(-222.0,-160.0)">
+<g fill="#081234" stroke="#a81622" stroke-width="16" stroke-linejoin="miter" stroke-miterlimit="12" paint-order="stroke fill"><path d="M 0,0 H 54 L 122,172.65 V 0 H 176 V 320 H 122 L 54,147.35 V 320 H 0 Z"/>
+      <g transform="translate(264,0)"><path fill-rule="evenodd" d="M 0,0 H 54 A 126,126 0 0 1 54,252 V 320 H 0 Z
+      M 54,54 A 72,72 0 0 1 54,198 Z"/></g></g>
+</g></svg>

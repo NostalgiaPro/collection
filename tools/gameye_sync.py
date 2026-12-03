@@ -37,7 +37,7 @@ STATE_PATH = os.path.join(DATA, "gameye_sync_state.json")
 USERNAME = "thenostalgiapro"
 API = "https://www.gameye.app/api/user_collection_search/" + USERNAME
 UA = (
-    "NostalgiaProGameyeSync/1.0 (+https://thenostalgiapro.com; daily shelf sync)"
+    "NostalgiaProGameyeSync/1.0 (+https://thenostalgiapro.com; shelf sync)"
 )
 
 # GameEye platform_id -> site ## system section.

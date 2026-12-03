@@ -19,7 +19,7 @@
         '<a href="/#theshelf">Shelf</a>' +
         '<a href="/arcade/">Arcade</a>' +
         '<a href="/#npGame">Game</a>' +
-        '<a href="https://nostalgiapro-shop.fourthwall.com/" target="_blank" rel="noopener">Merch</a>' +
+        '<a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>' +
         '<a href="/#videos">Videos</a>' +
         '<a href="/time-machine.html">Time Machine</a>' +
       '</nav></details>' +
@@ -44,7 +44,7 @@
           '<a href="/arcade/trophies/">Trophies</a>' +
           '<a href="https://tally.so/r/rDDJJl" target="_blank" rel="noopener">Feedback</a>' +
           '<a href="/privacy.html">Privacy</a>' +
-          '<a href="https://nostalgiapro-shop.fourthwall.com/pages/donate" data-donate target="_blank" rel="noopener">Support</a>' +
+          '<a href="https://shop.thenostalgiapro.com/pages/donate" data-donate target="_blank" rel="noopener">Support</a>' +
         '</nav>';
       anchor.insertBefore(banner, anchor.firstChild);
     }

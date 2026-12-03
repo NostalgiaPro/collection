@@ -24,7 +24,7 @@ NP.CONFIG = {
   FEEDBACK_URL: 'https://tally.so/r/rDDJJl',
 
   // Real merch store, plugged by one button on the demo's end infomercial. Leave empty to hide the button.
-  MERCH_URL: 'https://nostalgiapro-shop.fourthwall.com/',
+  MERCH_URL: 'https://shop.thenostalgiapro.com/',
 
   // GoatCounter site code, the part before .goatcounter.com (for example 'nostalgiapro').
   // Leave empty to turn analytics off completely.

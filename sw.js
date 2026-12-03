@@ -1,12 +1,12 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v200";
+const CACHE = "nostalgiapro-v203";
 
 const PAGES = [
   "/", "/index.html", "/anniversaries.html", "/consoles.html", "/reviews.html",
   "/lists.html", "/stats.html", "/gaps.html", "/rank.html", "/movies.html", "/tv.html",
   "/music.html", "/boardgames.html", "/comics.html", "/books.html", "/cards.html", "/card/t002-t011.html", "/card/t049-t050.html", "/card/t111-t112.html", "/card/t121-t122.html", "/card/t124-t125.html", "/card/t127-t128.html", "/card/t130-t132.html", "/card/t136-t137.html", "/card/t139-t141.html", "/card/t143-t144.html", "/book/c017-c018.html", "/shelf.html", "/media.html", "/credits.html",
   "/overrated.html", "/rankings.html", "/onthisday.html", "/digital.html", "/data/on-this-day/shelf.json",
-  "/daily.html", "/match.html", "/first.html", "/data/daily.json", "/data/shelf-games.json",
+  "/match.html", "/first.html", "/data/shelf-games.json",
   "/streaks.html", "/spines.html", "/tonight.html", "/np-progress.js", "/theme.js", "/themes.css", "/data/themes.json",
   "/console/game-boy-color.html", "/console/game-boy.html", "/console/gamecube.html", "/console/nes.html", "/console/nintendo-3ds.html", "/console/nintendo-64.html", "/console/nintendo-ds.html", "/console/nintendo-switch.html", "/console/pc.html", "/console/playstation-1.html", "/console/playstation-2.html", "/console/playstation-3.html", "/console/playstation-4.html", "/console/psp.html", "/console/sega-dreamcast.html", "/console/sega-genesis.html", "/console/sega-saturn.html", "/console/snes.html", "/console/wii.html", "/console/xbox-360.html", "/console/xbox-one.html", "/console/xbox-series-x-s.html", "/console/xbox.html",
   "/fonts/site.css", "/fonts/Righteous-400-normal-latin.woff2", "/fonts/Graduate-400-normal-latin.woff2", "/fonts/TitilliumWeb-400-normal-latin.woff2", "/fonts/TitilliumWeb-600-normal-latin.woff2", "/fonts/TitilliumWeb-700-normal-latin.woff2", "/count.js", "/favicon.ico", "/merch.css", "/shop-layout.css", "/site-chrome.js",

@@ -3,14 +3,14 @@
    game over screen) reads DONATE_URL from here and nowhere else. */
 window.NP_CONFIG = {
   // Paste the full link to the Fourthwall donations page here, for example
-  // "https://nostalgiapro-shop.fourthwall.com/pages/your-donate-page".
+  // "https://shop.thenostalgiapro.com/pages/your-donate-page".
   // While this still says "DONATE_URL", every donate button stays hidden so
   // nobody gets sent to the wrong page.
-  DONATE_URL: "https://nostalgiapro-shop.fourthwall.com/pages/donate",
+  DONATE_URL: "https://shop.thenostalgiapro.com/pages/donate",
 
   SITE_URL: "https://thenostalgiapro.com/",
   COLLECTION_URL: "https://thenostalgiapro.com/",
-  MERCH_URL: "https://nostalgiapro-shop.fourthwall.com/",
+  MERCH_URL: "https://shop.thenostalgiapro.com/",
   FEEDBACK_URL: "https://tally.so/r/rDDJJl",
 
   // GoatCounter, same counter and same pixel method as /play/. Page views are

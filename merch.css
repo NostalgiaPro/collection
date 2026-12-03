@@ -297,7 +297,7 @@ body:not(.npskin):not(.y1996) footer .elsewhere a[href*="youtube.com"],
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="substack.com"],
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="tiktok.com"],
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="instagram.com"],
-body:not(.npskin):not(.y1996) footer .elsewhere a[href*="fourthwall"]{
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="shop.thenostalgiapro.com"]{
   width:48px;height:48px;min-height:48px;padding:0;
   display:inline-flex;align-items:center;justify-content:center;
   background:#0B1533;color:#F6E1C6;
@@ -313,13 +313,13 @@ body:not(.npskin):not(.y1996) footer .elsewhere a[href*="youtube.com"]::after{co
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="substack.com"]::after{content:"Sub"}
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="tiktok.com"]::after{content:"Tik"}
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="instagram.com"]::after{content:"IG"}
-body:not(.npskin):not(.y1996) footer .elsewhere a[href*="fourthwall"]::after{content:"Merch"}
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="shop.thenostalgiapro.com"]::after{content:"Merch"}
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="x.com"]::after,
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="youtube.com"]::after,
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="substack.com"]::after,
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="tiktok.com"]::after,
 body:not(.npskin):not(.y1996) footer .elsewhere a[href*="instagram.com"]::after,
-body:not(.npskin):not(.y1996) footer .elsewhere a[href*="fourthwall"]::after{
+body:not(.npskin):not(.y1996) footer .elsewhere a[href*="shop.thenostalgiapro.com"]::after{
   font-size:13px;font-family:"Graduate",sans-serif;letter-spacing:.02em;
   text-decoration:none;line-height:1;
 }
