@@ -65,5 +65,8 @@
 
 /* Android and iOS apps (seasonal.js adds html.np-twa, same rule as /growth.css on the live hub): no donate links. */
 html.np-twa [data-donate], html.np-twa .support-strip:not(.feedback-strip), html.np-twa .nav .support, html.np-twa a[href*="/pages/donate"] { display: none !important; }
-/* iOS app only: no link out to buy the separate digital game. */
-html.np-ios-app a[href*="itch.io"] { display: none !important; }
+/* iOS app only: hide the paid itch.io game tile and related CTAs. */
+html.np-ios-app a[href*="itch.io"],
+html.np-ios-app .promo-game,
+html.np-ios-app .sp-game,
+html.np-ios-app .np-ios-hide-itch { display: none !important; }

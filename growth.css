@@ -105,9 +105,35 @@ html.np-twa [data-donate],
 html.np-twa .support-strip:not(.feedback-strip),
 html.np-twa .nav .support,
 html.np-twa a[href*="/pages/donate"]{display:none!important}
-/* iOS app: no link out to buy the separate digital game. Physical merch stays. */
-html.np-ios-app a[href*="itch.io"]{display:none!important}
+/* iOS app: hide the paid itch.io game tile and related CTAs. Physical merch stays. */
+html.np-ios-app a[href*="itch.io"],
+html.np-ios-app .promo-game,
+html.np-ios-app .sp-game,
+html.np-ios-app .np-ios-hide-itch,
+html.np-ios-app .npsc,
+html.np-ios-app iframe.np-ios-hide-yt,
+html.np-ios-app .np-ios-hide-yt{display:none!important}
 body.era-1984 .npgp-tm{display:none}
+
+/* Retro text store buttons (no unofficial logo images). */
+.npgp-stores{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:10px 0 0}
+.npgp-foot .npgp-stores{margin:4px 0 0}
+.npgp-btn{
+  display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
+  min-height:44px;padding:10px 16px;border:2px solid var(--line,#2c3040);
+  background:var(--bg2,#171a23);color:var(--text,#eceae2);
+  font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;line-height:1.2;
+  text-decoration:none;border-radius:2px;text-align:center
+}
+.npgp-btn.npgp-play{border-color:var(--hot,#ff4b3e);color:var(--hot,#ff4b3e)}
+.npgp-btn.npgp-play:hover,.npgp-btn.npgp-play:focus-visible{background:var(--hot,#ff4b3e);color:#12070a}
+.npgp-btn.npgp-appstore:not(.is-soon){border-color:var(--text,#eceae2);color:var(--text,#eceae2)}
+.npgp-btn.npgp-appstore:not(.is-soon):hover,.npgp-btn.npgp-appstore:not(.is-soon):focus-visible{background:var(--text,#eceae2);color:#12070a}
+.npgp-btn.npgp-appstore.is-soon{border-style:dashed;color:var(--dim,#8e93a2);cursor:default}
+body.era-1984 .npgp-btn{font-family:"Courier New",ui-monospace,monospace;border-radius:0}
+body.y1996 .npgp-btn{font-family:Tahoma,sans-serif;border-radius:0;background:#c0c0c0;color:#000;border:2px outset #fff}
+body.y1996 .npgp-btn.npgp-play{color:#000080}
+body.era-1999 .npgp-btn{font-family:Verdana,Tahoma,sans-serif;border-radius:0}
 
 /* ---------- iPhone and iPad in Safari: "Add to Home Screen" tip, same spots as the badge ---------- */
 .npios{position:relative;z-index:1;text-align:center}

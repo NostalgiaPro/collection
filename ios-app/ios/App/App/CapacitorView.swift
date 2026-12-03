@@ -333,6 +333,8 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
         let scheme = url.scheme?.lowercased() ?? ""
         let main = action.targetFrame == nil || action.targetFrame?.isMainFrame == true
         if !main && action.targetFrame != nil {
+            // Cancel YouTube (and related) iframe loads so embeds never run in the web view.
+            if isYouTube(url) { return true }
             return false
         }
         if isRetired(url) {
@@ -389,6 +391,16 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
 
     private func isItch(_ url: URL) -> Bool {
         (url.host ?? "").lowercased().contains("itch.io")
+    }
+
+    private func isYouTube(_ url: URL) -> Bool {
+        let host = (url.host ?? "").lowercased()
+        if host == "youtu.be" { return true }
+        if host == "youtube.com" || host.hasSuffix(".youtube.com") { return true }
+        if host == "youtube-nocookie.com" || host.hasSuffix(".youtube-nocookie.com") { return true }
+        if host == "googlevideo.com" || host.hasSuffix(".googlevideo.com") { return true }
+        if host == "ytimg.com" || host.hasSuffix(".ytimg.com") { return true }
+        return false
     }
 
     private func isOurSite(_ url: URL) -> Bool {
