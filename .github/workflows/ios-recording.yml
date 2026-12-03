@@ -1,0 +1,47 @@
+name: iOS review recording
+on:
+  workflow_dispatch:
+  push:
+    branches: [review-recording-2-1]
+permissions:
+  contents: read
+jobs:
+  record:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode 26
+        run: |
+          if [ -d /Applications/Xcode_26.6.app ]; then sudo xcode-select -s /Applications/Xcode_26.6.app
+          elif [ -d /Applications/Xcode_26.app ]; then sudo xcode-select -s /Applications/Xcode_26.app; fi
+          xcodebuild -version; xcrun simctl list runtimes
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: ios-app/package-lock.json }
+      - working-directory: ios-app
+        run: npm ci && node scripts/assemble-www.mjs && npx cap sync ios
+      - name: Build
+        working-directory: ios-app/ios
+        run: |
+          xcodebuild -project App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$PWD/build" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+      - name: Record
+        working-directory: ios-app
+        run: |
+          APP="$(find ios/build/Build/Products -name 'App.app' -type d | head -1)"
+          pick() { xcrun simctl list devices available | grep -F "$1 (" | head -1 || true; }
+          LINE="$(pick "iPhone 17 Pro")"; [ -z "$LINE" ] && LINE="$(pick "iPhone 17")"
+          [ -z "$LINE" ] && LINE="$(xcrun simctl list devices available | grep iPhone | head -1)"
+          UDID="$(printf '%s\n' "$LINE" | sed -E 's/.*\(([A-F0-9-]{36})\).*/\1/')"
+          echo "Device: $LINE"
+          bash scripts/simulator-record.sh "$UDID" "$APP" "$RUNNER_TEMP/rec"
+          ffmpeg -version >/dev/null 2>&1 || brew install ffmpeg
+          ffmpeg -y -i "$RUNNER_TEMP/rec/raw.mov" -c:v libx264 -pix_fmt yuv420p -movflags +faststart "$RUNNER_TEMP/rec/review-recording.mp4"
+          xcrun simctl list runtimes | grep -i ios > "$RUNNER_TEMP/rec/runtime.txt"
+          echo "$LINE" > "$RUNNER_TEMP/rec/device.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review-recording
+          path: ${{ runner.temp }}/rec/
