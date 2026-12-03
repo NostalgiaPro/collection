@@ -21,6 +21,18 @@ final class ReviewFlow: XCTestCase {
         try? data.write(to: URL(fileURLWithPath: "/tmp/np_shots/\(String(format: "%02d", shotN))-\(name).png"))
     }
 
+    /// Wait until the rendered screen really changes from the splash (a CI display can lag).
+    func waitForRendered(_ label: String, maxSeconds: Int = 120) {
+        let splashSize = 178294
+        var n = 0
+        while n < maxSeconds {
+            let size = app.screenshot().pngRepresentation.count
+            if abs(size - splashSize) > 20000 { log("rendered \(label) after \(n)s size \(size)"); return }
+            wait(1); n += 1
+        }
+        log("render wait timed out \(label)")
+    }
+
     func dismissKeyboard() {
         let kb = app.keyboards.element
         guard kb.exists else { return }
@@ -53,6 +65,7 @@ final class ReviewFlow: XCTestCase {
             tap(x, 0.945)
         }
         wait(3)
+        waitForRendered(name, maxSeconds: 30)
     }
 
     func back() {
@@ -103,6 +116,7 @@ final class ReviewFlow: XCTestCase {
         log("launch")
         app.launch()
         _ = app.tabBars.buttons["Arcade"].waitForExistence(timeout: 20)
+        waitForRendered("arcade")
         wait(3)
         shot("arcade-hub")
 

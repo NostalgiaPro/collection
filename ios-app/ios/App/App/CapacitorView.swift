@@ -323,9 +323,10 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
 
     func hideSplash() {
         guard !splash.isHidden else { return }
-        UIView.animate(withDuration: 0.25, animations: { self.splash.alpha = 0 }) { _ in
-            self.splash.isHidden = true
-        }
+        // No fade: a slow or throttled display link can leave the splash on screen.
+        splash.alpha = 0
+        splash.isHidden = true
+        splash.removeFromSuperview()
     }
 
     /// Returns true when the shell consumed the navigation and the web view should cancel it.
