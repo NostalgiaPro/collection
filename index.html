@@ -1320,7 +1320,7 @@ footer p a{color:var(--text)}
 }
 
 /* ---------- 5. Carried over unchanged ---------- */
-/* Daily Shelf / Shelf vs. Mine tiles. Not used by this markup; kept in case /growth.js draws them. */
+/* Shelf vs. Mine tiles. Not used by this markup; kept in case /growth.js draws them. */
 .playtiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 0}
 .ptile{position:relative;display:flex;gap:14px;align-items:center;min-width:0;overflow:hidden;
   text-decoration:none;color:var(--text);background:var(--bg2);border:1px solid var(--line);
@@ -1949,7 +1949,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
         <div class="hp-sign"><h2 class="ht-sh" id="htMusicBuyH">Latest Music Purchases</h2></div>
         <div class="ht-row" id="htMusicBuyRow"></div>
       </section>
-      <section class="ht-new" aria-labelledby="htNewH">
+      <section class="ht-new" id="htPosts" aria-labelledby="htNewH" hidden>
         <div class="hp-sign"><h2 class="ht-sh" id="htNewH">Latest Posts</h2></div>
         <!-- Filled from /data/new-this-week.json by the script right under this section.
              Purchase cards go in the two sections above: /movies.html and /tv.html in
@@ -1960,10 +1960,8 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
              Latest Posts keeps X posts, Substack, and other site news such as
              trading cards, books, and comics. A url in excludeFromPurchases is
              left out of every purchase row and out of Latest Posts, even if it is still in items.
-             The Daily Shelf card below is the evergreen fallback: it stays if the file is missing or no posts are fresh. -->
-        <div class="ht-row" id="htRow">
-          <a class="ht-card ht-daily" href="/daily.html"><span class="ht-cm ht-dailypix" aria-hidden="true"><i style="--c:#ff4b3e"></i><i style="--c:#5a8fd6"></i><i style="--c:#e0a33a"></i><i style="--c:#3a3f52"></i><i style="--c:#ff4b3e"></i><i style="--c:#3fbf6a"></i><i style="--c:#3a3f52"></i><i style="--c:#e0a33a"></i><i style="--c:#8f6fd6"></i><i style="--c:#ff4b3e"></i><i style="--c:#5a8fd6"></i><i style="--c:#3a3f52"></i><i style="--c:#3fbf6a"></i><i style="--c:#e0a33a"></i><i style="--c:#3a3f52"></i><i style="--c:#ff4b3e"></i></span><span class="ht-ctxt"><span class="ht-ck" id="htDailyKick">Daily Shelf</span><b class="ht-ch">Guess the game</b><span class="ht-cs">One pixelated photo off my shelf a day. Six guesses.</span></span></a>
-        </div>
+             Latest Posts stays hidden if the file is missing or no posts are fresh. -->
+        <div class="ht-row" id="htRow"></div>
       </section>
       <script>
 /* ============================================================================
@@ -2005,8 +2003,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
    with no link, a TODO text is left off.
 
    If the file will not load, or no purchases of that kind are fresh, that
-   purchase section stays hidden. If no posts are fresh, the Daily Shelf card
-   that is already in Latest Posts stays put, so that row is never empty.
+   purchase section stays hidden. If no posts are fresh, Latest Posts stays hidden.
    ============================================================================ */
 (function(){
   var SRC = "/data/new-this-week.json", MAX = 6, DAYS = 7;
@@ -2172,8 +2169,8 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     }
     show(movieSec, movieRow, buckets.movie);
     show(musicSec, musicRow, buckets.music);
-    if (buckets.post.length) fill(row, buckets.post); /* no fresh posts: the Daily Shelf card stays */
-  }).catch(function(){});                            /* file missing or broken: purchases stay hidden, Daily Shelf stays */
+    if (buckets.post.length) { fill(row, buckets.post); var postSec = document.getElementById("htPosts"); if (postSec) postSec.hidden = false; }
+  }).catch(function(){});                            /* file missing or broken: purchase rows and Latest Posts stay hidden */
 })();
       </script>
       <div id="themeSlot"></div>
@@ -2357,7 +2354,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
 
     <!-- SITE DIRECTORY -->
     <div class="sitenav o1-nav">
-      <details class="o1-group"><summary class="o1-lbl">Games</summary><div class="o1-links"><a class="shelflink o1-pill" href="/shelf.html">Virtual shelf</a><a class="shelflink o1-pill" href="/digital.html">Digital</a><a class="shelflink o1-pill" href="/consoles.html">Consoles</a><a class="shelflink o1-pill" href="/gaps.html">The gaps</a><a class="shelflink o1-pill" href="/stats.html">The numbers</a><a class="shelflink o1-pill" href="/daily.html">Daily Shelf</a><a class="shelflink o1-pill" href="/match.html">Shelf vs. Mine</a><a class="shelflink o1-pill" href="/first.html">Which Came First?</a><a class="shelflink o1-pill" href="/streaks.html">Streaks &amp; badges</a><a class="shelflink o1-pill" href="/spines.html">Spine shelf</a><a class="shelflink o1-pill" href="/tonight.html">Play tonight</a></div></details>
+      <details class="o1-group"><summary class="o1-lbl">Games</summary><div class="o1-links"><a class="shelflink o1-pill" href="/shelf.html">Virtual shelf</a><a class="shelflink o1-pill" href="/digital.html">Digital</a><a class="shelflink o1-pill" href="/consoles.html">Consoles</a><a class="shelflink o1-pill" href="/gaps.html">The gaps</a><a class="shelflink o1-pill" href="/stats.html">The numbers</a><a class="shelflink o1-pill" href="/match.html">Shelf vs. Mine</a><a class="shelflink o1-pill" href="/first.html">Which Came First?</a><a class="shelflink o1-pill" href="/streaks.html">Streaks &amp; badges</a><a class="shelflink o1-pill" href="/spines.html">Spine shelf</a><a class="shelflink o1-pill" href="/tonight.html">Play tonight</a></div></details>
       <details class="o1-group"><summary class="o1-lbl">Reviews &amp; lists</summary><div class="o1-links"><a class="shelflink o1-pill" href="/reviews.html">Reviews</a><a class="shelflink o1-pill" href="/lists.html">Lists</a><a class="shelflink o1-pill" href="/rankings.html">Rankings</a><a class="shelflink o1-pill" href="/overrated.html">Overrated</a><a class="shelflink o1-pill" href="/rank.html">Rank games</a></div></details>
       <details class="o1-group"><summary class="o1-lbl">Other shelves</summary><div class="o1-links"><a class="shelflink o1-pill" href="/movies.html">Movies</a><a class="shelflink o1-pill" href="/tv.html">TV</a><a class="shelflink o1-pill" href="/music.html">Music</a><a class="shelflink o1-pill" href="/boardgames.html">Board games</a><a class="shelflink o1-pill" href="/comics.html">Comics</a><a class="shelflink o1-pill" href="/books.html">Books</a><a class="shelflink o1-pill" href="/cards.html">Trading cards</a></div></details>
       <div class="o1-col">
@@ -5019,16 +5016,12 @@ if ("serviceWorker" in navigator)
 
 </script>
 <script>
-/* Homepage tiles: today's Daily Shelf number (same epoch as data/daily.json,
-   midnight Arizona time) and, if you've played Shelf vs. Mine, your match. */
+/* Homepage tiles: today's Which Came First? number (midnight Arizona time)
+   and, if you've played Shelf vs. Mine, your match. */
 (function(){
   var EPOCH = Date.UTC(2026, 9, 26), DAY = 864e5;
   var n = Math.floor((Date.now() - 7 * 3600e3 - EPOCH) / DAY) + 1;
-  var k = document.getElementById("dailyKick");
-  if (k && n >= 1) {
-    var done = false;
-    try { var s = JSON.parse(localStorage.getItem("np-daily-v1")); done = !!(s && s.games && s.games[n] && s.games[n].done); } catch (e) {}
-    k.textContent = "Daily Shelf #" + n + (done ? " \u00b7 done today" : " \u00b7 new today");
+  if (n >= 1) {
     var f = document.getElementById("firstKick"), fd = false;
     try { var t = JSON.parse(localStorage.getItem("np-first-v1")); fd = !!(t && t.days && t.days[n] && t.days[n].done); } catch (e) {}
     if (f) f.textContent = "Which Came First? #" + n + (fd ? " \u00b7 done today" : " \u00b7 new today");

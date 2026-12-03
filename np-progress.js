@@ -1,6 +1,6 @@
-/* Streaks and badges. Shared by daily.html, first.html, match.html and
-   streaks.html. It only reads what the games already save in localStorage
-   (np-daily-v1, np-first-v1, np-match-v1) and keeps the unlocked badges in
+/* Streaks and badges. Shared by first.html, match.html and streaks.html.
+   It only reads what those games already save in localStorage
+   (np-first-v1, np-match-v1) and keeps the unlocked badges in
    np-badges-v1, all on this device. NPProgress.check() is called by the
    games when something finishes; new badges show a small toast. */
 (function(){
@@ -20,16 +20,6 @@
 
   function stats(){
     var t = today();
-    var d = get("np-daily-v1").games || {}, live = [], wins = [], one = 0, lost = [];
-    Object.keys(d).forEach(function(k){
-      var r = d[k], n = +k;
-      if (!r || !r.live || !r.done) return;
-      live.push(n);
-      if (r.w) { wins.push(n); if (r.g.length === 1) one++; } else lost.push(n);
-    });
-    /* a loss breaks the win streak: only count runs of wins */
-    var ds = streaks(wins, t);
-    if (lost.indexOf(t) >= 0) ds.cur = 0;                 /* lost today: streak is over */
     var f = get("np-first-v1"), fd = f.days || {}, played = [], best = 0, perfect = 0, total = 0;
     Object.keys(fd).forEach(function(k){
       var r = fd[k]; if (!r || !r.done) return;
@@ -41,7 +31,6 @@
     var ms = b.match || {};
     return {
       today: t,
-      daily: { played: live.length, wins: wins.length, cur: ds.cur, best: ds.best, oneGuess: one },
       first: { played: played.length, best: best, perfect: perfect, avg: played.length ? total / played.length : 0,
                cur: fs.cur, bestDays: fs.best, practice: (f.prac && f.prac.best) || 0 },
       match: { owned: (m.owned || []).length, pct: ms.pct || 0, full: ms.full || 0 }
@@ -59,11 +48,6 @@
     cart:  [".XXXXXXX.",".XWWWWWX.",".XWWWWWX.",".XWWWWWX.",".XXXXXXX.","XXXXXXXXX","XX.X.X.XX","XXXXXXXXX","........."]
   };
   var BADGES = [
-    { id: "d-first",  game: "Daily Shelf", icon: "cart",  c: "#ff4b3e", name: "First Daily Shelf", desc: "Finish a Daily Shelf.", test: function(s){ return s.daily.played >= 1; } },
-    { id: "d-one",    game: "Daily Shelf", icon: "eye",   c: "#ff4b3e", name: "One look", desc: "Get a Daily Shelf on the first guess.", test: function(s){ return s.daily.oneGuess >= 1; } },
-    { id: "d-3",      game: "Daily Shelf", icon: "flame", c: "#ff4b3e", name: "3-day streak", desc: "Win Daily Shelf 3 days in a row.", test: function(s){ return s.daily.best >= 3; } },
-    { id: "d-7",      game: "Daily Shelf", icon: "flame", c: "#e0a33a", name: "7-day streak", desc: "Win Daily Shelf 7 days in a row.", test: function(s){ return s.daily.best >= 7; } },
-    { id: "d-10",     game: "Daily Shelf", icon: "cup",   c: "#e0a33a", name: "10 wins", desc: "Win 10 Daily Shelf games.", test: function(s){ return s.daily.wins >= 10; } },
     { id: "f-first",  game: "Which Came First?", icon: "clock", c: "#5a8fd6", name: "First run", desc: "Finish a Which Came First? daily run.", test: function(s){ return s.first.played >= 1; } },
     { id: "f-5",      game: "Which Came First?", icon: "star",  c: "#5a8fd6", name: "5 in a row", desc: "Get 5 in a row in a daily run.", test: function(s){ return s.first.best >= 5; } },
     { id: "f-10",     game: "Which Came First?", icon: "cup",   c: "#3fbf6a", name: "Perfect 10", desc: "Get all 10 pairs in a daily run.", test: function(s){ return s.first.perfect >= 1; } },
