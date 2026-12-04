@@ -13,4 +13,4 @@ jobs:
       APP_STORE_CONNECT_API_KEY: ${{ secrets.APP_STORE_CONNECT_API_KEY }}
     steps:
       - uses: actions/checkout@v4
-      - run: node ios-app/scripts/asc-status.mjs
+      - run: node ios-app/scripts/asc-submit.mjs
