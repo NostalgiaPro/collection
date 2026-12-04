@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-04T09:57:34Z",
+ "updated": "2026-12-04T21:08:38Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
  },
  "youtube": [
+  {
+   "id": "c5PjjDYun8o",
+   "kind": "video",
+   "title": "Boogerman: A Pick and Flick Adventure (Sega Genesis)",
+   "url": "https://www.youtube.com/watch?v=c5PjjDYun8o",
+   "thumb": "https://i.ytimg.com/vi/c5PjjDYun8o/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/c5PjjDYun8o/hqdefault.jpg",
+   "published": "2026-12-04T21:00:34Z"
+  },
+  {
+   "id": "ZEER_pyZX-o",
+   "kind": "video",
+   "title": "Bulls vs Lakers and the NBA Playoffs (Sega Genesis)",
+   "url": "https://www.youtube.com/watch?v=ZEER_pyZX-o",
+   "thumb": "https://i.ytimg.com/vi/ZEER_pyZX-o/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/ZEER_pyZX-o/hqdefault.jpg",
+   "published": "2026-12-04T17:00:25Z"
+  },
   {
    "id": "JWnLKeBWmek",
    "kind": "video",
@@ -42,22 +60,31 @@
    "published": "2026-12-04T01:30:00Z"
   },
   {
-   "id": "C01IT0L9oKg",
-   "kind": "video",
-   "title": "Teenage Mutant Ninja Turtles: The Coming Out of Their Shells Tour (VHS)",
-   "url": "https://www.youtube.com/watch?v=C01IT0L9oKg",
-   "thumb": "https://i.ytimg.com/vi/C01IT0L9oKg/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/C01IT0L9oKg/hqdefault.jpg",
-   "published": "2026-12-04T00:57:19Z"
+   "id": "0QcXmghGRss",
+   "kind": "short",
+   "title": "GoldenEye 007 on N64",
+   "url": "https://www.youtube.com/shorts/0QcXmghGRss",
+   "thumb": "https://i.ytimg.com/vi/0QcXmghGRss/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/0QcXmghGRss/hqdefault.jpg",
+   "published": "2026-12-04T20:30:32Z"
   },
   {
-   "id": "2YZlPCxkmK8",
-   "kind": "video",
-   "title": "American Gladiators (Sega Genesis)",
-   "url": "https://www.youtube.com/watch?v=2YZlPCxkmK8",
-   "thumb": "https://i.ytimg.com/vi/2YZlPCxkmK8/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/2YZlPCxkmK8/hqdefault.jpg",
-   "published": "2026-12-04T00:40:10Z"
+   "id": "0g89R1nK10U",
+   "kind": "short",
+   "title": "Mario Kart 64 on N64",
+   "url": "https://www.youtube.com/shorts/0g89R1nK10U",
+   "thumb": "https://i.ytimg.com/vi/0g89R1nK10U/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/0g89R1nK10U/hqdefault.jpg",
+   "published": "2026-12-04T19:00:13Z"
+  },
+  {
+   "id": "YWFop2f3WAA",
+   "kind": "short",
+   "title": "Ready 2 Rumble Boxing on N64",
+   "url": "https://www.youtube.com/shorts/YWFop2f3WAA",
+   "thumb": "https://i.ytimg.com/vi/YWFop2f3WAA/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/YWFop2f3WAA/hqdefault.jpg",
+   "published": "2026-12-04T16:00:19Z"
   },
   {
    "id": "A4D0w8r2LKw",
@@ -69,15 +96,6 @@
    "published": "2026-12-04T05:30:03Z"
   },
   {
-   "id": "tibdezzlG30",
-   "kind": "short",
-   "title": "Bill Walsh College Football (Sega Genesis)",
-   "url": "https://www.youtube.com/shorts/tibdezzlG30",
-   "thumb": "https://i.ytimg.com/vi/tibdezzlG30/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/tibdezzlG30/hqdefault.jpg",
-   "published": "2026-12-04T04:15:20Z"
-  },
-  {
    "id": "8aAatSVNJY0",
    "kind": "short",
    "title": "The Nostalgia Pro Merch",
@@ -87,15 +105,6 @@
    "published": "2026-12-04T04:00:04Z"
   },
   {
-   "id": "AHlZcIZnRHA",
-   "kind": "short",
-   "title": "Batman: Revenge of the Joker (Sega Genesis)",
-   "url": "https://www.youtube.com/shorts/AHlZcIZnRHA",
-   "thumb": "https://i.ytimg.com/vi/AHlZcIZnRHA/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/AHlZcIZnRHA/hqdefault.jpg",
-   "published": "2026-12-04T03:30:28Z"
-  },
-  {
    "id": "K2Xs5BeOvak",
    "kind": "short",
    "title": "Batman Returns (Sega Genesis)",
@@ -103,15 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/K2Xs5BeOvak/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/K2Xs5BeOvak/hqdefault.jpg",
    "published": "2026-12-04T02:00:38Z"
-  },
-  {
-   "id": "TFaQka0Nuzk",
-   "kind": "short",
-   "title": "Perfect Dark, dataDyne Central on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/TFaQka0Nuzk",
-   "thumb": "https://i.ytimg.com/vi/TFaQka0Nuzk/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/TFaQka0Nuzk/hqdefault.jpg",
-   "published": "2026-12-04T01:00:27Z"
   }
  ],
  "tiktok": [
@@ -119,49 +119,49 @@
    "id": "7715163189662534926",
    "title": "Indiana Jones and the Temple of Doom on a real NES",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7715163189662534926",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oEQRQCDMVx6EAbDrmFQdfE6J4OsC8EegS8cBBk~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=oamwzA%2FZLR3UI4otvAtUc8tioTI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796547600,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oEQRQCDMVx6EAbDrmFQdfE6J4OsC8EegS8cBBk~tplv-tiktokx-origin.image?dr=9636&x-expires=1796590800&x-signature=WVbrjZ7fNQ5BHhUi30OF1VlkcEQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796590800,
    "published": "2026-12-03T19:33:31Z"
   },
   {
    "id": "7714872043296083214",
    "title": "This one's in the shop now. Insert Coin to Continue tee, $25. Shop link's in my bio if you want one.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714872043296083214",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owuEuEgDABFCjYcFfdWrHBAfIKQs1IIvXerAck~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=wWbHl32OLC%2FP%2FYxI64cbNkMavjg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796547600,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owuEuEgDABFCjYcFfdWrHBAfIKQs1IIvXerAck~tplv-tiktokx-origin.image?dr=9636&x-expires=1796590800&x-signature=FqqBA5vSUeDvzRRcp%2BBdtPEA3gc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796590800,
    "published": "2026-12-03T00:43:43Z"
+  },
+  {
+   "id": "7713811697710009630",
+   "title": "Turok: Rage Wars on a real N64 and CRT. Acclaim, 1999.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713811697710009630",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAACMLQT2MfwG9dFWe6FenJqAIILOAfQ8sgkQk~tplv-tiktokx-origin.image?dr=9636&x-expires=1796590800&x-signature=xgXt8m3IJUwefCeiLwCHvBJ0hY0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796590800,
+   "published": "2026-11-30T04:09:02Z"
+  },
+  {
+   "id": "7713808112544746765",
+   "title": "Beetlejuice on a real NES and CRT. LJN, 1991.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713808112544746765",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYwDSILIDzROPB8BgEf7AlBIVFpDSrDCtfOVGM~tplv-tiktokx-origin.image?dr=9636&x-expires=1796590800&x-signature=kWpOfR4qhDMBLgwwQzfWo19knGo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796590800,
+   "published": "2026-11-30T03:55:07Z"
+  },
+  {
+   "id": "7713807828137430302",
+   "title": "Secret of Mana on a real SNES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713807828137430302",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8eO5asQZa8GYFP5AJIueeIkLJAWwCMeZ4wi0Q~tplv-tiktokx-origin.image?dr=9636&x-expires=1796590800&x-signature=o5Fha%2BFK0XMCt7pt4lVN27rI4dg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796590800,
+   "published": "2026-11-30T03:54:01Z"
   },
   {
    "id": "7713807553150340366",
    "title": "Mario Kart 64 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713807553150340366",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQACZX27XMmlM5fPW8eFe1JfAIQWO4ZQKsRbQS~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=uAJUGwhtuCHnATHtASxwit3OH%2B0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796547600,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQACZX27XMmlM5fPW8eFe1JfAIQWO4ZQKsRbQS~tplv-tiktokx-origin.image?dr=9636&x-expires=1796590800&x-signature=vcXU8wxaedakKyOHhXR%2FpeXjY0c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796590800,
    "published": "2026-11-30T03:52:57Z"
-  },
-  {
-   "id": "7713807239970163999",
-   "title": "Mega Man 2 on a real NES",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713807239970163999",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocZQivphwl0KAIiu1ZIQutiZBpBMpnf8ANBYBJ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=yJluXtR0Gm%2FRYAYobbVhwX1TM1w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796547600,
-   "published": "2026-11-30T03:51:44Z"
-  },
-  {
-   "id": "7713806686632348941",
-   "title": "Teenage Mutant Ninja Turtles on a real NES and CRT. Ultra Games, 1989.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713806686632348941",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQSO5s1w4AFlF8YLJNeZkegAetW68MQfQIggO8~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=h2pBR8v0g%2FhhJy55r0MIF6oueMY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796547600,
-   "published": "2026-11-30T03:49:35Z"
-  },
-  {
-   "id": "7713806366464314638",
-   "title": "Mission: Impossible on a real N64 and CRT. Ocean, 1998.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713806366464314638",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owDMarPBf0HECKFViJIBk4ASR8gfFN2MXkDIhD~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=cHX7zCVFyjS4YIZ2LuqxWiLoDOU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1796547600,
-   "published": "2026-11-30T03:48:21Z"
   }
  ]
 }
