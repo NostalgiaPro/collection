@@ -12,22 +12,23 @@
    Preview in a browser: ?forceapp=1 acts as the app for this tab and shows
    the card now; ?forceapp=0 goes back to normal.
 
-   The App Store badge reads "coming soon" until APP_STORE_URL is set.
+   APP_STORE_URL is the live App Store listing. Leave it empty and that
+   control reads "coming soon" instead of linking out.
    iPhone and iPad in Safari get an "Add to Home Screen" tip in the same
    spots only when the Play badge is off. data-offline="0" on the script tag
    drops the "offline too" part (pages the service worker doesn't cache on
    their own, like the arcade hub). Preview: ?forceios=1. */
 (function(){
   "use strict";
-  /* Play listing is live (Nostalgia Pro: Retro Arcade). STORE_LIVE turns on
-     the retro store badges, the "Rate it" card, and the [data-np-applink] links.
-     When the iOS app ships, set APP_STORE_URL to the App Store link; the
-     "coming soon" badge then becomes a real Download on the App Store button. */
+  /* Both store listings are live (Nostalgia Pro: Retro Arcade). STORE_LIVE
+     turns on the retro store buttons, the "Rate it" card, and the
+     [data-np-applink] links. APP_STORE_URL is the App Store listing; leave
+     it empty and that control goes back to a non-link "coming soon" label. */
   var STORE_LIVE = true;
   var PKG = "com.thenostalgiapro.shelf";
   var WEB = "https://play.google.com/store/apps/details?id=" + PKG;
   var MARKET = "market://details?id=" + PKG;
-  var APP_STORE_URL = "";
+  var APP_STORE_URL = "https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360";
   var KEY = "np-rate-v1", TAB = "np-twa";
   var root = document.documentElement;
   var me = document.currentScript;

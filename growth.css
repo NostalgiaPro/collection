@@ -152,7 +152,7 @@ body.era-1999 .npgp-btn{font-family:Verdana,Tahoma,sans-serif;border-radius:0}
 .npios-arcade .npios-line{font-family:var(--ui,inherit)}
 .npios-arcade .npios-h{font-family:var(--display,inherit);font-size:11px;line-height:1.6;color:var(--gold,#ffd23f);margin-bottom:6px}
 .npios-arcade .npios-share{color:var(--gold,#ffd23f)}
-/* the old "Get the Android app" footer link means nothing on an iPhone */
+/* Footer text store links are replaced by the store buttons, and stay hidden on iPhone (in the app, or the buttons already offer both stores). */
 html.np-ios-any .elsewhere .applink,html.np-ios .elsewhere .applink{display:none}
 
 /* ---------- Time Machine plates ---------- */
