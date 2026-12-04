@@ -93,4 +93,19 @@ start_app "nostalgiapro://demo"
 wait_loaded "/play/"
 sleep 2
 shot "04-demo.png"
+raw_check() {
+  local slug="$1" n="$2"
+  xcrun simctl terminate "$UDID" "$BUNDLE" || true
+  : > "$CONSOLE"
+  xcrun simctl launch --console --terminate-running-process "$UDID" "$BUNDLE" --np-raw "/arcade/$slug/" > "$CONSOLE" 2>&1 &
+  LAUNCH_PID=$!
+  sleep 15
+  shot "$n-raw-$slug.png"
+  grep "ShelfShell" "$CONSOLE" > "$OUT/$n-raw-$slug.log" || true
+  local last; last="$(grep "ShelfShell loaded" "$CONSOLE" | tail -1 || true)"
+  echo "RAW $slug -> $last"
+  case "$last" in *"/arcade/$slug/"*) echo "RAW_OK $slug" ;; *) echo "RAW_FAIL $slug" ;; esac
+}
+raw_check clutch-ball-4000 05
+raw_check battle-karts 06
 ls -lh "$OUT"

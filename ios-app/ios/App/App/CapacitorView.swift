@@ -161,8 +161,29 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
             NSLog("ShelfShell started %@", path)
             print("ShelfShell started \(path)")
             loadLocal(path)
+            #if DEBUG
+            rawTestNavigation()
+            #endif
         }
     }
+
+    #if DEBUG
+    /// Test hook: `--np-raw /arcade/<slug>/` loads that bundle path the way a tapped link does
+    /// (straight into the web view, through decidePolicyFor), so CI can check folder links.
+    private func rawTestNavigation() {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "--np-raw"), i + 1 < args.count,
+              let server = bridge.bridge?.config.serverURL else { return }
+        let raw = args[i + 1]
+        DispatchQueue.main.asyncAfter(deadline: .now() + 3) { [weak self] in
+            let base = server.absoluteString.trimmingCharacters(in: CharacterSet(charactersIn: "/"))
+            guard let url = URL(string: base + raw) else { return }
+            NSLog("ShelfShell raw %@", url.absoluteString)
+            print("ShelfShell raw \(url.absoluteString)")
+            self?.bridge.webView?.load(URLRequest(url: url))
+        }
+    }
+    #endif
 
     /// simctl launch passes a nostalgiapro URL as an argument. openurl on the
     /// simulator stops at a confirmation dialog and never reaches the app.
@@ -289,6 +310,7 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
         var path = String(pieces[0])
         if !path.hasPrefix("/") { path = "/" + path }
         if path.hasSuffix("/") { path += "index.html" }
+        else if (path as NSString).pathExtension.isEmpty { path += "/index.html" }
         var components = URLComponents(url: server, resolvingAgainstBaseURL: false)
         components?.path = path
         var query = pieces.count > 1 ? String(pieces[1]) : ""
@@ -356,7 +378,19 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
             loadLocal(path + query)
             return true
         }
-        if scheme == "capacitor" || scheme == "ionic" || scheme == "file" || scheme == "about" || scheme == "blob" {
+        if scheme == "capacitor" || scheme == "ionic" {
+            // Capacitor's iOS asset handler serves the root /index.html (the Shelf page) for any
+            // path without a file extension, so folder links like /arcade/clutch-ball-4000/ opened
+            // the Shelf instead of the game. Point folder URLs at their own index.html.
+            let p = url.path
+            if !p.isEmpty && p != "/" && (p as NSString).pathExtension.isEmpty {
+                let query = url.query.map { "?\($0)" } ?? ""
+                loadLocal((p.hasSuffix("/") ? p : p + "/") + query)
+                return true
+            }
+            return false
+        }
+        if scheme == "file" || scheme == "about" || scheme == "blob" {
             return false
         }
         if scheme == "http" || scheme == "https" {
