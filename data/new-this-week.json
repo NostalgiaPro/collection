@@ -9,6 +9,38 @@
   "items": [
     {
       "type": "site",
+      "title": "1994 Post Collection John Olerud, Toronto Blue Jays",
+      "text": "New on the cards shelf. Post cereal card.",
+      "url": "/cards.html#t149",
+      "image": "/images/cards/t149.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "title": "Ivanhoe",
+      "text": "New on the books shelf. Landoll Classics paperback.",
+      "url": "/books.html",
+      "image": "/images/ivanhoe-novel.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "title": "How to Reach Your Favorite Sports Star, Revised Edition",
+      "text": "New on the books shelf. Paperback.",
+      "url": "/books.html",
+      "image": "/images/how-to-reach-your-favorite-sports-star-revised-edition-book.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "title": "Goosebumps: Piano Lessons Can Be Murder",
+      "text": "New on the books shelf. Scholastic paperback.",
+      "url": "/books.html",
+      "image": "/images/goosebumps-piano-lessons-can-be-murder-novel.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
       "category": "movie",
       "title": "Batman: The Movie",
       "text": "New on the movie shelf. Holy Special Edition DVD.",
