@@ -78,7 +78,7 @@ def head(title, desc, path, image=None, width="900px", css="", image_alt=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#101219">
+<meta name="theme-color" content="#15161B">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -110,6 +110,9 @@ def head(title, desc, path, image=None, width="900px", css="", image_alt=None):
 <script src="/theme.js"></script>
 <style>
 {BASE_CSS.replace("WIDTH", width)}{css}</style>
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
+<script src="/site-chrome.js" defer></script>
 </head>
 """, path.lstrip("/"))
 

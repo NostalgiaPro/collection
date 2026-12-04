@@ -19,21 +19,21 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Tetris for the Game Boy, released in 1989 by Nintendo of America, Inc., developed by Nintendo R&amp;D1. Loose. No ending. One of 861 games in my collection. Reviewed 5/5.">
-<meta property="og:type" content="website">
+<meta name="description" content="Tetris for the Game Boy, released in 1989 by Nintendo of America, Inc., developed by Nintendo R&amp;D1. Loose. No ending. 1 of 861 games I own. &quot;Most games have a point where you're finished with them.&quot; Reviewed 5/5.">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="Tetris (Game Boy, 1989) | The Nostalgia Pro">
-<meta property="og:description" content="Tetris for the Game Boy, released in 1989 by Nintendo of America, Inc., developed by Nintendo R&amp;D1. Loose. No ending. One of 861 games in my collection. Reviewed 5/5.">
+<meta property="og:title" content="Tetris (Game Boy) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta property="og:description" content="Tetris for the Game Boy, released in 1989 by Nintendo of America, Inc., developed by Nintendo R&amp;D1. Loose. No ending. 1 of 861 games I own. &quot;Most games have a point where you're finished with them.&quot; Reviewed 5/5.">
 <meta property="og:url" content="https://thenostalgiapro.com/game/tetris-game-boy.html">
 <meta property="og:image" content="https://thenostalgiapro.com/images/tetris-game-boy.webp">
-<meta property="og:image:alt" content="Tetris for the Game Boy">
+<meta property="og:image:alt" content="Tetris, my loose Game Boy cartridge">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="Tetris (Game Boy, 1989) | The Nostalgia Pro">
-<meta name="twitter:description" content="Tetris for the Game Boy, released in 1989 by Nintendo of America, Inc., developed by Nintendo R&amp;D1. Loose. No ending. One of 861 games in my collection. Reviewed 5/5.">
+<meta name="twitter:title" content="Tetris (Game Boy) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta name="twitter:description" content="Tetris for the Game Boy, released in 1989 by Nintendo of America, Inc., developed by Nintendo R&amp;D1. Loose. No ending. 1 of 861 games I own. &quot;Most games have a point where you're finished with them.&quot; Reviewed 5/5.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/images/tetris-game-boy.webp">
 <link rel="canonical" href="https://thenostalgiapro.com/game/tetris-game-boy.html">
-<title>Tetris (Game Boy, 1989) | The Nostalgia Pro</title>
+<title>Tetris (Game Boy) Review, Gameplay &amp; My Copy | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
@@ -127,11 +127,25 @@
     border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .ranks .rx:hover{border-color:var(--hot);color:var(--hot)}
   .short{max-width:360px}
-  .short .frame{position:relative;width:100%;aspect-ratio:9/16;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
-  .short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .short p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
-  .short p a{color:var(--dim)}
-  .short p a:hover{color:var(--hot)}
+  .short .frame,.watch .frame{position:relative;width:100%;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
+  .short .frame{aspect-ratio:9/16}
+  .watch{max-width:640px}
+  .watch .frame{aspect-ratio:16/9}
+  .short iframe,.watch iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .short p,.watch p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
+  .short p a,.watch p a{color:var(--dim)}
+  .short p a:hover,.watch p a:hover{color:var(--hot)}
+  h2.barlabel{font-weight:400}
+  h2.barlabel.tight{margin-top:18px}
+  blockquote.take{margin:0 0 8px;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);
+    border-left:4px solid var(--hot);border-radius:2px;white-space:pre-line;font-size:15.5px}
+  .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim)}
+  .take-meta a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line)}
+  .take-meta a:hover{color:var(--hot);border-color:var(--hot)}
+  .pager{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .pager a{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.04em;border:1px solid var(--line);
+    border-radius:2px;padding:6px 10px;color:var(--dim);text-decoration:none}
+  .pager a:hover{border-color:var(--hot);color:var(--hot)}
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
@@ -157,10 +171,10 @@
   .elsewhere a small{color:var(--dim);font-size:12px}
   .elsewhere a:hover,.elsewhere a:focus-visible{border-color:var(--a,var(--hot))}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/tetris-game-boy.html#game","name":"Tetris","url":"https://thenostalgiapro.com/game/tetris-game-boy.html","gamePlatform":"Game Boy","description":"Tetris for the Game Boy, released in 1989 by Nintendo of America, Inc., developed by Nintendo R&D1. Loose. No ending. One of 861 games in my collection. Reviewed 5/5.","image":"https://thenostalgiapro.com/images/tetris-game-boy.webp","genre":"Puzzle","publisher":{"@type":"Organization","name":"Nintendo of America, Inc."},"author":{"@type":"Organization","name":"Nintendo R&D1"},"datePublished":"1989-07-31","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":2},"subjectOf":{"@type":"VideoObject","name":"Tetris on a real Game Boy (ASMR short)","description":"No-voice ASMR short of Tetris for the Game Boy, on real hardware.","thumbnailUrl":"https://i.ytimg.com/vi/Wtp5M4VLSh8/hqdefault.jpg","uploadDate":"2026-03-16","embedUrl":"https://www.youtube.com/embed/Wtp5M4VLSh8","url":"https://www.youtube.com/shorts/Wtp5M4VLSh8"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Game Boy","item":"https://thenostalgiapro.com/#game-boy"},{"@type":"ListItem","position":3,"name":"Tetris","item":"https://thenostalgiapro.com/game/tetris-game-boy.html"}]}]}</script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <script src="/site-chrome.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/tetris-game-boy.html#game","name":"Tetris","url":"https://thenostalgiapro.com/game/tetris-game-boy.html","gamePlatform":"Game Boy","description":"Tetris for the Game Boy, released in 1989 by Nintendo of America, Inc., developed by Nintendo R&D1. Loose. No ending. 1 of 861 games I own. \"Most games have a point where you're finished with them.\" Reviewed 5/5.","image":"https://thenostalgiapro.com/images/tetris-game-boy.webp","genre":"Puzzle","publisher":{"@type":"Organization","name":"Nintendo of America, Inc."},"author":{"@type":"Organization","name":"Nintendo R&D1"},"datePublished":"1989-07-31","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":2},"subjectOf":{"@id":"https://thenostalgiapro.com/game/tetris-game-boy.html#video"}},{"@type":"VideoObject","@id":"https://thenostalgiapro.com/game/tetris-game-boy.html#video","name":"Tetris, Zelda, and Frogger 2, playing on my real Game Boy and Game Boy Color","description":"Tetris, Zelda, and Frogger 2, playing on my real Game Boy and Game Boy Color. Tetris for the Game Boy.","thumbnailUrl":"https://i.ytimg.com/vi/f7tmq-iNQOE/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/f7tmq-iNQOE?start=95","contentUrl":"https://www.youtube.com/watch?v=f7tmq-iNQOE&t=95s","url":"https://www.youtube.com/watch?v=f7tmq-iNQOE&t=95s","uploadDate":"2026-11-22","hasPart":{"@type":"Clip","name":"Tetris","startOffset":95,"url":"https://www.youtube.com/watch?v=f7tmq-iNQOE&t=95s"}},{"@type":"Review","author":{"@type":"Person","name":"RC"},"publisher":{"@type":"Organization","name":"The Nostalgia Pro"},"itemReviewed":{"@id":"https://thenostalgiapro.com/game/tetris-game-boy.html#game"},"reviewRating":{"@type":"Rating","ratingValue":5.0,"bestRating":5,"worstRating":1},"reviewBody":"Honest and Unpopular Reviews No. 36\n\nTetris (Game Boy)\n\nMost games have a point where you're finished with them. You beat it, or you've seen everything in it, and that's the end of the time you spend with that game.\n\nTetris never hits that point. I can play it for hours and never get bored of it, put it down, then pick it up the next day and do the whole thing again.\n\nI never had a Game Boy growing up. The only time I got to play this version was at a friend's house using his Game Boy. We had Tetris on the NES and that's the one I played the most, and in the late 90s I put a stupid amount of time into an off-brand PC version called Bricklayer. If I remember correctly, it came packaged with Windows 95. \n\nEven the knockoff was super amounts of fun. Whatever this game is doing, it survives being copied by people who had nothing to do with making it.\n\nI bought a Game Boy Color a few years back and picked up Tetris for it. Some nights I'm on the couch in my game room playing it for a while, thirty some years after the first time I did. There aren't ten games made in the last decade I'll still be doing that with.\n\nI rate Tetris a 5 out of 5.","url":"https://x.com/NostalgiaPro/status/2096400414145130914","datePublished":"2026-09-05"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Game Boy","item":"https://thenostalgiapro.com/console/game-boy.html"},{"@type":"ListItem","position":3,"name":"Tetris","item":"https://thenostalgiapro.com/game/tetris-game-boy.html"}]}]}</script>
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -192,15 +206,16 @@
   </nav>
   <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
   <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>
-  <p class="crumb"><a href="/#game-boy">&larr; Game Boy shelf</a></p>
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/game-boy.html">Game Boy</a></p>
 </header>
 
 <div class="game" style="--c:#9bbc0f;--ink:#0b0d12">
-  <div><img class="photo" src="/images/tetris-game-boy.webp" width="753" height="1000" alt="Tetris, Game Boy" fetchpriority="high"></div>
+  <div><img class="photo" src="/images/tetris-game-boy.webp" width="753" height="1000" alt="Tetris, my loose Game Boy cartridge" fetchpriority="high"></div>
   <div>
-    <a class="sysname" href="/#game-boy">Game Boy</a>
-    <h1>Tetris</h1>
-    <ul class="facts" style="margin-top:22px">
+    <a class="sysname" href="/console/game-boy.html">Game Boy</a>
+    <h1>Tetris (Game Boy)</h1>
+    <h2 class="barlabel tight">MY COPY</h2>
+    <ul class="facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span>No ending</span></li>
       <li><b>GENRE</b><span>Puzzle</span></li>
@@ -212,7 +227,7 @@
       <li><b>MY REVIEW</b><span><a href="/reviews.html#r-36" style="color:inherit">5 out of 5 &middot; Honest and Unpopular Reviews No. 36</a></span></li>
     </ul>
     <div class="links">
-      <a href="https://youtu.be/Wtp5M4VLSh8" target="_blank" rel="noopener">Watch my ASMR short on YouTube</a>
+      <a href="https://www.youtube.com/watch?v=f7tmq-iNQOE&amp;t=95s" target="_blank" rel="noopener">Watch on YouTube</a>
       <a href="/?find=Tetris">Find it on the shelf</a>
       <a href="https://x.com/NostalgiaPro/status/2096400414145130914" target="_blank" rel="noopener">Read my review on X</a>
       <a href="https://en.wikipedia.org/w/index.php?search=Tetris%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
@@ -220,13 +235,24 @@
   </div>
 </div>
 
-<p class="barlabel">MY ASMR SHORT</p>
-<div class="short">
-  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/Wtp5M4VLSh8" loading="lazy" title="Tetris ASMR short on YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-  <p><a href="https://youtu.be/Wtp5M4VLSh8" target="_blank" rel="noopener">Watch on YouTube</a></p>
+<h2 class="barlabel">WHAT I THINK</h2>
+<blockquote class="take">&ldquo;Most games have a point where you're finished with them. You beat it, or you've seen everything in it, and that's the end of the time you spend with that game.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2096400414145130914" target="_blank" rel="noopener">RC's X review, Honest and Unpopular Reviews No. 36 (5.0/5)</a> &middot; September 5, 2026</p>
+<blockquote class="take">&ldquo;I rate Tetris a 5 out of 5.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2096400414145130914" target="_blank" rel="noopener">Honest and Unpopular Reviews</a> &middot; September 5, 2026</p>
+
+<h2 class="barlabel">WATCH IT</h2>
+<div class="watch">
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/f7tmq-iNQOE?start=95" loading="lazy" title="Tetris, Zelda, and Frogger 2, playing on my real Game Boy and Game Boy Color" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p><a href="https://www.youtube.com/watch?v=f7tmq-iNQOE&amp;t=95s" target="_blank" rel="noopener">Watch on YouTube, starts at 1:35</a></p>
 </div>
 
-<p class="barlabel">WHAT I'VE POSTED ABOUT IT ON X</p>
+<h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>
+<ul class="ranks">
+  <li><em>No. 36</em><a class="rt" href="/reviews.html#r-36">Honest and Unpopular Reviews</a><a class="rx" href="https://x.com/NostalgiaPro/status/2096400414145130914" target="_blank" rel="noopener">View on X</a></li>
+</ul>
+
+<h2 class="barlabel">WHAT I'VE POSTED ABOUT IT ON X</h2>
 <article class="xpost" style="--c:#9bbc0f"><blockquote>Honest and Unpopular Reviews No. 36
 
 Tetris (Game Boy)
@@ -243,6 +269,22 @@ I bought a Game Boy Color a few years back and picked up Tetris for it. Some nig
 
 I rate Tetris a 5 out of 5.</blockquote><div class="meta"><span>September 5, 2026</span><a href="https://x.com/NostalgiaPro/status/2096400414145130914" target="_blank" rel="noopener">View on X</a></div></article>
 
+<h2 class="barlabel">MORE GAME BOY GAMES FROM MY SHELF</h2>
+<p class="pager">
+  <a href="/game/go-go-tank-game-boy.html">Go! Go! Tank &rarr;</a>
+</p>
+<ul class="mentions">
+  <li><a href="/game/boggle-plus-game-boy.html">Boggle Plus</a></li>
+  <li><a href="/game/yoshi-game-boy.html">Yoshi</a></li>
+  <li><a href="/game/yoshi-s-cookie-game-boy.html">Yoshi's Cookie</a></li>
+  <li><a href="/game/makai-toushi-saga-game-boy.html">Makai Toushi SaGa</a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-fall-of-the-foot-clan-game-boy.html">Teenage Mutant Ninja Turtles: Fall of the Foot Clan</a></li>
+  <li><a href="/game/battletoads-game-boy.html">Battletoads</a></li>
+  <li><a href="/game/caesar-s-palace-game-boy.html">Caesar's Palace</a></li>
+  <li><a href="/game/saga-2-hihou-densetsu-game-boy.html">SaGa 2: Hihou Densetsu</a></li>
+</ul>
+<p class="note"><a href="/console/game-boy.html">All 20 Game Boy games on the shelf</a></p>
+
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
@@ -252,7 +294,7 @@ I rate Tetris a 5 out of 5.</blockquote><div class="meta"><span>September 5, 202
 </section>
 
 <footer>
-  <p>The Nostalgia Pro. <a href="/">Search all 861 games</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All 861 games, A to Z</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
 </footer>
 
 </div>

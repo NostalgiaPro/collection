@@ -19,21 +19,21 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Animaniacs for the SNES, released in 1994 by Konami, developed by Konami. Complete in box. Beaten. One of 861 games in my collection.">
+<meta name="description" content="Animaniacs for the SNES, released in 1994 by Konami, developed by Konami. Complete in box. Beaten. 1 of 861 games I own. &quot;Yakko, Wakko and Dot move as one line across the Warner Bros lot stealing movie props, and you rotate who's in front depending on what's in the way.&quot;">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="Animaniacs (SNES, 1994) | The Nostalgia Pro">
-<meta property="og:description" content="Animaniacs for the SNES, released in 1994 by Konami, developed by Konami. Complete in box. Beaten. One of 861 games in my collection.">
+<meta property="og:title" content="Animaniacs (SNES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta property="og:description" content="Animaniacs for the SNES, released in 1994 by Konami, developed by Konami. Complete in box. Beaten. 1 of 861 games I own. &quot;Yakko, Wakko and Dot move as one line across the Warner Bros lot stealing movie props, and you rotate who's in front depending on what's in the way.&quot;">
 <meta property="og:url" content="https://thenostalgiapro.com/game/animaniacs-snes.html">
 <meta property="og:image" content="https://thenostalgiapro.com/images/animaniacs-snes.webp">
-<meta property="og:image:alt" content="Animaniacs for the SNES">
+<meta property="og:image:alt" content="Animaniacs, my complete-in-box SNES copy">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="Animaniacs (SNES, 1994) | The Nostalgia Pro">
-<meta name="twitter:description" content="Animaniacs for the SNES, released in 1994 by Konami, developed by Konami. Complete in box. Beaten. One of 861 games in my collection.">
+<meta name="twitter:title" content="Animaniacs (SNES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta name="twitter:description" content="Animaniacs for the SNES, released in 1994 by Konami, developed by Konami. Complete in box. Beaten. 1 of 861 games I own. &quot;Yakko, Wakko and Dot move as one line across the Warner Bros lot stealing movie props, and you rotate who's in front depending on what's in the way.&quot;">
 <meta name="twitter:image" content="https://thenostalgiapro.com/images/animaniacs-snes.webp">
 <link rel="canonical" href="https://thenostalgiapro.com/game/animaniacs-snes.html">
-<title>Animaniacs (SNES, 1994) | The Nostalgia Pro</title>
+<title>Animaniacs (SNES) Review, Gameplay &amp; My Copy | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
@@ -127,11 +127,25 @@
     border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .ranks .rx:hover{border-color:var(--hot);color:var(--hot)}
   .short{max-width:360px}
-  .short .frame{position:relative;width:100%;aspect-ratio:9/16;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
-  .short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .short p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
-  .short p a{color:var(--dim)}
-  .short p a:hover{color:var(--hot)}
+  .short .frame,.watch .frame{position:relative;width:100%;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
+  .short .frame{aspect-ratio:9/16}
+  .watch{max-width:640px}
+  .watch .frame{aspect-ratio:16/9}
+  .short iframe,.watch iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .short p,.watch p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
+  .short p a,.watch p a{color:var(--dim)}
+  .short p a:hover,.watch p a:hover{color:var(--hot)}
+  h2.barlabel{font-weight:400}
+  h2.barlabel.tight{margin-top:18px}
+  blockquote.take{margin:0 0 8px;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);
+    border-left:4px solid var(--hot);border-radius:2px;white-space:pre-line;font-size:15.5px}
+  .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim)}
+  .take-meta a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line)}
+  .take-meta a:hover{color:var(--hot);border-color:var(--hot)}
+  .pager{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .pager a{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.04em;border:1px solid var(--line);
+    border-radius:2px;padding:6px 10px;color:var(--dim);text-decoration:none}
+  .pager a:hover{border-color:var(--hot);color:var(--hot)}
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
@@ -157,10 +171,10 @@
   .elsewhere a small{color:var(--dim);font-size:12px}
   .elsewhere a:hover,.elsewhere a:focus-visible{border-color:var(--a,var(--hot))}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/animaniacs-snes.html#game","name":"Animaniacs","url":"https://thenostalgiapro.com/game/animaniacs-snes.html","gamePlatform":"SNES","description":"Animaniacs for the SNES, released in 1994 by Konami, developed by Konami. Complete in box. Beaten. One of 861 games in my collection.","image":"https://thenostalgiapro.com/images/animaniacs-snes.webp","genre":"Platformer","publisher":{"@type":"Organization","name":"Konami"},"author":{"@type":"Organization","name":"Konami"},"datePublished":"1994-11-01","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1},"subjectOf":{"@type":"VideoObject","name":"Animaniacs on a real SNES (ASMR short)","description":"No-voice ASMR short of Animaniacs for the SNES, on real hardware.","thumbnailUrl":"https://i.ytimg.com/vi/0F8lTlFjZUc/hqdefault.jpg","uploadDate":"2026-07-01","embedUrl":"https://www.youtube.com/embed/0F8lTlFjZUc","url":"https://www.youtube.com/shorts/0F8lTlFjZUc"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"SNES","item":"https://thenostalgiapro.com/#snes"},{"@type":"ListItem","position":3,"name":"Animaniacs","item":"https://thenostalgiapro.com/game/animaniacs-snes.html"}]}]}</script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <script src="/site-chrome.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/animaniacs-snes.html#game","name":"Animaniacs","url":"https://thenostalgiapro.com/game/animaniacs-snes.html","gamePlatform":"SNES","description":"Animaniacs for the SNES, released in 1994 by Konami, developed by Konami. Complete in box. Beaten. 1 of 861 games I own. \"Yakko, Wakko and Dot move as one line across the Warner Bros lot stealing movie props, and you rotate who's in front depending on what's in the way.\"","image":"https://thenostalgiapro.com/images/animaniacs-snes.webp","genre":"Platformer","publisher":{"@type":"Organization","name":"Konami"},"author":{"@type":"Organization","name":"Konami"},"datePublished":"1994-11-01","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1},"subjectOf":{"@id":"https://thenostalgiapro.com/game/animaniacs-snes.html#video"}},{"@type":"VideoObject","@id":"https://thenostalgiapro.com/game/animaniacs-snes.html#video","name":"Opening my boxed Animaniacs, College Slam, and more SNES CIB copies on a CRT","description":"Opening my boxed Animaniacs, College Slam, and more SNES CIB copies on a CRT. Animaniacs for the SNES.","thumbnailUrl":"https://i.ytimg.com/vi/XS3kNIIfGmw/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/XS3kNIIfGmw?start=0","contentUrl":"https://www.youtube.com/watch?v=XS3kNIIfGmw&t=0s","url":"https://www.youtube.com/watch?v=XS3kNIIfGmw&t=0s","uploadDate":"2026-11-22","hasPart":{"@type":"Clip","name":"Animaniacs","startOffset":0,"url":"https://www.youtube.com/watch?v=XS3kNIIfGmw&t=0s"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"SNES","item":"https://thenostalgiapro.com/console/snes.html"},{"@type":"ListItem","position":3,"name":"Animaniacs","item":"https://thenostalgiapro.com/game/animaniacs-snes.html"}]}]}</script>
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -192,15 +206,16 @@
   </nav>
   <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
   <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>
-  <p class="crumb"><a href="/#snes">&larr; SNES shelf</a></p>
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/snes.html">SNES</a></p>
 </header>
 
 <div class="game" style="--c:#8f6fd6;--ink:#0b0d12">
-  <div><img class="photo" src="/images/animaniacs-snes.webp" width="753" height="1000" alt="Animaniacs, SNES" fetchpriority="high"></div>
+  <div><img class="photo" src="/images/animaniacs-snes.webp" width="753" height="1000" alt="Animaniacs, my complete-in-box SNES copy" fetchpriority="high"></div>
   <div>
-    <a class="sysname" href="/#snes">SNES</a>
-    <h1>Animaniacs</h1>
-    <ul class="facts" style="margin-top:22px">
+    <a class="sysname" href="/console/snes.html">SNES</a>
+    <h1>Animaniacs (SNES)</h1>
+    <h2 class="barlabel tight">MY COPY</h2>
+    <ul class="facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span class="yes">Beaten</span></li>
       <li><b>GENRE</b><span>Platformer</span></li>
@@ -211,20 +226,24 @@
       <li><b>CO-OP</b><span>No</span></li>
     </ul>
     <div class="links">
-      <a href="https://youtu.be/0F8lTlFjZUc" target="_blank" rel="noopener">Watch my ASMR short on YouTube</a>
+      <a href="https://www.youtube.com/watch?v=XS3kNIIfGmw&amp;t=0s" target="_blank" rel="noopener">Watch on YouTube</a>
       <a href="/?find=Animaniacs">Find it on the shelf</a>
       <a href="https://en.wikipedia.org/w/index.php?search=Animaniacs%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
     </div>
   </div>
 </div>
 
-<p class="barlabel">MY ASMR SHORT</p>
-<div class="short">
-  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/0F8lTlFjZUc" loading="lazy" title="Animaniacs ASMR short on YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-  <p><a href="https://youtu.be/0F8lTlFjZUc" target="_blank" rel="noopener">Watch on YouTube</a></p>
+<h2 class="barlabel">WHAT I THINK</h2>
+<blockquote class="take">&ldquo;Yakko, Wakko and Dot move as one line across the Warner Bros lot stealing movie props, and you rotate who's in front depending on what's in the way. Ralph the security guard is always about half a screen behind you. The game is fun. If you're an Animaniacs fan, this one is for you.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2091671866046046271" target="_blank" rel="noopener">RC's X post</a> &middot; August 23, 2026</p>
+
+<h2 class="barlabel">WATCH IT</h2>
+<div class="watch">
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/XS3kNIIfGmw?start=0" loading="lazy" title="Opening my boxed Animaniacs, College Slam, and more SNES CIB copies on a CRT" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p><a href="https://www.youtube.com/watch?v=XS3kNIIfGmw&amp;t=0s" target="_blank" rel="noopener">Watch on YouTube, starts at 0:00</a></p>
 </div>
 
-<p class="barlabel">WHAT I'VE POSTED ABOUT IT ON X</p>
+<h2 class="barlabel">WHAT I'VE POSTED ABOUT IT ON X</h2>
 <article class="xpost" style="--c:#8f6fd6"><blockquote>Animaniacs
 
 Yakko, Wakko and Dot move as one line across the Warner Bros lot stealing movie props, and you rotate who's in front depending on what's in the way. 
@@ -232,6 +251,23 @@ Yakko, Wakko and Dot move as one line across the Warner Bros lot stealing movie 
 Ralph the security guard is always about half a screen behind you.
 
 The game is fun. If you're an Animaniacs fan, this one is for you.</blockquote><div class="meta"><span>August 23, 2026</span><a href="https://x.com/NostalgiaPro/status/2091671866046046271" target="_blank" rel="noopener">View on X</a></div></article>
+
+<h2 class="barlabel">MORE SNES GAMES FROM MY SHELF</h2>
+<p class="pager">
+  <a href="/game/wayne-s-world-snes.html">&larr; Wayne's World</a>
+  <a href="/game/beavis-and-butt-head-snes.html">Beavis and Butt-head &rarr;</a>
+</p>
+<ul class="mentions">
+  <li><a href="/game/jungle-book-snes.html">Jungle Book</a></li>
+  <li><a href="/game/michael-jordan-chaos-in-the-windy-city-snes.html">Michael Jordan: Chaos in the Windy City</a></li>
+  <li><a href="/game/super-star-wars-return-of-the-jedi-snes.html">Super Star Wars: Return of the Jedi</a></li>
+  <li><a href="/game/aladdin-snes.html">Aladdin</a></li>
+  <li><a href="/game/bram-stoker-s-dracula-snes.html">Bram Stoker's Dracula</a></li>
+  <li><a href="/game/judge-dredd-snes.html">Judge Dredd</a></li>
+  <li><a href="/game/ren-stimpy-show-veediots-snes.html">Ren &amp; Stimpy Show - Veediots!</a></li>
+  <li><a href="/game/speedy-gonzales-los-gatos-bandidos-snes.html">Speedy Gonzales: Los Gatos Bandidos</a></li>
+</ul>
+<p class="note"><a href="/console/snes.html">All 68 SNES games on the shelf</a></p>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
 
@@ -242,7 +278,7 @@ The game is fun. If you're an Animaniacs fan, this one is for you.</blockquote><
 </section>
 
 <footer>
-  <p>The Nostalgia Pro. <a href="/">Search all 861 games</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All 861 games, A to Z</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
 </footer>
 
 </div>

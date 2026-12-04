@@ -19,21 +19,21 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Mike Tyson's Punch-Out!! for the NES, released in 1987 by Nintendo of America, Inc., developed by Nintendo R&amp;D3. Loose. Beaten. One of 861 games in my collection.">
+<meta name="description" content="Mike Tyson's Punch-Out!! for the NES, released in 1987 by Nintendo of America, Inc., developed by Nintendo R&amp;D3. Loose. Beaten. 1 of 861 games I own.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="Mike Tyson's Punch-Out!! (NES, 1987) | The Nostalgia Pro">
-<meta property="og:description" content="Mike Tyson's Punch-Out!! for the NES, released in 1987 by Nintendo of America, Inc., developed by Nintendo R&amp;D3. Loose. Beaten. One of 861 games in my collection.">
+<meta property="og:title" content="Mike Tyson's Punch-Out!! (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta property="og:description" content="Mike Tyson's Punch-Out!! for the NES, released in 1987 by Nintendo of America, Inc., developed by Nintendo R&amp;D3. Loose. Beaten. 1 of 861 games I own.">
 <meta property="og:url" content="https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html">
 <meta property="og:image" content="https://thenostalgiapro.com/images/mike-tyson-s-punch-out-nes.webp">
-<meta property="og:image:alt" content="Mike Tyson's Punch-Out!! for the NES">
+<meta property="og:image:alt" content="Mike Tyson's Punch-Out!!, my loose NES cartridge">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="Mike Tyson's Punch-Out!! (NES, 1987) | The Nostalgia Pro">
-<meta name="twitter:description" content="Mike Tyson's Punch-Out!! for the NES, released in 1987 by Nintendo of America, Inc., developed by Nintendo R&amp;D3. Loose. Beaten. One of 861 games in my collection.">
+<meta name="twitter:title" content="Mike Tyson's Punch-Out!! (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta name="twitter:description" content="Mike Tyson's Punch-Out!! for the NES, released in 1987 by Nintendo of America, Inc., developed by Nintendo R&amp;D3. Loose. Beaten. 1 of 861 games I own.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/images/mike-tyson-s-punch-out-nes.webp">
 <link rel="canonical" href="https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html">
-<title>Mike Tyson's Punch-Out!! (NES, 1987) | The Nostalgia Pro</title>
+<title>Mike Tyson's Punch-Out!! (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
@@ -127,11 +127,25 @@
     border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .ranks .rx:hover{border-color:var(--hot);color:var(--hot)}
   .short{max-width:360px}
-  .short .frame{position:relative;width:100%;aspect-ratio:9/16;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
-  .short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .short p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
-  .short p a{color:var(--dim)}
-  .short p a:hover{color:var(--hot)}
+  .short .frame,.watch .frame{position:relative;width:100%;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
+  .short .frame{aspect-ratio:9/16}
+  .watch{max-width:640px}
+  .watch .frame{aspect-ratio:16/9}
+  .short iframe,.watch iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .short p,.watch p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
+  .short p a,.watch p a{color:var(--dim)}
+  .short p a:hover,.watch p a:hover{color:var(--hot)}
+  h2.barlabel{font-weight:400}
+  h2.barlabel.tight{margin-top:18px}
+  blockquote.take{margin:0 0 8px;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);
+    border-left:4px solid var(--hot);border-radius:2px;white-space:pre-line;font-size:15.5px}
+  .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim)}
+  .take-meta a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line)}
+  .take-meta a:hover{color:var(--hot);border-color:var(--hot)}
+  .pager{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .pager a{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.04em;border:1px solid var(--line);
+    border-radius:2px;padding:6px 10px;color:var(--dim);text-decoration:none}
+  .pager a:hover{border-color:var(--hot);color:var(--hot)}
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
@@ -157,10 +171,10 @@
   .elsewhere a small{color:var(--dim);font-size:12px}
   .elsewhere a:hover,.elsewhere a:focus-visible{border-color:var(--a,var(--hot))}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html#game","name":"Mike Tyson's Punch-Out!!","url":"https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html","gamePlatform":"NES","description":"Mike Tyson's Punch-Out!! for the NES, released in 1987 by Nintendo of America, Inc., developed by Nintendo R&D3. Loose. Beaten. One of 861 games in my collection.","image":"https://thenostalgiapro.com/images/mike-tyson-s-punch-out-nes.webp","genre":"Sports","publisher":{"@type":"Organization","name":"Nintendo of America, Inc."},"author":{"@type":"Organization","name":"Nintendo R&D3"},"datePublished":"1987-10-18","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1},"subjectOf":{"@type":"VideoObject","name":"Mike Tyson's Punch-Out!! on a real NES (ASMR short)","description":"No-voice ASMR short of Mike Tyson's Punch-Out!! for the NES, on real hardware.","thumbnailUrl":"https://i.ytimg.com/vi/56xU0cPG1Fs/hqdefault.jpg","uploadDate":"2026-06-27","embedUrl":"https://www.youtube.com/embed/56xU0cPG1Fs","url":"https://www.youtube.com/shorts/56xU0cPG1Fs"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/#nes"},{"@type":"ListItem","position":3,"name":"Mike Tyson's Punch-Out!!","item":"https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html"}]}]}</script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <script src="/site-chrome.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html#game","name":"Mike Tyson's Punch-Out!!","url":"https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html","gamePlatform":"NES","description":"Mike Tyson's Punch-Out!! for the NES, released in 1987 by Nintendo of America, Inc., developed by Nintendo R&D3. Loose. Beaten. 1 of 861 games I own.","image":"https://thenostalgiapro.com/images/mike-tyson-s-punch-out-nes.webp","genre":"Sports","publisher":{"@type":"Organization","name":"Nintendo of America, Inc."},"author":{"@type":"Organization","name":"Nintendo R&D3"},"datePublished":"1987-10-18","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1},"subjectOf":{"@id":"https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html#video"}},{"@type":"VideoObject","@id":"https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html#video","name":"Mike Tyson's Punch-Out!!, Batman, and Friday the 13th on my real NES and CRT (Part 1)","description":"Mike Tyson's Punch-Out!!, Batman, and Friday the 13th on my real NES and CRT (Part 1). Mike Tyson's Punch-Out!! for the NES.","thumbnailUrl":"https://i.ytimg.com/vi/x6L18BGJajM/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/x6L18BGJajM?start=556","contentUrl":"https://www.youtube.com/watch?v=x6L18BGJajM&t=556s","url":"https://www.youtube.com/watch?v=x6L18BGJajM&t=556s","uploadDate":"2026-11-22","hasPart":{"@type":"Clip","name":"Mike Tyson's Punch-Out!!","startOffset":556,"url":"https://www.youtube.com/watch?v=x6L18BGJajM&t=556s"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/console/nes.html"},{"@type":"ListItem","position":3,"name":"Mike Tyson's Punch-Out!!","item":"https://thenostalgiapro.com/game/mike-tyson-s-punch-out-nes.html"}]}]}</script>
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -192,15 +206,16 @@
   </nav>
   <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
   <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>
-  <p class="crumb"><a href="/#nes">&larr; NES shelf</a></p>
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
 </header>
 
 <div class="game" style="--c:#d3d0c8;--ink:#0b0d12">
-  <div><img class="photo" src="/images/mike-tyson-s-punch-out-nes.webp" width="753" height="1000" alt="Mike Tyson's Punch-Out!!, NES" fetchpriority="high"></div>
+  <div><img class="photo" src="/images/mike-tyson-s-punch-out-nes.webp" width="753" height="1000" alt="Mike Tyson's Punch-Out!!, my loose NES cartridge" fetchpriority="high"></div>
   <div>
-    <a class="sysname" href="/#nes">NES</a>
-    <h1>Mike Tyson's Punch-Out!!</h1>
-    <ul class="facts" style="margin-top:22px">
+    <a class="sysname" href="/console/nes.html">NES</a>
+    <h1>Mike Tyson's Punch-Out!! (NES)</h1>
+    <h2 class="barlabel tight">MY COPY</h2>
+    <ul class="facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span class="yes">Beaten</span></li>
       <li><b>GENRE</b><span>Sports</span></li>
@@ -211,28 +226,45 @@
       <li><b>CO-OP</b><span>No</span></li>
     </ul>
     <div class="links">
-      <a href="https://youtu.be/56xU0cPG1Fs" target="_blank" rel="noopener">Watch my ASMR short on YouTube</a>
+      <a href="https://www.youtube.com/watch?v=x6L18BGJajM&amp;t=556s" target="_blank" rel="noopener">Watch on YouTube</a>
       <a href="/?find=Mike%20Tyson%27s%20Punch-Out%21%21">Find it on the shelf</a>
       <a href="https://en.wikipedia.org/w/index.php?search=Mike%20Tyson%27s%20Punch-Out%21%21%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
     </div>
   </div>
 </div>
 
-<p class="barlabel" id="rankings">IN MY RANKINGS</p>
+<h2 class="barlabel">WATCH IT</h2>
+<div class="watch">
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/x6L18BGJajM?start=556" loading="lazy" title="Mike Tyson's Punch-Out!!, Batman, and Friday the 13th on my real NES and CRT (Part 1)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p><a href="https://www.youtube.com/watch?v=x6L18BGJajM&amp;t=556s" target="_blank" rel="noopener">Watch on YouTube, starts at 9:16</a></p>
+</div>
+
+<h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>
 <ul class="ranks">
   <li><em>S tier</em><a class="rt" href="/rankings.html#nes-tiers-s">NES tier list</a><a class="rx" href="https://x.com/NostalgiaPro/status/2107912839419805931" target="_blank" rel="noopener">View on X</a></li>
 </ul>
 
-<p class="barlabel">MY ASMR SHORT</p>
-<div class="short">
-  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/56xU0cPG1Fs" loading="lazy" title="Mike Tyson's Punch-Out!! ASMR short on YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-  <p><a href="https://youtu.be/56xU0cPG1Fs" target="_blank" rel="noopener">Watch on YouTube</a></p>
-</div>
-
-<p class="barlabel">ON MY LISTS</p>
+<h2 class="barlabel">ON MY LISTS</h2>
 <ul class="mentions">
   <li><a href="/lists.html#game=Mike%20Tyson%27s%20Punch-Out%21%21"><em>S tier</em>I decided to make a tier ranking based on the NES games I own</a></li>
 </ul>
+
+<h2 class="barlabel">MORE NES GAMES FROM MY SHELF</h2>
+<p class="pager">
+  <a href="/game/legend-of-zelda-nes.html">&larr; Legend of Zelda</a>
+  <a href="/game/top-gun-nes.html">Top Gun &rarr;</a>
+</p>
+<ul class="mentions">
+  <li><a href="/game/track-field-nes.html">Track &amp; Field</a></li>
+  <li><a href="/game/major-league-baseball-nes.html">Major League Baseball</a></li>
+  <li><a href="/game/skate-or-die-nes.html">Skate or Die</a></li>
+  <li><a href="/game/town-country-surf-designs-wood-water-rage-nes.html">Town &amp; Country Surf Designs: Wood &amp; Water Rage</a></li>
+  <li><a href="/game/world-class-track-meet-nes.html">World Class Track Meet</a></li>
+  <li><a href="/game/john-elway-s-quarterback-nes.html">John Elway's Quarterback</a></li>
+  <li><a href="/game/wwf-wrestlemania-nes.html">WWF WrestleMania</a></li>
+  <li><a href="/game/jack-nicklaus-greatest-18-holes-of-major-championship-golf-nes.html">Jack Nicklaus' Greatest 18 Holes of Major Championship Golf</a></li>
+</ul>
+<p class="note"><a href="/console/nes.html">All 114 NES games on the shelf</a></p>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
 
@@ -243,7 +275,7 @@
 </section>
 
 <footer>
-  <p>The Nostalgia Pro. <a href="/">Search all 861 games</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All 861 games, A to Z</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
 </footer>
 
 </div>

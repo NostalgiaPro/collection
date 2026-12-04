@@ -19,21 +19,21 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Final Fantasy for the NES, released in 1990 by Nintendo of America, Inc., developed by Squaresoft. Complete in box. Not beaten yet. One of 861 games in my collection.">
+<meta name="description" content="Final Fantasy for the NES, released in 1990 by Nintendo of America, Inc., developed by Squaresoft. Complete in box. Not beaten yet. 1 of 861 games I own.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="Final Fantasy (NES, 1990) | The Nostalgia Pro">
-<meta property="og:description" content="Final Fantasy for the NES, released in 1990 by Nintendo of America, Inc., developed by Squaresoft. Complete in box. Not beaten yet. One of 861 games in my collection.">
+<meta property="og:title" content="Final Fantasy (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta property="og:description" content="Final Fantasy for the NES, released in 1990 by Nintendo of America, Inc., developed by Squaresoft. Complete in box. Not beaten yet. 1 of 861 games I own.">
 <meta property="og:url" content="https://thenostalgiapro.com/game/final-fantasy-nes.html">
 <meta property="og:image" content="https://thenostalgiapro.com/images/final-fantasy-nes.webp">
-<meta property="og:image:alt" content="Final Fantasy for the NES">
+<meta property="og:image:alt" content="Final Fantasy, my complete-in-box NES copy">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="Final Fantasy (NES, 1990) | The Nostalgia Pro">
-<meta name="twitter:description" content="Final Fantasy for the NES, released in 1990 by Nintendo of America, Inc., developed by Squaresoft. Complete in box. Not beaten yet. One of 861 games in my collection.">
+<meta name="twitter:title" content="Final Fantasy (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta name="twitter:description" content="Final Fantasy for the NES, released in 1990 by Nintendo of America, Inc., developed by Squaresoft. Complete in box. Not beaten yet. 1 of 861 games I own.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/images/final-fantasy-nes.webp">
 <link rel="canonical" href="https://thenostalgiapro.com/game/final-fantasy-nes.html">
-<title>Final Fantasy (NES, 1990) | The Nostalgia Pro</title>
+<title>Final Fantasy (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
@@ -127,11 +127,25 @@
     border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .ranks .rx:hover{border-color:var(--hot);color:var(--hot)}
   .short{max-width:360px}
-  .short .frame{position:relative;width:100%;aspect-ratio:9/16;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
-  .short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .short p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
-  .short p a{color:var(--dim)}
-  .short p a:hover{color:var(--hot)}
+  .short .frame,.watch .frame{position:relative;width:100%;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
+  .short .frame{aspect-ratio:9/16}
+  .watch{max-width:640px}
+  .watch .frame{aspect-ratio:16/9}
+  .short iframe,.watch iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .short p,.watch p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
+  .short p a,.watch p a{color:var(--dim)}
+  .short p a:hover,.watch p a:hover{color:var(--hot)}
+  h2.barlabel{font-weight:400}
+  h2.barlabel.tight{margin-top:18px}
+  blockquote.take{margin:0 0 8px;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);
+    border-left:4px solid var(--hot);border-radius:2px;white-space:pre-line;font-size:15.5px}
+  .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim)}
+  .take-meta a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line)}
+  .take-meta a:hover{color:var(--hot);border-color:var(--hot)}
+  .pager{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .pager a{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.04em;border:1px solid var(--line);
+    border-radius:2px;padding:6px 10px;color:var(--dim);text-decoration:none}
+  .pager a:hover{border-color:var(--hot);color:var(--hot)}
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
@@ -157,10 +171,10 @@
   .elsewhere a small{color:var(--dim);font-size:12px}
   .elsewhere a:hover,.elsewhere a:focus-visible{border-color:var(--a,var(--hot))}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/final-fantasy-nes.html#game","name":"Final Fantasy","url":"https://thenostalgiapro.com/game/final-fantasy-nes.html","gamePlatform":"NES","description":"Final Fantasy for the NES, released in 1990 by Nintendo of America, Inc., developed by Squaresoft. Complete in box. Not beaten yet. One of 861 games in my collection.","image":"https://thenostalgiapro.com/images/final-fantasy-nes.webp","genre":"RPG","publisher":{"@type":"Organization","name":"Nintendo of America, Inc."},"author":{"@type":"Organization","name":"Squaresoft"},"datePublished":"1990-07-12","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1},"subjectOf":{"@type":"VideoObject","name":"Final Fantasy on a real NES (ASMR short)","description":"No-voice ASMR short of Final Fantasy for the NES, on real hardware.","thumbnailUrl":"https://i.ytimg.com/vi/IiBXPGWoaXU/hqdefault.jpg","uploadDate":"2026-02-14","embedUrl":"https://www.youtube.com/embed/IiBXPGWoaXU","url":"https://www.youtube.com/shorts/IiBXPGWoaXU"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/#nes"},{"@type":"ListItem","position":3,"name":"Final Fantasy","item":"https://thenostalgiapro.com/game/final-fantasy-nes.html"}]}]}</script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <script src="/site-chrome.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/final-fantasy-nes.html#game","name":"Final Fantasy","url":"https://thenostalgiapro.com/game/final-fantasy-nes.html","gamePlatform":"NES","description":"Final Fantasy for the NES, released in 1990 by Nintendo of America, Inc., developed by Squaresoft. Complete in box. Not beaten yet. 1 of 861 games I own.","image":"https://thenostalgiapro.com/images/final-fantasy-nes.webp","genre":"RPG","publisher":{"@type":"Organization","name":"Nintendo of America, Inc."},"author":{"@type":"Organization","name":"Squaresoft"},"datePublished":"1990-07-12","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1},"subjectOf":{"@id":"https://thenostalgiapro.com/game/final-fantasy-nes.html#video"}},{"@type":"VideoObject","@id":"https://thenostalgiapro.com/game/final-fantasy-nes.html#video","name":"Opening my boxed TMNT, Zelda II, and more complete NES copies on a CRT (Part 1)","description":"Opening my boxed TMNT, Zelda II, and more complete NES copies on a CRT (Part 1). Final Fantasy for the NES.","thumbnailUrl":"https://i.ytimg.com/vi/As5GouoF3CU/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/As5GouoF3CU?start=616","contentUrl":"https://www.youtube.com/watch?v=As5GouoF3CU&t=616s","url":"https://www.youtube.com/watch?v=As5GouoF3CU&t=616s","uploadDate":"2026-11-22","hasPart":{"@type":"Clip","name":"Final Fantasy","startOffset":616,"url":"https://www.youtube.com/watch?v=As5GouoF3CU&t=616s"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/console/nes.html"},{"@type":"ListItem","position":3,"name":"Final Fantasy","item":"https://thenostalgiapro.com/game/final-fantasy-nes.html"}]}]}</script>
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -192,15 +206,16 @@
   </nav>
   <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
   <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>
-  <p class="crumb"><a href="/#nes">&larr; NES shelf</a></p>
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
 </header>
 
 <div class="game" style="--c:#d3d0c8;--ink:#0b0d12">
-  <div><img class="photo" src="/images/final-fantasy-nes.webp" width="753" height="1000" alt="Final Fantasy, NES" fetchpriority="high"></div>
+  <div><img class="photo" src="/images/final-fantasy-nes.webp" width="753" height="1000" alt="Final Fantasy, my complete-in-box NES copy" fetchpriority="high"></div>
   <div>
-    <a class="sysname" href="/#nes">NES</a>
-    <h1>Final Fantasy</h1>
-    <ul class="facts" style="margin-top:22px">
+    <a class="sysname" href="/console/nes.html">NES</a>
+    <h1>Final Fantasy (NES)</h1>
+    <h2 class="barlabel tight">MY COPY</h2>
+    <ul class="facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>RPG</span></li>
@@ -211,28 +226,45 @@
       <li><b>CO-OP</b><span>No</span></li>
     </ul>
     <div class="links">
-      <a href="https://youtu.be/IiBXPGWoaXU" target="_blank" rel="noopener">Watch my ASMR short on YouTube</a>
+      <a href="https://www.youtube.com/watch?v=As5GouoF3CU&amp;t=616s" target="_blank" rel="noopener">Watch on YouTube</a>
       <a href="/?find=Final%20Fantasy">Find it on the shelf</a>
       <a href="https://en.wikipedia.org/w/index.php?search=Final%20Fantasy%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
     </div>
   </div>
 </div>
 
-<p class="barlabel" id="rankings">IN MY RANKINGS</p>
+<h2 class="barlabel">WATCH IT</h2>
+<div class="watch">
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/As5GouoF3CU?start=616" loading="lazy" title="Opening my boxed TMNT, Zelda II, and more complete NES copies on a CRT (Part 1)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p><a href="https://www.youtube.com/watch?v=As5GouoF3CU&amp;t=616s" target="_blank" rel="noopener">Watch on YouTube, starts at 10:16</a></p>
+</div>
+
+<h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>
 <ul class="ranks">
   <li><em>A tier</em><a class="rt" href="/rankings.html#nes-tiers-a">NES tier list</a><a class="rx" href="https://x.com/NostalgiaPro/status/2107912909007524104" target="_blank" rel="noopener">View on X</a></li>
 </ul>
 
-<p class="barlabel">MY ASMR SHORT</p>
-<div class="short">
-  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/IiBXPGWoaXU" loading="lazy" title="Final Fantasy ASMR short on YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-  <p><a href="https://youtu.be/IiBXPGWoaXU" target="_blank" rel="noopener">Watch on YouTube</a></p>
-</div>
-
-<p class="barlabel">ON MY LISTS</p>
+<h2 class="barlabel">ON MY LISTS</h2>
 <ul class="mentions">
   <li><a href="/lists.html#game=Final%20Fantasy"><em>A tier</em>I decided to make a tier ranking based on the NES games I own</a></li>
 </ul>
+
+<h2 class="barlabel">MORE NES GAMES FROM MY SHELF</h2>
+<p class="pager">
+  <a href="/game/dragon-warrior-ii-nes.html">&larr; Dragon Warrior II</a>
+  <a href="/game/infiltrator-nes.html">Infiltrator &rarr;</a>
+</p>
+<ul class="mentions">
+  <li><a href="/game/crystalis-nes.html">Crystalis</a></li>
+  <li><a href="/game/dragon-warrior-nes.html">Dragon Warrior</a></li>
+  <li><a href="/game/robin-hood-prince-of-thieves-nes.html">Robin Hood: Prince of Thieves</a></li>
+  <li><a href="/game/adventures-of-gilligan-s-island-nes.html">Adventures of Gilligan's Island</a></li>
+  <li><a href="/game/adventures-of-lolo-2-nes.html">Adventures of Lolo 2</a></li>
+  <li><a href="/game/bad-dudes-nes.html">Bad Dudes</a></li>
+  <li><a href="/game/batman-the-video-game-nes.html">Batman: The Video Game</a></li>
+  <li><a href="/game/bugs-bunny-birthday-blowout-nes.html">Bugs Bunny Birthday Blowout</a></li>
+</ul>
+<p class="note"><a href="/console/nes.html">All 114 NES games on the shelf</a></p>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
 
@@ -243,7 +275,7 @@
 </section>
 
 <footer>
-  <p>The Nostalgia Pro. <a href="/">Search all 861 games</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All 861 games, A to Z</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
 </footer>
 
 </div>
