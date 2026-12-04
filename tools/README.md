@@ -428,4 +428,5 @@ always newest first, so it needs no updating. Shorts count as uploads too.
   Re-run when new shorts are added to `VIDEOS`, then `build_game_pages.py`.
 * `growth.js` `STORE_LIVE`: false while the Android app is off Google Play.
   Set it to true to bring back the Play badge, the rate card and the
-  "Get the Android app" links.
+  "Get the Android app" links. `APP_STORE_URL` is the live App Store
+  listing beside it. Leave that empty to show "coming soon" instead.
