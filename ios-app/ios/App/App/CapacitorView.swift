@@ -161,10 +161,13 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
             NSLog("ShelfShell started %@", path)
             print("ShelfShell started \(path)")
             loadLocal(path)
+            #if DEBUG
             rawTestNavigation()
+            #endif
         }
     }
 
+    #if DEBUG
     /// Test hook: `--np-raw /arcade/<slug>/` loads that bundle path the way a tapped link does
     /// (straight into the web view, through decidePolicyFor), so CI can check folder links.
     private func rawTestNavigation() {
@@ -180,6 +183,7 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
             self?.bridge.webView?.load(URLRequest(url: url))
         }
     }
+    #endif
 
     /// simctl launch passes a nostalgiapro URL as an argument. openurl on the
     /// simulator stops at a confirmation dialog and never reaches the app.
