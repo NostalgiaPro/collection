@@ -8,6 +8,23 @@
   ],
   "items": [
     {
+      "type": "site",
+      "category": "movie",
+      "title": "Batman: The Movie",
+      "text": "New on the movie shelf. Holy Special Edition DVD.",
+      "url": "/movies.html",
+      "image": "/images/batman-the-movie-dvd.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "title": "Absolute Batman Vol. 1: The Zoo",
+      "text": "New on the comics shelf. Trade paperback.",
+      "url": "/comics.html",
+      "image": "/images/absolute-batman-vol-1-the-zoo-trade-paperback.webp",
+      "date": "2026-12-03"
+    },
+    {
       "type": "substack",
       "title": "My Old Baseball Mitt",
       "text": "It's funny how you can instantly take yourself back 30 years by interacting with an object.",
