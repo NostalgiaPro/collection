@@ -88,10 +88,6 @@ CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spaci
   .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim)}
   .take-meta a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line)}
   .take-meta a:hover{color:var(--hot);border-color:var(--hot)}
-  .pager{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
-  .pager a{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.04em;border:1px solid var(--line);
-    border-radius:2px;padding:6px 10px;color:var(--dim);text-decoration:none}
-  .pager a:hover{border-color:var(--hot);color:var(--hot)}
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
@@ -620,24 +616,25 @@ def player_html(g, video):
 
 
 def more_games_html(g, games, prev, nxt, more):
+    """One list, same rows as "On my lists". Previous and next sit in that
+    list, and the console link is the last row, so nothing renders as a
+    loose pill or a default blue link."""
     n = sum(1 for x in games if x["system"] == g["system"])
     h = [f'\n<h2 class="barlabel">MORE {esc(g["system"].upper())} GAMES FROM MY SHELF</h2>\n']
-    if prev or nxt:
-        h.append('<p class="pager">\n')
-        if prev:
-            h.append(f'  <a href="/game/{prev["slug"]}.html">&larr; {esc(prev["title"])}</a>\n')
-        if nxt:
-            h.append(f'  <a href="/game/{nxt["slug"]}.html">{esc(nxt["title"])} &rarr;</a>\n')
-        h.append('</p>\n')
-    if more:
-        h.append('<ul class="mentions">\n')
-        for x in more:
-            h.append(f'  <li><a href="/game/{x["slug"]}.html">{esc(x["title"])}</a></li>\n')
-        h.append('</ul>\n')
-    elif not prev and not nxt:
-        h.append(f'<p class="note">This is the only {esc(g["system"])} game on the shelf.</p>\n')
-    h.append(f'<p class="note"><a href="/console/{esc(g["system_id"])}.html">All {n} {esc(g["system"])} '
-             f'{"game" if n == 1 else "games"} on the shelf</a></p>\n')
+    rows = []
+    if prev:
+        rows.append(("Previous", prev["title"], f'/game/{prev["slug"]}.html'))
+    if nxt:
+        rows.append(("Next", nxt["title"], f'/game/{nxt["slug"]}.html'))
+    for x in more:
+        rows.append(("", x["title"], f'/game/{x["slug"]}.html'))
+    word = "game" if n == 1 else "games"
+    rows.append(("All", f"{n} {g['system']} {word} on the shelf", f'/console/{g["system_id"]}.html'))
+    h.append('<ul class="mentions">\n')
+    for label, title, href in rows:
+        em = f'<em>{esc(label)}</em>' if label else ""
+        h.append(f'  <li><a href="{esc(href)}">{em}{esc(title)}</a></li>\n')
+    h.append('</ul>\n')
     return "".join(h)
 
 
