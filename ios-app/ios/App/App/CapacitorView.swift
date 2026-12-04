@@ -161,6 +161,23 @@ final class ShelfShellController: UIViewController, UITabBarDelegate {
             NSLog("ShelfShell started %@", path)
             print("ShelfShell started \(path)")
             loadLocal(path)
+            rawTestNavigation()
+        }
+    }
+
+    /// Test hook: `--np-raw /arcade/<slug>/` loads that bundle path the way a tapped link does
+    /// (straight into the web view, through decidePolicyFor), so CI can check folder links.
+    private func rawTestNavigation() {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "--np-raw"), i + 1 < args.count,
+              let server = bridge.bridge?.config.serverURL else { return }
+        let raw = args[i + 1]
+        DispatchQueue.main.asyncAfter(deadline: .now() + 3) { [weak self] in
+            let base = server.absoluteString.trimmingCharacters(in: CharacterSet(charactersIn: "/"))
+            guard let url = URL(string: base + raw) else { return }
+            NSLog("ShelfShell raw %@", url.absoluteString)
+            print("ShelfShell raw \(url.absoluteString)")
+            self?.bridge.webView?.load(URLRequest(url: url))
         }
     }
 
