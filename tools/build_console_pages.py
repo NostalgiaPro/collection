@@ -20,8 +20,11 @@ Two parts per page:
        title contains a name), and the ten games from part 1;
      - on every other console, every game owned, A to Z, nothing left out.
 
-Consoles with fewer than 6 games on the shelf don't get a page. Safe to
-re-run; re-run build_game_pages.py afterwards to refresh sitemap.xml."""
+Every console with at least one game gets a page, including the small
+shelves (Famicom, Switch 2, Game & Watch, Master System, Atari 7800+,
+Intellivision, Arcade1Up) so those games are not left without a console
+page. Safe to re-run; re-run build_game_pages.py afterwards to refresh
+sitemap.xml."""
 import os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -32,7 +35,7 @@ from postmatch import Matcher, SYS_ALIASES
 
 esc = sd.esc
 OUT = os.path.join(sd.ROOT, "console")
-MIN_GAMES = 6       # smaller consoles get no page
+MIN_GAMES = 1       # every console on the shelf gets a page
 
 CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.08em;margin:30px 0 0}
   .crumb a{color:var(--dim);text-decoration:none}

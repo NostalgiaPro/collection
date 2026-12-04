@@ -38,10 +38,29 @@ python3 tools/build_game_pages.py
 ```
 
 Writes `game/<slug>.html` for every game on the shelf (`<slug>` is the same
-name the photo uses, e.g. `game/contra-nes.html`) and rewrites the game
-section of `sitemap.xml` (between the `game pages` comments; the rest of
-the sitemap is left alone). Pages for games that left the shelf are
-deleted. Each page has:
+name the photo uses, e.g. `game/contra-nes.html`), `games/index.html` (every
+game, A to Z), and rewrites the game section of `sitemap.xml` (between the
+`game pages` comments; the rest of the sitemap is left alone). Pages for
+games that left the shelf are deleted.
+
+`sitemap.xml`'s `<urlset>` declares `xmlns:image` and `xmlns:video`
+(`http://www.google.com/schemas/sitemap-image/1.1` and
+`http://www.google.com/schemas/sitemap-video/1.1`). Each game URL has an
+`<image:image>` for the photo. A game with a high-confidence, non-fuzzy
+YouTube match also has a `<video:video>` (thumbnail, title, description,
+`player_loc`). `lastmod` is the date of that page's take, video, or review
+when one of those exists, otherwise the date already in the sitemap. The
+generated entries do not include `changefreq` or `priority`.
+
+Matched videos and verbatim takes come from `tools/data/seo_games.csv` and
+`tools/data/takes_all_sourced.json` (not published; `tools/` is left out of
+the Pages artifact). A video is embedded only when `match_confidence` is
+`high` and `fuzzy_flag` is empty. A take is quoted only when
+`take_is_verbatim` is `yes` and `hold_note` is empty. Ranking-thread blurbs
+in the takes file are his published words and are quoted too. Nothing on a
+page is a written or paraphrased opinion.
+
+Each page has:
 
 * title, system, condition, beaten status, genre, release date
 * the photo (also used as the X / Facebook share picture; the site's
@@ -54,9 +73,17 @@ deleted. Each page has:
   match as `build_rankings.py` (`game_rankings()`) and `build_overrated.py`
   (`game_overrated()`). Only shown when the game is in at least one ranking
   or on the Overrated page.
-* the ASMR short from `VIDEOS`, embedded (youtube-nocookie.com, lazy
-  loaded, 9:16) with a plain "Watch on YouTube" link
-* RC's X posts about it, quoted in full with the date and a link
+* a matched YouTube video, embedded (youtube-nocookie.com, lazy loaded)
+  with a plain "Watch on YouTube" link. Long videos are 16:9 and start at
+  `youtube_start_sec` when the match is a chapter. Shorts stay 9:16. Fuzzy
+  matches are not embedded
+* "What I think": his verbatim take, in his words, with the source and the
+  date, plus any other ranking-thread blurb. Paraphrases and hold-note
+  games are left out
+* "More <console> games from my shelf": previous and next on that console,
+  then up to eight related games, and a link to the console page
+* RC's X posts about it, quoted in full with the date and a link (not on a
+  hold-note game)
 
 **When to re-run:** after changing the shelf, ticking games beaten on the
 site (the Save button only updates `index.html`), adding a review or list,
@@ -169,8 +196,8 @@ python3 tools/build_console_pages.py
 python3 tools/build_game_pages.py     # refreshes sitemap.xml with the console pages
 ```
 
-Writes `console/<id>.html` for every console with 6 or more games (linked
-from each card on `consoles.html`). Each page has:
+Writes `console/<id>.html` for every console with at least one game (linked
+from each card on `consoles.html`, and from the home page). Each page has:
 
 * RC's own "the library goes deeper" thread for that console, when there
   is one (Genesis, SNES, N64 so far): opening post, the ten games in his

@@ -19,21 +19,21 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Batman Returns for the SNES, released in 1993 by Konami, developed by Konami. Loose. Beaten. One of 861 games in my collection. Reviewed 4.5/5.">
-<meta property="og:type" content="website">
+<meta name="description" content="Batman Returns for the SNES, released in 1993 by Konami, developed by Konami. Loose. Beaten. 1 of 861 games I own. &quot;A true beat-'em-up masterpiece.&quot; Reviewed 4.5/5.">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="Batman Returns (SNES, 1993) | The Nostalgia Pro">
-<meta property="og:description" content="Batman Returns for the SNES, released in 1993 by Konami, developed by Konami. Loose. Beaten. One of 861 games in my collection. Reviewed 4.5/5.">
+<meta property="og:title" content="Batman Returns (SNES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta property="og:description" content="Batman Returns for the SNES, released in 1993 by Konami, developed by Konami. Loose. Beaten. 1 of 861 games I own. &quot;A true beat-'em-up masterpiece.&quot; Reviewed 4.5/5.">
 <meta property="og:url" content="https://thenostalgiapro.com/game/batman-returns-snes.html">
 <meta property="og:image" content="https://thenostalgiapro.com/images/batman-returns-snes.webp">
-<meta property="og:image:alt" content="Batman Returns for the SNES">
+<meta property="og:image:alt" content="Batman Returns, my loose SNES cartridge">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="Batman Returns (SNES, 1993) | The Nostalgia Pro">
-<meta name="twitter:description" content="Batman Returns for the SNES, released in 1993 by Konami, developed by Konami. Loose. Beaten. One of 861 games in my collection. Reviewed 4.5/5.">
+<meta name="twitter:title" content="Batman Returns (SNES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta name="twitter:description" content="Batman Returns for the SNES, released in 1993 by Konami, developed by Konami. Loose. Beaten. 1 of 861 games I own. &quot;A true beat-'em-up masterpiece.&quot; Reviewed 4.5/5.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/images/batman-returns-snes.webp">
 <link rel="canonical" href="https://thenostalgiapro.com/game/batman-returns-snes.html">
-<title>Batman Returns (SNES, 1993) | The Nostalgia Pro</title>
+<title>Batman Returns (SNES) Review, Gameplay &amp; My Copy | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
@@ -127,11 +127,21 @@
     border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .ranks .rx:hover{border-color:var(--hot);color:var(--hot)}
   .short{max-width:360px}
-  .short .frame{position:relative;width:100%;aspect-ratio:9/16;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
-  .short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .short p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
-  .short p a{color:var(--dim)}
-  .short p a:hover{color:var(--hot)}
+  .short .frame,.watch .frame{position:relative;width:100%;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
+  .short .frame{aspect-ratio:9/16}
+  .watch{max-width:640px}
+  .watch .frame{aspect-ratio:16/9}
+  .short iframe,.watch iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .short p,.watch p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
+  .short p a,.watch p a{color:var(--dim)}
+  .short p a:hover,.watch p a:hover{color:var(--hot)}
+  h2.barlabel{font-weight:400}
+  h2.barlabel.tight{margin-top:18px}
+  blockquote.take{margin:0 0 8px;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);
+    border-left:4px solid var(--hot);border-radius:2px;white-space:pre-line;font-size:15.5px}
+  .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim)}
+  .take-meta a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line)}
+  .take-meta a:hover{color:var(--hot);border-color:var(--hot)}
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
@@ -157,10 +167,10 @@
   .elsewhere a small{color:var(--dim);font-size:12px}
   .elsewhere a:hover,.elsewhere a:focus-visible{border-color:var(--a,var(--hot))}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/batman-returns-snes.html#game","name":"Batman Returns","url":"https://thenostalgiapro.com/game/batman-returns-snes.html","gamePlatform":"SNES","description":"Batman Returns for the SNES, released in 1993 by Konami, developed by Konami. Loose. Beaten. One of 861 games in my collection. Reviewed 4.5/5.","image":"https://thenostalgiapro.com/images/batman-returns-snes.webp","genre":"Action","publisher":{"@type":"Organization","name":"Konami"},"author":{"@type":"Organization","name":"Konami"},"datePublished":"1993-04","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1},"subjectOf":{"@type":"VideoObject","name":"Batman Returns on a real SNES (ASMR short)","description":"No-voice ASMR short of Batman Returns for the SNES, on real hardware.","thumbnailUrl":"https://i.ytimg.com/vi/DQ2Zx7WqwEs/hqdefault.jpg","uploadDate":"2026-06-30","embedUrl":"https://www.youtube.com/embed/DQ2Zx7WqwEs","url":"https://www.youtube.com/shorts/DQ2Zx7WqwEs"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"SNES","item":"https://thenostalgiapro.com/#snes"},{"@type":"ListItem","position":3,"name":"Batman Returns","item":"https://thenostalgiapro.com/game/batman-returns-snes.html"}]}]}</script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <script src="/site-chrome.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/batman-returns-snes.html#game","name":"Batman Returns","url":"https://thenostalgiapro.com/game/batman-returns-snes.html","gamePlatform":"SNES","description":"Batman Returns for the SNES, released in 1993 by Konami, developed by Konami. Loose. Beaten. 1 of 861 games I own. \"A true beat-'em-up masterpiece.\" Reviewed 4.5/5.","image":"https://thenostalgiapro.com/images/batman-returns-snes.webp","genre":"Action","publisher":{"@type":"Organization","name":"Konami"},"author":{"@type":"Organization","name":"Konami"},"datePublished":"1993-04","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1},"subjectOf":{"@id":"https://thenostalgiapro.com/game/batman-returns-snes.html#video"}},{"@type":"VideoObject","@id":"https://thenostalgiapro.com/game/batman-returns-snes.html#video","name":"Killer Instinct, Super Mario World, and Wayne's World on a real SNES and CRT (Part 1)","description":"Killer Instinct, Super Mario World, and Wayne's World on a real SNES and CRT (Part 1). Batman Returns for the SNES.","thumbnailUrl":"https://i.ytimg.com/vi/mrshPGXdmTo/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/mrshPGXdmTo?start=60","contentUrl":"https://www.youtube.com/watch?v=mrshPGXdmTo&t=60s","url":"https://www.youtube.com/watch?v=mrshPGXdmTo&t=60s","uploadDate":"2026-11-22","hasPart":{"@type":"Clip","name":"Batman Returns","startOffset":60,"url":"https://www.youtube.com/watch?v=mrshPGXdmTo&t=60s"}},{"@type":"Review","author":{"@type":"Person","name":"RC"},"publisher":{"@type":"Organization","name":"The Nostalgia Pro"},"itemReviewed":{"@id":"https://thenostalgiapro.com/game/batman-returns-snes.html#game"},"reviewRating":{"@type":"Rating","ratingValue":4.5,"bestRating":5,"worstRating":1},"reviewBody":"Honest and Unpopular Reviews No. 49\n\nBatman Returns (SNES)\n\nNobody ever brings up this game when they talk about great Batman games. Konami made an absolute banger here, and it's constantly overlooked and never included in any all time lists, which is a travesty.\n\nThis game came out on multiple consoles, but this review is strictly for the 1993 Super Nintendo version.\n\nIt follows the movie pretty closely, which is very surprising because video game movie tie-ins almost never follow the movie with any accuracy. It's usually just a label slapped on some generic thing (looking at you, Friday the 13th and Bill and Ted!)\n\nThe game starts with the Red Triangle Circus Gang crashing the tree lighting in Gotham Plaza and ends with Batman fighting the Penguin in his lair. Catwoman shows up on occasion to fight you along the way.\n\nBetween stages you get movie stills to carry the story.\n\nThe fighting mechanics are fantastic. You can grab two clowns at once and smash their heads together, or pick one up and throw him right through a store window. There's a Batmobile stage in the middle of the game too.\n\nThe music, the sound effects and the overall ambiance are absolutely stellar. \n\nKonami got Danny Elfman's score from the movie onto the cartridge, and the whole game has the same snowy Gotham at Christmas feel Tim Burton put on screen.\n\nIt's one of the best licensed games from the 16-bit era, and it ranks pretty high on my all time lists.\n\nI rate Batman Returns on the Super Nintendo a 4.5 out of 5.","url":"https://x.com/NostalgiaPro/status/2103223829992792322","datePublished":"2026-09-24"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"SNES","item":"https://thenostalgiapro.com/console/snes.html"},{"@type":"ListItem","position":3,"name":"Batman Returns","item":"https://thenostalgiapro.com/game/batman-returns-snes.html"}]}]}</script>
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -192,15 +202,16 @@
   </nav>
   <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
   <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>
-  <p class="crumb"><a href="/#snes">&larr; SNES shelf</a></p>
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/snes.html">SNES</a></p>
 </header>
 
 <div class="game" style="--c:#8f6fd6;--ink:#0b0d12">
-  <div><img class="photo" src="/images/batman-returns-snes.webp" width="753" height="1000" alt="Batman Returns, SNES" fetchpriority="high"></div>
+  <div><img class="photo" src="/images/batman-returns-snes.webp" width="753" height="1000" alt="Batman Returns, my loose SNES cartridge" fetchpriority="high"></div>
   <div>
-    <a class="sysname" href="/#snes">SNES</a>
-    <h1>Batman Returns</h1>
-    <ul class="facts" style="margin-top:22px">
+    <a class="sysname" href="/console/snes.html">SNES</a>
+    <h1>Batman Returns (SNES)</h1>
+    <h2 class="barlabel tight">MY COPY</h2>
+    <ul class="facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span class="yes">Beaten</span></li>
       <li><b>GENRE</b><span>Action</span></li>
@@ -212,7 +223,7 @@
       <li><b>MY REVIEW</b><span><a href="/reviews.html#r-49" style="color:inherit">4.5 out of 5 &middot; Honest and Unpopular Reviews No. 49</a></span></li>
     </ul>
     <div class="links">
-      <a href="https://youtu.be/DQ2Zx7WqwEs" target="_blank" rel="noopener">Watch my ASMR short on YouTube</a>
+      <a href="https://www.youtube.com/watch?v=mrshPGXdmTo&amp;t=60s" target="_blank" rel="noopener">Watch on YouTube</a>
       <a href="/?find=Batman%20Returns">Find it on the shelf</a>
       <a href="https://x.com/NostalgiaPro/status/2103223829992792322" target="_blank" rel="noopener">Read my review on X</a>
       <a href="https://en.wikipedia.org/w/index.php?search=Batman%20Returns%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
@@ -220,7 +231,29 @@
   </div>
 </div>
 
-<p class="barlabel" id="rankings">IN MY RANKINGS</p>
+<h2 class="barlabel">WHAT I THINK</h2>
+<blockquote class="take">&ldquo;A true beat-'em-up masterpiece. Konami was untouchable in this era. Huge sprites, satisfying combat, and a Danny Elfman soundtrack that pushed the sound chip to the limit. This is how you respect a license.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2016310431493849522" target="_blank" rel="noopener">RC's X thread &quot;Best 5 and worst 5 90s game and movie adaptations&quot; #2</a> &middot; January 27, 2026</p>
+<blockquote class="take">&ldquo;The Genesis version gets all the attention, but this beat 'em up is significantly meaner. Grabbing two clowns by the skull and physically smashing them into the concrete background never gets old. 
+
+You actually feel the physical weight of the combat.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2056529832532742365" target="_blank" rel="noopener">RC's X thread &quot;Top 10 SNES games&quot; #5</a> &middot; May 18, 2026</p>
+<blockquote class="take">&ldquo;The SNES version is a masterclass in how to handle a movie tie-in. It took the core mechanics of a traditional beat-em-up, layered it with the brutal aesthetic of the film, and gave us the best brawler of the era.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2055356036622819801" target="_blank" rel="noopener">RC's X thread &quot;Top 10 greatest games of all time&quot; #7</a> &middot; May 15, 2026</p>
+<blockquote class="take">&ldquo;Konami took a Tim Burton movie and built a brawler that stands next to Turtles in Time. Tight, mean, stacked with moves. 
+
+A licensed SNES beat-em-up beating two Arkham games is exactly the hill I'm dying on.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2069603952216375350" target="_blank" rel="noopener">RC's X thread &quot;Top 10 Batman games&quot; #3</a> &middot; June 23, 2026</p>
+<blockquote class="take">&ldquo;I rate Batman Returns on the Super Nintendo a 4.5 out of 5.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2103223829992792322" target="_blank" rel="noopener">Honest and Unpopular Reviews</a> &middot; September 24, 2026</p>
+
+<h2 class="barlabel">WATCH IT</h2>
+<div class="watch">
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/mrshPGXdmTo?start=60" loading="lazy" title="Killer Instinct, Super Mario World, and Wayne's World on a real SNES and CRT (Part 1)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p><a href="https://www.youtube.com/watch?v=mrshPGXdmTo&amp;t=60s" target="_blank" rel="noopener">Watch on YouTube, starts at 1:00</a></p>
+</div>
+
+<h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>
 <ul class="ranks">
   <li><em>#5</em><a class="rt" href="/rankings.html#snes-top-10">Top 10 SNES games</a><a class="rx" href="https://x.com/NostalgiaPro/status/2056529832532742365" target="_blank" rel="noopener">View on X</a></li>
   <li><em>#7</em><a class="rt" href="/rankings.html#greatest-top-10">Top 10 greatest games of all time</a><a class="rx" href="https://x.com/NostalgiaPro/status/2055356036622819801" target="_blank" rel="noopener">View on X</a></li>
@@ -229,19 +262,13 @@
   <li><em>No. 49</em><a class="rt" href="/reviews.html#r-49">Honest and Unpopular Reviews</a><a class="rx" href="https://x.com/NostalgiaPro/status/2103223829992792322" target="_blank" rel="noopener">View on X</a></li>
 </ul>
 
-<p class="barlabel">MY ASMR SHORT</p>
-<div class="short">
-  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/DQ2Zx7WqwEs" loading="lazy" title="Batman Returns ASMR short on YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-  <p><a href="https://youtu.be/DQ2Zx7WqwEs" target="_blank" rel="noopener">Watch on YouTube</a></p>
-</div>
-
-<p class="barlabel">ON MY LISTS</p>
+<h2 class="barlabel">ON MY LISTS</h2>
 <ul class="mentions">
   <li><a href="/lists.html#game=Batman%20Returns"><em>No. 4</em>Ten best beat 'em ups ever made</a></li>
   <li><a href="/lists.html#game=Batman%20Returns"><em>No. 6</em>Best SNES games I own</a></li>
 </ul>
 
-<p class="barlabel">WHAT I'VE POSTED ABOUT IT ON X</p>
+<h2 class="barlabel">WHAT I'VE POSTED ABOUT IT ON X</h2>
 <article class="xpost" style="--c:#8f6fd6"><blockquote>Honest and Unpopular Reviews No. 49
 
 Batman Returns (SNES)
@@ -273,6 +300,21 @@ Konami built a genuinely mean beat 'em up out of a movie license, and putting tw
 
 Fourth is not a courtesy slot.</blockquote><div class="meta"><span>June 30, 2026</span><a href="https://x.com/NostalgiaPro/status/2072151093782651262" target="_blank" rel="noopener">View on X</a></div></article>
 
+<h2 class="barlabel">MORE SNES GAMES FROM MY SHELF</h2>
+<ul class="mentions">
+  <li><a href="/game/american-gladiators-snes.html"><em>Previous</em>American Gladiators</a></li>
+  <li><a href="/game/bram-stoker-s-dracula-snes.html"><em>Next</em>Bram Stoker's Dracula</a></li>
+  <li><a href="/game/captain-america-and-the-avengers-snes.html">Captain America and the Avengers</a></li>
+  <li><a href="/game/cliffhanger-snes.html">Cliffhanger</a></li>
+  <li><a href="/game/jurassic-park-snes.html">Jurassic Park</a></li>
+  <li><a href="/game/terminator-2-judgment-day-snes.html">Terminator 2: Judgment Day</a></li>
+  <li><a href="/game/spider-man-venom-maximum-carnage-special-limited-edition-red-cartridge-snes.html">Spider-Man &amp; Venom: Maximum Carnage [Special Limited Edition Red Cartridge]</a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-iv-turtles-in-time-snes.html">Teenage Mutant Ninja Turtles IV: Turtles In Time</a></li>
+  <li><a href="/game/x-men-mutant-apocalypse-snes.html">X-Men: Mutant Apocalypse</a></li>
+  <li><a href="/game/batman-forever-snes.html">Batman Forever</a></li>
+  <li><a href="/console/snes.html"><em>All</em>68 SNES games on the shelf</a></li>
+</ul>
+
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
@@ -282,7 +324,7 @@ Fourth is not a courtesy slot.</blockquote><div class="meta"><span>June 30, 2026
 </section>
 
 <footer>
-  <p>The Nostalgia Pro. <a href="/">Search all 861 games</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All 861 games, A to Z</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
 </footer>
 
 </div>

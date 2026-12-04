@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- np-head -->
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
+<link rel="preload" href="/fonts/TitilliumWeb-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/count.js" defer></script>
+<!-- /np-head -->
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#15161B">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="description" content="All 861 games in my collection, A to Z. Each one links to the page for my copy.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Nostalgia Pro">
+<meta property="og:title" content="All Games, A to Z | The Nostalgia Pro">
+<meta property="og:description" content="All 861 games in my collection, A to Z. Each one links to the page for my copy.">
+<meta property="og:url" content="https://thenostalgiapro.com/games/">
+<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="All Games, A to Z | The Nostalgia Pro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@NostalgiaPro">
+<meta name="twitter:title" content="All Games, A to Z | The Nostalgia Pro">
+<meta name="twitter:description" content="All 861 games in my collection, A to Z. Each one links to the page for my copy.">
+<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
+<link rel="canonical" href="https://thenostalgiapro.com/games/">
+<title>All Games, A to Z | The Nostalgia Pro</title>
+<link rel="stylesheet" href="/fonts/site.css">
+<link rel="stylesheet" href="/retro.css">
+<link rel="stylesheet" href="/themes.css">
+<link rel="stylesheet" href="/eras.css">
+<link rel="stylesheet" href="/growth.css">
+<link rel="stylesheet" href="/type.css">
+<script src="/theme.js"></script>
+<style>
+  :root{
+    --bg:#101219; --bg2:#171a23; --panel:#1d2029;
+    --text:#eceae2; --dim:#8e93a2; --line:#2c3040; --hot:#ff4b3e;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:"Titillium Web",system-ui,sans-serif;font-size:16px;line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
+      repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
+  }
+  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 22px 90px}
+  header{padding:44px 0 0}
+  .wordmark{margin:0 0 18px;line-height:0}
+  .wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}
+  .wordmark img{display:block;width:min(240px,72vw);height:auto}
+  h1{font-family:"Righteous",sans-serif;font-size:clamp(22px,3.6vw,34px);line-height:1.2;letter-spacing:.02em;margin:0;overflow-wrap:break-word}
+  .standfirst{color:var(--dim);font-size:15px;margin:14px 0 0;max-width:62ch}
+  .navrow{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
+  .navbtn{
+    display:inline-flex;align-items:center;text-decoration:none;
+    border:2px solid var(--line);color:var(--dim);
+    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
+    padding:9px 14px;border-radius:2px;
+  }
+  .navbtn:hover{border-color:var(--hot);color:var(--hot)}
+  .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
+  .barlabel{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
+  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
+  .xpost{
+    margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);
+    border-left:4px solid var(--c,var(--hot));border-radius:2px;padding:14px 18px;
+  }
+  .xpost blockquote{margin:0;white-space:pre-line;font-size:15px}
+  .xpost .meta{
+    display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0;
+    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);
+  }
+  .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
+  .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
+  .az{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+  .az a{font-family:"Righteous",sans-serif;font-size:12px;color:var(--dim);text-decoration:none;
+    border:1px solid var(--line);border-radius:2px;padding:4px 8px}
+  .az a:hover{border-color:var(--hot);color:var(--hot)}
+  .letter{font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.08em;color:var(--hot);margin:28px 0 8px}
+  .glist{margin:0;padding:0;list-style:none;columns:2;column-gap:28px}
+  .glist li{break-inside:avoid;padding:4px 0;font-size:15px}
+  .glist a{color:inherit;text-decoration:none}
+  .glist a:hover{color:var(--hot)}
+  @media (max-width:640px){ .glist{columns:1} }
+  .navtoggle{display:none;align-items:center;gap:8px;margin:18px 0 0;background:none;cursor:pointer;
+    border:2px solid var(--line);color:var(--text);font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
+    padding:10px 16px;border-radius:2px;min-height:44px}
+  .navtoggle:hover,.navtoggle[aria-expanded="true"]{border-color:var(--hot);color:var(--hot)}
+  @media (max-width:700px){
+    .navtoggle{display:inline-flex}
+    .navmenu:not(.open) .navrow{display:none}
+    .navmenu .navbtn{min-height:40px}
+  }
+  .elsewhere{margin:44px 0 0;padding:18px 18px 20px;background:var(--bg2);border:1px solid var(--line);border-radius:2px}
+  .elsewhere h2{font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.08em;margin:0 0 4px}
+  .elsewhere p{margin:0 0 12px;color:var(--dim);font-size:14px}
+  .elsewhere ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+  .elsewhere a{display:flex;flex-direction:column;gap:2px;min-height:44px;padding:9px 12px;border:1px solid var(--line);
+    border-left:4px solid var(--a,var(--hot));border-radius:2px;color:var(--text);text-decoration:none;font-size:14px;line-height:1.3}
+  .elsewhere a small{color:var(--dim);font-size:12px}
+  .elsewhere a:hover,.elsewhere a:focus-visible{border-color:var(--a,var(--hot))}
+</style>
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
+<script src="/site-chrome.js" defer></script>
+</head>
+<body>
+<script src="/eras.js"></script>
+<div class="wrap">
+
+<header>
+  <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1200" height="498" alt="The Nostalgia Pro"></a></p>
+  <nav class="navmenu" aria-label="Site">
+  <button type="button" class="navtoggle" aria-expanded="false" aria-controls="siteNav">&#9776; Menu</button>
+  <div class="navrow" id="siteNav">
+    <a class="navbtn" href="/">The shelf</a>
+    <a class="navbtn" href="/digital.html">Digital</a>
+    <a class="navbtn" href="/reviews.html">Reviews</a>
+    <a class="navbtn" href="/lists.html">Lists</a>
+    <a class="navbtn" href="/rankings.html">Rankings</a>
+    <a class="navbtn" href="/overrated.html">Overrated</a>
+    <a class="navbtn" href="/rank.html">Rank games</a>
+    <a class="navbtn" href="/match.html">Shelf vs. Mine</a>
+    <a class="navbtn" href="/first.html">Which Came First?</a>
+    <a class="navbtn" href="/streaks.html">Streaks &amp; badges</a>
+    <a class="navbtn" href="/spines.html">Spine shelf</a>
+    <a class="navbtn" href="/tonight.html">Play tonight</a>
+    <a class="navbtn" href="/anniversaries.html">Anniversaries</a>
+    <a class="navbtn" href="/onthisday.html">On this day</a>
+    <a class="navbtn" href="/consoles.html">Consoles</a>
+    <a class="navbtn" href="/gaps.html">The gaps</a>
+    <a class="navbtn" href="/stats.html">The numbers</a>
+  </div>
+  </nav>
+  <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
+  <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>
+  <p class="crumb"><a href="/">&larr; The shelf</a></p>
+  <h1>All games, A to Z</h1>
+  <p class="standfirst">861 games on the shelf. <a href="/consoles.html" style="color:inherit">Browse by console</a>.</p>
+</header>
+<nav class="az" aria-label="Letters">
+  <a href="#num">#</a>
+  <a href="#A">A</a>
+  <a href="#B">B</a>
+  <a href="#C">C</a>
+  <a href="#D">D</a>
+  <a href="#E">E</a>
+  <a href="#F">F</a>
+  <a href="#G">G</a>
+  <a href="#H">H</a>
+  <a href="#I">I</a>
+  <a href="#J">J</a>
+  <a href="#K">K</a>
+  <a href="#L">L</a>
+  <a href="#M">M</a>
+  <a href="#N">N</a>
+  <a href="#O">O</a>
+  <a href="#P">P</a>
+  <a href="#Q">Q</a>
+  <a href="#R">R</a>
+  <a href="#S">S</a>
+  <a href="#T">T</a>
+  <a href="#U">U</a>
+  <a href="#V">V</a>
+  <a href="#W">W</a>
+  <a href="#X">X</a>
+  <a href="#Y">Y</a>
+  <a href="#Z">Z</a>
+</nav>
+<h2 class="letter" id="num">#</h2>
+<ul class="glist">
+  <li><a href="/game/007-blood-stone-playstation-3.html">007: Blood Stone <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/007-everything-or-nothing-gamecube.html">007: Everything or Nothing <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/007-first-light-xbox-series-x-s.html">007 First Light <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/007-from-russia-with-love-gamecube.html">007: From Russia With Love <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/007-nightfire-xbox.html">007: NightFire <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/007-quantum-of-solace-playstation-3.html">007: Quantum of Solace <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/007-quantum-of-solace-xbox-360.html">007: Quantum of Solace <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/007-the-world-is-not-enough-playstation-1.html">007: The World Is Not Enough <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/007-tomorrow-never-dies-playstation-1.html">007: Tomorrow Never Dies <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/1080-snowboarding-nintendo-64.html">1080° Snowboarding <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/4x4-evolution-sega-dreamcast.html">4x4 Evolution <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/500-000-games-pc.html">500,000 Games <span style="color:var(--dim)">(PC)</span></a></li>
+</ul>
+<h2 class="letter" id="A">A</h2>
+<ul class="glist">
+  <li><a href="/game/activision-anthology-playstation-2.html">Activision Anthology <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/advent-rising-xbox.html">Advent Rising <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/adventure-island-nes.html">Adventure Island <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/adventure-island-ii-nes.html">Adventure Island II <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/adventures-of-batman-robin-sega-genesis.html">Adventures of Batman &amp; Robin <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/adventures-of-bayou-billy-nes.html">Adventures of Bayou Billy <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/adventures-of-dino-riki-nes.html">Adventures of Dino Riki <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/adventures-of-gilligan-s-island-nes.html">Adventures of Gilligan's Island <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/adventures-of-lolo-nes.html">Adventures of Lolo <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/adventures-of-lolo-2-nes.html">Adventures of Lolo 2 <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/adventures-of-rocky-and-bullwinkle-and-friends-sega-genesis.html">Adventures of Rocky and Bullwinkle and Friends <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/adventures-of-tintin-the-game-xbox-360.html">Adventures of Tintin: The Game <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/adventures-of-tom-sawyer-nes.html">Adventures of Tom Sawyer <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/agile-warrior-f-111x-long-box-playstation-1.html">Agile Warrior F-111X [Long Box] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/airwolf-nes.html">Airwolf <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/aladdin-snes.html">Aladdin <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/alien-resurrection-playstation-1.html">Alien Resurrection <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/all-star-baseball-2002-gamecube.html">All-Star Baseball 2002 <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/all-star-baseball-2005-xbox.html">All-Star Baseball 2005 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/alpha-protocol-xbox-360.html">Alpha Protocol <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/altered-beast-sega-genesis.html">Altered Beast <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/america-s-army-rise-of-a-soldier-xbox.html">America's Army: Rise of a Soldier <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/america-s-army-true-soldiers-xbox-360.html">America's Army: True Soldiers <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/american-gladiators-snes.html">American Gladiators <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/american-gladiators-sega-genesis.html">American Gladiators <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/animaniacs-snes.html">Animaniacs <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/apache-air-assault-xbox-360.html">Apache: Air Assault <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/aquaman-battle-for-atlantis-xbox.html">Aquaman: Battle for Atlantis <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/arcade-classics-sega-genesis.html">Arcade Classics <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/arcade1up-teenage-mutant-ninja-turtles-turtles-in-time-arcade-machine-arcade1up.html">Arcade1Up Teenage Mutant Ninja Turtles: Turtles in Time Arcade Machine <span style="color:var(--dim)">(Arcade1Up)</span></a></li>
+  <li><a href="/game/arena-football-xbox.html">Arena Football <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/army-men-3d-playstation-1.html">Army Men 3D <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/army-men-green-rogue-playstation-2.html">Army Men: Green Rogue <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/army-men-sarge-s-heroes-nintendo-64.html">Army Men: Sarge's Heroes <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/army-men-sarge-s-heroes-2-nintendo-64.html">Army Men: Sarge's Heroes 2 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/assassin-s-creed-brotherhood-playstation-3.html">Assassin's Creed: Brotherhood <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/assassin-s-creed-iii-walmart-edition-playstation-3.html">Assassin's Creed III [Walmart Edition] <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/assassin-s-creed-iv-black-flag-gamestop-edition-playstation-3.html">Assassin's Creed IV: Black Flag [Gamestop Edition] <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/assassin-s-creed-revelations-playstation-3.html">Assassin's Creed: Revelations <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/assassin-s-creed-syndicate-xbox-one.html">Assassin's Creed: Syndicate <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/atv-offroad-fury-4-playstation-2.html">ATV Offroad Fury 4 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/avatar-the-last-airbender-gamecube.html">Avatar: The Last Airbender <span style="color:var(--dim)">(GameCube)</span></a></li>
+</ul>
+<h2 class="letter" id="B">B</h2>
+<ul class="glist">
+  <li><a href="/game/backyard-baseball-09-playstation-2.html">Backyard Baseball '09 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/bad-boys-miami-takedown-gamecube.html">Bad Boys: Miami Takedown <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/bad-dudes-nes.html">Bad Dudes <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/barkley-shut-up-and-jam-sega-genesis.html">Barkley Shut Up and Jam! <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/barkley-shut-up-and-jam-2-sega-genesis.html">Barkley Shut Up and Jam! 2 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/batman-arkham-asylum-game-of-the-year-edition-xbox-360.html">Batman: Arkham Asylum [Game of the Year Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/batman-arkham-city-xbox-360.html">Batman: Arkham City <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/batman-arkham-knight-xbox-one.html">Batman: Arkham Knight <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/batman-arkham-origins-collector-s-edition-xbox-360.html">Batman: Arkham Origins [Collector's Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/batman-begins-gamecube.html">Batman Begins <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/batman-begins-xbox.html">Batman Begins <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/batman-beyond-return-of-the-joker-nintendo-64.html">Batman Beyond: Return of the Joker <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/batman-dark-tomorrow-xbox.html">Batman: Dark Tomorrow <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/batman-forever-snes.html">Batman Forever <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/batman-forever-sega-genesis.html">Batman Forever <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/batman-returns-snes.html">Batman Returns <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/batman-returns-sega-genesis.html">Batman Returns <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/batman-revenge-of-the-joker-sega-genesis.html">Batman: Revenge of the Joker <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/batman-robin-playstation-1.html">Batman &amp; Robin <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/batman-the-brave-and-the-bold-the-videogame-wii.html">Batman: The Brave and the Bold - The Videogame <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/batman-the-video-game-nes.html">Batman: The Video Game <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/batman-the-video-game-sega-genesis.html">Batman: The Video Game <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/batman-vengeance-playstation-2.html">Batman: Vengeance <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/battle-clash-snes.html">Battle Clash <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/battlefield-2-pc.html">Battlefield 2 <span style="color:var(--dim)">(PC)</span></a></li>
+  <li><a href="/game/battlefield-2-modern-combat-xbox.html">Battlefield 2: Modern Combat <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/battlefield-3-limited-edition-xbox-360.html">Battlefield 3 [Limited Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/battlefield-4-china-rising-expansion-pack-xbox-360.html">Battlefield 4: China Rising Expansion Pack <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/battlefield-6-xbox-series-x-s.html">Battlefield 6 <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/battlefield-bad-company-xbox-360.html">Battlefield: Bad Company <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/battlefield-bad-company-2-xbox-360.html">Battlefield: Bad Company 2 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/battlefield-bad-company-2-limited-edition-xbox-360.html">Battlefield: Bad Company 2 [Limited Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/battleship-xbox-360.html">Battleship <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/battletoads-game-boy.html">Battletoads <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/beavis-and-butt-head-snes.html">Beavis and Butt-head <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/beetlejuice-nes.html">Beetlejuice <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/bentley-bear-s-crystal-quest-2024-reissue-atari-7800.html">Bentley Bear's Crystal Quest [2024 Reissue] <span style="color:var(--dim)">(Atari 7800+)</span></a></li>
+  <li><a href="/game/big-bumpin-xbox-360.html">Big Bumpin' <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/big-mutha-truckers-2-xbox.html">Big Mutha Truckers 2 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/bill-ted-s-excellent-video-game-adventure-nes.html">Bill &amp; Ted's Excellent Video Game Adventure <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/bill-walsh-college-football-sega-genesis.html">Bill Walsh College Football <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/bioshock-2-playstation-3.html">BioShock 2 <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/black-dawn-sega-saturn.html">Black Dawn <span style="color:var(--dim)">(Sega Saturn)</span></a></li>
+  <li><a href="/game/bloodborne-playstation-hits-playstation-4.html">Bloodborne [PlayStation Hits] <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/bloodrayne-gamecube.html">BloodRayne <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/blue-s-clues-blue-s-alphabet-book-game-boy-color.html">Blue's Clues: Blue's Alphabet Book <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/blues-brothers-2000-nintendo-64.html">Blues Brothers 2000 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/bob-the-builder-can-we-fix-it-playstation-1.html">Bob the Builder: Can We Fix It? <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/body-harvest-nintendo-64.html">Body Harvest <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/boggle-plus-game-boy.html">Boggle Plus <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/boogerman-a-pick-and-flick-adventure-sega-genesis.html">Boogerman: A Pick and Flick Adventure <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/boom-blox-wii.html">Boom Blox <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/borderlands-the-handsome-collection-xbox-one.html">Borderlands: The Handsome Collection <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/brain-age-train-your-brain-in-minutes-a-day-nintendo-ds.html">Brain Age: Train Your Brain in Minutes a Day! <span style="color:var(--dim)">(Nintendo DS)</span></a></li>
+  <li><a href="/game/bram-stoker-s-dracula-snes.html">Bram Stoker's Dracula <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/bram-stoker-s-dracula-sega-genesis.html">Bram Stoker's Dracula <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/bugs-bunny-birthday-blowout-nes.html">Bugs Bunny Birthday Blowout <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/bugs-bunny-in-double-trouble-sega-genesis.html">Bugs Bunny in Double Trouble <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/bulletstorm-epic-edition-xbox-360.html">Bulletstorm [Epic Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/bulls-vs-lakers-and-the-nba-playoffs-sega-genesis.html">Bulls vs Lakers and the NBA Playoffs <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+</ul>
+<h2 class="letter" id="C">C</h2>
+<ul class="glist">
+  <li><a href="/game/cabela-s-outdoor-adventures-gamecube.html">Cabela's Outdoor Adventures <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/caesar-s-palace-game-boy.html">Caesar's Palace <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/caesars-palace-ii-game-boy-color.html">Caesars Palace II <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/california-speed-nintendo-64.html">California Speed <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/call-of-duty-2-big-red-one-playstation-2.html">Call of Duty 2: Big Red One <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/call-of-duty-3-wii.html">Call of Duty 3 <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/call-of-duty-black-ops-xbox-360.html">Call of Duty: Black Ops <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/call-of-duty-black-ops-ii-xbox-360.html">Call of Duty: Black Ops II <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/call-of-duty-finest-hour-gamecube.html">Call of Duty: Finest Hour <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/call-of-duty-ghosts-xbox-360.html">Call of Duty: Ghosts <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/call-of-duty-ghosts-xbox-one.html">Call of Duty: Ghosts <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/call-of-duty-modern-warfare-playstation-4.html">Call of Duty: Modern Warfare <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/call-of-duty-modern-warfare-2-xbox-360.html">Call of Duty: Modern Warfare 2 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/call-of-duty-modern-warfare-3-xbox-360.html">Call of Duty: Modern Warfare 3 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/call-of-duty-modern-warfare-ii-cross-gen-bundle-xbox-one.html">Call of Duty: Modern Warfare II [Cross-Gen Bundle] <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/call-of-duty-world-at-war-xbox-360.html">Call of Duty: World at War <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/capcom-s-gold-medal-challenge-92-nes.html">Capcom's Gold Medal Challenge '92 <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/captain-america-and-the-avengers-nes.html">Captain America and the Avengers <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/captain-america-and-the-avengers-snes.html">Captain America and the Avengers <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/captain-america-and-the-avengers-sega-genesis.html">Captain America and the Avengers <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/captain-skyhawk-nes.html">Captain Skyhawk <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/carmen-sandiego-the-secret-of-the-stolen-drums-gamecube.html">Carmen Sandiego: The Secret of the Stolen Drums <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/cars-toon-mater-s-tall-tales-wii.html">Cars Toon: Mater's Tall Tales <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/casino-funpak-game-boy.html">Casino FunPak <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/chessmaster-nes.html">Chessmaster <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/chessmaster-6000-pc.html">Chessmaster 6000 <span style="color:var(--dim)">(PC)</span></a></li>
+  <li><a href="/game/chip-n-dale-nes.html">Chip 'n Dale <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/christmas-nights-into-dreams-sega-saturn.html">Christmas Nights Into Dreams <span style="color:var(--dim)">(Sega Saturn)</span></a></li>
+  <li><a href="/game/cliffhanger-snes.html">Cliffhanger <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/cliffhanger-sega-genesis.html">Cliffhanger <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/clive-barker-s-hellraiser-revival-xbox-series-x-s.html">Clive Barker's Hellraiser: Revival <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/college-slam-snes.html">College Slam <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/colony-wars-iii-red-sun-playstation-1.html">Colony Wars III: Red Sun <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/conflict-desert-storm-playstation-2.html">Conflict: Desert Storm <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/conflict-vietnam-xbox.html">Conflict: Vietnam <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/congo-the-movie-the-lost-city-of-zinj-sega-saturn.html">Congo The Movie: The Lost City of Zinj <span style="color:var(--dim)">(Sega Saturn)</span></a></li>
+  <li><a href="/game/conquest-of-the-crystal-palace-nes.html">Conquest of the Crystal Palace <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/contra-nes.html">Contra <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/contra-shattered-soldier-playstation-2.html">Contra: Shattered Soldier <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/control-resonant-xbox-series-x-s.html">Control Resonant <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/cool-spot-sega-genesis.html">Cool Spot <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/crackdown-xbox-360.html">Crackdown <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/crazy-taxi-gamecube.html">Crazy Taxi <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/crazy-taxi-sega-dreamcast.html">Crazy Taxi <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/croc-game-boy-color.html">Croc <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/cruis-n-blast-nintendo-switch.html">Cruis'n Blast <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/crystalis-nes.html">Crystalis <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/cyber-sled-long-box-playstation-1.html">Cyber Sled [Long Box] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/cyberia-playstation-1.html">Cyberia <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/cybernoid-the-fighting-machine-nes.html">Cybernoid: The Fighting Machine <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/cyberpunk-2077-xbox-one.html">Cyberpunk 2077 <span style="color:var(--dim)">(Xbox One)</span></a></li>
+</ul>
+<h2 class="letter" id="D">D</h2>
+<ul class="glist">
+  <li><a href="/game/darksiders-xbox-360.html">Darksiders <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/darksiders-ii-xbox-360.html">Darksiders II <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/dave-mirra-freestyle-bmx-2-gamecube.html">Dave Mirra Freestyle BMX 2 <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/de-blob-wii.html">de Blob <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/dead-island-game-of-the-year-edition-xbox-360.html">Dead Island [Game of the Year Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/deadfall-adventures-xbox-360.html">Deadfall Adventures <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/deadly-arts-nintendo-64.html">Deadly Arts <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/deadpool-xbox-360.html">Deadpool <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/defender-ii-nes.html">Defender II <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/delta-force-black-hawk-down-xbox.html">Delta Force: Black Hawk Down <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/delta-force-urban-warfare-playstation-1.html">Delta Force: Urban Warfare <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/demolition-man-sega-genesis.html">Demolition Man <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/desert-strike-return-to-the-gulf-sega-genesis.html">Desert Strike: Return to the Gulf <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/destroy-all-humans-xbox.html">Destroy All Humans! <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/deus-ex-human-revolution-xbox-360.html">Deus Ex: Human Revolution <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/dick-tracy-nes.html">Dick Tracy <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/diddy-kong-racing-nintendo-64.html">Diddy Kong Racing <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/die-hard-vendetta-gamecube.html">Die Hard: Vendetta <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/dilbert-s-desktop-games-pc.html">Dilbert's Desktop Games <span style="color:var(--dim)">(PC)</span></a></li>
+  <li><a href="/game/dinosaur-game-boy-color.html">Dinosaur <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/dirty-harry-nes.html">Dirty Harry <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/dk-jungle-climber-nintendo-ds.html">DK: Jungle Climber <span style="color:var(--dim)">(Nintendo DS)</span></a></li>
+  <li><a href="/game/dogz-game-boy-color.html">Dogz <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/donkey-kong-64-nintendo-64.html">Donkey Kong 64 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/donkey-kong-bananza-nintendo-switch-2.html">Donkey Kong Bananza <span style="color:var(--dim)">(Nintendo Switch 2)</span></a></li>
+  <li><a href="/game/donkey-kong-country-returns-hd-nintendo-switch.html">Donkey Kong Country Returns HD <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/doom-snes.html">Doom <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/doom-collector-s-edition-xbox-one.html">DOOM [Collector's Edition] <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/doom-sega-saturn.html">Doom <span style="color:var(--dim)">(Sega Saturn)</span></a></li>
+  <li><a href="/game/doom-3-xbox.html">DOOM 3 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/doom-3-limited-collector-s-edition-xbox.html">DOOM 3 [Limited Collector's Edition] <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/doom-3-bfg-edition-xbox-one-re-release-on-xbox-360-case-xbox-360.html">Doom 3: BFG Edition [Xbox One Re-release on Xbox 360 case] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/doom-3-resurrection-of-evil-xbox.html">Doom 3: Resurrection of Evil <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/doom-64-nintendo-64.html">Doom 64 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/doom-eternal-xbox-one.html">DOOM Eternal <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/doom-the-dark-ages-xbox-series-x-s.html">Doom: The Dark Ages <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/double-dragon-nes.html">Double Dragon <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/double-dragon-ii-the-revenge-nes.html">Double Dragon II: The Revenge <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/dr-mario-nes.html">Dr. Mario <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/dr-mario-64-nintendo-64.html">Dr. Mario 64 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/dragon-warrior-nes.html">Dragon Warrior <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/dragon-warrior-ii-nes.html">Dragon Warrior II <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/dreamcast-web-browser-2-0-sega-dreamcast.html">Dreamcast Web Browser 2.0 <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/driven-gamecube.html">Driven <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/driver-sold-out-pc.html">Driver [Sold Out] <span style="color:var(--dim)">(PC)</span></a></li>
+  <li><a href="/game/duke-nukem-time-to-kill-playstation-1.html">Duke Nukem: Time to Kill <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/duke-nukem-zero-hour-nintendo-64.html">Duke Nukem: Zero Hour <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/dynamite-duke-sega-genesis.html">Dynamite Duke <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+</ul>
+<h2 class="letter" id="E">E</h2>
+<ul class="glist">
+  <li><a href="/game/e-t-the-extra-terrestrial-escape-from-planet-earth-game-boy-color.html">E.T. The Extra-Terrestrial: Escape from Planet Earth <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/ea-sports-college-football-25-xbox-series-x-s.html">EA SPORTS College Football 25 <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/earthworm-jim-sega-genesis.html">Earthworm Jim <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/enter-the-matrix-xbox.html">Enter the Matrix <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/epic-mickey-power-of-illusion-nintendo-3ds.html">Epic Mickey: Power of Illusion <span style="color:var(--dim)">(Nintendo 3DS)</span></a></li>
+  <li><a href="/game/epic-mickey-rebrushed-xbox-one.html">Epic Mickey: Rebrushed <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/espn-baseball-tonight-sega-genesis.html">ESPN Baseball Tonight <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/espn-nfl-2k5-xbox.html">ESPN NFL 2K5 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/espn-nfl-primetime-2002-xbox.html">ESPN NFL Primetime 2002 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/espn-sunday-night-nfl-sega-genesis.html">ESPN Sunday Night NFL <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/eswat-city-under-siege-sega-genesis.html">ESWAT: City Under Siege <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/excite-truck-wii.html">Excite Truck <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/excitebike-5-screw-nes.html">Excitebike [5 Screw] <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/extreme-g-nintendo-64.html">Extreme-G <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/extreme-g-2-nintendo-64.html">Extreme-G 2 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+</ul>
+<h2 class="letter" id="F">F</h2>
+<ul class="glist">
+  <li><a href="/game/f-117-night-storm-sega-genesis.html">F-117 Night Storm <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/fable-ii-xbox-360.html">Fable II <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/facebreaker-playstation-3.html">FaceBreaker <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/fester-s-quest-nes.html">Fester's Quest <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/fifa-world-cup-germany-2006-xbox.html">FIFA World Cup: Germany 2006 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/fifth-element-playstation-1.html">Fifth Element <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/final-doom-playstation-1.html">Final Doom <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/final-fantasy-nes.html">Final Fantasy <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/final-fantasy-ii-snes.html">Final Fantasy II <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/final-fantasy-iii-snes.html">Final Fantasy III <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/final-fantasy-ix-greatest-hits-playstation-1.html">Final Fantasy IX [Greatest Hits] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/final-fantasy-mystic-quest-snes.html">Final Fantasy: Mystic Quest <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/final-fantasy-vii-playstation-1.html">Final Fantasy VII <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/final-fantasy-viii-playstation-1.html">Final Fantasy VIII <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/final-fight-snes.html">Final Fight <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/fire-blade-playstation-2.html">Fire Blade <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/flash-focus-vision-training-in-minutes-a-day-nintendo-ds.html">Flash Focus: Vision Training in Minutes a Day <span style="color:var(--dim)">(Nintendo DS)</span></a></li>
+  <li><a href="/game/flashback-the-quest-for-identity-sega-genesis.html">Flashback: The Quest for Identity <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/frank-thomas-big-hurt-baseball-snes.html">Frank Thomas' Big Hurt Baseball <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/friday-the-13th-nes.html">Friday the 13th <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/frogger-game-boy.html">Frogger <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/frogger-2-swampy-s-revenge-game-boy-color.html">Frogger 2: Swampy's Revenge <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+</ul>
+<h2 class="letter" id="G">G</h2>
+<ul class="glist">
+  <li><a href="/game/g-i-joe-the-rise-of-cobra-xbox-360.html">G.I. Joe: The Rise of Cobra <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/galaga-demons-of-death-nes.html">Galaga: Demons of Death <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/gears-of-war-xbox-360.html">Gears of War <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/gears-of-war-limited-collector-s-edition-xbox-360.html">Gears of War [Limited Collector's Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/gears-of-war-2-limited-edition-xbox-360.html">Gears of War 2 [Limited Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/gears-of-war-3-xbox-360.html">Gears of War 3 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/gears-of-war-4-xbox-one.html">Gears of War 4 <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/gears-of-war-ultimate-edition-xbox-one.html">Gears of War: Ultimate Edition <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/gex-trilogy-xbox-series-x-s.html">GEX Trilogy <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/ghostbusters-sega-master-system.html">Ghostbusters <span style="color:var(--dim)">(Sega Master System)</span></a></li>
+  <li><a href="/game/go-go-tank-game-boy.html">Go! Go! Tank <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/goat-simulator-3-xbox-series-x-s.html">Goat Simulator 3 <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/god-of-war-playstation-hits-playstation-4.html">God of War [PlayStation Hits] <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/god-of-war-iii-remastered-playstation-hits-playstation-4.html">God of War III Remastered [PlayStation Hits] <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/golden-axe-ii-sega-genesis.html">Golden Axe II <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/goldeneye-007-nintendo-64.html">GoldenEye 007 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/goldeneye-007-wii.html">GoldenEye 007 <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/goldeneye-rogue-agent-playstation-2.html">GoldenEye: Rogue Agent <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/gran-turismo-playstation-1.html">Gran Turismo <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/gran-turismo-2-playstation-1.html">Gran Turismo 2 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/gran-turismo-3-a-spec-playstation-2.html">Gran Turismo 3: A-Spec <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/gran-turismo-5-prologue-playstation-3.html">Gran Turismo 5 Prologue <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/gran-turismo-5-xl-edition-playstation-3.html">Gran Turismo 5: XL Edition <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/gran-turismo-6-playstation-3.html">Gran Turismo 6 <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/gran-turismo-sport-playstation-hits-playstation-4.html">Gran Turismo Sport (PlayStation Hits) <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/grand-theft-auto-iii-the-xbox-collection-xbox.html">Grand Theft Auto III [The Xbox Collection] <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/grand-theft-auto-mission-pack-1-london-1969-playstation-1.html">Grand Theft Auto Mission Pack #1: London 1969 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/grand-theft-auto-v-xbox-one.html">Grand Theft Auto V <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/grand-theft-auto-vice-city-the-xbox-collection-xbox.html">Grand Theft Auto: Vice City [The Xbox Collection] <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/grandread-sega-saturn.html">Grandread <span style="color:var(--dim)">(Sega Saturn)</span></a></li>
+  <li><a href="/game/great-waldo-search-nes.html">Great Waldo Search <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/greg-hastings-paintball-2-xbox-360.html">Greg Hastings Paintball 2 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/grinch-game-boy-color.html">Grinch <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/guitar-hero-iii-legends-of-rock-xbox-360.html">Guitar Hero III: Legends of Rock <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/guitar-hero-world-tour-playstation-3.html">Guitar Hero World Tour <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/gun-gamecube.html">Gun <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/gun-playstation-2.html">Gun <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/gun-xbox.html">Gun <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/gun-xbox-360.html">Gun <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/gunship-playstation-1.html">Gunship <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/guy-game-xbox.html">Guy Game <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/gyromite-5-screw-nes.html">Gyromite [5 Screw] <span style="color:var(--dim)">(NES)</span></a></li>
+</ul>
+<h2 class="letter" id="H">H</h2>
+<ul class="glist">
+  <li><a href="/game/half-life-2-xbox.html">Half-Life 2 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/halo-2-xbox.html">Halo 2 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/halo-2-multiplayer-map-pack-xbox.html">Halo 2 Multiplayer Map Pack <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/halo-3-xbox-360.html">Halo 3 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-3-legendary-edition-xbox-360.html">Halo 3 [Legendary Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-3-limited-edition-xbox-360.html">Halo 3 [Limited Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-3-odst-xbox-360.html">Halo 3: ODST <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-4-xbox-360.html">Halo 4 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-4-limited-edition-xbox-360.html">Halo 4 [Limited Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-5-guardians-xbox-one.html">Halo 5: Guardians <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/halo-5-guardians-limited-edition-xbox-one.html">Halo 5: Guardians [Limited Edition] <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/halo-combat-evolved-xbox.html">Halo: Combat Evolved <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/halo-combat-evolved-game-of-the-year-edition-xbox.html">Halo: Combat Evolved [Game of the Year Edition] <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/halo-combat-evolved-anniversary-xbox-360.html">Halo: Combat Evolved Anniversary <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-reach-with-recon-helmet-dlc-xbox-360.html">Halo Reach [With Recon Helmet DLC] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-reach-limited-edition-xbox-360.html">Halo: Reach [Limited Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-the-master-chief-collection-xbox-one.html">Halo: The Master Chief Collection <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/halo-wars-xbox-360.html">Halo Wars <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/halo-wars-2-ultimate-edition-xbox-one.html">Halo Wars 2 [Ultimate Edition] <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/hardball-95-sega-genesis.html">HardBall '95 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/hardball-iii-sega-genesis.html">HardBall III <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/harry-potter-and-the-order-of-the-phoenix-xbox-360.html">Harry Potter and the Order of the Phoenix <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/hogan-s-alley-nes.html">Hogan's Alley <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/hot-shots-golf-3-playstation-2.html">Hot Shots Golf 3 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/hulk-xbox.html">Hulk <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/hunt-for-red-october-nes.html">Hunt for Red October <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/hunt-for-red-october-snes.html">Hunt for Red October <span style="color:var(--dim)">(SNES)</span></a></li>
+</ul>
+<h2 class="letter" id="I">I</h2>
+<ul class="glist">
+  <li><a href="/game/ikari-warriors-nes.html">Ikari Warriors <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/ikari-warriors-ii-victory-road-nes.html">Ikari Warriors II: Victory Road <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/incredible-hulk-ultimate-destruction-xbox.html">Incredible Hulk: Ultimate Destruction <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/indiana-jones-and-the-temple-of-doom-nes.html">Indiana Jones and the Temple of Doom <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/indigo-prophecy-xbox.html">Indigo Prophecy <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/infiltrator-nes.html">Infiltrator <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/ivan-ironman-stewart-s-super-off-road-nes.html">Ivan &quot;Ironman&quot; Stewart's Super Off Road <span style="color:var(--dim)">(NES)</span></a></li>
+</ul>
+<h2 class="letter" id="J">J</h2>
+<ul class="glist">
+  <li><a href="/game/jack-nicklaus-greatest-18-holes-of-major-championship-golf-nes.html">Jack Nicklaus' Greatest 18 Holes of Major Championship Golf <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/james-bond-007-game-boy.html">James Bond 007 <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/james-bond-007-agent-under-fire-xbox.html">James Bond 007: Agent Under Fire <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/james-bond-007-the-duel-sega-genesis.html">James Bond 007: The Duel <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/james-cameron-s-dark-angel-xbox.html">James Cameron's Dark Angel <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/jaws-nes.html">Jaws <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/john-elway-s-quarterback-nes.html">John Elway's Quarterback <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/judge-dredd-snes.html">Judge Dredd <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/judge-dredd-playstation-1.html">Judge Dredd <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/judge-dredd-sega-genesis.html">Judge Dredd <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/jungle-book-snes.html">Jungle Book <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/jungle-book-sega-genesis.html">Jungle Book <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/jungle-strike-sega-genesis.html">Jungle Strike <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/jurassic-park-snes.html">Jurassic Park <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/jurassic-park-sega-genesis.html">Jurassic Park <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/justice-league-heroes-xbox.html">Justice League Heroes <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/justice-league-task-force-sega-genesis.html">Justice League Task Force <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+</ul>
+<h2 class="letter" id="K">K</h2>
+<ul class="glist">
+  <li><a href="/game/karate-kid-nes.html">Karate Kid <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/ken-griffey-jr-presents-major-league-baseball-snes.html">Ken Griffey Jr. Presents Major League Baseball <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/ken-griffey-jr-presents-major-league-baseball-game-boy.html">Ken Griffey Jr. Presents Major League Baseball <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/ken-griffey-jr-s-winning-run-snes.html">Ken Griffey Jr.'s Winning Run <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/killer-instinct-snes.html">Killer Instinct <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/killer-instinct-gold-nintendo-64.html">Killer Instinct Gold <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/killzone-trilogy-playstation-3.html">Killzone Trilogy <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/kirby-air-riders-nintendo-switch-2.html">Kirby Air Riders <span style="color:var(--dim)">(Nintendo Switch 2)</span></a></li>
+  <li><a href="/game/kirby-s-adventure-nes.html">Kirby's Adventure <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/knight-rider-nes.html">Knight Rider <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/krusty-s-super-fun-house-sega-genesis.html">Krusty's Super Fun House <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+</ul>
+<h2 class="letter" id="L">L</h2>
+<ul class="glist">
+  <li><a href="/game/l-a-rush-playstation-2.html">L.A. Rush <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/legend-of-mana-playstation-1.html">Legend of Mana <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/legend-of-zelda-nes.html">Legend of Zelda <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/legend-of-zelda-a-link-between-worlds-nintendo-3ds.html">Legend of Zelda: A Link Between Worlds <span style="color:var(--dim)">(Nintendo 3DS)</span></a></li>
+  <li><a href="/game/legend-of-zelda-breath-of-the-wild-nintendo-switch.html">Legend of Zelda: Breath of the Wild <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/legend-of-zelda-collector-s-edition-gamecube.html">Legend of Zelda: Collector's Edition <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/legend-of-zelda-majora-s-mask-collector-s-edition-nintendo-64.html">Legend of Zelda: Majora's Mask [Collector's Edition] <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/legend-of-zelda-ocarina-of-time-nintendo-64.html">Legend of Zelda: Ocarina of Time <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/legend-of-zelda-ocarina-of-time-nintendo-switch-2.html">Legend of Zelda: Ocarina of Time <span style="color:var(--dim)">(Nintendo Switch 2)</span></a></li>
+  <li><a href="/game/legend-of-zelda-oracle-of-seasons-game-boy-color.html">Legend of Zelda: Oracle of Seasons <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/lego-batman-legacy-of-the-dark-knight-xbox-series-x-s.html">LEGO Batman: Legacy of the Dark Knight <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/lego-star-wars-the-video-game-playstation-2.html">LEGO Star Wars: The Video Game <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/leisure-suit-larry-magna-cum-laude-xbox.html">Leisure Suit Larry: Magna Cum Laude <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/lethal-weapon-snes.html">Lethal Weapon <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/links-2004-xbox.html">Links 2004 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/little-mermaid-game-boy.html">Little Mermaid <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/looney-tunes-game-boy-color.html">Looney Tunes <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/looney-tunes-space-race-playstation-2.html">Looney Tunes: Space Race <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/luigi-s-mansion-3-nintendo-switch.html">Luigi's Mansion 3 <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+</ul>
+<h2 class="letter" id="M">M</h2>
+<ul class="glist">
+  <li><a href="/game/m-m-s-shell-shocked-playstation-1.html">M&amp;M's Shell Shocked <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/mad-max-nes.html">Mad Max <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/madden-football-64-nintendo-64.html">Madden Football 64 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/madden-nfl-19-xbox-one.html">Madden NFL 19 <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/madden-nfl-2001-nintendo-64.html">Madden NFL 2001 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/madden-nfl-2005-xbox.html">Madden NFL 2005 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/madden-nfl-94-snes.html">Madden NFL '94 <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/madden-nfl-95-sega-genesis.html">Madden NFL '95 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/mag-playstation-3.html">MAG <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/majin-and-the-forsaken-kingdom-xbox-360.html">Majin and the Forsaken Kingdom <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/major-league-baseball-nes.html">Major League Baseball <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/major-league-baseball-2k11-playstation-3.html">Major League Baseball 2K11 <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/major-league-baseball-2k6-xbox-360.html">Major League Baseball 2K6 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/major-league-baseball-2k7-xbox.html">Major League Baseball 2K7 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/major-league-baseball-2k9-playstation-2.html">Major League Baseball 2K9 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/major-league-baseball-featuring-ken-griffey-jr-nintendo-64.html">Major League Baseball Featuring Ken Griffey, Jr. <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/makai-toushi-saga-game-boy.html">Makai Toushi SaGa <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/mario-golf-super-rush-nintendo-switch.html">Mario Golf: Super Rush <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/mario-hoops-3-on-3-nintendo-ds.html">Mario Hoops: 3 on 3 <span style="color:var(--dim)">(Nintendo DS)</span></a></li>
+  <li><a href="/game/mario-is-missing-snes.html">Mario is Missing! <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/mario-kart-64-nintendo-64.html">Mario Kart 64 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/mario-kart-double-dash-gamecube.html">Mario Kart: Double Dash!! <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/mario-party-star-rush-nintendo-3ds.html">Mario Party: Star Rush <span style="color:var(--dim)">(Nintendo 3DS)</span></a></li>
+  <li><a href="/game/marvel-s-spider-man-game-of-the-year-edition-playstation-4.html">Marvel's Spider-Man [Game of the Year Edition] <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/marvel-super-heroes-vs-street-fighter-playstation-1.html">Marvel Super Heroes vs. Street Fighter <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/marvel-ultimate-alliance-wii.html">Marvel: Ultimate Alliance <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/mass-effect-2-xbox-360.html">Mass Effect 2 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/mass-effect-3-xbox-360.html">Mass Effect 3 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/max-payne-3-xbox-360.html">Max Payne 3 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/mechassault-xbox.html">MechAssault <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/mega-man-2-nes.html">Mega Man 2 <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/mega-man-6-nes.html">Mega Man 6 <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/mega-man-legends-playstation-1.html">Mega Man Legends <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/mega-man-legends-2-playstation-1.html">Mega Man Legends 2 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/mega-man-star-force-legacy-collection-nintendo-switch.html">Mega Man Star Force Legacy Collection <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/mega-man-x-command-mission-gamecube.html">Mega Man X: Command Mission <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/metal-gear-nes.html">Metal Gear <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/metal-gear-famicom.html">Metal Gear <span style="color:var(--dim)">(Famicom)</span></a></li>
+  <li><a href="/game/metal-gear-ac-d-psp.html">Metal Gear Ac!d <span style="color:var(--dim)">(PSP)</span></a></li>
+  <li><a href="/game/metal-gear-ac-d-2-psp.html">Metal Gear Ac!d 2 <span style="color:var(--dim)">(PSP)</span></a></li>
+  <li><a href="/game/metal-gear-solid-greatest-hits-playstation-1.html">Metal Gear Solid [Greatest Hits] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/metal-gear-solid-2-sons-of-liberty-playstation-2.html">Metal Gear Solid 2: Sons Of Liberty <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/metal-gear-solid-2-substance-xbox.html">Metal Gear Solid 2: Substance <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/metal-gear-solid-3-snake-eater-playstation-2.html">Metal Gear Solid 3: Snake Eater <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/metal-gear-solid-3-subsistence-playstation-2.html">Metal Gear Solid 3: Subsistence <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/metal-gear-solid-4-guns-of-the-patriots-playstation-3.html">Metal Gear Solid 4: Guns of the Patriots <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/metal-gear-solid-delta-snake-eater-tactical-edition-xbox-series-x-s.html">Metal Gear Solid Delta: Snake Eater [Tactical Edition] <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/metal-gear-solid-digital-graphic-novel-psp.html">Metal Gear Solid: Digital Graphic Novel <span style="color:var(--dim)">(PSP)</span></a></li>
+  <li><a href="/game/metal-gear-solid-master-collection-vol-1-xbox-series-x-s.html">Metal Gear Solid: Master Collection Vol. 1 <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/metal-gear-solid-master-collection-vol-2-day-one-edition-xbox-series-x-s.html">Metal Gear Solid: Master Collection Vol. 2 [Day One Edition] <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/metal-gear-solid-peace-walker-limited-edition-psp.html">Metal Gear Solid: Peace Walker [Limited Edition] <span style="color:var(--dim)">(PSP)</span></a></li>
+  <li><a href="/game/metal-gear-solid-portable-ops-psp.html">Metal Gear Solid: Portable Ops <span style="color:var(--dim)">(PSP)</span></a></li>
+  <li><a href="/game/metal-gear-solid-portable-ops-plus-psp.html">Metal Gear Solid: Portable Ops Plus <span style="color:var(--dim)">(PSP)</span></a></li>
+  <li><a href="/game/metal-gear-solid-the-essential-collection-playstation-2.html">Metal Gear Solid: The Essential Collection <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/metal-gear-solid-the-legacy-collection-playstation-3.html">Metal Gear Solid: The Legacy Collection <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/metal-gear-solid-the-twin-snakes-gamecube.html">Metal Gear Solid: The Twin Snakes <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/metal-gear-solid-v-the-phantom-pain-playstation-4.html">Metal Gear Solid V: The Phantom Pain <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/metal-gear-solid-vr-missions-playstation-1.html">Metal Gear Solid: VR Missions <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/metal-gear-survive-playstation-4.html">Metal Gear Survive <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/metroid-dread-nintendo-switch.html">Metroid Dread <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/metroid-prime-gamecube.html">Metroid Prime <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/metroid-prime-metroid-prime-2-echoes-bonus-disc-gamecube.html">Metroid Prime [Metroid Prime 2: Echoes Bonus Disc] <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/michael-jordan-chaos-in-the-windy-city-snes.html">Michael Jordan: Chaos in the Windy City <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/micro-machines-game-boy.html">Micro Machines <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/midnight-club-3-dub-edition-xbox.html">Midnight Club 3: Dub Edition <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/midway-arcade-treasures-xbox.html">Midway Arcade Treasures <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/mike-tyson-s-punch-out-nes.html">Mike Tyson's Punch-Out!! <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/minority-report-everybody-runs-gamecube.html">Minority Report: Everybody Runs <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/minority-report-everybody-runs-playstation-2.html">Minority Report: Everybody Runs <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/minority-report-everybody-runs-xbox.html">Minority Report: Everybody Runs <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/mission-impossible-nes.html">Mission: Impossible <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/mission-impossible-nintendo-64.html">Mission: Impossible <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/mission-impossible-operation-surma-playstation-2.html">Mission: Impossible: Operation Surma <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/mission-impossible-operation-surma-xbox.html">Mission: Impossible: Operation Surma <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/mlb-2001-playstation-1.html">MLB 2001 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/mlb-2003-playstation-1.html">MLB 2003 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/mlb-slugfest-2006-xbox.html">MLB SlugFest 2006 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/mlb-superstars-wii.html">MLB Superstars <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/mlb-the-show-19-playstation-4.html">MLB The Show 19 <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/monopoly-sega-genesis.html">Monopoly <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/monopoly-party-gamecube.html">Monopoly Party! <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/mortal-kombat-snes.html">Mortal Kombat <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/mortal-kombat-sega-genesis.html">Mortal Kombat <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/mortal-kombat-11-xbox-one.html">Mortal Kombat 11 <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/mortal-kombat-3-snes.html">Mortal Kombat 3 <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/mortal-kombat-3-sega-genesis.html">Mortal Kombat 3 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/mortal-kombat-deadly-alliance-platinum-hits-xbox.html">Mortal Kombat: Deadly Alliance [Platinum Hits] <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/mortal-kombat-deception-xbox.html">Mortal Kombat: Deception <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/mortal-kombat-deception-kollector-s-edition-mileena-version-xbox.html">Mortal Kombat: Deception (Kollector's Edition -- Mileena Version) <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/mortal-kombat-ii-snes.html">Mortal Kombat II <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/mortal-kombat-ii-sega-genesis.html">Mortal Kombat II <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/mortal-kombat-shaolin-monks-playstation-2.html">Mortal Kombat: Shaolin Monks <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/mortal-kombat-special-forces-playstation-1.html">Mortal Kombat: Special Forces <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/mortal-kombat-vs-dc-universe-xbox-360.html">Mortal Kombat vs. DC Universe <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/mr-nutz-game-boy-color.html">Mr. Nutz <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/ms-pac-man-sega-genesis.html">Ms. Pac-Man <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/ms-pac-man-special-color-edition-game-boy-color.html">Ms. Pac-Man: Special Color Edition <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/mvp-baseball-2005-gamecube.html">MVP Baseball 2005 <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/mx-vs-atv-reflex-playstation-3.html">MX vs. ATV Reflex <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+</ul>
+<h2 class="letter" id="N">N</h2>
+<ul class="glist">
+  <li><a href="/game/narc-nes.html">NARC <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/nascar-99-playstation-1.html">NASCAR 99 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/nba-jam-snes.html">NBA Jam <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/nba-jam-xbox.html">NBA Jam <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/nba-jam-2000-nintendo-64.html">NBA Jam 2000 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/nba-jam-99-nintendo-64.html">NBA Jam 99 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/nba-jam-extreme-playstation-1.html">NBA Jam Extreme <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/nba-jam-tournament-edition-snes.html">NBA Jam Tournament Edition <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/nba-live-2000-playstation-1.html">NBA Live 2000 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/nba-live-97-snes.html">NBA Live 97 <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/nba-shootout-2001-playstation-1.html">NBA ShootOut 2001 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/nba-shootout-2001-playstation-2.html">NBA Shootout 2001 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/nba-showdown-94-sega-genesis.html">NBA Showdown 94 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/nba-showtime-nba-on-nbc-nintendo-64.html">NBA Showtime: NBA on NBC <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/nba-street-vol-2-xbox.html">NBA Street Vol. 2 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/ncaa-college-basketball-2k3-xbox.html">NCAA College Basketball 2k3 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/ncaa-football-2003-xbox.html">NCAA Football 2003 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/ncaa-football-2005-gamecube.html">NCAA Football 2005 <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/ncaa-football-2005-top-spin-combo-xbox.html">NCAA Football 2005 / Top Spin Combo <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/ncaa-gamebreaker-98-playstation-1.html">NCAA Gamebreaker 98 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/need-for-speed-prostreet-xbox-360.html">Need For Speed: ProStreet <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/need-for-speed-shift-playstation-3.html">Need for Speed: Shift <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/new-super-mario-bros-2-nintendo-3ds.html">New Super Mario Bros. 2 <span style="color:var(--dim)">(Nintendo 3DS)</span></a></li>
+  <li><a href="/game/new-super-mario-bros-u-deluxe-nintendo-switch.html">New Super Mario Bros. U Deluxe <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/nfl-2k-sega-dreamcast.html">NFL 2K <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/nfl-football-94-starring-joe-montana-sega-genesis.html">NFL Football '94 Starring Joe Montana <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/nfl-gameday-long-box-playstation-1.html">NFL GameDay [Long Box] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/nfl-gameday-2002-playstation-1.html">NFL Gameday 2002 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/nfl-quarterback-club-96-sega-genesis.html">NFL Quarterback Club 96 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/nfl-quarterback-club-98-nintendo-64.html">NFL Quarterback Club 98 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/nfl-quarterback-club-ii-game-boy.html">NFL Quarterback Club II <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/nfl-sports-talk-football-93-starring-joe-montana-sega-genesis.html">NFL Sports Talk Football '93 Starring Joe Montana <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/nhl-06-gamecube.html">NHL 06 <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/nhl-07-xbox-360.html">NHL 07 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/nhl-2001-playstation-2.html">NHL 2001 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/nhl-2k-sega-dreamcast.html">NHL 2K <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/nhl-stanley-cup-snes.html">NHL Stanley Cup <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/nickleodeon-teenage-mutant-ninja-turtles-master-splinter-s-training-pack-nintendo-3ds.html">Nickleodeon Teenage Mutant Ninja Turtles: Master Splinter's Training Pack <span style="color:var(--dim)">(Nintendo 3DS)</span></a></li>
+  <li><a href="/game/ninja-gaiden-iii-the-ancient-ship-of-doom-nes.html">Ninja Gaiden III: The Ancient Ship of Doom <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/nintendo-gamecube-preview-disc-gamecube.html">Nintendo GameCube Preview Disc <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/novastorm-playstation-1.html">Novastorm <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+</ul>
+<h2 class="letter" id="O">O</h2>
+<ul class="glist">
+  <li><a href="/game/official-xbox-magazine-demo-disc-59-xbox-360.html">Official Xbox Magazine Demo Disc 59 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/one-playstation-1.html">One <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/onimusha-2-samurai-s-destiny-playstation-2.html">Onimusha 2: Samurai's Destiny <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/onimusha-warlords-playstation-2.html">Onimusha: Warlords <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/operation-wolf-nes.html">Operation Wolf <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/outlaw-golf-xbox.html">Outlaw Golf <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/outlaw-golf-2-playstation-2.html">Outlaw Golf 2 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/outlaw-tennis-xbox.html">Outlaw Tennis <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/outlaw-volleyball-xbox.html">Outlaw Volleyball <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/outlaw-volleyball-red-hot-xbox.html">Outlaw Volleyball Red Hot <span style="color:var(--dim)">(Xbox)</span></a></li>
+</ul>
+<h2 class="letter" id="P">P</h2>
+<ul class="glist">
+  <li><a href="/game/paper-mario-the-thousand-year-door-player-s-choice-gamecube.html">Paper Mario: The Thousand-Year Door [Player's Choice] <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/paperboy-nes.html">Paperboy <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/parasite-eve-playstation-1.html">Parasite Eve <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/parasite-eve-ii-playstation-1.html">Parasite Eve II <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/pebble-beach-golf-links-sega-genesis.html">Pebble Beach Golf Links <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/perfect-dark-nintendo-64.html">Perfect Dark <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/perfect-dark-zero-limited-collector-s-edition-xbox-360.html">Perfect Dark Zero [Limited Collector's Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/peter-jackson-s-king-kong-the-official-game-of-the-movie-playstation-2.html">Peter Jackson's King Kong: The Official Game of the Movie <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/pilotwings-snes.html">Pilotwings <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/pilotwings-64-nintendo-64.html">Pilotwings 64 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/pinball-nes.html">Pinball <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/pink-goes-to-hollywood-sega-genesis.html">Pink Goes to Hollywood <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/pirates-of-the-caribbean-at-world-s-end-wii.html">Pirates of the Caribbean: At World's End <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/pitfall-intellivision.html">Pitfall! <span style="color:var(--dim)">(Intellivision)</span></a></li>
+  <li><a href="/game/pitfall-the-mayan-adventure-sega-genesis.html">Pitfall: The Mayan Adventure <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/platoon-nes.html">Platoon <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/pokemon-colosseum-not-for-resale-gamecube.html">Pokémon Colosseum [Not for Resale] <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/popeye-nes.html">Popeye <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/predator-nes.html">Predator <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/price-is-right-wii.html">Price Is Right <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/primal-playstation-2.html">Primal <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/primal-rage-snes.html">Primal Rage <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/project-gotham-racing-xbox.html">Project Gotham Racing <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/project-gotham-racing-2-xbox.html">Project Gotham Racing 2 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/project-gotham-racing-3-xbox-360.html">Project Gotham Racing 3 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/project-gotham-racing-4-xbox-360.html">Project Gotham Racing 4 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/punch-out-nes.html">Punch-Out!! <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/punisher-nes.html">Punisher <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/punisher-xbox.html">Punisher <span style="color:var(--dim)">(Xbox)</span></a></li>
+</ul>
+<h2 class="letter" id="Q">Q</h2>
+<ul class="glist">
+  <li><a href="/game/q-bert-game-boy-color.html">Q*bert <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/quake-nintendo-64.html">Quake <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/quake-4-xbox-360.html">Quake 4 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/quake-ii-nintendo-64.html">Quake II <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/quake-iii-arena-sega-dreamcast.html">Quake III Arena <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/quake-iii-revolution-playstation-2.html">Quake III Revolution <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/quest-for-camelot-game-boy-color.html">Quest for Camelot <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+</ul>
+<h2 class="letter" id="R">R</h2>
+<ul class="glist">
+  <li><a href="/game/r-b-i-baseball-3-sega-genesis.html">R.B.I. Baseball 3 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/r-c-pro-am-nes.html">R.C. Pro-Am <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/raid-world-war-ii-playstation-4.html">Raid: World War II <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/rambo-nes.html">Rambo <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/ready-2-rumble-boxing-nintendo-64.html">Ready 2 Rumble Boxing <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/ready-2-rumble-boxing-greatest-hits-playstation-1.html">Ready 2 Rumble Boxing [Greatest Hits] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/red-dead-redemption-ii-xbox-one.html">Red Dead Redemption II <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/red-faction-guerrilla-xbox-360.html">Red Faction: Guerrilla <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/ren-stimpy-show-presents-stimpy-s-invention-sega-genesis.html">Ren &amp; Stimpy Show Presents: Stimpy's Invention <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/ren-stimpy-show-veediots-snes.html">Ren &amp; Stimpy Show - Veediots! <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/resident-evil-requiem-xbox-series-x-s.html">Resident Evil Requiem <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/resistance-2-playstation-3.html">Resistance 2 <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/return-to-castle-wolfenstein-tides-of-war-xbox.html">Return to Castle Wolfenstein: Tides of War <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/rise-of-the-guardians-wii.html">Rise of the Guardians <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/rise-of-the-robots-snes.html">Rise of the Robots <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/river-city-ransom-nes.html">River City Ransom <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/robin-hood-prince-of-thieves-nes.html">Robin Hood: Prince of Thieves <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/robocop-nes.html">RoboCop <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/robocop-2-nes.html">RoboCop 2 <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/robocop-versus-the-terminator-sega-genesis.html">RoboCop versus The Terminator <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/rocky-gamecube.html">Rocky <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/roger-clemens-mvp-baseball-nes.html">Roger Clemens' MVP Baseball <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/rugrats-studio-tour-playstation-1.html">Rugrats: Studio Tour <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/rumble-roses-playstation-2.html">Rumble Roses <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+</ul>
+<h2 class="letter" id="S">S</h2>
+<ul class="glist">
+  <li><a href="/game/saga-2-hihou-densetsu-game-boy.html">SaGa 2: Hihou Densetsu <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/saints-row-iv-super-dangerous-wub-wub-edition-xbox-360.html">Saints Row IV [Super Dangerous Wub Wub Edition] <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/san-francisco-rush-extreme-racing-nintendo-64.html">San Francisco Rush: Extreme Racing <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/science-papa-wii.html">Science papa <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/scorpion-king-rise-of-the-akkadian-gamecube.html">Scorpion King: Rise of the Akkadian <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/scrabble-champion-edition-pc.html">Scrabble Champion Edition <span style="color:var(--dim)">(PC)</span></a></li>
+  <li><a href="/game/secret-of-mana-snes.html">Secret of Mana <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/section-8-xbox-360.html">Section 8 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/seek-and-destroy-playstation-2.html">Seek and Destroy <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/sega-dreamcast-web-browser-sega-dreamcast.html">Sega Dreamcast Web Browser <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/sega-rally-2-sega-dreamcast.html">SEGA Rally 2 <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/shaq-fu-a-legend-reborn-nintendo-switch.html">Shaq Fu: A Legend Reborn <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/shenmue-sega-dreamcast.html">Shenmue <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/shockwave-assault-long-box-playstation-1.html">Shockwave Assault [Long Box] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/shrek-fairy-tale-freakdown-game-boy-color.html">Shrek: Fairy Tale Freakdown <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
+  <li><a href="/game/sid-meier-s-civilization-revolution-xbox-360.html">Sid Meier's Civilization Revolution <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/sid-meier-s-civilization-vi-nintendo-switch.html">Sid Meier's Civilization VI <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/simpsons-bart-vs-the-space-mutants-nes.html">Simpsons: Bart vs. the Space Mutants <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/simpsons-hit-run-gamecube.html">Simpsons: Hit &amp; Run <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/simpsons-road-rage-xbox.html">Simpsons: Road Rage <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/skate-or-die-nes.html">Skate or Die <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/sky-shark-nes.html">Sky Shark <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/sly-collection-playstation-3.html">Sly Collection <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/snake-s-revenge-nes.html">Snake's Revenge <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/sneak-king-xbox-360.html">Sneak King <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/sniper-ghost-warrior-playstation-3.html">Sniper: Ghost Warrior <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/sonic-adventure-sega-dreamcast.html">Sonic Adventure <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/sonic-colors-ultimate-launch-edition-nintendo-switch.html">Sonic Colors Ultimate [Launch Edition] <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/sonic-frontiers-xbox-one.html">Sonic Frontiers <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/sonic-mania-collector-s-edition-xbox-one.html">Sonic Mania Collector's Edition <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/sonic-racing-crossworlds-nintendo-switch.html">Sonic Racing: CrossWorlds <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/sonic-spinball-sega-genesis.html">Sonic Spinball <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/sonic-superstars-xbox-one.html">Sonic Superstars <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/sonic-the-hedgehog-sega-genesis.html">Sonic the Hedgehog <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/sonic-the-hedgehog-2-not-for-resale-sega-genesis.html">Sonic the Hedgehog 2 [Not for Resale] <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/sonic-the-hedgehog-3-sega-genesis.html">Sonic the Hedgehog 3 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/sonic-x-shadow-generations-day-one-edition-xbox-one.html">Sonic X Shadow Generations [Day One Edition] <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/south-park-chef-s-luv-shack-sega-dreamcast.html">South Park: Chef's Luv Shack <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/south-park-the-fractured-but-whole-xbox-one.html">South Park: The Fractured but Whole <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/space-jam-sega-saturn.html">Space Jam <span style="color:var(--dim)">(Sega Saturn)</span></a></li>
+  <li><a href="/game/spanky-s-quest-snes.html">Spanky's Quest <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/spec-ops-covert-assault-playstation-1.html">Spec Ops: Covert Assault <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/spec-ops-the-line-xbox-360.html">Spec Ops: The Line <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/speedy-gonzales-los-gatos-bandidos-snes.html">Speedy Gonzales: Los Gatos Bandidos <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/spider-man-2-gamecube.html">Spider-Man 2 <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/spider-man-2-xbox.html">Spider-Man 2 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/spider-man-the-movie-xbox.html">Spider-Man: The Movie <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/spider-man-venom-maximum-carnage-special-limited-edition-red-cartridge-snes.html">Spider-Man &amp; Venom: Maximum Carnage [Special Limited Edition Red Cartridge] <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/spider-man-venom-maximum-carnage-black-cart-sega-genesis.html">Spider-Man &amp; Venom: Maximum Carnage [Black Cart] <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/spider-man-x-men-arcade-s-revenge-snes.html">Spider-Man &amp; X-Men: Arcade's Revenge <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/spider-man-x-men-arcade-s-revenge-sega-genesis.html">Spider-Man / X-Men: Arcade's Revenge <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/sports-talk-baseball-sega-genesis.html">Sports Talk Baseball <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/spot-goes-to-hollywood-sega-genesis.html">Spot Goes To Hollywood <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/spot-the-video-game-nes.html">Spot: The Video Game <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/spy-hunter-gamecube.html">Spy Hunter <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/spy-vs-spy-nes.html">Spy vs. Spy <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/star-fox-snes.html">Star Fox <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/star-fox-nintendo-switch-2.html">Star Fox <span style="color:var(--dim)">(Nintendo Switch 2)</span></a></li>
+  <li><a href="/game/star-fox-64-player-s-choice-nintendo-64.html">Star Fox 64 [Player's Choice] <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/star-fox-64-3d-nintendo-3ds.html">Star Fox 64 3D <span style="color:var(--dim)">(Nintendo 3DS)</span></a></li>
+  <li><a href="/game/star-fox-adventures-gamecube.html">Star Fox Adventures <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/star-fox-assault-gamecube.html">Star Fox: Assault <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/star-fox-command-nintendo-ds.html">Star Fox Command <span style="color:var(--dim)">(Nintendo DS)</span></a></li>
+  <li><a href="/game/star-trek-the-next-generation-nes.html">Star Trek: The Next Generation <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/star-wars-nes.html">Star Wars <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/star-wars-battlefront-xbox.html">Star Wars: Battlefront <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/star-wars-bounty-hunter-gamecube.html">Star Wars: Bounty Hunter <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/star-wars-demolition-playstation-1.html">Star Wars: Demolition <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/star-wars-episode-i-racer-nintendo-64.html">Star Wars Episode I: Racer <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/star-wars-episode-iii-revenge-of-the-sith-xbox.html">Star Wars Episode III: Revenge of the Sith <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/star-wars-jedi-knight-jedi-academy-xbox.html">Star Wars Jedi Knight: Jedi Academy <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/star-wars-jedi-starfighter-playstation-2.html">Star Wars: Jedi Starfighter <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/star-wars-knights-of-the-old-republic-xbox.html">Star Wars: Knights of the Old Republic <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/star-wars-knights-of-the-old-republic-ii-the-sith-lords-xbox.html">Star Wars: Knights of the Old Republic II: The Sith Lords <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/star-wars-outlaws-gold-edition-xbox-series-x-s.html">Star Wars Outlaws [Gold Edition] <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/star-wars-racer-commando-combo-nintendo-switch.html">Star Wars Racer &amp; Commando Combo <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/star-wars-republic-commando-platinum-hits-xbox.html">Star Wars: Republic Commando [Platinum Hits] <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/star-wars-rogue-squadron-nintendo-64.html">Star Wars: Rogue Squadron <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/star-wars-starfighter-playstation-2.html">Star Wars: Starfighter <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/star-wars-starfighter-special-edition-platinum-hits-xbox.html">Star Wars Starfighter: Special Edition [Platinum Hits] <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/star-wars-the-clone-wars-lightsaber-duels-wii.html">Star Wars The Clone Wars: Lightsaber Duels <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/star-wars-the-clone-wars-tetris-worlds-xbox.html">Star Wars: The Clone Wars / Tetris Worlds <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/star-wars-the-empire-strikes-back-nes.html">Star Wars: The Empire Strikes Back <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/star-wars-the-old-republic-pc.html">Star Wars: The Old Republic <span style="color:var(--dim)">(PC)</span></a></li>
+  <li><a href="/game/stargate-sega-genesis.html">Stargate <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/starsky-hutch-playstation-2.html">Starsky &amp; Hutch <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/stealth-atf-nes.html">Stealth ATF <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/street-fighter-alpha-warriors-dreams-long-box-playstation-1.html">Street Fighter Alpha: Warriors' Dreams [Long Box] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/street-fighter-anniversary-collection-xbox.html">Street Fighter Anniversary Collection <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/street-fighter-ex3-playstation-2.html">Street Fighter EX3 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/street-fighter-ii-snes.html">Street Fighter II <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/street-fighter-ii-special-champion-edition-sega-genesis.html">Street Fighter II': Special Champion Edition <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/street-fighter-ii-turbo-snes.html">Street Fighter II Turbo <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/street-fighter-iii-double-impact-sega-dreamcast.html">Street Fighter III: Double Impact <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/street-fighter-the-movie-long-box-playstation-1.html">Street Fighter The Movie [Long Box] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/streets-of-rage-sega-genesis.html">Streets of Rage <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/streets-of-rage-2-sega-genesis.html">Streets of Rage 2 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/streets-of-rage-4-anniversary-edition-playstation-4.html">Streets of Rage 4: Anniversary Edition <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/stuntman-playstation-2.html">Stuntman <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/sum-of-all-fears-gamecube.html">Sum of All Fears <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/summer-heat-beach-volleyball-playstation-2.html">Summer Heat Beach Volleyball <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/super-baseball-simulator-1-000-snes.html">Super Baseball Simulator 1.000 <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/super-c-nes.html">Super C <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/super-games-150-in-1-nes.html">Super Games 150 in 1 <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/super-mario-3d-world-bowser-s-fury-nintendo-switch.html">Super Mario 3D World + Bowser's Fury <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/super-mario-64-nintendo-64.html">Super Mario 64 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/super-mario-all-stars-snes.html">Super Mario All-Stars <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/super-mario-bros-5-screw-nes.html">Super Mario Bros. [5 Screw] <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/super-mario-bros-2-nes.html">Super Mario Bros. 2 <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/super-mario-bros-3-nes.html">Super Mario Bros. 3 <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/super-mario-bros-duck-hunt-nes.html">Super Mario Bros. / Duck Hunt <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/super-mario-bros-duck-hunt-world-class-track-meet-nes.html">Super Mario Bros. - Duck Hunt - World Class Track Meet <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/super-mario-bros-game-watch-game-watch.html">Super Mario Bros. (Game &amp; Watch) <span style="color:var(--dim)">(Game &amp; Watch)</span></a></li>
+  <li><a href="/game/super-mario-bros-wonder-nintendo-switch.html">Super Mario Bros. Wonder <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/super-mario-galaxy-super-mario-galaxy-2-nintendo-switch.html">Super Mario Galaxy + Super Mario Galaxy 2 <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/super-mario-kart-snes.html">Super Mario Kart <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/super-mario-odyssey-nintendo-switch.html">Super Mario Odyssey <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/super-mario-rpg-nintendo-switch.html">Super Mario RPG <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
+  <li><a href="/game/super-mario-world-snes.html">Super Mario World <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/super-mario-world-2-yoshi-s-island-snes.html">Super Mario World 2: Yoshi's Island <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/super-punch-out-snes.html">Super Punch-Out!! <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/super-scope-6-snes.html">Super Scope 6 <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/super-smash-bros-nintendo-64.html">Super Smash Bros. <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/super-smash-bros-brawl-wii.html">Super Smash Bros. Brawl <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/super-smash-bros-melee-gamecube.html">Super Smash Bros. Melee <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/super-star-wars-player-s-choice-snes.html">Super Star Wars [Player's Choice] <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/super-star-wars-return-of-the-jedi-snes.html">Super Star Wars: Return of the Jedi <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/super-street-fighter-ii-snes.html">Super Street Fighter II <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/superman-sega-genesis.html">Superman <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/superman-returns-xbox.html">Superman Returns <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/superman-the-new-superman-adventures-nintendo-64.html">Superman: The New Superman Adventures <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/swingerz-golf-gamecube.html">Swingerz Golf <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/sylvester-and-tweety-in-cagey-capers-sega-genesis.html">Sylvester and Tweety in Cagey Capers <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/syphon-filter-playstation-1.html">Syphon Filter <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/syphon-filter-2-playstation-1.html">Syphon Filter 2 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/syphon-filter-3-playstation-1.html">Syphon Filter 3 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/syphon-filter-dark-mirror-playstation-2.html">Syphon Filter: Dark Mirror <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/syphon-filter-the-omega-strain-playstation-2.html">Syphon Filter: The Omega Strain <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+</ul>
+<h2 class="letter" id="T">T</h2>
+<ul class="glist">
+  <li><a href="/game/t2-the-arcade-game-sega-genesis.html">T2: The Arcade Game <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/taz-mania-snes.html">Taz-Mania <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/tecmo-super-bowl-nes.html">Tecmo Super Bowl <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-nes.html">Teenage Mutant Ninja Turtles <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-gamecube.html">Teenage Mutant Ninja Turtles <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-2-battle-nexus-gamecube.html">Teenage Mutant Ninja Turtles 2: Battle Nexus <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-3-mutant-nightmare-gamecube.html">Teenage Mutant Ninja Turtles 3: Mutant Nightmare <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-fall-of-the-foot-clan-game-boy.html">Teenage Mutant Ninja Turtles: Fall of the Foot Clan <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-ii-back-from-the-sewers-game-boy.html">Teenage Mutant Ninja Turtles II: Back from the Sewers <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-ii-the-arcade-game-nes.html">Teenage Mutant Ninja Turtles II: The Arcade Game <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-iv-turtles-in-time-snes.html">Teenage Mutant Ninja Turtles IV: Turtles In Time <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-smash-up-wii.html">Teenage Mutant Ninja Turtles: Smash-Up <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-the-cowabunga-collection-xbox-one.html">Teenage Mutant Ninja Turtles: The Cowabunga Collection <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-the-hyperstone-heist-sega-genesis.html">Teenage Mutant Ninja Turtles: The Hyperstone Heist <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-tournament-fighters-snes.html">Teenage Mutant Ninja Turtles: Tournament Fighters <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/teenage-mutant-ninja-turtles-tournament-fighters-cardboard-box-sega-genesis.html">Teenage Mutant Ninja Turtles Tournament Fighters [Cardboard Box] <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/tekken-3-greatest-hits-playstation-1.html">Tekken 3 [Greatest Hits] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/terminator-sega-genesis.html">Terminator <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/terminator-2-judgment-day-nes.html">Terminator 2: Judgment Day <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/terminator-2-judgment-day-snes.html">Terminator 2: Judgment Day <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/terminator-2-judgment-day-game-boy.html">Terminator 2: Judgment Day <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/terminator-2-judgment-day-sega-genesis.html">Terminator 2: Judgment Day <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/terminator-3-rise-of-the-machines-xbox.html">Terminator 3: Rise Of The Machines <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/terminator-dawn-of-fate-xbox.html">Terminator: Dawn of Fate <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tetris-nes.html">Tetris <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/tetris-game-boy.html">Tetris <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/tetris-2-snes.html">Tetris 2 <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/tetris-worlds-xbox.html">Tetris Worlds <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tick-sega-genesis.html">Tick <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/tiger-woods-pga-tour-06-xbox.html">Tiger Woods PGA Tour 06 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tiger-woods-pga-tour-08-nintendo-ds.html">Tiger Woods PGA Tour 08 <span style="color:var(--dim)">(Nintendo DS)</span></a></li>
+  <li><a href="/game/tiger-woods-pga-tour-11-xbox-360.html">Tiger Woods PGA Tour 11 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/tiger-woods-pga-tour-2004-xbox.html">Tiger Woods PGA Tour 2004 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tiger-woods-pga-tour-2005-xbox.html">Tiger Woods PGA Tour 2005 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/time-crisis-4-playstation-3.html">Time Crisis 4 <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/time-lord-nes.html">Time Lord <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/tiny-toon-adventures-buster-busts-loose-snes.html">Tiny Toon Adventures: Buster Busts Loose! <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/tiny-toon-adventures-buster-s-hidden-treasure-sega-genesis.html">Tiny Toon Adventures: Buster's Hidden Treasure <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/titanfall-2-xbox-one.html">Titanfall 2 <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/tmnt-playstation-2.html">TMNT <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/tmnt-mutant-melee-xbox.html">TMNT: Mutant Melee <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tom-clancy-s-ghost-recon-xbox.html">Tom Clancy's Ghost Recon <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tom-clancy-s-ghost-recon-2-xbox.html">Tom Clancy's Ghost Recon 2 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tom-clancy-s-ghost-recon-2-summit-strike-xbox.html">Tom Clancy's Ghost Recon 2: Summit Strike <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tom-clancy-s-ghost-recon-advanced-warfighter-xbox-360.html">Tom Clancy's Ghost Recon Advanced Warfighter <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/tom-clancy-s-ghost-recon-future-soldier-signature-edition-xbox-360.html">Tom Clancy's Ghost Recon: Future Soldier Signature Edition <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/tom-clancy-s-ghost-recon-island-thunder-xbox.html">Tom Clancy's Ghost Recon: Island Thunder <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tom-clancy-s-rainbow-six-playstation-1.html">Tom Clancy's Rainbow Six <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/tom-clancy-s-splinter-cell-blacklist-xbox-360.html">Tom Clancy's Splinter Cell: Blacklist <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/tom-clancy-s-splinter-cell-pandora-tomorrow-xbox.html">Tom Clancy's Splinter Cell: Pandora Tomorrow <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tom-clancy-s-the-division-2-xbox-one.html">Tom Clancy's: The Division 2 <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/tomb-raider-greatest-hits-playstation-1.html">Tomb Raider [Greatest Hits] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/tomb-raider-chronicles-sega-dreamcast.html">Tomb Raider: Chronicles <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/tommy-lasorda-baseball-sega-genesis.html">Tommy Lasorda Baseball <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/top-gun-nes.html">Top Gun <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/top-gun-combat-zones-gamecube.html">Top Gun: Combat Zones <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/top-gun-the-second-mission-nes.html">Top Gun: The Second Mission <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/top-spin-xbox.html">Top Spin <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/total-recall-nes.html">Total Recall <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/town-country-surf-designs-wood-water-rage-nes.html">Town &amp; Country Surf Designs: Wood &amp; Water Rage <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/track-field-nes.html">Track &amp; Field <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/triple-play-2000-nintendo-64.html">Triple Play 2000 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/triple-play-2000-playstation-1.html">Triple Play 2000 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/triple-play-2001-playstation-1.html">Triple Play 2001 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/triple-play-2002-xbox.html">Triple Play 2002 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/tron-evolution-playstation-3.html">TRON: Evolution <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/turok-2-seeds-of-evil-nintendo-64.html">Turok 2: Seeds of Evil <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/turok-evolution-xbox.html">Turok: Evolution <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/turok-rage-wars-nintendo-64.html">Turok: Rage Wars <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/twisted-metal-2-playstation-1.html">Twisted Metal 2 <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/twisted-metal-head-on-extra-twisted-edition-playstation-2.html">Twisted Metal: Head-On - Extra Twisted Edition <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+</ul>
+<h2 class="letter" id="U">U</h2>
+<ul class="glist">
+  <li><a href="/game/ultra-street-fighter-iv-playstation-3.html">Ultra Street Fighter IV <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/uncanny-x-men-nes.html">Uncanny X-Men <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/unreal-championship-xbox.html">Unreal Championship <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/unreal-ii-the-awakening-xbox.html">Unreal II: The Awakening <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/unreal-tournament-sega-dreamcast.html">Unreal Tournament <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/unreal-tournament-iii-playstation-3.html">Unreal Tournament III <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/until-dawn-playstation-hits-playstation-4.html">Until Dawn [PlayStation Hits] <span style="color:var(--dim)">(PlayStation 4)</span></a></li>
+  <li><a href="/game/urban-strike-sega-genesis.html">Urban Strike <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+</ul>
+<h2 class="letter" id="V">V</h2>
+<ul class="glist">
+  <li><a href="/game/venom-spider-man-separation-anxiety-snes.html">Venom - Spider-Man: Separation Anxiety <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/vexx-playstation-2.html">Vexx <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/virtua-fighter-2-sega-saturn.html">Virtua Fighter 2 <span style="color:var(--dim)">(Sega Saturn)</span></a></li>
+  <li><a href="/game/virtua-fighter-4-playstation-2.html">Virtua Fighter 4 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/virtua-tennis-sega-dreamcast.html">Virtua Tennis <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+</ul>
+<h2 class="letter" id="W">W</h2>
+<ul class="glist">
+  <li><a href="/game/warhammer-40-000-space-marine-2-xbox-series-x-s.html">Warhammer 40,000: Space Marine 2 <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
+  <li><a href="/game/warlock-snes.html">Warlock <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/wave-race-game-boy.html">Wave Race <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/wave-race-64-nintendo-64.html">Wave Race 64 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/wayne-s-world-snes.html">Wayne's World <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/wcw-mayhem-nintendo-64.html">WCW Mayhem <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/wcw-nwo-revenge-nintendo-64.html">WCW/nWo Revenge <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/wcw-nwo-thunder-playstation-1.html">WCW-NWO Thunder <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/wheel-of-fortune-nes.html">Wheel of Fortune <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/where-in-time-is-carmen-sandiego-sega-genesis.html">Where in Time Is Carmen Sandiego? <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/who-framed-roger-rabbit-nes.html">Who Framed Roger Rabbit <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/who-wants-to-be-a-millionaire-2nd-edition-playstation-1.html">Who Wants To Be A Millionaire: 2nd Edition <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/wii-sports-cardboard-sleeve-wii.html">Wii Sports [Cardboard Sleeve] <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/wii-sports-resort-cardboard-sleeve-wii.html">Wii Sports Resort [Cardboard Sleeve] <span style="color:var(--dim)">(Wii)</span></a></li>
+  <li><a href="/game/windows-arcade-pack-pc.html">Windows Arcade Pack <span style="color:var(--dim)">(PC)</span></a></li>
+  <li><a href="/game/wizards-warriors-nes.html">Wizards &amp; Warriors <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/wolfenstein-ii-the-new-colossus-xbox-one.html">Wolfenstein II: The New Colossus <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/wolfenstein-the-new-order-xbox-one.html">Wolfenstein: The New Order <span style="color:var(--dim)">(Xbox One)</span></a></li>
+  <li><a href="/game/wolverine-adamantium-rage-sega-genesis.html">Wolverine: Adamantium Rage <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/world-class-track-meet-nes.html">World Class Track Meet <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/world-series-baseball-sega-genesis.html">World Series Baseball <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/world-series-baseball-2k2-sega-dreamcast.html">World Series Baseball 2K2 <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/world-series-baseball-95-sega-genesis.html">World Series Baseball '95 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/wrecking-crew-nes.html">Wrecking Crew <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/wwe-wrestlemania-21-xbox.html">WWE WrestleMania 21 <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/wwf-no-mercy-nintendo-64.html">WWF No Mercy <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/wwf-royal-rumble-sega-dreamcast.html">WWF Royal Rumble <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/wwf-smackdown-2-know-your-role-greatest-hits-playstation-1.html">WWF Smackdown! 2: Know Your Role [Greatest Hits] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+  <li><a href="/game/wwf-super-wrestlemania-sega-genesis.html">WWF Super WrestleMania <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/wwf-wrestlemania-nes.html">WWF WrestleMania <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/wwf-wrestlemania-2000-nintendo-64.html">WWF WrestleMania 2000 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+  <li><a href="/game/wwf-wrestlemania-the-arcade-game-long-box-playstation-1.html">WWF WrestleMania: The Arcade Game [Long Box] <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
+</ul>
+<h2 class="letter" id="X">X</h2>
+<ul class="glist">
+  <li><a href="/game/x-men-sega-genesis.html">X-Men <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/x-men-2-clone-wars-sega-genesis.html">X-Men 2: Clone Wars <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/x-men-children-of-the-atom-sega-saturn.html">X-Men: Children Of The Atom <span style="color:var(--dim)">(Sega Saturn)</span></a></li>
+  <li><a href="/game/x-men-legends-xbox.html">X-Men Legends <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/x-men-legends-ii-rise-of-apocalypse-gamecube.html">X-Men Legends II: Rise of Apocalypse <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/x-men-legends-ii-rise-of-apocalypse-xbox.html">X-Men Legends II: Rise of Apocalypse <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/x-men-mutant-apocalypse-snes.html">X-Men: Mutant Apocalypse <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/x-men-next-dimension-playstation-2.html">X-Men: Next Dimension <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
+  <li><a href="/game/x-men-next-dimension-xbox.html">X-Men: Next Dimension <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/x-men-origins-wolverine-uncaged-edition-playstation-3.html">X-Men Origins: Wolverine [Uncaged Edition] <span style="color:var(--dim)">(PlayStation 3)</span></a></li>
+  <li><a href="/game/x-men-origins-wolverine-xbox-360.html">X-Men Origins: Wolverine <span style="color:var(--dim)">(Xbox 360)</span></a></li>
+  <li><a href="/game/x-men-the-official-game-xbox.html">X-Men: The Official Game <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/x2-wolverine-s-revenge-gamecube.html">X2: Wolverine's Revenge <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/xbox-music-mixer-xbox.html">Xbox Music Mixer <span style="color:var(--dim)">(Xbox)</span></a></li>
+  <li><a href="/game/xenophobe-nes.html">Xenophobe <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/xgiii-extreme-g-racing-gamecube.html">XGIII: Extreme G Racing <span style="color:var(--dim)">(GameCube)</span></a></li>
+  <li><a href="/game/xtreme-sports-sega-dreamcast.html">Xtreme Sports <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+</ul>
+<h2 class="letter" id="Y">Y</h2>
+<ul class="glist">
+  <li><a href="/game/yo-noid-nes.html">Yo! Noid <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/yoshi-game-boy.html">Yoshi <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/yoshi-s-cookie-game-boy.html">Yoshi's Cookie <span style="color:var(--dim)">(Game Boy)</span></a></li>
+  <li><a href="/game/yoshi-s-story-nintendo-64.html">Yoshi's Story <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
+</ul>
+<h2 class="letter" id="Z">Z</h2>
+<ul class="glist">
+  <li><a href="/game/zelda-ii-the-adventure-of-link-nes.html">Zelda II: The Adventure of Link <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/zoop-snes.html">Zoop <span style="color:var(--dim)">(SNES)</span></a></li>
+  <li><a href="/game/zumba-fitness-world-party-xbox-one.html">Zumba Fitness World Party <span style="color:var(--dim)">(Xbox One)</span></a></li>
+</ul>
+
+<section class="elsewhere" aria-labelledby="elsewhereH">
+  <h2 id="elsewhereH">More from The Nostalgia Pro</h2>
+  <p>Watch the ASMR shorts, get the weekly roundup, or play the free arcade.</p>
+  <ul><li><a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" style="--a:#ff3b30" target="_blank" rel="me noopener">YouTube<small>ASMR shorts on real hardware</small></a></li><li><a href="https://www.tiktok.com/@rc.the.nostalgia.pro" style="--a:#25f4ee" target="_blank" rel="me noopener">TikTok<small>The same shorts, every day</small></a></li><li><a href="https://www.instagram.com/thenostalgiapro/" style="--a:#e1306c" target="_blank" rel="me noopener">Instagram<small>The same shorts, as Reels</small></a></li><li><a href="https://nostalgiapro.substack.com" style="--a:#ff6719" target="_blank" rel="me noopener">Substack<small>Free weekly roundup</small></a></li><li><a href="https://shop.thenostalgiapro.com/" style="--a:#ffd166" target="_blank" rel="me noopener">Merch<small>Tees, hats and desk stuff</small></a></li><li><a href="/arcade/" style="--a:#3fbf6a">Arcade<small>Free games, no ads, no login</small></a></li><li><a href="https://x.com/NostalgiaPro" style="--a:#eceae2" target="_blank" rel="me noopener">X<small>@NostalgiaPro</small></a></li></ul>
+</section>
+
+<footer>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
+</footer>
+
+</div>
+<script>
+/* Installable, and the whole collection works offline once you've opened it. */
+if ("serviceWorker" in navigator)
+  addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
+</script>
+<script>
+/* Back to top. Appears once you've scrolled far enough to want it. */
+(function(){
+  var b = document.createElement("button");
+  b.id = "totop";
+  b.type = "button";
+  b.setAttribute("aria-label", "Back to top");
+  b.innerHTML = "&#9650;";
+  b.addEventListener("click", function(){
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  document.body.appendChild(b);
+
+  function check(){ b.classList.toggle("on", window.scrollY > 600); }
+  addEventListener("scroll", check, { passive: true });
+  check();
+})();
+</script>
+<script src="/growth.js"></script>
+</body>
+</html>

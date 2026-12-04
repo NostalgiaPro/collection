@@ -1202,9 +1202,11 @@ document.getElementById("grid").innerHTML =
       return c?`<i style="width:${c/n*100}%;background:${TINT[k]}"></i>`:"";
     }).join(""):"";
     const line=ageLine(s.name);
-    /* consoles with 6+ games have a page, built by tools/build_console_pages.py */
-    const more = s.id && n >= 6
-      ? `<a class="more" href="console/${s.id}.html">${["sega-genesis","snes","nintendo-64"].includes(s.id) ? "The library goes deeper" : "All " + n + " games, A to Z"} &rarr;</a>` : "";
+    /* every console with a game has a page, built by tools/build_console_pages.py */
+    const moreLabel = ["sega-genesis","snes","nintendo-64"].includes(s.id) ? "The library goes deeper"
+      : (n === 1 ? "The game on the shelf" : "All " + n + " games, A to Z");
+    const more = s.id && n >= 1
+      ? `<a class="more" href="console/${s.id}.html">${moreLabel} &rarr;</a>` : "";
     return `<div class="card" style="--c:${s.color}"><a class="cardmain" href="${s.id?`index.html#${s.id}`:`index.html`}">
       <div class="shot" data-shot="${sl}">images/${sl}.webp</div>
       <div class="body">

@@ -19,21 +19,21 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Galaga: Demons of Death for the NES, released in 1988 by Bandai America, Inc., developed by Namco. Loose. No ending. One of 861 games in my collection. Reviewed 4.5/5.">
-<meta property="og:type" content="website">
+<meta name="description" content="Galaga: Demons of Death for the NES, released in 1988 by Bandai America, Inc., developed by Namco. Loose. No ending. 1 of 861 games I own. &quot;There are arcade games everybody agrees you can't get the same experience out of at home.&quot; Reviewed 4.5/5.">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="Galaga: Demons of Death (NES, 1988) | The Nostalgia Pro">
-<meta property="og:description" content="Galaga: Demons of Death for the NES, released in 1988 by Bandai America, Inc., developed by Namco. Loose. No ending. One of 861 games in my collection. Reviewed 4.5/5.">
+<meta property="og:title" content="Galaga: Demons of Death (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta property="og:description" content="Galaga: Demons of Death for the NES, released in 1988 by Bandai America, Inc., developed by Namco. Loose. No ending. 1 of 861 games I own. &quot;There are arcade games everybody agrees you can't get the same experience out of at home.&quot; Reviewed 4.5/5.">
 <meta property="og:url" content="https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html">
 <meta property="og:image" content="https://thenostalgiapro.com/images/galaga-demons-of-death-nes.webp">
-<meta property="og:image:alt" content="Galaga: Demons of Death for the NES">
+<meta property="og:image:alt" content="Galaga: Demons of Death, my loose NES cartridge">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="Galaga: Demons of Death (NES, 1988) | The Nostalgia Pro">
-<meta name="twitter:description" content="Galaga: Demons of Death for the NES, released in 1988 by Bandai America, Inc., developed by Namco. Loose. No ending. One of 861 games in my collection. Reviewed 4.5/5.">
+<meta name="twitter:title" content="Galaga: Demons of Death (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta name="twitter:description" content="Galaga: Demons of Death for the NES, released in 1988 by Bandai America, Inc., developed by Namco. Loose. No ending. 1 of 861 games I own. &quot;There are arcade games everybody agrees you can't get the same experience out of at home.&quot; Reviewed 4.5/5.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/images/galaga-demons-of-death-nes.webp">
 <link rel="canonical" href="https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html">
-<title>Galaga: Demons of Death (NES, 1988) | The Nostalgia Pro</title>
+<title>Galaga: Demons of Death (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
@@ -127,11 +127,21 @@
     border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .ranks .rx:hover{border-color:var(--hot);color:var(--hot)}
   .short{max-width:360px}
-  .short .frame{position:relative;width:100%;aspect-ratio:9/16;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
-  .short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .short p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
-  .short p a{color:var(--dim)}
-  .short p a:hover{color:var(--hot)}
+  .short .frame,.watch .frame{position:relative;width:100%;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
+  .short .frame{aspect-ratio:9/16}
+  .watch{max-width:640px}
+  .watch .frame{aspect-ratio:16/9}
+  .short iframe,.watch iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .short p,.watch p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
+  .short p a,.watch p a{color:var(--dim)}
+  .short p a:hover,.watch p a:hover{color:var(--hot)}
+  h2.barlabel{font-weight:400}
+  h2.barlabel.tight{margin-top:18px}
+  blockquote.take{margin:0 0 8px;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);
+    border-left:4px solid var(--hot);border-radius:2px;white-space:pre-line;font-size:15.5px}
+  .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim)}
+  .take-meta a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line)}
+  .take-meta a:hover{color:var(--hot);border-color:var(--hot)}
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
@@ -157,10 +167,10 @@
   .elsewhere a small{color:var(--dim);font-size:12px}
   .elsewhere a:hover,.elsewhere a:focus-visible{border-color:var(--a,var(--hot))}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html#game","name":"Galaga: Demons of Death","url":"https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html","gamePlatform":"NES","description":"Galaga: Demons of Death for the NES, released in 1988 by Bandai America, Inc., developed by Namco. Loose. No ending. One of 861 games in my collection. Reviewed 4.5/5.","image":"https://thenostalgiapro.com/images/galaga-demons-of-death-nes.webp","genre":"Shooter","publisher":{"@type":"Organization","name":"Bandai America, Inc."},"author":{"@type":"Organization","name":"Namco"},"datePublished":"1988-09","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":2},"subjectOf":{"@type":"VideoObject","name":"Galaga: Demons of Death on a real NES (ASMR short)","description":"No-voice ASMR short of Galaga: Demons of Death for the NES, on real hardware.","thumbnailUrl":"https://i.ytimg.com/vi/QaGkjmYVUI4/hqdefault.jpg","uploadDate":"2026-06-12","embedUrl":"https://www.youtube.com/embed/QaGkjmYVUI4","url":"https://www.youtube.com/shorts/QaGkjmYVUI4"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/#nes"},{"@type":"ListItem","position":3,"name":"Galaga: Demons of Death","item":"https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html"}]}]}</script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <script src="/site-chrome.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html#game","name":"Galaga: Demons of Death","url":"https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html","gamePlatform":"NES","description":"Galaga: Demons of Death for the NES, released in 1988 by Bandai America, Inc., developed by Namco. Loose. No ending. 1 of 861 games I own. \"There are arcade games everybody agrees you can't get the same experience out of at home.\" Reviewed 4.5/5.","image":"https://thenostalgiapro.com/images/galaga-demons-of-death-nes.webp","genre":"Shooter","publisher":{"@type":"Organization","name":"Bandai America, Inc."},"author":{"@type":"Organization","name":"Namco"},"datePublished":"1988-09","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":2},"subjectOf":{"@id":"https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html#video"}},{"@type":"VideoObject","@id":"https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html#video","name":"Mike Tyson's Punch-Out!!, Batman, and Friday the 13th on my real NES and CRT (Part 1)","description":"Mike Tyson's Punch-Out!!, Batman, and Friday the 13th on my real NES and CRT (Part 1). Galaga: Demons of Death for the NES.","thumbnailUrl":"https://i.ytimg.com/vi/x6L18BGJajM/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/x6L18BGJajM?start=92","contentUrl":"https://www.youtube.com/watch?v=x6L18BGJajM&t=92s","url":"https://www.youtube.com/watch?v=x6L18BGJajM&t=92s","uploadDate":"2026-11-22","hasPart":{"@type":"Clip","name":"Galaga: Demons of Death","startOffset":92,"url":"https://www.youtube.com/watch?v=x6L18BGJajM&t=92s"}},{"@type":"Review","author":{"@type":"Person","name":"RC"},"publisher":{"@type":"Organization","name":"The Nostalgia Pro"},"itemReviewed":{"@id":"https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html#game"},"reviewRating":{"@type":"Rating","ratingValue":4.5,"bestRating":5,"worstRating":1},"reviewBody":"Honest and Unpopular Reviews No. 25\n\nGalaga: Demons of Death (NES)\n\nThere are arcade games everybody agrees you can't get the same experience out of at home.\n\nGalaga is the exception. \n\nThe NES version is better than the cabinet and it's also a better game than Pac-Man.\n\nThe first few stages are easy. They fly in and sit in the formation and you pick them off.\n\nTen stages in there are more of them and they're diving at you the whole time.\n\nThe tractor beam pulls your ship up into the formation and you sit there watching it with one life left. Shoot it loose and you're flying two ships with double the firepower.\n\nThe challenging stages drop a whole formation in that doesn't shoot back, and at the end it puts your hit percentage on the screen.\n\nI played this one on a regular basis as a kid. The furthest I have ever gotten is stage 20.\n\nThere's no ending to it. No final boss, no save. It goes until it takes your last ship and the only thing that changes is how far you got that time.\n\nI rate Galaga a 4.5 out of 5.","url":"https://x.com/NostalgiaPro/status/2092024563400122650","datePublished":"2026-08-24"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/console/nes.html"},{"@type":"ListItem","position":3,"name":"Galaga: Demons of Death","item":"https://thenostalgiapro.com/game/galaga-demons-of-death-nes.html"}]}]}</script>
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -192,15 +202,16 @@
   </nav>
   <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
   <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>
-  <p class="crumb"><a href="/#nes">&larr; NES shelf</a></p>
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
 </header>
 
 <div class="game" style="--c:#d3d0c8;--ink:#0b0d12">
-  <div><img class="photo" src="/images/galaga-demons-of-death-nes.webp" width="753" height="1000" alt="Galaga: Demons of Death, NES" fetchpriority="high"></div>
+  <div><img class="photo" src="/images/galaga-demons-of-death-nes.webp" width="753" height="1000" alt="Galaga: Demons of Death, my loose NES cartridge" fetchpriority="high"></div>
   <div>
-    <a class="sysname" href="/#nes">NES</a>
-    <h1>Galaga: Demons of Death</h1>
-    <ul class="facts" style="margin-top:22px">
+    <a class="sysname" href="/console/nes.html">NES</a>
+    <h1>Galaga: Demons of Death (NES)</h1>
+    <h2 class="barlabel tight">MY COPY</h2>
+    <ul class="facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span>No ending</span></li>
       <li><b>GENRE</b><span>Shooter</span></li>
@@ -212,7 +223,7 @@
       <li><b>MY REVIEW</b><span><a href="/reviews.html#r-25" style="color:inherit">4.5 out of 5 &middot; Honest and Unpopular Reviews No. 25</a></span></li>
     </ul>
     <div class="links">
-      <a href="https://youtu.be/QaGkjmYVUI4" target="_blank" rel="noopener">Watch my ASMR short on YouTube</a>
+      <a href="https://www.youtube.com/watch?v=x6L18BGJajM&amp;t=92s" target="_blank" rel="noopener">Watch on YouTube</a>
       <a href="/?find=Galaga%3A%20Demons%20of%20Death">Find it on the shelf</a>
       <a href="https://x.com/NostalgiaPro/status/2092024563400122650" target="_blank" rel="noopener">Read my review on X</a>
       <a href="https://en.wikipedia.org/w/index.php?search=Galaga%3A%20Demons%20of%20Death%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
@@ -220,19 +231,25 @@
   </div>
 </div>
 
-<p class="barlabel" id="rankings">IN MY RANKINGS</p>
+<h2 class="barlabel">WHAT I THINK</h2>
+<blockquote class="take">&ldquo;There are arcade games everybody agrees you can't get the same experience out of at home. Galaga is the exception. The NES version is better than the cabinet and it's also a better game than Pac-Man.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2092024563400122650" target="_blank" rel="noopener">RC's X review, Honest and Unpopular Reviews No. 25 (4.5/5)</a> &middot; August 24, 2026</p>
+<blockquote class="take">&ldquo;I rate Galaga a 4.5 out of 5.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2092024563400122650" target="_blank" rel="noopener">Honest and Unpopular Reviews</a> &middot; August 24, 2026</p>
+
+<h2 class="barlabel">WATCH IT</h2>
+<div class="watch">
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/x6L18BGJajM?start=92" loading="lazy" title="Mike Tyson's Punch-Out!!, Batman, and Friday the 13th on my real NES and CRT (Part 1)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p><a href="https://www.youtube.com/watch?v=x6L18BGJajM&amp;t=92s" target="_blank" rel="noopener">Watch on YouTube, starts at 1:32</a></p>
+</div>
+
+<h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>
 <ul class="ranks">
   <li><em>S tier</em><a class="rt" href="/rankings.html#nes-tiers-s">NES tier list</a><a class="rx" href="https://x.com/NostalgiaPro/status/2107912839419805931" target="_blank" rel="noopener">View on X</a></li>
   <li><em>No. 25</em><a class="rt" href="/reviews.html#r-25">Honest and Unpopular Reviews</a><a class="rx" href="https://x.com/NostalgiaPro/status/2092024563400122650" target="_blank" rel="noopener">View on X</a></li>
 </ul>
 
-<p class="barlabel">MY ASMR SHORT</p>
-<div class="short">
-  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/QaGkjmYVUI4" loading="lazy" title="Galaga: Demons of Death ASMR short on YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-  <p><a href="https://youtu.be/QaGkjmYVUI4" target="_blank" rel="noopener">Watch on YouTube</a></p>
-</div>
-
-<p class="barlabel">WHAT I'VE POSTED ABOUT IT ON X</p>
+<h2 class="barlabel">WHAT I'VE POSTED ABOUT IT ON X</h2>
 <article class="xpost" style="--c:#d3d0c8"><blockquote>Honest and Unpopular Reviews No. 25
 
 Galaga: Demons of Death (NES)
@@ -257,6 +274,21 @@ There's no ending to it. No final boss, no save. It goes until it takes your las
 
 I rate Galaga a 4.5 out of 5.</blockquote><div class="meta"><span>August 24, 2026</span><a href="https://x.com/NostalgiaPro/status/2092024563400122650" target="_blank" rel="noopener">View on X</a></div></article>
 
+<h2 class="barlabel">MORE NES GAMES FROM MY SHELF</h2>
+<ul class="mentions">
+  <li><a href="/game/double-dragon-nes.html"><em>Previous</em>Double Dragon</a></li>
+  <li><a href="/game/ikari-warriors-ii-victory-road-nes.html"><em>Next</em>Ikari Warriors II: Victory Road</a></li>
+  <li><a href="/game/contra-nes.html">Contra</a></li>
+  <li><a href="/game/defender-ii-nes.html">Defender II</a></li>
+  <li><a href="/game/xenophobe-nes.html">Xenophobe</a></li>
+  <li><a href="/game/adventures-of-dino-riki-nes.html">Adventures of Dino Riki</a></li>
+  <li><a href="/game/airwolf-nes.html">Airwolf</a></li>
+  <li><a href="/game/cybernoid-the-fighting-machine-nes.html">Cybernoid: The Fighting Machine</a></li>
+  <li><a href="/game/ikari-warriors-nes.html">Ikari Warriors</a></li>
+  <li><a href="/game/operation-wolf-nes.html">Operation Wolf</a></li>
+  <li><a href="/console/nes.html"><em>All</em>114 NES games on the shelf</a></li>
+</ul>
+
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
@@ -266,7 +298,7 @@ I rate Galaga a 4.5 out of 5.</blockquote><div class="meta"><span>August 24, 202
 </section>
 
 <footer>
-  <p>The Nostalgia Pro. <a href="/">Search all 861 games</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All 861 games, A to Z</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
 </footer>
 
 </div>
