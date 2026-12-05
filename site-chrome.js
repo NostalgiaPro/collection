@@ -20,6 +20,7 @@
         '<a href="/arcade/">Arcade</a>' +
         '<a href="/#npGame">Game</a>' +
         '<a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>' +
+        '<a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop</a>' +
         '<a href="/#videos">Videos</a>' +
         '<a href="/time-machine.html">Time Machine</a>' +
       '</nav></details>' +
@@ -51,6 +52,18 @@
     }
     if (header && !header.classList.contains("hd") && !play) header.classList.add("pagehead");
     document.body.classList.add(play ? "np-play" : "np-sub");
+    var elsew = document.querySelector("footer .elsewhere, .elsewhere");
+    if (elsew && !elsew.querySelector('a[data-shop-home]')) {
+      var shop = document.createElement("a");
+      shop.href = "https://shop.thenostalgiapro.com/";
+      shop.target = "_blank";
+      shop.rel = "noopener";
+      shop.setAttribute("data-shop-home", "");
+      shop.textContent = "Shop";
+      var merch = elsew.querySelector('a[href="https://shop.thenostalgiapro.com/"]');
+      if (merch) merch.insertAdjacentElement("afterend", shop);
+      else elsew.appendChild(shop);
+    }
     var d = bar.querySelector(".shopmenu");
     var mq = window.matchMedia("(min-width:801px)");
     function sync(){ d.open = !!mq.matches; }
