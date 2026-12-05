@@ -825,6 +825,12 @@ body.y1996 .mrB-feat h3,body.y1996 .mrB-feat p,body.y1996 .mrB-foot small{color:
 .mrB-feat{display:flex;flex-direction:column;gap:12px}
 .mrB-feat .mrB-buy{margin:0;align-self:flex-start}
 .mrB-feat .mrB-pair{margin:auto 0}
+.mrB-shot{margin:0}
+.mrB-shot img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:#f4f1ea;border-radius:6px;border:2px solid #0a0c11;box-shadow:3px 3px 0 rgba(0,0,0,.6)}
+.mrB-picks{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:8px}
+.mrB-picks label{display:flex;flex-direction:column;gap:4px;margin:0;font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.04em;color:var(--dim)}
+.mrB-picks select{width:100%;min-height:44px;box-sizing:border-box;font-family:"Titillium Web",system-ui,sans-serif;font-size:16px;padding:0 8px;color:var(--text);background:var(--hp-well);border:2px solid var(--line);border-radius:6px}
+.mrB-picks select:focus-visible{outline:3px solid var(--text);outline-offset:2px}
 .mrB-wall{display:flex;flex-direction:column;padding:16px;background:linear-gradient(160deg,var(--panel),var(--bg));border:2px solid var(--line);border-radius:var(--hp-r);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 14px 26px -12px rgba(0,0,0,.7)}
 .mrB-tabs{margin:0}
@@ -2348,33 +2354,45 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
       <h3>Nostalgia Pro Jerseys</h3>
       <p>Baseball-style jerseys in navy and cream. $45.</p>
     </div>
-    <div class="mrB-pair">
-      <figure><a href="https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-navy" target="_blank" rel="noopener"><img src="/images/merch-fw-wild-thing-99-jersey-navy-a.webp" alt="Nostalgia Pro baseball jersey in navy" width="800" height="800" loading="lazy" decoding="async"></a><figcaption>Navy</figcaption></figure>
-      <figure><a href="https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-cream" target="_blank" rel="noopener"><img src="/images/merch-fw-wild-thing-99-jersey-cream-a.webp" alt="Nostalgia Pro baseball jersey in cream" width="800" height="800" loading="lazy" decoding="async"></a><figcaption>Cream</figcaption></figure>
+    <figure class="mrB-shot">
+      <img id="jerseyImg" src="/images/merch-fw-nostalgia-pro-jersey-navy.webp" alt="Nostalgia Pro Jersey in navy" width="800" height="1067">
+    </figure>
+    <div class="mrB-picks">
+      <label for="jerseyDesign">Design
+        <select id="jerseyDesign">
+        <option value="nostalgia-pro" selected>Nostalgia Pro</option>
+        <option value="icebox-56">Icebox 56</option>
+        <option value="nostalgia-army-00">Army 00</option>
+        <option value="coffee-7">Coffee 7</option>
+        <option value="mox-4">Mox 4</option>
+        <option value="all-the-way-5">All the Way 5</option>
+        <option value="wild-thing-99">Wild Thing 99</option>
+        <option value="crash-8">Crash 8</option>
+        <option value="nuke-37">Nuke 37</option>
+        <option value="steamin-13">Steamin' 13</option>
+        <option value="wrecking-22">Wrecking 22</option>
+        <option value="footsteps-16">Footsteps 16</option>
+        </select>
+      </label>
+      <label for="jerseyColor">Color
+        <select id="jerseyColor">
+          <option value="navy" selected>Navy</option>
+          <option value="cream">Cream</option>
+        </select>
+      </label>
     </div>
-    <a class="mrB-buy" href="https://shop.thenostalgiapro.com/collections/jerseys" target="_blank" rel="noopener">Shop jerseys <span aria-hidden="true">&#8599;</span></a>
+    <a class="mrB-buy" id="jerseyBuy" href="https://shop.thenostalgiapro.com/products/nostalgia-pro-jersey-navy" target="_blank" rel="noopener">Shop this jersey <span aria-hidden="true">&#8599;</span></a>
   </div>
   <div class="mrB-wall">
     <div class="mrB-tabs" role="group" aria-label="Filter merch">
-      <input type="radio" name="mrB" id="mrBt0" checked><label for="mrBt0">All (77)</label>
-      <input type="radio" name="mrB" id="mrBt4"><label for="mrBt4">New (51)</label>
+      <input type="radio" name="mrB" id="mrBt0" checked><label for="mrBt0">All (66)</label>
+      <input type="radio" name="mrB" id="mrBt4"><label for="mrBt4">New (40)</label>
       <input type="radio" name="mrB" id="mrBt1"><label for="mrBt1">Hats (8)</label>
       <input type="radio" name="mrB" id="mrBt2"><label for="mrBt2">Tees (47)</label>
-      <input type="radio" name="mrB" id="mrBt5"><label for="mrBt5">Jerseys (12)</label>
+      <input type="radio" name="mrB" id="mrBt5"><label for="mrBt5">Jerseys (1)</label>
       <input type="radio" name="mrB" id="mrBt3"><label for="mrBt3">Hoodie &amp; desk (7)</label>
       <ul class="mrB-grid">
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-navy" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-wild-thing-99-jersey-navy-a.webp" alt="Nostalgia Pro baseball jersey in navy" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-wild-thing-99-jersey-navy-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Wild Thing 99 Jersey: Navy</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-cream" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-wild-thing-99-jersey-cream-a.webp" alt="Nostalgia Pro baseball jersey in cream" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-wild-thing-99-jersey-cream-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Wild Thing 99 Jersey: Cream</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/crash-8-jersey-navy" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-crash-8-jersey-navy-a.webp" alt="Crash 8 Jersey: Navy" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-crash-8-jersey-navy-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Crash 8 Jersey: Navy</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/crash-8-jersey-cream" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-crash-8-jersey-cream-a.webp" alt="Crash 8 Jersey: Cream" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-crash-8-jersey-cream-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Crash 8 Jersey: Cream</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/nuke-37-jersey-navy" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-nuke-37-jersey-navy-a.webp" alt="Nuke 37 Jersey: Navy" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-nuke-37-jersey-navy-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Nuke 37 Jersey: Navy</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/nuke-37-jersey-cream" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-nuke-37-jersey-cream-a.webp" alt="Nuke 37 Jersey: Cream" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-nuke-37-jersey-cream-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Nuke 37 Jersey: Cream</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/steamin-13-jersey-navy" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-steamin-13-jersey-navy-a.webp" alt="Steamin' 13 Jersey: Navy" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-steamin-13-jersey-navy-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Steamin' 13 Jersey: Navy</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/steamin-13-jersey-cream" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-steamin-13-jersey-cream-a.webp" alt="Steamin' 13 Jersey: Cream" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-steamin-13-jersey-cream-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Steamin' 13 Jersey: Cream</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/wrecking-22-jersey-navy" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-wrecking-22-jersey-navy-a.webp" alt="Wrecking 22 Jersey: Navy" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-wrecking-22-jersey-navy-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Wrecking 22 Jersey: Navy</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/wrecking-22-jersey-cream" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-wrecking-22-jersey-cream-a.webp" alt="Wrecking 22 Jersey: Cream" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-wrecking-22-jersey-cream-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Wrecking 22 Jersey: Cream</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/footsteps-16-jersey-navy" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-footsteps-16-jersey-navy-a.webp" alt="Footsteps 16 Jersey: Navy" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-footsteps-16-jersey-navy-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Footsteps 16 Jersey: Navy</b></a></li>
-<li class="j n"><a href="https://shop.thenostalgiapro.com/products/footsteps-16-jersey-cream" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-footsteps-16-jersey-cream-a.webp" alt="Footsteps 16 Jersey: Cream" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-footsteps-16-jersey-cream-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Footsteps 16 Jersey: Cream</b></a></li>
+<li class="j n" id="jerseyCard"><a id="jerseyGridLink" href="https://shop.thenostalgiapro.com/products/nostalgia-pro-jersey-navy" target="_blank" rel="noopener"><span class="ph"><img id="jerseyGridImg" class="f" src="/images/merch-fw-nostalgia-pro-jersey-navy.webp" alt="Nostalgia Pro Jersey in navy" width="800" height="1067" loading="lazy" decoding="async"><span class="pr">$45</span></span><b id="jerseyGridName">Nostalgia Pro Jersey: Navy</b></a></li>
 <li class="h"><a href="https://shop.thenostalgiapro.com/products/script-dad-hat-stone" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-script-dad-hat-stone-a.webp" alt="Script Dad Hat: Stone" width="600" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-script-dad-hat-stone-b.webp" alt="" width="600" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$25</span></span><b>Script Dad Hat: Stone</b></a></li>
 <li class="d n"><a href="https://shop.thenostalgiapro.com/products/the-80s-were-better-ceramic-mug" target="_blank" rel="noopener"><span class="ph"><img class="f" src="https://imgproxy.fourthwall.dev/5dlpIF17YJAktq3fAb0MQ0k1NSh0HmTF9YP1H9X_I2Q/w:720/sm:1/enc/z7Dtg12JAAiqkLNQ/YTQoXG4d11IV_atc/4WrkDgIuBPIRe36o/coXPwC-deeLupGPY/6BzkpMVue666mTVW/GnwqOXBUBvnWum0-/okhSWX9w70v99YjC/fAPwZiCF8BCAM9Ym/9ZJgRBjM6Nl-v-1Q/_A7ww98PC1zSVJrx/UQ3Q2hTCLI6DbKg3/AAFrOb1eaxoyDjW_/2dzesb_eQAsdeujC/d5vpoCQSCmD4RgCX/vgImjxbrd-s.jpg" alt="The 80s Were Better Ceramic Mug" width="720" height="960" loading="lazy" decoding="async"><img class="b" src="https://imgproxy.fourthwall.dev/c8S5ee5saSUSKev-ncDvC6Jv5nwyzDV6n0MAIEZq_xc/w:720/sm:1/enc/0Bx1lNaUnSpYeVyu/u79CF-0Oy4LxG6NX/hByzKsx8Eb_XP4W0/y7BGrmiXp6WhyLru/W8mC1_eJ8tSc3chR/5L-jpaQhPST7W1yl/-j2NYXago_FXAzvN/LAl_171turguBuaP/CFsM75iEujXtqGap/fc6VxfUzkz5REkoT/JyeEqwlhc8EQ8A1o/zD_tLweG4fW-12Jr/qwlzzPYzqO7tC5Gh/TX2UNtMonV0LVV5Y/vTPqpK06U7k.jpg" alt="" width="720" height="960" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$16</span></span><b>The 80s Were Better Ceramic Mug</b></a></li>
 <li class="n"><a href="https://shop.thenostalgiapro.com/products/golf-polo-white" target="_blank" rel="noopener"><span class="ph"><img class="f" src="https://imgproxy.fourthwall.dev/Tc_31fPxelb2-5Ia5a0nfBlxeV7hGKbwBwKCtY8ogTg/w:720/sm:1/enc/YxLEPDWdjBgwArwe/x1mT7nNK-vLpdoHI/E83qzsZwpni8Cznk/FhEVXADyyGVjiD2U/cqgUBwC7pz7NvQkQ/dAva9zLSagkpjHFv/2hKRPX97noHCbuR0/4b1NcYfGf7b1Uuiq/O2x7c0Lb29BqR48E/Yu-Wjk5i_tIFydJy/GSTVHRw7bi6JbVR2/klBbLshPiylJxiA1/ECH42JLzGqoSP2Iv/j6VVP5mUeSwH0Jny/ifPYcAPxjY0.jpg" alt="Golf Polo: White" width="720" height="960" loading="lazy" decoding="async"><img class="b" src="https://imgproxy.fourthwall.dev/ZluZSZpJiB2m6jBgeEu0SsYVc4dDR8Yj8MNkhDRRdl4/w:720/sm:1/enc/55YQWD5SBowoPB_v/F8qiT0lvaAlGWPy5/-GseYoZzPZzkQ19m/5WKLW-R6EWuYJX47/iSfgygt-mwQwIQJ7/vp1LPsFmaUn-SLVf/JAehiO9NasbhqfnB/4wvNiaRsQORZEO00/fB06TPFKdlyO0CbJ/QJ2xMG97yX1QNfy6/4rWE3a3xqvR4voQr/HfS6iTfERdAQuLgv/F_H8kcWl0RuItN0C/RaICJ0g5hFvpZfD5/ckuDDHVBMFA.jpg" alt="" width="720" height="960" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$40+</span></span><b>Golf Polo: White</b></a></li>
@@ -2444,6 +2462,37 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     </div>
     <div class="mrB-foot"><a class="npmerch-btn" href="https://shop.thenostalgiapro.com/collections/all" target="_blank" rel="noopener">Shop the full store <span aria-hidden="true">&#8599;</span></a></div>
   </div>
+<script>
+(function () {
+  var data = [{"id":"nostalgia-pro","name":"Nostalgia Pro","navy":{"src":"/images/merch-fw-nostalgia-pro-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/nostalgia-pro-jersey-navy","alt":"Nostalgia Pro Jersey in navy","label":"Nostalgia Pro Jersey: Navy"},"cream":{"src":"/images/merch-fw-nostalgia-pro-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/nostalgia-pro-jersey-cream","alt":"Nostalgia Pro Jersey in cream","label":"Nostalgia Pro Jersey: Cream"}},{"id":"icebox-56","name":"Icebox 56","navy":{"src":"/images/merch-fw-icebox-56-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/icebox-56-jersey-navy","alt":"Icebox 56 Jersey in navy","label":"Icebox 56 Jersey: Navy"},"cream":{"src":"/images/merch-fw-icebox-56-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/icebox-56-jersey-cream","alt":"Icebox 56 Jersey in cream","label":"Icebox 56 Jersey: Cream"}},{"id":"nostalgia-army-00","name":"Army 00","navy":{"src":"/images/merch-fw-nostalgia-army-00-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/nostalgia-army-00-jersey-navy","alt":"Army 00 Jersey in navy","label":"Army 00 Jersey: Navy"},"cream":{"src":"/images/merch-fw-nostalgia-army-00-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/nostalgia-army-00-jersey-cream","alt":"Army 00 Jersey in cream","label":"Army 00 Jersey: Cream"}},{"id":"coffee-7","name":"Coffee 7","navy":{"src":"/images/merch-fw-coffee-7-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/coffee-7-jersey-navy","alt":"Coffee 7 Jersey in navy","label":"Coffee 7 Jersey: Navy"},"cream":{"src":"/images/merch-fw-coffee-7-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/coffee-7-jersey-cream","alt":"Coffee 7 Jersey in cream","label":"Coffee 7 Jersey: Cream"}},{"id":"mox-4","name":"Mox 4","navy":{"src":"/images/merch-fw-mox-4-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/mox-4-jersey-navy","alt":"Mox 4 Jersey in navy","label":"Mox 4 Jersey: Navy"},"cream":{"src":"/images/merch-fw-mox-4-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/mox-4-jersey-cream","alt":"Mox 4 Jersey in cream","label":"Mox 4 Jersey: Cream"}},{"id":"all-the-way-5","name":"All the Way 5","navy":{"src":"/images/merch-fw-all-the-way-5-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/all-the-way-5-jersey-navy","alt":"All the Way 5 Jersey in navy","label":"All the Way 5 Jersey: Navy"},"cream":{"src":"/images/merch-fw-all-the-way-5-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/all-the-way-5-jersey-cream","alt":"All the Way 5 Jersey in cream","label":"All the Way 5 Jersey: Cream"}},{"id":"wild-thing-99","name":"Wild Thing 99","navy":{"src":"/images/merch-fw-wild-thing-99-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-navy","alt":"Wild Thing 99 Jersey in navy","label":"Wild Thing 99 Jersey: Navy"},"cream":{"src":"/images/merch-fw-wild-thing-99-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-cream","alt":"Wild Thing 99 Jersey in cream","label":"Wild Thing 99 Jersey: Cream"}},{"id":"crash-8","name":"Crash 8","navy":{"src":"/images/merch-fw-crash-8-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/crash-8-jersey-navy","alt":"Crash 8 Jersey in navy","label":"Crash 8 Jersey: Navy"},"cream":{"src":"/images/merch-fw-crash-8-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/crash-8-jersey-cream","alt":"Crash 8 Jersey in cream","label":"Crash 8 Jersey: Cream"}},{"id":"nuke-37","name":"Nuke 37","navy":{"src":"/images/merch-fw-nuke-37-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/nuke-37-jersey-navy","alt":"Nuke 37 Jersey in navy","label":"Nuke 37 Jersey: Navy"},"cream":{"src":"/images/merch-fw-nuke-37-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/nuke-37-jersey-cream","alt":"Nuke 37 Jersey in cream","label":"Nuke 37 Jersey: Cream"}},{"id":"steamin-13","name":"Steamin' 13","navy":{"src":"/images/merch-fw-steamin-13-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/steamin-13-jersey-navy","alt":"Steamin' 13 Jersey in navy","label":"Steamin' 13 Jersey: Navy"},"cream":{"src":"/images/merch-fw-steamin-13-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/steamin-13-jersey-cream","alt":"Steamin' 13 Jersey in cream","label":"Steamin' 13 Jersey: Cream"}},{"id":"wrecking-22","name":"Wrecking 22","navy":{"src":"/images/merch-fw-wrecking-22-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/wrecking-22-jersey-navy","alt":"Wrecking 22 Jersey in navy","label":"Wrecking 22 Jersey: Navy"},"cream":{"src":"/images/merch-fw-wrecking-22-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/wrecking-22-jersey-cream","alt":"Wrecking 22 Jersey in cream","label":"Wrecking 22 Jersey: Cream"}},{"id":"footsteps-16","name":"Footsteps 16","navy":{"src":"/images/merch-fw-footsteps-16-jersey-navy.webp","href":"https://shop.thenostalgiapro.com/products/footsteps-16-jersey-navy","alt":"Footsteps 16 Jersey in navy","label":"Footsteps 16 Jersey: Navy"},"cream":{"src":"/images/merch-fw-footsteps-16-jersey-cream.webp","href":"https://shop.thenostalgiapro.com/products/footsteps-16-jersey-cream","alt":"Footsteps 16 Jersey in cream","label":"Footsteps 16 Jersey: Cream"}}];
+  var design = document.getElementById("jerseyDesign");
+  var color = document.getElementById("jerseyColor");
+  var img = document.getElementById("jerseyImg");
+  var buy = document.getElementById("jerseyBuy");
+  var gImg = document.getElementById("jerseyGridImg");
+  var gLink = document.getElementById("jerseyGridLink");
+  var gName = document.getElementById("jerseyGridName");
+  function pick() {
+    var row = null;
+    for (var i = 0; i < data.length; i++) if (data[i].id === design.value) row = data[i];
+    return row[color.value];
+  }
+  function show() {
+    var item = pick();
+    img.src = item.src;
+    img.alt = item.alt;
+    buy.href = item.href;
+    if (gImg) {
+      gImg.src = item.src;
+      gImg.alt = item.alt;
+      gLink.href = item.href;
+      gName.textContent = item.label;
+    }
+  }
+  design.addEventListener("change", show);
+  color.addEventListener("change", show);
+})();
+</script>
 </section>
     <aside class="ht-donate" data-donate aria-labelledby="htDonH"><span class="npmerch-k">Support</span><h2 id="htDonH">Keep the lights on</h2><p>The arcade is free, with no ads and no logins. If it gave you a one-more-try moment, drop a quarter in the machine.</p><a class="ht-donbtn" href="https://shop.thenostalgiapro.com/pages/donate" data-donate target="_blank" rel="noopener">Donate <span aria-hidden="true">&#8599;</span></a></aside>
       </div>
