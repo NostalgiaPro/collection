@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v212";
+const CACHE = "nostalgiapro-v213";
 
 const PAGES = [
   "/", "/index.html", "/anniversaries.html", "/consoles.html", "/reviews.html",
@@ -12,6 +12,7 @@ const PAGES = [
   "/fonts/site.css", "/fonts/Righteous-400-normal-latin.woff2", "/fonts/Graduate-400-normal-latin.woff2", "/fonts/TitilliumWeb-400-normal-latin.woff2", "/fonts/TitilliumWeb-600-normal-latin.woff2", "/fonts/TitilliumWeb-700-normal-latin.woff2", "/count.js", "/favicon.ico", "/merch.css", "/shop-layout.css", "/site-chrome.js",
   "/retro.css", "/eras.css", "/eras.js", "/data/music-albums.json", "/growth.js", "/growth.css", "/home.css", "/home.js", "/latest-videos.css", "/latest-videos.js", "/type.css", "/images/google-play-badge-en.png", "/icon-192.png", "/icon-512.png",
   "/images/merch-fw-script-dad-hat-under-armour-a.webp", "/images/merch-fw-script-structured-cap-a.webp", "/images/merch-fw-usa-flag-dad-hat-a.webp", "/images/merch-fw-arizona-flag-dad-hat-a.webp",
+  "/images/merch-fw-wild-thing-99-jersey-navy-a.webp", "/images/merch-fw-wild-thing-99-jersey-navy-b.webp", "/images/merch-fw-wild-thing-99-jersey-cream-a.webp", "/images/merch-fw-wild-thing-99-jersey-cream-b.webp",
   "/arcade/trophies/", "/arcade/trophies/shelf.css", "/arcade/trophies/shelf.js", "/arcade/trophies/game-list.js",
   "/arcade/shared/trophy-list.js", "/arcade/shared/trophies.js", "/arcade/shared/rewards.js", "/arcade/shared/extras.js", "/arcade/shared/hiscores.js",
   "/arcade/pawn-shop-pool/", "/arcade/pawn-shop-pool/game.js", "/arcade/rink-rat-shootout/", "/arcade/rink-rat-shootout/game.js",

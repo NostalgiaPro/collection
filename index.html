@@ -753,6 +753,8 @@ html.np-twa .ht-shop{grid-template-columns:minmax(0,1fr)}
 .mrB-feat p{margin:6px 0 0;color:var(--dim);font-size:14px;line-height:1.45}
 .mrB-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mrB-pair figure{margin:0}.mrB-pair figcaption{font-family:"Righteous",sans-serif;font-size:10px;color:var(--dim);margin:5px 0 0;text-align:center}
+.mrB-pair a{display:block;color:inherit;text-decoration:none}
+.mrB-pair a:focus-visible{outline:3px solid var(--text);outline-offset:3px}
 .mrB-pair img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#f3efe4;border-radius:6px}
 .mrB-buy{display:inline-flex;align-items:center;gap:10px;margin:12px 0 0;background:#ff4fd8;color:#16051a;text-decoration:none;font-family:"Righteous",sans-serif;font-size:11px;padding:12px 14px 10px;border-radius:6px;border-bottom:4px solid rgba(0,0,0,.35)}
 .mrB-buy:hover{background:#7df3ff}
@@ -764,9 +766,9 @@ html.np-twa .ht-shop{grid-template-columns:minmax(0,1fr)}
 .mrB-tabs input:focus-visible+label{outline:2px solid var(--text);outline-offset:2px}
 .mrB-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;flex:1 0 100%;width:100%}
 .mrB-grid li{display:none;content-visibility:auto;contain-intrinsic-size:auto 300px}
-#mrBt0:checked~.mrB-grid li,#mrBt1:checked~.mrB-grid li.h,#mrBt2:checked~.mrB-grid li.t,#mrBt3:checked~.mrB-grid li.d,#mrBt4:checked~.mrB-grid li.n{display:block}
+#mrBt0:checked~.mrB-grid li,#mrBt1:checked~.mrB-grid li.h,#mrBt2:checked~.mrB-grid li.t,#mrBt3:checked~.mrB-grid li.d,#mrBt4:checked~.mrB-grid li.n,#mrBt5:checked~.mrB-grid li.j{display:block}
 .mrB-grid li .ph{border-top:6px solid var(--hot)}
-.mrB-grid li.h .ph{border-top-color:var(--hp-blue)}.mrB-grid li.d .ph{border-top-color:var(--hp-green)}
+.mrB-grid li.h .ph{border-top-color:var(--hp-blue)}.mrB-grid li.d .ph{border-top-color:var(--hp-green)}.mrB-grid li.j .ph{border-top-color:#1c3f73}
 .mrB-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:14px 0 0}
 .mrB-foot .npmerch-btn{margin:0}
 .mrB-foot small{color:var(--dim);font-size:13px}
@@ -836,7 +838,7 @@ body.y1996 .mrB-feat h3,body.y1996 .mrB-feat p,body.y1996 .mrB-foot small{color:
   .mrB-tabs{position:relative;display:flex;flex-wrap:wrap;align-content:flex-start;gap:6px;flex:1 1 auto;min-height:0}
   .mrB-tabs label{white-space:nowrap}
   .mrB-grid{flex:1 0 100%;width:100%;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:minmax(150px,auto);gap:12px;min-height:0}
-  #mrBt0:checked~.mrB-grid li,#mrBt1:checked~.mrB-grid li.h,#mrBt2:checked~.mrB-grid li.t,#mrBt3:checked~.mrB-grid li.d,#mrBt4:checked~.mrB-grid li.n{display:flex;flex-direction:column;min-height:0}
+  #mrBt0:checked~.mrB-grid li,#mrBt1:checked~.mrB-grid li.h,#mrBt2:checked~.mrB-grid li.t,#mrBt3:checked~.mrB-grid li.d,#mrBt4:checked~.mrB-grid li.n,#mrBt5:checked~.mrB-grid li.j{display:flex;flex-direction:column;min-height:0}
   .mrB-grid li a{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
   .mrB-grid .ph{flex:1 1 auto;aspect-ratio:auto;min-height:96px;background:#fff}
   .mrB-grid .ph img{object-fit:contain}
@@ -2343,23 +2345,26 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
   <div class="mrB-feat">
     <div>
       <p class="mrB-neon">NOW SHOWING</p>
-      <h3>Player 2 Has Entered the Game Tee</h3>
-      <p>True Navy tee with the Player 2 Has Entered the Game print.</p>
+      <h3>Nostalgia Army Jerseys</h3>
+      <p>Baseball-style jerseys in navy and cream. $45.</p>
     </div>
     <div class="mrB-pair">
-      <figure><img src="https://imgproxy.fourthwall.dev/2pau0RHZabBXuZRxrDr2mHiKsVFVHvlZgudZ8IHpoEE/w:720/sm:1/enc/CkBTPddFrFryIV21/7HizV6Tk7tEh66dU/9qpFNIYvtggRBNqN/wKYndw9_6s4CXmn2/rH4aQEyQ8_z06qfh/1jbXvI2hUEbOO5nN/viVQLLev6gFYFLGL/UE_fgWambgRERXuq/qgBTT4O5tu_N77Bm/VOaCVgzXLVLv_tjy/MSPpHQ_z1ovWiHZC/oKJZAJMGRa_e5uzQ/bO6TLimWisPE7KHM/4n_k-9ndpXoiR1Ij/jTRhILLawQo.jpg" alt="Front of the Player 2 Has Entered the Game Tee" width="720" height="960" loading="lazy" decoding="async"><figcaption>Front</figcaption></figure>
-      <figure><img src="https://imgproxy.fourthwall.dev/PETrTnM0_tW8In4wYAeErmQ_LidSJH4f6oSvh-6k-F0/w:720/sm:1/enc/oRhMkKvO9zG6VbLG/z6GG-tXHwDtCYFHH/0ZBaDHRGWm_n9O5t/fjpw8L_ufcR8GyG1/vQMMSpy6XSI119rn/ji9nQCJ_b4OKiPla/N13hxrylqINJxAZW/EB0BceSKhPkHXGed/oQqUxZlep7CgXpZ3/9eYhN6Ub7uVNp2uf/liABf7EDfAhFX-0o/0-zLsQQcsE4QdIb9/Ad9IfNeF3Wffka7X/xe02Ms9Hmqm25bk1/QsbtXdh91zE.jpg" alt="Back of the Player 2 Has Entered the Game Tee" width="720" height="960" loading="lazy" decoding="async"><figcaption>Back</figcaption></figure>
+      <figure><a href="https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-navy" target="_blank" rel="noopener"><img src="/images/merch-fw-wild-thing-99-jersey-navy-a.webp" alt="Nostalgia Army baseball jersey in navy" width="800" height="800" loading="lazy" decoding="async"></a><figcaption>Navy</figcaption></figure>
+      <figure><a href="https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-cream" target="_blank" rel="noopener"><img src="/images/merch-fw-wild-thing-99-jersey-cream-a.webp" alt="Nostalgia Army baseball jersey in cream" width="800" height="800" loading="lazy" decoding="async"></a><figcaption>Cream</figcaption></figure>
     </div>
-    <a class="mrB-buy" href="https://shop.thenostalgiapro.com/products/player-2-has-entered-the-game-tee" target="_blank" rel="noopener">Get this tee · $25+ <span aria-hidden="true">&#8599;</span></a>
+    <a class="mrB-buy" href="https://shop.thenostalgiapro.com/collections/jerseys" target="_blank" rel="noopener">Shop jerseys <span aria-hidden="true">&#8599;</span></a>
   </div>
   <div class="mrB-wall">
     <div class="mrB-tabs" role="group" aria-label="Filter merch">
-      <input type="radio" name="mrB" id="mrBt0" checked><label for="mrBt0">All (65)</label>
-      <input type="radio" name="mrB" id="mrBt4"><label for="mrBt4">New (39)</label>
+      <input type="radio" name="mrB" id="mrBt0" checked><label for="mrBt0">All (67)</label>
+      <input type="radio" name="mrB" id="mrBt4"><label for="mrBt4">New (41)</label>
       <input type="radio" name="mrB" id="mrBt1"><label for="mrBt1">Hats (8)</label>
       <input type="radio" name="mrB" id="mrBt2"><label for="mrBt2">Tees (47)</label>
+      <input type="radio" name="mrB" id="mrBt5"><label for="mrBt5">Jerseys (2)</label>
       <input type="radio" name="mrB" id="mrBt3"><label for="mrBt3">Hoodie &amp; desk (7)</label>
       <ul class="mrB-grid">
+<li class="j n"><a href="https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-navy" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-wild-thing-99-jersey-navy-a.webp" alt="Nostalgia Army baseball jersey in navy" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-wild-thing-99-jersey-navy-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Wild Thing 99 Jersey: Navy</b></a></li>
+<li class="j n"><a href="https://shop.thenostalgiapro.com/products/wild-thing-99-jersey-cream" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-wild-thing-99-jersey-cream-a.webp" alt="Nostalgia Army baseball jersey in cream" width="800" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-wild-thing-99-jersey-cream-b.webp" alt="" width="800" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$45</span></span><b>Wild Thing 99 Jersey: Cream</b></a></li>
 <li class="h"><a href="https://shop.thenostalgiapro.com/products/script-dad-hat-stone" target="_blank" rel="noopener"><span class="ph"><img class="f" src="/images/merch-fw-script-dad-hat-stone-a.webp" alt="Script Dad Hat: Stone" width="600" height="800" loading="lazy" decoding="async"><img class="b" src="/images/merch-fw-script-dad-hat-stone-b.webp" alt="" width="600" height="800" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$25</span></span><b>Script Dad Hat: Stone</b></a></li>
 <li class="d n"><a href="https://shop.thenostalgiapro.com/products/the-80s-were-better-ceramic-mug" target="_blank" rel="noopener"><span class="ph"><img class="f" src="https://imgproxy.fourthwall.dev/5dlpIF17YJAktq3fAb0MQ0k1NSh0HmTF9YP1H9X_I2Q/w:720/sm:1/enc/z7Dtg12JAAiqkLNQ/YTQoXG4d11IV_atc/4WrkDgIuBPIRe36o/coXPwC-deeLupGPY/6BzkpMVue666mTVW/GnwqOXBUBvnWum0-/okhSWX9w70v99YjC/fAPwZiCF8BCAM9Ym/9ZJgRBjM6Nl-v-1Q/_A7ww98PC1zSVJrx/UQ3Q2hTCLI6DbKg3/AAFrOb1eaxoyDjW_/2dzesb_eQAsdeujC/d5vpoCQSCmD4RgCX/vgImjxbrd-s.jpg" alt="The 80s Were Better Ceramic Mug" width="720" height="960" loading="lazy" decoding="async"><img class="b" src="https://imgproxy.fourthwall.dev/c8S5ee5saSUSKev-ncDvC6Jv5nwyzDV6n0MAIEZq_xc/w:720/sm:1/enc/0Bx1lNaUnSpYeVyu/u79CF-0Oy4LxG6NX/hByzKsx8Eb_XP4W0/y7BGrmiXp6WhyLru/W8mC1_eJ8tSc3chR/5L-jpaQhPST7W1yl/-j2NYXago_FXAzvN/LAl_171turguBuaP/CFsM75iEujXtqGap/fc6VxfUzkz5REkoT/JyeEqwlhc8EQ8A1o/zD_tLweG4fW-12Jr/qwlzzPYzqO7tC5Gh/TX2UNtMonV0LVV5Y/vTPqpK06U7k.jpg" alt="" width="720" height="960" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$16</span></span><b>The 80s Were Better Ceramic Mug</b></a></li>
 <li class="n"><a href="https://shop.thenostalgiapro.com/products/golf-polo-white" target="_blank" rel="noopener"><span class="ph"><img class="f" src="https://imgproxy.fourthwall.dev/Tc_31fPxelb2-5Ia5a0nfBlxeV7hGKbwBwKCtY8ogTg/w:720/sm:1/enc/YxLEPDWdjBgwArwe/x1mT7nNK-vLpdoHI/E83qzsZwpni8Cznk/FhEVXADyyGVjiD2U/cqgUBwC7pz7NvQkQ/dAva9zLSagkpjHFv/2hKRPX97noHCbuR0/4b1NcYfGf7b1Uuiq/O2x7c0Lb29BqR48E/Yu-Wjk5i_tIFydJy/GSTVHRw7bi6JbVR2/klBbLshPiylJxiA1/ECH42JLzGqoSP2Iv/j6VVP5mUeSwH0Jny/ifPYcAPxjY0.jpg" alt="Golf Polo: White" width="720" height="960" loading="lazy" decoding="async"><img class="b" src="https://imgproxy.fourthwall.dev/ZluZSZpJiB2m6jBgeEu0SsYVc4dDR8Yj8MNkhDRRdl4/w:720/sm:1/enc/55YQWD5SBowoPB_v/F8qiT0lvaAlGWPy5/-GseYoZzPZzkQ19m/5WKLW-R6EWuYJX47/iSfgygt-mwQwIQJ7/vp1LPsFmaUn-SLVf/JAehiO9NasbhqfnB/4wvNiaRsQORZEO00/fB06TPFKdlyO0CbJ/QJ2xMG97yX1QNfy6/4rWE3a3xqvR4voQr/HfS6iTfERdAQuLgv/F_H8kcWl0RuItN0C/RaICJ0g5hFvpZfD5/ckuDDHVBMFA.jpg" alt="" width="720" height="960" decoding="async" aria-hidden="true" loading="lazy"><span class="pr">$40+</span></span><b>Golf Polo: White</b></a></li>
