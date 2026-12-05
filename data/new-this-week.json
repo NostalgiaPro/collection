@@ -9,6 +9,15 @@
   "items": [
     {
       "type": "site",
+      "category": "movie",
+      "title": "The Daniel Craig 5-Film Collection",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/the-daniel-craig-5-film-collection-4k-ultra-hd.webp",
+      "date": "2026-12-04"
+    },
+    {
+      "type": "site",
       "title": "1994 Fleer Ultra X-Men complete set (binder)",
       "text": "New on the cards shelf. Complete set in a binder, 18 pages.",
       "url": "/card/t150-t167.html",
