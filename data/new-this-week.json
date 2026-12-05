@@ -8,6 +8,31 @@
   ],
   "items": [
     {
+      "type": "x",
+      "title": "My app is live on the Apple App Store",
+      "text": "My app is live on the Apple App store! Just got approved by Apple this morning. I'm now on both the Google Play store and the Apple App store.",
+      "url": "https://x.com/NostalgiaPro/status/2128957644681691595",
+      "image": "",
+      "date": "2026-12-04"
+    },
+    {
+      "type": "x",
+      "title": "Terminator 2 on 4K UHD",
+      "text": "The greatest movie of all time. Terminator 2: Judgment Day - I picked it up on 4K UHD. You can't find me a better movie than this one.",
+      "url": "https://x.com/NostalgiaPro/status/2127611707107450996",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "The Daniel Craig 5-Film Collection",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/the-daniel-craig-5-film-collection-4k-ultra-hd.webp",
+      "date": "2026-12-04"
+    },
+    {
       "type": "site",
       "title": "1994 Fleer Ultra X-Men complete set (binder)",
       "text": "New on the cards shelf. Complete set in a binder, 18 pages.",
