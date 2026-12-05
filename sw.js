@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v213";
+const CACHE = "nostalgiapro-v214";
 
 const PAGES = [
   "/", "/index.html", "/anniversaries.html", "/consoles.html", "/reviews.html",
@@ -13,6 +13,11 @@ const PAGES = [
   "/retro.css", "/eras.css", "/eras.js", "/data/music-albums.json", "/growth.js", "/growth.css", "/home.css", "/home.js", "/latest-videos.css", "/latest-videos.js", "/type.css", "/images/google-play-badge-en.png", "/icon-192.png", "/icon-512.png",
   "/images/merch-fw-script-dad-hat-under-armour-a.webp", "/images/merch-fw-script-structured-cap-a.webp", "/images/merch-fw-usa-flag-dad-hat-a.webp", "/images/merch-fw-arizona-flag-dad-hat-a.webp",
   "/images/merch-fw-wild-thing-99-jersey-navy-a.webp", "/images/merch-fw-wild-thing-99-jersey-navy-b.webp", "/images/merch-fw-wild-thing-99-jersey-cream-a.webp", "/images/merch-fw-wild-thing-99-jersey-cream-b.webp",
+  "/images/merch-fw-crash-8-jersey-navy-a.webp", "/images/merch-fw-crash-8-jersey-navy-b.webp", "/images/merch-fw-crash-8-jersey-cream-a.webp", "/images/merch-fw-crash-8-jersey-cream-b.webp",
+  "/images/merch-fw-nuke-37-jersey-navy-a.webp", "/images/merch-fw-nuke-37-jersey-navy-b.webp", "/images/merch-fw-nuke-37-jersey-cream-a.webp", "/images/merch-fw-nuke-37-jersey-cream-b.webp",
+  "/images/merch-fw-steamin-13-jersey-navy-a.webp", "/images/merch-fw-steamin-13-jersey-navy-b.webp", "/images/merch-fw-steamin-13-jersey-cream-a.webp", "/images/merch-fw-steamin-13-jersey-cream-b.webp",
+  "/images/merch-fw-wrecking-22-jersey-navy-a.webp", "/images/merch-fw-wrecking-22-jersey-navy-b.webp", "/images/merch-fw-wrecking-22-jersey-cream-a.webp", "/images/merch-fw-wrecking-22-jersey-cream-b.webp",
+  "/images/merch-fw-footsteps-16-jersey-navy-a.webp", "/images/merch-fw-footsteps-16-jersey-navy-b.webp", "/images/merch-fw-footsteps-16-jersey-cream-a.webp", "/images/merch-fw-footsteps-16-jersey-cream-b.webp",
   "/arcade/trophies/", "/arcade/trophies/shelf.css", "/arcade/trophies/shelf.js", "/arcade/trophies/game-list.js",
   "/arcade/shared/trophy-list.js", "/arcade/shared/trophies.js", "/arcade/shared/rewards.js", "/arcade/shared/extras.js", "/arcade/shared/hiscores.js",
   "/arcade/pawn-shop-pool/", "/arcade/pawn-shop-pool/game.js", "/arcade/rink-rat-shootout/", "/arcade/rink-rat-shootout/game.js",
