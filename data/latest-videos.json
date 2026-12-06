@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:43:30Z",
+ "updated": "2026-12-06T08:57:17Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,15 @@
    "published": "2026-12-04T01:30:00Z"
   },
   {
+   "id": "lKIQoms4iSM",
+   "kind": "short",
+   "title": "Wave Race 64, Sunny Beach race start on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/lKIQoms4iSM",
+   "thumb": "https://i.ytimg.com/vi/lKIQoms4iSM/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/lKIQoms4iSM/hqdefault.jpg",
+   "published": "2026-12-06T01:00:35Z"
+  },
+  {
    "id": "V7jsm_fg_7w",
    "kind": "short",
    "title": "NFL Quarterback Club 98 on a real N64 and CRT",
@@ -103,65 +112,56 @@
    "thumb": "https://i.ytimg.com/vi/0g89R1nK10U/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/0g89R1nK10U/hqdefault.jpg",
    "published": "2026-12-04T19:00:13Z"
-  },
-  {
-   "id": "YWFop2f3WAA",
-   "kind": "short",
-   "title": "Ready 2 Rumble Boxing on N64",
-   "url": "https://www.youtube.com/shorts/YWFop2f3WAA",
-   "thumb": "https://i.ytimg.com/vi/YWFop2f3WAA/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/YWFop2f3WAA/hqdefault.jpg",
-   "published": "2026-12-04T16:00:19Z"
   }
  ],
  "tiktok": [
   {
+   "id": "7715163849875377421",
+   "title": "Warlock on a real SNES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7715163849875377421",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQxRr4wDWIkYEjHfxCIL0AkIIeGBCcAWLAe9LC~tplv-tiktokx-origin.image?dr=9636&x-expires=1796716800&x-signature=oDaiWmRuVcNZyV544HMqtgynKYk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796716800,
+   "published": "2026-12-03T19:36:05Z"
+  },
+  {
    "id": "7715163622225218830",
    "title": "Wayne's World on a real SNES",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7715163622225218830",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMfVQCQXIj8ygQrjHfBNQiQigDFPDrAcE5DS2E~tplv-tiktokx-origin.image?dr=9636&x-expires=1796680800&x-signature=T9MJ7SqLO%2BhoOkkR%2FjsdUrUPuAM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796680800,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMfVQCQXIj8ygQrjHfBNQiQigDFPDrAcE5DS2E~tplv-tiktokx-origin.image?dr=9636&x-expires=1796716800&x-signature=BWQ9%2Fn6r70hUmumE0KSFWw6Q3CI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796716800,
    "published": "2026-12-03T19:35:12Z"
   },
   {
    "id": "7713812067299396878",
    "title": "Disney's Chip 'n Dale Rescue Rangers on a real NES and CRT. Capcom, 1990.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713812067299396878",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4h540BcQItRKx5Oe9sJMG1FMQCeIneeAACLcW~tplv-tiktokx-origin.image?dr=9636&x-expires=1796680800&x-signature=jBHbXNh%2F4tgmhEABdg9yzco1Hq4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796680800,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4h540BcQItRKx5Oe9sJMG1FMQCeIneeAACLcW~tplv-tiktokx-origin.image?dr=9636&x-expires=1796716800&x-signature=qapM3q2RLmwkzPcKgmeLSK9%2Fz7c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796716800,
    "published": "2026-11-30T04:10:28Z"
+  },
+  {
+   "id": "7713810866927340813",
+   "title": "Round 1, Crystal Lake in 1080° Snowboarding. Which course was your favorite?",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713810866927340813",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okxrFJYEKAhjCVe5gQFKD7SDNf3nrHPEDCBoZQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796716800&x-signature=E2uqB3QSmtyeYJhpNa7VmiWKryE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796716800,
+   "published": "2026-11-30T04:05:49Z"
+  },
+  {
+   "id": "7713810575125449997",
+   "title": "Zelda II: The Adventure of Link on a real NES and CRT. Nintendo, 1988. The gold cart.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713810575125449997",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIgPhEPDrDpa6UF3ADBmglgDFCXQSQfVfCAmZC~tplv-tiktokx-origin.image?dr=9636&x-expires=1796716800&x-signature=cojhtS8ciI97cXnCmhmskplA3MY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796716800,
+   "published": "2026-11-30T04:04:41Z"
   },
   {
    "id": "7713810216994852110",
    "title": "Diddy Kong Racing on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713810216994852110",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocQjZsGJGFeL4AWu4hQAoLIOr6GIbMCefek11I~tplv-tiktokx-origin.image?dr=9636&x-expires=1796680800&x-signature=uuK3vQmIPCYR3XJIGc94eTZqPQs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796680800,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocQjZsGJGFeL4AWu4hQAoLIOr6GIbMCefek11I~tplv-tiktokx-origin.image?dr=9636&x-expires=1796716800&x-signature=sk2cEyDyywO7YKb3ES1YdQmjg0g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796716800,
    "published": "2026-11-30T04:03:17Z"
-  },
-  {
-   "id": "7713809956495002893",
-   "title": "The Adventures of Gilligan's Island on a real NES and CRT. Bandai, 1990.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713809956495002893",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocnBahAwyiq1AApxI15bKRw8qiIgfBrBIM9WRW~tplv-tiktokx-origin.image?dr=9636&x-expires=1796680800&x-signature=gAldCqKrOeQEnVu60%2FHxmeba2jA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796680800,
-   "published": "2026-11-30T04:02:17Z"
-  },
-  {
-   "id": "7713809701162503438",
-   "title": "Madden NFL 2001 on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713809701162503438",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oE8Dwv0zH9qAiMEGiIgBaASlUamI48EBi9yJz~tplv-tiktokx-origin.image?dr=9636&x-expires=1796680800&x-signature=oxNFHjDIG3uik5UV3zI%2BhAULLo4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796680800,
-   "published": "2026-11-30T04:01:17Z"
-  },
-  {
-   "id": "7713809402603523342",
-   "title": "Extreme-G on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713809402603523342",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oE8eMMlIeXIfM9NsATAIW9oLweMPEyJIOGJFAv~tplv-tiktokx-origin.image?dr=9636&x-expires=1796680800&x-signature=XY9BJ475SEVOisKFMNmUztqCyvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796680800,
-   "published": "2026-11-30T04:00:08Z"
   }
  ]
 }
