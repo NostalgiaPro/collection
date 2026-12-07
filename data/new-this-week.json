@@ -8,6 +8,22 @@
   ],
   "items": [
     {
+      "type": "site",
+      "title": "Star Wars: Galactic Racer",
+      "text": "New on the Xbox Series X shelf.",
+      "url": "/game/star-wars-galactic-racer-xbox-series-x-s.html",
+      "image": "/images/star-wars-galactic-racer-xbox-series-x-s.webp",
+      "date": "2026-12-06"
+    },
+    {
+      "type": "site",
+      "title": "Gears of War: E-Day",
+      "text": "New on the Xbox Series X shelf.",
+      "url": "/game/gears-of-war-e-day-xbox-series-x-s.html",
+      "image": "/images/gears-of-war-e-day-xbox-series-x-s.webp",
+      "date": "2026-12-06"
+    },
+    {
       "type": "x",
       "title": "Started Hellraiser Revival after Resident Evil Requiem",
       "text": "I began Hellraiser Revival last night after finishing Resident Evil Requiem. I'm about 4 hours into it. I had no idea what I was getting myself into, and holy smokes, I wasn't prepared for it.",

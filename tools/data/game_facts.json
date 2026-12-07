@@ -152,7 +152,7 @@
       "gameye_release_date": "1999-11-16"
     },
     "1080-snowboarding-nintendo-64": {
-      "title": "1080\u00b0 Snowboarding",
+      "title": "1080° Snowboarding",
       "system": "Nintendo 64",
       "nkey": "1080 snowboarding",
       "item_id": 222,
@@ -7474,7 +7474,7 @@
       "gameye_release_date": "1988-12-01"
     },
     "pokemon-colosseum-not-for-resale-gamecube": {
-      "title": "Pok\u00e9mon Colosseum [Not for Resale]",
+      "title": "Pokémon Colosseum [Not for Resale]",
       "system": "GameCube",
       "nkey": "pok mon colosseum",
       "item_id": 165230,
@@ -7549,7 +7549,7 @@
       "nkey": "primal rage",
       "item_id": 5420,
       "publisher": "Time Warner Interactive, Inc.",
-      "developer": "Bitmasters,\u00c2 Inc.",
+      "developer": "Bitmasters,Â Inc.",
       "players": 2,
       "players_possibly_online": false,
       "co_op": false,
@@ -12062,6 +12062,30 @@
       "region": "",
       "region_abbr": "",
       "gameye_release_date": ""
+    },
+    "gears-of-war-e-day-xbox-series-x-s": {
+      "title": "Gears of War: E-Day",
+      "system": "Xbox Series X/S",
+      "nkey": "gears of war e day",
+      "publisher": "Xbox Game Studios",
+      "developer": "The Coalition",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
+    },
+    "star-wars-galactic-racer-xbox-series-x-s": {
+      "title": "Star Wars: Galactic Racer",
+      "system": "Xbox Series X/S",
+      "nkey": "star wars galactic racer",
+      "publisher": "Secret Mode",
+      "developer": "Fuse Games",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
     }
   }
 }
