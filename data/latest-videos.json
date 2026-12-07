@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:49:38Z",
+ "updated": "2026-12-07T09:55:08Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,15 @@
    "published": "2026-12-04T01:30:00Z"
   },
   {
+   "id": "fjUiFqD54MQ",
+   "kind": "short",
+   "title": "The Jungle Book on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/fjUiFqD54MQ",
+   "thumb": "https://i.ytimg.com/vi/fjUiFqD54MQ/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/fjUiFqD54MQ/hqdefault.jpg",
+   "published": "2026-12-07T01:00:03Z"
+  },
+  {
    "id": "UTmQbtZjF5E",
    "kind": "short",
    "title": "Superman 64 on a real N64 and CRT",
@@ -103,65 +112,56 @@
    "thumb": "https://i.ytimg.com/vi/V7jsm_fg_7w/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/V7jsm_fg_7w/hqdefault.jpg",
    "published": "2026-12-05T22:00:16Z"
-  },
-  {
-   "id": "vD3Vr5TK_xo",
-   "kind": "short",
-   "title": "Turok: Rage Wars, Rage Wars: Proving Grounds on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/vD3Vr5TK_xo",
-   "thumb": "https://i.ytimg.com/vi/vD3Vr5TK_xo/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/vD3Vr5TK_xo/hqdefault.jpg",
-   "published": "2026-12-05T19:00:18Z"
   }
  ],
  "tiktok": [
   {
+   "id": "7715164064908889358",
+   "title": "Cliffhanger on a real SNES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7715164064908889358",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oo5RiMwifAITdJgFBBK1MOA4xiBpiBMmtOAIN0~tplv-tiktokx-origin.image?dr=9636&x-expires=1796806800&x-signature=C68mIKrxkG2Xi%2FLSM4XDD0hf4lY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796806800,
+   "published": "2026-12-03T19:36:55Z"
+  },
+  {
    "id": "7715163849875377421",
    "title": "Warlock on a real SNES",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7715163849875377421",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQxRr4wDWIkYEjHfxCIL0AkIIeGBCcAWLAe9LC~tplv-tiktokx-origin.image?dr=9636&x-expires=1796767200&x-signature=7vbHlTcmgbgF6WczzZzKtACFuP4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796767200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQxRr4wDWIkYEjHfxCIL0AkIIeGBCcAWLAe9LC~tplv-tiktokx-origin.image?dr=9636&x-expires=1796806800&x-signature=WIk5B%2BBlr1Biz5Pp2Vead77q28M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796806800,
    "published": "2026-12-03T19:36:05Z"
+  },
+  {
+   "id": "7713817218722680077",
+   "title": "I made a retro collecting game called Nostalgia Pro. This is the official trailer.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713817218722680077",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oADl8rPBnHvECsFVs5QA4YASufgfIbiZ9YDQAD~tplv-tiktokx-origin.image?dr=9636&x-expires=1796806800&x-signature=NBc4AejOHczxk13FkqyvEUPaRW8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796806800,
+   "published": "2026-11-30T04:30:28Z"
+  },
+  {
+   "id": "7713813555530730765",
+   "title": "Star Fox 64 on a real N64 and CRT. Nintendo, 1997. It came bundled with the Rumble Pak.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713813555530730765",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owEPLdgFgEPJ75GrACCWQeQZfiCAGBDSVD0VDF~tplv-tiktokx-origin.image?dr=9636&x-expires=1796806800&x-signature=wl7vRMU5%2BlndGVAp5bhxgJGgFO0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796806800,
+   "published": "2026-11-30T04:16:15Z"
   },
   {
    "id": "7713813296582823199",
    "title": "Ready 2 Rumble Boxing on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713813296582823199",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okWWOMIQCW697ZIGJfBzeEAQGeAzLOCxEFRsfQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796767200&x-signature=STqe%2BTdH3WS%2Fdqsvos5ziv9s3z4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796767200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okWWOMIQCW697ZIGJfBzeEAQGeAzLOCxEFRsfQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796806800&x-signature=GH36MZBURjNLgITCRFpBW9P4U1s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796806800,
    "published": "2026-11-30T04:15:14Z"
   },
   {
    "id": "7713812998917229837",
    "title": "Batman Beyond: Return of the Joker on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713812998917229837",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8eWjMIIqlAoUZICJlfre2AQGeAaLOCoQFVs9Q~tplv-tiktokx-origin.image?dr=9636&x-expires=1796767200&x-signature=PKx5t1R%2BNVc3hQMYEGhUycvDkCQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796767200,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8eWjMIIqlAoUZICJlfre2AQGeAaLOCoQFVs9Q~tplv-tiktokx-origin.image?dr=9636&x-expires=1796806800&x-signature=pARoUWW8CJqP1SWVlFGXAVcdrL0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1796806800,
    "published": "2026-11-30T04:14:05Z"
-  },
-  {
-   "id": "7713812630447721741",
-   "title": "Perfect Dark on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713812630447721741",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocCIIOALBQ5OoWCA6CJM36Q9Ai7fGexFIeosfZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796767200&x-signature=EczaLv0X80dX%2BhSSgNmUClZ7mFg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796767200,
-   "published": "2026-11-30T04:12:39Z"
-  },
-  {
-   "id": "7713812393310162189",
-   "title": "NFL Quarterback Club 98 on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713812393310162189",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oA5Sl7LP3BggpAV7LJAMPXIBiAwiaI9ZU4z4o~tplv-tiktokx-origin.image?dr=9636&x-expires=1796767200&x-signature=tCSCEK%2FqrTf205fjKTE%2BdCpCNwM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796767200,
-   "published": "2026-11-30T04:11:44Z"
-  },
-  {
-   "id": "7713812067299396878",
-   "title": "Disney's Chip 'n Dale Rescue Rangers on a real NES and CRT. Capcom, 1990.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7713812067299396878",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4h540BcQItRKx5Oe9sJMG1FMQCeIneeAACLcW~tplv-tiktokx-origin.image?dr=9636&x-expires=1796767200&x-signature=gDIZ%2Fu47zKlEPnfcWsRDN%2BMfuXU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1796767200,
-   "published": "2026-11-30T04:10:28Z"
   }
  ]
 }
