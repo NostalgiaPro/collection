@@ -3,14 +3,14 @@
    game over screen) reads DONATE_URL from here and nowhere else. */
 window.NP_CONFIG = {
   // Paste the full link to the Fourthwall donations page here, for example
-  // "https://nostalgiapro-shop.fourthwall.com/pages/your-donate-page".
+  // "https://shop.thenostalgiapro.com/pages/your-donate-page".
   // While this still says "DONATE_URL", every donate button stays hidden so
   // nobody gets sent to the wrong page.
-  DONATE_URL: "https://nostalgiapro-shop.fourthwall.com/pages/donate",
+  DONATE_URL: "https://shop.thenostalgiapro.com/pages/donate",
 
   SITE_URL: "https://thenostalgiapro.com/",
   COLLECTION_URL: "https://thenostalgiapro.com/",
-  MERCH_URL: "https://nostalgiapro-shop.fourthwall.com/",
+  MERCH_URL: "https://shop.thenostalgiapro.com/",
   FEEDBACK_URL: "https://tally.so/r/rDDJJl",
 
   // GoatCounter, same counter and same pixel method as /play/. Page views are
@@ -25,19 +25,28 @@ window.NP_CONFIG = {
 
 /* ---- Helpers below this line. No need to edit. ---- */
 (function (C) {
-  // Inside the Android app every donate link is hidden. Live signals are explicit only: ?app=android (or
-  // ?inapp=1 / ?forceapp=1), the app's own android-app://com.thenostalgiapro.shelf referrer, APP_UA_TOKEN, or the
-  // existing "np-twa" session flag. A generic Android WebView check is left out on purpose: social app in-app
-  // browsers are WebViews too, and they should keep the donate links and the Play badge.
+  // Inside the Android or iOS app every donate link is hidden. Live signals are explicit only:
+  // ?app=android, ?app=ios (or ?inapp=1 / ?forceapp=1), the Android app's android-app:// referrer,
+  // the iOS app's NostalgiaProShelf user-agent token, APP_UA_TOKEN, or the existing "np-twa" session flag.
+  // A generic WebView check is left out on purpose: social app in-app browsers are WebViews too.
   C.inApp = function () {
-    var ua = navigator.userAgent || "", hit = false;
-    if (/[?&]forceapp=0\b/.test(location.search)) { try { sessionStorage.removeItem("npInApp"); } catch (e) { } return false; }
-    try { if (sessionStorage.getItem("npInApp") === "1" || sessionStorage.getItem("np-twa") === "1") return true; } catch (e) { /* storage blocked */ }
-    if (/[?&](app=android|inapp=1|forceapp=1)\b/i.test(location.search)) hit = true;
+    var ua = navigator.userAgent || "", hit = false, ios = false;
+    if (/[?&]forceapp=0\b/.test(location.search)) {
+      try { sessionStorage.removeItem("npInApp"); sessionStorage.removeItem("np-twa"); sessionStorage.removeItem("np-ios-app"); } catch (e) { }
+      return false;
+    }
+    try { if (sessionStorage.getItem("np-ios-app") === "1") ios = true; } catch (e) { /* storage blocked */ }
+    if (/[?&]app=ios\b/i.test(location.search) || /NostalgiaProShelf/.test(ua)) ios = true;
+    if (ios) {
+      hit = true;
+      try { sessionStorage.setItem("np-ios-app", "1"); document.documentElement.classList.add("np-ios-app"); } catch (e) { /* storage blocked */ }
+    }
+    try { if (sessionStorage.getItem("npInApp") === "1" || sessionStorage.getItem("np-twa") === "1") hit = true; } catch (e) { /* storage blocked */ }
+    if (/[?&](app=android|app=ios|inapp=1|forceapp=1)\b/i.test(location.search)) hit = true;
     if ((document.referrer || "").indexOf("android-app://com.thenostalgiapro.shelf") === 0) hit = true;   // the Play Store app (TWA)
     if (C.APP_UA_TOKEN && ua.indexOf(C.APP_UA_TOKEN) >= 0) hit = true;
     // Also set the site-wide "np-twa" flag so the hub (seasonal.js), shell.js and the Trophy Shelf hide donate links too.
-    if (hit) { try { sessionStorage.setItem("npInApp", "1"); sessionStorage.setItem("np-twa", "1"); } catch (e) { /* storage blocked */ } }
+    if (hit) { try { sessionStorage.setItem("npInApp", "1"); sessionStorage.setItem("np-twa", "1"); document.documentElement.classList.add("np-twa"); } catch (e) { /* storage blocked */ } }
     return hit;
   };
   C.inApp();   // run once on load so the flag is set before the hub and shell read it
@@ -67,4 +76,18 @@ window.NP_CONFIG = {
     var blocks = (root || document).querySelectorAll("[data-donate-block]");
     for (var j = 0; j < blocks.length; j++) blocks[j].hidden = !href;
   };
+  C.scrubIosLinks = function (root) {
+    var ios = document.documentElement.classList.contains("np-ios-app");
+    try { if (sessionStorage.getItem("np-ios-app") === "1") ios = true; } catch (e) { /* storage blocked */ }
+    if (!ios) return;
+    var links = (root || document).querySelectorAll('a[href*="itch.io"], .promo-game, .sp-game');
+    for (var i = 0; i < links.length; i++) {
+      var el = links[i];
+      var box = (el.closest && el.closest(".promo-game, .promo, .sp-game, li")) || el;
+      box.classList.add("np-ios-hide-itch");
+      box.hidden = true;
+    }
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { C.scrubIosLinks(document); });
+  else C.scrubIosLinks(document);
 })(window.NP_CONFIG);

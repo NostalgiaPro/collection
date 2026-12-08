@@ -2,8 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <meta name="theme-color" content="#101219">
 <meta name="description" content="Christmas Eve, 1994. Run the mall in 3D and reach the toy store before the grille comes down. A free seasonal game in the Nostalgia Pro Arcade.">
 <title>Mall Santa Dash '94 | Nostalgia Pro Arcade</title>
@@ -28,7 +33,10 @@
   #np-ov-over .np-actions { padding-bottom: max(20px, env(safe-area-inset-bottom, 0px)); }
   #np-ov-over .np-small { margin-bottom: max(56px, env(safe-area-inset-bottom, 0px)); }
 }
-body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 4px); bottom: auto; }
+/* Trophy toasts sit above the jump pad, not over the timer and the hi-score. */
+body .npt-wrap, body .npt-wrap.npt-low {
+  top: auto; bottom: calc(env(safe-area-inset-bottom) + 132px);
+}
 @media (max-width: 340px) { .np-bar { gap: 6px; padding: 6px; } .np-back { padding: 0 8px; } }
 @media (orientation: landscape) and (max-height: 500px) {
   .np-app { flex-direction: row; }
@@ -39,7 +47,7 @@ body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 4px); bottom: auto
   .np-flash span { font-size: 12px; margin-top: 4px; }
   .np-ov { padding: 10px; }
   #np-ov-over .np-actions { grid-template-columns: 1fr 1fr; }
-  body .npt-wrap, body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 8px); bottom: auto; }
+  body .npt-wrap, body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 72px); bottom: auto; }
 }
 /* Shoe picker on the title card */
 .msd3-shoes { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 0 0 12px; }
@@ -61,6 +69,7 @@ body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 4px); bottom: auto
 <script src="../shared/hiscores.js"></script>
 <!-- game.js is an ES module: it imports the self-hosted three.js from ../shared/three.module.min.js.
      If WebGL or three.js is unavailable it loads game-2d.js (the classic 2D game) instead. -->
+<script src="pixels.js"></script>
 <script type="module" src="game.js"></script>
 </body>
 </html>

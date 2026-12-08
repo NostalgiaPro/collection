@@ -3,18 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- np-head -->
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
+<link rel="preload" href="/fonts/TitilliumWeb-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/count.js" defer></script>
+<!-- /np-head -->
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#101219">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#15161B">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Your streaks, stats and pixel badges from Daily Shelf, Which Came First? and Shelf vs. Mine. Saved on your device only.">
+<meta name="description" content="Your streaks, stats and pixel badges from Which Came First? and Shelf vs. Mine. Saved on your device only.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
 <meta property="og:title" content="The Nostalgia Pro: Streaks &amp; badges">
-<meta property="og:description" content="Your streaks, stats and pixel badges from Daily Shelf, Which Came First? and Shelf vs. Mine. Saved on your device only.">
+<meta property="og:description" content="Your streaks, stats and pixel badges from Which Came First? and Shelf vs. Mine. Saved on your device only.">
 <meta property="og:url" content="https://thenostalgiapro.com/streaks.html">
 <meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -23,13 +32,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="The Nostalgia Pro: Streaks &amp; badges">
-<meta name="twitter:description" content="Your streaks, stats and pixel badges from Daily Shelf, Which Came First? and Shelf vs. Mine. Saved on your device only.">
+<meta name="twitter:description" content="Your streaks, stats and pixel badges from Which Came First? and Shelf vs. Mine. Saved on your device only.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
 <link rel="canonical" href="https://thenostalgiapro.com/streaks.html">
 <title>The Nostalgia Pro: Streaks &amp; badges</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Titillium+Web:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
 <link rel="stylesheet" href="/eras.css">
@@ -99,7 +106,7 @@
   select.sel{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.04em;background:#0a0c11;color:var(--text);
     border:2px solid var(--line);border-radius:2px;padding:9px 8px;max-width:100%}
   select.sel:focus{outline:none;border-color:var(--hot)}
-  .games3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0 0}
+  .games3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:26px 0 0}
   .gcard{background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:2px;padding:14px 16px;min-width:0}
   .gcard h2{font-family:"Righteous",sans-serif;font-size:11px;line-height:1.6;margin:0 0 12px}
   .gcard h2 a{color:var(--text);text-decoration:none}
@@ -148,6 +155,9 @@
   body.y1996 .npsub{background:#c0c0c0;color:#000;border:2px outset #fff;border-radius:0}
   body.y1996 .npsub-txt,body.y1996 .npsub-txt b,body.y1996 .npsub-note{color:#000;font-family:"Times New Roman",Times,serif}
 </style>
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
+<script src="/site-chrome.js" defer></script>
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -156,7 +166,7 @@
 <header>
   <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1800" height="748" alt="The Nostalgia Pro"></a></p>
   <h1>Streaks &amp; badges</h1>
-  <p class="standfirst">Your results from Daily Shelf, Which Came First? and Shelf vs. Mine, in one place. It all lives in this browser on this device. Nothing is sent anywhere.</p>
+  <p class="standfirst">Your results from Which Came First? and Shelf vs. Mine, in one place. It all lives in this browser on this device. Nothing is sent anywhere.</p>
   <div class="navrow">
     <a class="navbtn" href="/">The shelf</a>
     <a class="navbtn" href="/digital.html">Digital</a>
@@ -165,7 +175,6 @@
     <a class="navbtn" href="/rankings.html">Rankings</a>
     <a class="navbtn" href="/overrated.html">Overrated</a>
     <a class="navbtn" href="/rank.html">Rank games</a>
-    <a class="navbtn" href="/daily.html">Daily Shelf</a>
     <a class="navbtn" href="/match.html">Shelf vs. Mine</a>
     <a class="navbtn" href="/first.html">Which Came First?</a>
     <a class="navbtn here" href="/streaks.html">Streaks &amp; badges</a>
@@ -193,11 +202,12 @@
   <form class="npsub" action="https://nostalgiapro.substack.com/subscribe" method="get" target="_blank"><p class="npsub-txt"><b>Get the weekly roundup.</b>Every review and ranking I post, once a week.</p><div class="npsub-row"><input type="email" name="email" required placeholder="Your email" autocomplete="email" aria-label="Your email address"><button type="submit">Subscribe</button></div><p class="npsub-note">Opens my Substack in a new tab to confirm.</p></form>
   <div class="elsewhere">
     <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
-    <a href="https://www.youtube.com/@TheNostalgiaPro" target="_blank" rel="noopener">YouTube</a>
-    <a href="https://substack.com/@nostalgiapro" target="_blank" rel="noopener">Substack</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
     <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
-    <a href="https://nostalgiapro-shop.fourthwall.com/" target="_blank" rel="noopener">Merch</a>
-    <a href="/daily.html">Daily Shelf</a>
+    <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
+    <a href="https://club.com/nostalgiapro" target="_blank" rel="me noopener">Club</a>
+    <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
     <a href="/first.html">Which Came First?</a>
     <a href="/match.html">Shelf vs. Mine</a>
   </div>
@@ -218,13 +228,11 @@
       <ul class="small">${rows.map(([l, b]) => `<li><span>${l}</span><b>${b}</b></li>`).join("")}</ul>
       <a class="go" href="${href}">Play &#9658;</a></section>`;
   $("games3").innerHTML =
-    card("Daily Shelf", "/daily.html", "#ff4b3e", [[s.daily.cur, "Current streak"], [s.daily.best, "Best streak"]],
-      [["Played", s.daily.played], ["Won", s.daily.wins], ["First-guess wins", s.daily.oneGuess]]) +
     card("Which Came First?", "/first.html", "#5a8fd6", [[s.first.cur, "Days in a row"], [s.first.bestDays, "Best"]],
       [["Days played", s.first.played], ["Best run", s.first.best + " / 10"], ["Average run", s.first.avg.toFixed(1)], ["Practice best", s.first.practice]]) +
     card("Shelf vs. Mine", "/match.html", "#3fbf6a", [[(s.match.pct > 0 && s.match.pct < 1 ? "<1" : Math.round(s.match.pct)) + "%", "Match"], [s.match.owned, "In common"]],
       [["Whole consoles matched", s.match.full]]);
-  const n = Object.keys(got).length;
+  const n = P.BADGES.filter(function(b){ return got[b.id]; }).length;
   $("count").innerHTML = `<b>${n}</b> of ${P.BADGES.length} unlocked`;
   const groups = [...new Set(P.BADGES.map(b => b.game))];
   $("badges").innerHTML = groups.map(g => `<p class="gh">${g}</p><div class="badges">` +

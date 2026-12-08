@@ -1,4 +1,4 @@
-/* Homepage (Version A): search focus, Daily Shelf number, latest review, Time Machine mini picker.
+/* Homepage (Version A): search focus, latest review, Time Machine mini picker.
    Only reads the site's own files. */
 (function(){
   "use strict";
@@ -12,16 +12,6 @@
       setTimeout(function(){ q.focus({ preventScroll: true }); }, 300);
     });
   });
-
-  /* Today's Daily Shelf number: same epoch as data/daily.json, midnight Arizona time */
-  var EPOCH = Date.UTC(2026, 9, 26), DAY = 864e5;
-  var n = Math.floor((Date.now() - 7 * 3600e3 - EPOCH) / DAY) + 1, done = false;
-  try { var s = JSON.parse(localStorage.getItem("np-daily-v1")); done = !!(s && s.games && s.games[n] && s.games[n].done); } catch (e) {}
-  if (n >= 1) {
-    var state = done ? "done today" : "new today";
-    if ($("htDailyKick")) $("htDailyKick").textContent = "Daily Shelf #" + n + " \u00b7 " + state;
-    if ($("htDailyAct")) $("htDailyAct").textContent = "Daily Shelf #" + n + ". Six guesses.";
-  }
 
   /* Latest review: read it off reviews.html so it stays current */
   if (window.fetch && window.DOMParser) {

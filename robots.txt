@@ -1,4 +1,12 @@
 User-agent: *
 Allow: /
+Disallow: /np2-test/
+Disallow: /arcade-test/
+Disallow: /eras-test/
+Disallow: /growth-test/
+Disallow: /home-test/
+Disallow: /play-test/
+Disallow: /preview/
+Disallow: /game-card-test/
 
 Sitemap: https://thenostalgiapro.com/sitemap.xml

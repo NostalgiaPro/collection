@@ -116,8 +116,19 @@
       T(92, "gob-saint", "Saintly Patience", "Finish the flight without missing a beat.", "sealed", end(function (s) { return s.skyDone && s.skyMisses === 0; })),
       T(93, "gob-gravy", "Before the Gravy", "Arrive 30+ minutes early with all 3 pies and zero road hits.", "slabbed", end(function (s) { return s.spare >= 30 && s.pies === 3 && s.roadHits === 0; }))
     ] },
+    // Seasonal (Christmas 2026). Slots 118-126; never reuse them.
+    { slug: "mall-santa-dash", name: "Mall Santa Dash '94", status: "live", seasonal: "christmas", trophies: [
+      T(118, "msd-gate", "Window Shopper", "Reach the toy store gate before the mall closes.", "loose"),
+      T(119, "msd-samples", "Food Court Freebie", "Grab 10 toothpick chicken samples in one run.", "loose"),
+      T(120, "msd-scent", "Scent-Free Zone", "Get past 5 perfume counters in a row without getting misted.", "loose"),
+      T(121, "msd-fountain", "Fountain Wish", "Jump through the center court fountain spray and grab the hidden token.", "boxed"),
+      T(122, "msd-catalog", "Catalog Circle Master", "Collect all 5 pieces of the Holiday Catalog Toy Combo in one run.", "boxed"),
+      T(123, "msd-walkers", "Mall Walker Weaving", "Pass 25 mall walkers in a row without bumping one.", "boxed"),
+      T(124, "msd-escalator", "Escalator Express", "Ride the center escalator handrail from end to end.", "boxed"),
+      T(125, "msd-clean", "No Receipt Needed", "Reach the toy store gate without a single bump.", "sealed"),
+      T(126, "msd-doorbuster", "Doorbuster Champion", "Score 50,000 points and reach the gate with more than 30 seconds left.", "slabbed")
+    ] },
     // Batch 3 (live Oct 28, 2026). New batch 3 trophies use slots 94-117 (47-58 are the original brief slots).
-    // Slots 118-129 are reserved; never reuse them.
     { slug: "pawn-shop-pool", name: "Pawn Shop Pool", status: "live", trophies: [
       T(47, "psp-scratch", "That Cue Ball Was Not for Sale", "Scratch the cue ball.", "loose"),
       T(94, "psp-break", "Opening Bid", "Sink a ball on the break.", "loose"),
