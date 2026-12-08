@@ -18,10 +18,17 @@ html, body { background: #101219; }
 #np-ov-title .np-card, #np-ov-over .np-card, #np-ov-pause .np-card { overflow-wrap: anywhere; }
 #nye-vcr {
   margin: -4px 0 12px;
-  font: 400 13px/1.4 var(--display, "Press Start 2P", monospace);
+  font: 700 13px/1.4 Silkscreen, monospace;
   color: #ff4b3e;
   text-shadow: 0 0 8px rgba(255, 75, 62, .75);
   letter-spacing: 1px;
+}
+/* Press Start 2P at 16px and up draws blank on Android Chrome. */
+.np-h, .np-score, .np-flash b { font-family: Silkscreen, monospace; }
+.np-flash { top: 22%; }
+@media (pointer: coarse), (max-width: 600px) {
+  .np-flash { top: 16%; }
+  body .npt-wrap, body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 4px); bottom: auto; }
 }
 #nye-vcr .nye-colon { display: inline-block; animation: nye-colon 1s steps(1) infinite; }
 #np-ov-title .np-card [data-act=start] {

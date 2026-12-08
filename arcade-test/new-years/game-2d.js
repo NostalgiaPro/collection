@@ -231,7 +231,8 @@
 
   function addScore(n, x, y, col) {
     S.score += n;
-    fx.push({ kind: "float", x: x, y: y, t: 0, life: 0.7, text: "+" + n, col: col || "#ffd23f" });
+    // Score popups stay above the on-screen buttons (they start at y 460).
+    fx.push({ kind: "float", x: x, y: Math.min(y, 400), t: 0, life: 0.7, text: "+" + n, col: col || "#ffd23f" });
   }
 
   function playerBox() {
@@ -244,13 +245,63 @@
     var dx = S.x - x, dy = (S.y - 28) - y;
     return dx * dx + dy * dy < r * r;
   }
+  function collectPickups() {
+    var i;
+    for (i = S.items.length - 1; i >= 0; i--) {
+      var it = S.items[i];
+      if (it.got || !near(it.x, it.y, 22)) continue;
+      it.got = 1;
+      grabbed.push(it.x);
+      if (it.kind === "horn") {
+        if (S.jobs.noise < 3) {
+          S.jobs.noise++;
+          addScore(300, it.x, it.y - 16);
+          Sh.sfx("score");
+          if (S.jobs.noise >= 3) Sh.flash("HORNS READY", "The door is open.", "#ffd23f", 1000);
+        }
+      } else if (it.kind === "popper" && !S.jobs.popper) {
+        S.jobs.popper = 1;
+        addScore(800, it.x, it.y - 16, "#ff3fa4");
+        Sh.sfx("ding");
+        Sh.flash("POPPER", "Confetti is armed.", "#ff3fa4", 900);
+      }
+    }
+    for (i = 0; i < S.bits.length; i++) {
+      var bit = S.bits[i];
+      if (bit.got || !near(bit.x, bit.y, 20)) continue;
+      bit.got = 1;
+      grabbed.push(bit.x);
+      S.bitsGot++;
+      addScore(50, bit.x, bit.y - 10, COLS[bit.hue % COLS.length]);
+      Sh.tone(880, 0.04, "square", 0.05);
+    }
+    if (S.bulbs) {
+      for (i = 0; i < S.bulbs.length; i++) {
+        var bulb = S.bulbs[i];
+        if (bulb.got || !near(bulb.x, bulb.y, 22)) continue;
+        bulb.got = 1;
+        grabbed.push(bulb.x);
+        S.jobs.bulbs++;
+        addScore(150, bulb.x, bulb.y - 12, "#fff6c8");
+        Sh.sfx("score");
+        if (S.jobs.bulbs >= S.bulbs.length) Sh.flash("LIGHTS UP", "Now the window.", "#ffd23f", 900);
+      }
+    }
+  }
   function onZone(z) {
     if (!z || !S.ground) return false;
     return Math.abs(S.y - z.y) <= 12 && S.x >= z.x && S.x <= z.x + z.w;
   }
 
+  var grabbed = [];
   function damage(fromX, mom, tag) {
     if (S.phase !== "play" || S.ended || S.inv > 0 || S.enterT < 0.55) return;
+    // A pickup scores as a pickup. Touching one never also counts as a bump.
+    if (!mom) {
+      for (var gi = 0; gi < grabbed.length; gi++) {
+        if (Math.abs(grabbed[gi] - fromX) < 36) return;
+      }
+    }
     S.lastHit = tag || (mom ? "mom" : "hit");
     S.inv = 1.25;
     S.hearts -= 1;
@@ -430,6 +481,8 @@
     physics(dt, true);
     var R = room();
     var i;
+    grabbed.length = 0;
+    if (S.phase === "play") collectPickups();
 
     if (S.mom) {
       S.mom.x += S.mom.vx * dt;
@@ -503,44 +556,6 @@
       if (b.t > b.life) S.bars.splice(i, 1);
     }
     if (S.phase !== "play") return;
-
-    for (i = S.items.length - 1; i >= 0; i--) {
-      var it = S.items[i];
-      if (it.got || !near(it.x, it.y, 22)) continue;
-      it.got = 1;
-      if (it.kind === "horn") {
-        if (S.jobs.noise < 3) {
-          S.jobs.noise++;
-          addScore(300, it.x, it.y - 16);
-          Sh.sfx("score");
-          if (S.jobs.noise >= 3) Sh.flash("HORNS READY", "The door is open.", "#ffd23f", 1000);
-        }
-      } else if (it.kind === "popper" && !S.jobs.popper) {
-        S.jobs.popper = 1;
-        addScore(800, it.x, it.y - 16, "#ff3fa4");
-        Sh.sfx("ding");
-        Sh.flash("POPPER", "Confetti is armed.", "#ff3fa4", 900);
-      }
-    }
-    for (i = 0; i < S.bits.length; i++) {
-      var bit = S.bits[i];
-      if (bit.got || !near(bit.x, bit.y, 20)) continue;
-      bit.got = 1;
-      S.bitsGot++;
-      addScore(50, bit.x, bit.y - 10, COLS[bit.hue % COLS.length]);
-      Sh.tone(880, 0.04, "square", 0.05);
-    }
-    if (S.bulbs) {
-      for (i = 0; i < S.bulbs.length; i++) {
-        var bulb = S.bulbs[i];
-        if (bulb.got || !near(bulb.x, bulb.y, 22)) continue;
-        bulb.got = 1;
-        S.jobs.bulbs++;
-        addScore(150, bulb.x, bulb.y - 12, "#fff6c8");
-        Sh.sfx("score");
-        if (S.jobs.bulbs >= S.bulbs.length) Sh.flash("LIGHTS UP", "Now the window.", "#ffd23f", 900);
-      }
-    }
 
     if (R.vcr && !S.jobs.vcr && onZone(R.vcr)) {
       S.jobs.vcrT += dt;
@@ -782,30 +797,49 @@
     return cv;
   }
   var SHEET = {};
-  ["kid", "kid-walk0", "kid-walk1", "kid-jump", "mom", "guest", "guestb"].forEach(function (n) {
+  ["kid", "kid-side", "kid-walk0", "kid-walk1", "kid-jump", "mom", "mom-side", "mom-walk0", "mom-walk1", "guest", "guestb"].forEach(function (n) {
     var img = new Image();
+    // Same-origin sprites. crossOrigin lets WebGL sample them on Android.
+    img.crossOrigin = "anonymous";
     img.src = "sprites/" + n + ".png";
     SHEET[n] = img;
   });
-  function spriteKey(who, frame) {
+  function spriteKey(who, view, frame) {
+    var side = view === "side";
     if (who === "kid") {
       if (frame === "walk0") return "kid-walk0";
       if (frame === "walk1") return "kid-walk1";
       if (frame === "jump") return "kid-jump";
-      return "kid";
+      return side ? "kid-side" : "kid";
     }
     if (who === "guestA") return "guest";
     if (who === "guestB") return "guestb";
-    return "mom";
+    if (frame === "walk0") return "mom-walk0";
+    if (frame === "walk1") return "mom-walk1";
+    return side ? "mom-side" : "mom";
   }
   function drawFigure(c, who, view, frame, x, feet, face) {
-    var img = SHEET[spriteKey(who, frame)];
+    var img = SHEET[spriteKey(who, view, frame)];
     if (!img || !img.complete || !img.naturalWidth) return;
-    var sc = 2;
+    var sc = 1;
     var w = img.naturalWidth * sc, h = img.naturalHeight * sc;
     var bob = frame === "idle1" ? -2 : 0;
+    var dir = face < 0 ? -1 : 1;
     c.imageSmoothingEnabled = false;
-    c.drawImage(img, Math.round(x - w / 2), Math.round(feet - h + bob), w, h);
+    c.save();
+    c.translate(Math.round(x), 0);
+    c.scale(dir, 1);
+    c.drawImage(img, Math.round(-w / 2), Math.round(feet - h + bob), w, h);
+    c.restore();
+  }
+  function silk(c, str, x, y, size, color, align) {
+    c.font = "700 " + size + "px Silkscreen, monospace";
+    c.textAlign = align || "left";
+    c.textBaseline = "top";
+    c.fillStyle = "#000";
+    c.fillText(str, x + 1, y + 1);
+    c.fillStyle = color || "#eceae2";
+    c.fillText(str, x, y);
   }
   function animFrame(air, moving, walk, t) {
     if (air) return "jump";
@@ -1318,10 +1352,10 @@
     }
     if (room().id === "living") {
       var bob = (S.phase === "finale") ? Math.abs(Math.sin(t * 8)) * 8 : Math.abs(Math.sin(t * 2)) * 2;
-      shadow(c, 292, FLOOR);
-      shadow(c, 336, FLOOR);
-      drawFigure(c, "guestA", "front", animFrame(false, false, 0, t), 292, FLOOR - bob, 1);
-      drawFigure(c, "guestB", "front", animFrame(false, false, 0, t + 0.4), 336, FLOOR - bob * 0.6, 1);
+      shadow(c, 248, FLOOR);
+      shadow(c, 318, FLOOR);
+      drawFigure(c, "guestA", "front", animFrame(false, false, 0, t), 248, FLOOR - bob, 1);
+      drawFigure(c, "guestB", "front", animFrame(false, false, 0, t + 0.4), 318, FLOOR - bob * 0.6, 1);
       if (jobsDone() && S.phase === "play") {
         c.fillStyle = "rgba(255,210,63," + (0.08 + 0.06 * Math.sin(t * 6)) + ")";
         c.fillRect(270, 48, 90, FLOOR - 48);
@@ -1346,7 +1380,7 @@
     }
     c.globalAlpha = 1;
     if (S.phase === "finale" && S.finT > 1.6) {
-      Sh.text(c, "2000", W / 2, 150, 20, Math.floor(S.finT * 4) % 2 ? "#ffd23f" : "#fff6c8", "center", "#ffd23f");
+      silk(c, "2000", W / 2, 150, 20, Math.floor(S.finT * 4) % 2 ? "#ffd23f" : "#fff6c8", "center");
     }
   }
 
