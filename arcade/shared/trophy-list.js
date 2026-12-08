@@ -128,6 +128,24 @@
       T(125, "msd-clean", "No Receipt Needed", "Reach the toy store gate without a single bump.", "sealed"),
       T(126, "msd-doorbuster", "Doorbuster Champion", "Score 50,000 points and reach the gate with more than 30 seconds left.", "slabbed")
     ] },
+    // Seasonal (New Year 2026-27). seasonal keeps it out of the arcade-wide
+    // "every live game" trophies once the season ends. Slots 127-135; never reuse them.
+    { slug: "before-the-ball", name: "Before the Ball", status: "live", seasonal: "newyear", trophies: [
+      T(127, "nye-tape", "Tape's Ready", "Rewind the camcorder before midnight.", "loose", end(function (s) { return !!s.tape; })),
+      T(128, "nye-vcr", "The Clock Is Set", "Stop the VCR from blinking 12:00.", "loose", end(function (s) { return !!s.vcr; })),
+      T(129, "nye-modem", "Handshake Complete", "Get the computer through the dial-up handshake.", "loose", end(function (s) { return !!s.pc; })),
+      T(130, "nye-stash", "Party Stash", "Grab all 3 noisemakers and the confetti popper in one run.", "boxed", {
+        goal: { stat: "noise", at: 3, unit: "noisemakers", one: "noisemaker", margin: 2 },
+        end: function (s) { return s.noise >= 3 && !!s.popper; }
+      }),
+      T(131, "nye-clean", "Quiet Room", "Clear any room without a glitch hit.", "boxed"),
+      T(132, "nye-mom", "She's On the Phone", "Get past Mom without bumping her.", "boxed", end(function (s) { return !!s.passedMom && !s.momBump; })),
+      T(133, "nye-win", "Before the Ball", "Reach the window with all five jobs done before midnight.", "sealed", end(function (s) { return !!s.won; })),
+      T(134, "nye-perfect", "Clean Midnight", "Win with every confetti scrap, no glitch hits, and at least 20 seconds left.", "slabbed", end(function (s) {
+        return !!s.won && s.hits === 0 && s.bitsAll > 0 && s.bitsGot === s.bitsAll && s.left >= 20;
+      })),
+      T(135, "nye-hold", "Hold, Please", "Leave the title screen alone for 45 seconds while the VCR blinks 12:00.", "loose", { secret: true })
+    ] },
     // Batch 3 (live Oct 28, 2026). New batch 3 trophies use slots 94-117 (47-58 are the original brief slots).
     { slug: "pawn-shop-pool", name: "Pawn Shop Pool", status: "live", trophies: [
       T(47, "psp-scratch", "That Cue Ball Was Not for Sale", "Scratch the cue ball.", "loose"),

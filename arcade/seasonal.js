@@ -18,12 +18,16 @@ window.NP_SEASONS = {
       kicker: "SEASONAL SPECIAL: THANKSGIVING", genre: "Thanksgiving travel dash", fmt: "pts",
       hook: "Three rides, one card-table seat, three pies on your lap. Tap to the beat in the air, hold steady on the rails, hop lanes on the road. Make it home before the gravy.",
       art: "thanksgiving", cover: "covers/25-gravy-or-bust" },
+    { id: "new-year", label: "New Year", start: "12-08", end: "01-05", status: "live",
+      slug: "before-the-ball", name: "Before the Ball", href: "before-the-ball/", accent: "#ffd23f",
+      kicker: "SEASONAL SPECIAL: NEW YEAR", genre: "New Year's Eve countdown, 1999", fmt: "pts",
+      hook: "December 31, 1999. Mom is on the cordless. Finish five party jobs and reach the window before the ball drops.",
+      art: "newyear", cover: "covers/27-before-the-ball" },
     { id: "christmas", label: "Christmas", start: "12-08", end: "12-28", status: "live",
       slug: "mall-santa-dash", name: "Mall Santa Dash '94", href: "mall-santa-dash/", accent: "#3fd07a",
       kicker: "SEASONAL SPECIAL: CHRISTMAS", genre: "Christmas mall runner, 1994", fmt: "pts",
       hook: "Christmas Eve, 5:58 PM. The gates come down at 6. Hop lanes through the food court, jump the wet floor signs, and reach the toy store for the last Ultra-Bot.",
       art: "christmas", cover: "covers/26-mall-santa-dash" },
-    { id: "new-year", label: "New Year", start: "12-29", end: "01-04", status: "soon", name: "", href: "", accent: "#ffd23f" },
     { id: "valentines", label: "Valentine's Day", start: "02-07", end: "02-15", status: "soon", name: "", href: "", accent: "#ff3fa4" },
     { id: "big-game", label: "Big game football Sunday", start: "01-24", end: "02-16", status: "soon", name: "", href: "", accent: "#9bff3f" },
     { id: "summer", label: "Summer break", start: "06-10", end: "08-04", status: "soon", name: "", href: "", accent: "#ffd23f" },
@@ -110,6 +114,15 @@ window.NP_SEASONS = {
       '<rect x="58" y="76" width="10" height="7" fill="#141218"/><rect x="88" y="76" width="10" height="7" fill="#141218"/><rect x="56" y="68" width="5" height="3" fill="#fff1d6"/><rect x="95" y="68" width="5" height="3" fill="#ff4b3e"/>' +
       '<rect x="66" y="48" width="22" height="4" fill="#f6f4ee"/><rect x="68" y="44" width="18" height="4" fill="#f6f4ee"/><rect x="70" y="40" width="14" height="4" fill="#f6f4ee"/><rect x="66" y="51" width="22" height="1" fill="#e0662a"/><rect x="68" y="47" width="18" height="1" fill="#e0662a"/><rect x="70" y="43" width="14" height="1" fill="#e0662a"/>' +
       '<rect x="64" y="52" width="2" height="5" fill="#a8aab4"/><rect x="88" y="52" width="2" height="5" fill="#a8aab4"/>' +
+      '</svg>',
+    newyear: '<svg viewBox="0 0 160 90" shape-rendering="crispEdges" aria-hidden="true">' +
+      '<rect width="160" height="90" fill="#120e22"/><rect y="58" width="160" height="32" fill="#241c30"/>' +
+      '<rect x="18" y="16" width="124" height="36" fill="#0c1020"/><rect x="16" y="14" width="128" height="2" fill="#cbb892"/><rect x="16" y="50" width="128" height="2" fill="#cbb892"/>' +
+      '<rect x="70" y="18" width="2" height="22" fill="#9aa0aa"/><circle cx="71" cy="22" r="4" fill="#ffd23f"/>' +
+      '<rect x="48" y="42" width="10" height="8" fill="#ffd23f"/><rect x="60" y="42" width="10" height="8" fill="#ff3fa4"/><rect x="72" y="42" width="10" height="8" fill="#ffd23f"/><rect x="84" y="42" width="10" height="8" fill="#ff3fa4"/>' +
+      '<rect x="22" y="66" width="10" height="16" fill="#ffd23f"/><rect x="24" y="62" width="6" height="4" fill="#f4e7b0"/><rect x="20" y="70" width="14" height="8" fill="#1d2b53"/><rect x="22" y="78" width="4" height="6" fill="#3050a0"/><rect x="28" y="78" width="4" height="6" fill="#3050a0"/>' +
+      '<rect x="70" y="64" width="16" height="20" fill="#7a2848"/><rect x="74" y="60" width="8" height="6" fill="#6a3418"/><rect x="73" y="82" width="4" height="4" fill="#e4e0ea"/><rect x="80" y="82" width="4" height="4" fill="#e4e0ea"/><rect x="72" y="86" width="5" height="3" fill="#f0a0b0"/><rect x="80" y="86" width="5" height="3" fill="#f0a0b0"/>' +
+      '<rect x="112" y="66" width="14" height="8" fill="#e07030"/><rect x="114" y="62" width="8" height="5" fill="#1a140e"/><rect x="114" y="74" width="4" height="10" fill="#2a241c"/><rect x="122" y="74" width="4" height="10" fill="#2a241c"/>' +
       '</svg>',
     christmas: '<svg viewBox="0 0 160 90" shape-rendering="crispEdges" aria-hidden="true">' +
       '<rect width="160" height="90" fill="#141026"/><rect y="0" width="160" height="10" fill="#1d1838"/><rect y="10" width="160" height="2" fill="#3fd07a"/>' +
