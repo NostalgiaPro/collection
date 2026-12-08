@@ -1,9 +1,743 @@
 {
+  "excludeFromPurchases": [
+    {
+      "url": "/game/windows-arcade-pack-pc.html",
+      "title": "Windows Arcade Pack",
+      "reason": "Added to the site in the Nov 27, 2026 photo-dump catalog (PR #20), not a new purchase. RC confirmed Nov 28, 2026. Keep it on the PC shelf; do not put it in Latest Game Purchases or the Latest games card, and do not re-add it on a feed refresh."
+    }
+  ],
   "items": [
     {
       "type": "x",
+      "title": "My Nostalgia Pro merch showed up today",
+      "text": "If it's not on the shelf, you don't own it. My Nostalgia Pro merch showed up today! These shirts are super comfortable. Might have to stock up on these polos. They're fantastic.",
+      "url": "https://x.com/NostalgiaPro/status/2130112449617723594",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "type": "x",
+      "title": "Recent additions to my movie collection",
+      "text": "My recent additions to my physical media movie collection. Rocky collection (Blu-ray), Friday The 13th collection (Blu-ray), Super Mario Galaxy (4K UHD), The Matrix (4K UHD), Christmas Vacation (4K UHD), Terminator 2 (4K UHD). I'm now at 242 physical movies across 5 formats.",
+      "url": "https://x.com/NostalgiaPro/status/2130095288698409325",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "type": "x",
+      "title": "My backlog to complete before the end of 2026",
+      "text": "As I wrap up the most gruesome game I've ever played, here's what I currently have in my 'need to complete before the end of 2026' backlog. Nintendo Switch 2: Donkey Kong Bananza, Kirby Air Riders, Star Fox. Xbox Series X: Control Resonant, Gears E-Day, Star Wars Galactic Racer, Toxic Commando.",
+      "url": "https://x.com/NostalgiaPro/status/2130063473711390853",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "type": "substack",
+      "title": "Reviews and Rankings: Nov 30 to Dec 7",
+      "text": "Everything I posted on X this week, in one place.",
+      "url": "https://nostalgiapro.substack.com/p/reviews-and-rankings-nov-30-to-dec",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "type": "site",
+      "title": "Star Wars: Galactic Racer",
+      "text": "New on the Xbox Series X shelf.",
+      "url": "/game/star-wars-galactic-racer-xbox-series-x-s.html",
+      "image": "/images/star-wars-galactic-racer-xbox-series-x-s.webp",
+      "date": "2026-12-06"
+    },
+    {
+      "type": "site",
+      "title": "Gears of War: E-Day",
+      "text": "New on the Xbox Series X shelf.",
+      "url": "/game/gears-of-war-e-day-xbox-series-x-s.html",
+      "image": "/images/gears-of-war-e-day-xbox-series-x-s.webp",
+      "date": "2026-12-06"
+    },
+    {
+      "type": "x",
+      "title": "Started Hellraiser Revival after Resident Evil Requiem",
+      "text": "I began Hellraiser Revival last night after finishing Resident Evil Requiem. I'm about 4 hours into it. I had no idea what I was getting myself into, and holy smokes, I wasn't prepared for it.",
+      "url": "https://x.com/NostalgiaPro/status/2129658341567901939",
+      "image": "",
+      "date": "2026-12-06"
+    },
+    {
+      "type": "substack",
+      "title": "Honest and Unpopular Reviews No. 66",
+      "text": "Resident Evil Requiem (XBOX Series X)",
+      "url": "https://nostalgiapro.substack.com/p/honest-and-unpopular-reviews-no-66",
+      "image": "",
+      "date": "2026-12-05"
+    },
+    {
+      "type": "x",
+      "title": "Resident Evil Requiem is done",
+      "text": "I completed it in just under 12 hours, including both endings and one ending is significantly better than the other. Honest and Unpopular Review is coming tomorrow.",
+      "url": "https://x.com/NostalgiaPro/status/2129443978043109671",
+      "image": "",
+      "date": "2026-12-05"
+    },
+    {
+      "type": "x",
+      "title": "'94 Fleer Ultra X-Men, all 150 cards",
+      "text": "I have the whole set of '94 Fleer Ultra X-Men. All 150 cards. These take me right back to being a kid.",
+      "url": "https://x.com/NostalgiaPro/status/2128994123239842165",
+      "image": "",
+      "date": "2026-12-04"
+    },
+    {
+      "type": "x",
+      "title": "Ninja Turtles concert on VHS",
+      "text": "Watching the Ninja Turtles \"Coming Out Of Their Shells\" concert on VHS.",
+      "url": "https://x.com/NostalgiaPro/status/2128641668022989195",
+      "image": "",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "x",
+      "title": "My app is live on the Apple App Store",
+      "text": "My app is live on the Apple App store! Just got approved by Apple this morning. I'm now on both the Google Play store and the Apple App store.",
+      "url": "https://x.com/NostalgiaPro/status/2128957644681691595",
+      "image": "",
+      "date": "2026-12-04"
+    },
+    {
+      "type": "x",
+      "title": "Terminator 2 on 4K UHD",
+      "text": "The greatest movie of all time. Terminator 2: Judgment Day - I picked it up on 4K UHD. You can't find me a better movie than this one.",
+      "url": "https://x.com/NostalgiaPro/status/2127611707107450996",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "The Daniel Craig 5-Film Collection",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/the-daniel-craig-5-film-collection-4k-ultra-hd.webp",
+      "date": "2026-12-04"
+    },
+    {
+      "type": "site",
+      "title": "1994 Fleer Ultra X-Men complete set (binder)",
+      "text": "New on the cards shelf. Complete set in a binder, 18 pages.",
+      "url": "/card/t150-t167.html",
+      "image": "/images/cards/t150.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "title": "1994 Post Collection John Olerud, Toronto Blue Jays",
+      "text": "New on the cards shelf. Post cereal card.",
+      "url": "/cards.html#t149",
+      "image": "/images/cards/t149.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "title": "Ivanhoe",
+      "text": "New on the books shelf. Landoll Classics paperback.",
+      "url": "/books.html",
+      "image": "/images/ivanhoe-novel.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "title": "How to Reach Your Favorite Sports Star, Revised Edition",
+      "text": "New on the books shelf. Paperback.",
+      "url": "/books.html",
+      "image": "/images/how-to-reach-your-favorite-sports-star-revised-edition-book.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "title": "Goosebumps: Piano Lessons Can Be Murder",
+      "text": "New on the books shelf. Scholastic paperback.",
+      "url": "/books.html",
+      "image": "/images/goosebumps-piano-lessons-can-be-murder-novel.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "Batman: The Movie",
+      "text": "New on the movie shelf. Holy Special Edition DVD.",
+      "url": "/movies.html",
+      "image": "/images/batman-the-movie-dvd.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "site",
+      "title": "Absolute Batman Vol. 1: The Zoo",
+      "text": "New on the comics shelf. Trade paperback.",
+      "url": "/comics.html",
+      "image": "/images/absolute-batman-vol-1-the-zoo-trade-paperback.webp",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "substack",
+      "title": "My Old Baseball Mitt",
+      "text": "It's funny how you can instantly take yourself back 30 years by interacting with an object.",
+      "url": "https://nostalgiapro.substack.com/p/my-old-baseball-mitt",
+      "image": "",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "x",
+      "title": "Primal Rage, a guilty pleasure game",
+      "text": "Primal Rage: one of my guilty pleasure games. It's not the best game, it's absolutely mediocre, but the game is awesome.",
+      "url": "https://x.com/NostalgiaPro/status/2128142149376209063",
+      "image": "",
+      "date": "2026-12-02"
+    },
+    {
+      "type": "x",
+      "title": "My top 5 Konami games, not counting Metal Gear",
+      "text": "I own 55 Konami games with 24 of those being in the Metal Gear franchise. Here's my top 5 from one of the biggest publishers in history, not counting Metal Gear.",
+      "url": "https://x.com/NostalgiaPro/status/2127920534331818013",
+      "image": "",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "x",
+      "title": "5 franchises better than Grand Theft Auto",
+      "text": "Here's 5 random gaming franchises that are better than Grand Theft Auto: Adventure Island, Sonic the Hedgehog, Mega Man Legends, X-Men Legends, Batman Arkham.",
+      "url": "https://x.com/NostalgiaPro/status/2128612927402123461",
+      "image": "",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "substack",
+      "title": "My SNES Shelf, and What I Actually Thought",
+      "text": "I have 68 SNES games on the shelf. These are the 10 I've reviewed.",
+      "url": "https://nostalgiapro.substack.com/p/my-snes-shelf-and-what-i-actually",
+      "image": "",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "substack",
+      "title": "Honest and Unpopular Reviews No. 65: Lego Batman: Legacy of the Dark Knight",
+      "text": "I finished this last night and holy smokes was this an absolute gem of a game.",
+      "url": "https://nostalgiapro.substack.com/p/honest-and-unpopular-reviews-no-65",
+      "image": "",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "substack",
+      "title": "Reviews and Rankings: Nov 23 to Nov 30",
+      "text": "Everything I posted on X this week, in one place.",
+      "url": "https://nostalgiapro.substack.com/p/reviews-and-rankings-nov-23-to-nov",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "x",
+      "title": "Super Mario Bros. 3 beats GTA 6 and Ocarina of Time",
+      "text": "Better than GTA 6. Better than Ocarina of Time. Super Mario Bros. 3. Still the greatest game of all time.",
+      "url": "https://x.com/NostalgiaPro/status/2127589211368984632",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "x",
+      "title": "My game of the year for every year, 1991 to 2026",
+      "text": "My game of the year for every year from 1991 to 2026. Picking these was easy until 2018. After that, the quality of games really dropped off.",
+      "url": "https://x.com/NostalgiaPro/status/2127551796449325424",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "x",
+      "title": "38th anniversary of the most underrated Zelda game",
+      "text": "Happy 38th anniversary to the most underrated Zelda game of all time! This one is my favorite and I wish we could get another Zelda game in this style.",
+      "url": "https://x.com/NostalgiaPro/status/2127808538789675113",
+      "image": "",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "substack",
+      "title": "My SNES Shelf, and What I Actually Thought",
+      "text": "I have 68 SNES games on the shelf. These are the 10 I've reviewed.",
+      "url": "https://nostalgiapro.substack.com/p/my-snes-shelf-and-what-i-actually",
+      "image": "",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "substack",
+      "title": "Honest and Unpopular Reviews No. 65: Lego Batman: Legacy of the Dark Knight",
+      "text": "I finished this last night and holy smokes was this an absolute gem of a game.",
+      "url": "https://nostalgiapro.substack.com/p/honest-and-unpopular-reviews-no-65",
+      "image": "",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "x",
+      "title": "Super Mario Bros. 3",
+      "text": "Better than GTA 6. Better than Ocarina of Time. Super Mario Bros. 3. Still the greatest game of all time.",
+      "url": "https://x.com/NostalgiaPro/status/2127589211368984632",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "x",
+      "title": "Most underrated Zelda game",
+      "text": "Happy 38th anniversary to the most underrated Zelda game of all time! This one is my favorite and I wish we could get another Zelda game in this style.",
+      "url": "https://x.com/NostalgiaPro/status/2127808538789675113",
+      "image": "",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "Terminator 2: Judgment Day",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/terminator-2-judgment-day-4k-ultra-hd.webp",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "x",
+      "title": "My game of the year, 1991 to 2026",
+      "text": "My game of the year for every year from 1991 to 2026. Picking these was easy until 2018. After that, the quality of games really dropped off.",
+      "url": "https://x.com/NostalgiaPro/status/2127551796449325424",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "substack",
+      "title": "Reviews and Rankings: Nov 23 to Nov 30",
+      "text": "Everything I posted on X this week, in one place.",
+      "url": "https://nostalgiapro.substack.com/p/reviews-and-rankings-nov-23-to-nov",
+      "image": "",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "National Lampoon's Christmas Vacation",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/national-lampoon-s-christmas-vacation-4k-ultra-hd.webp",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "The Matrix",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/the-matrix-4k-ultra-hd.webp",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "The Super Mario Galaxy Movie",
+      "text": "New on the movie shelf. Sealed Collector's Edition 4K Ultra HD with slipcover.",
+      "url": "/movies.html",
+      "image": "/images/the-super-mario-galaxy-movie-4k-ultra-hd.webp",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "Friday the 13th 8-Movie Collection",
+      "text": "New on the movie shelf. Sealed Blu-ray.",
+      "url": "/movies.html",
+      "image": "/images/friday-the-13th-8-movie-collection-blu-ray.webp",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "Rocky Heavyweight Collection",
+      "text": "New on the movie shelf. Sealed Blu-ray.",
+      "url": "/movies.html",
+      "image": "/images/rocky-heavyweight-collection-blu-ray.webp",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "x",
+      "title": "Game room upgrade: Big Lip Radio hat",
+      "text": "My game room just got a massive upgrade. There's now a Big Lip Radio hat in it.",
+      "url": "https://x.com/NostalgiaPro/status/2126779777269026877",
+      "image": "",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "x",
+      "title": "My top 5 games",
+      "text": "I've played most of the games on this list. Here's my top 5: 1. Halo 2. GoldenEye 3. Zelda Ocarina of Time 4. Gears of War 5. God of War",
+      "url": "https://x.com/NostalgiaPro/status/2125330534817800283",
+      "image": "",
+      "date": "2026-11-24"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "Batman: Knightfall - Part 1",
+      "text": "New on the movie shelf. Sealed DVD.",
+      "url": "/movies.html",
+      "image": "/images/batman-knightfall-part-1-dvd.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "John Fogerty - Legacy: The Creedence Clearwater Revival Years",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/john-fogerty-legacy-the-creedence-clearwater-revival-years-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Foreigner - Turning Back the Time",
+      "text": "New on the music shelf. Rock and Roll Hall of Fame collection.",
+      "url": "/music.html",
+      "image": "/images/foreigner-turning-back-the-time-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Creedence Clearwater Revival - Chronicle: The 20 Greatest Hits",
+      "text": "New on the music shelf. Barnes & Noble exclusive gold vinyl.",
+      "url": "/music.html",
+      "image": "/images/creedence-clearwater-revival-chronicle-the-20-greatest-hits-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Prince and the Revolution - Purple Rain",
+      "text": "New on the music shelf. Sealed vinyl.",
+      "url": "/music.html",
+      "image": "/images/prince-and-the-revolution-purple-rain-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze - Original Motion Picture Soundtrack",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/teenage-mutant-ninja-turtles-ii-the-secret-of-the-ooze-original-motion-picture-soundtrack-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Michael Jackson - Dangerous",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/michael-jackson-dangerous-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "David Bowie - The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "text": "New on the music shelf. Sealed remaster.",
+      "url": "/music.html",
+      "image": "/images/david-bowie-the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Warren Zevon - Excitable Boy",
+      "text": "New on the music shelf. Waterloo exclusive glow-in-the-dark vinyl.",
+      "url": "/music.html",
+      "image": "/images/warren-zevon-excitable-boy-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Linkin Park - Meteora",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/linkin-park-meteora-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Billy Joel - Greatest Hits Volume I & Volume II",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/billy-joel-greatest-hits-volume-i-volume-ii-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Teenage Mutant Ninja Turtles - Original Motion Picture Soundtrack",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/teenage-mutant-ninja-turtles-original-motion-picture-soundtrack-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Michael Jackson - Bad",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/michael-jackson-bad-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Cher - Love Hurts",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/cher-love-hurts-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Batman Forever - Soundtrack",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/batman-forever-soundtrack-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Bon Jovi - Slippery When Wet",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/bon-jovi-slippery-when-wet-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Aerosmith - Greatest Hits",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/aerosmith-greatest-hits-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Def Leppard - Hysteria",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/def-leppard-hysteria-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Eagles - Hotel California",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/eagles-hotel-california-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Phil Collins - Face Value",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/phil-collins-face-value-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Johnny Cash - The Essential Johnny Cash",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/johnny-cash-the-essential-johnny-cash-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Rod Stewart - Greatest Hits",
+      "text": "New on the music shelf. Walmart exclusive pink vinyl.",
+      "url": "/music.html",
+      "image": "/images/rod-stewart-greatest-hits-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Creed - Human Clay",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/creed-human-clay-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "AC/DC - Back in Black",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/ac-dc-back-in-black-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Johnny Cash - The Original Sun Sound of Johnny Cash",
+      "text": "New on the music shelf. 60th anniversary vinyl.",
+      "url": "/music.html",
+      "image": "/images/johnny-cash-the-original-sun-sound-of-johnny-cash-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Toby Keith - Should've Been a Cowboy",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/toby-keith-should-ve-been-a-cowboy-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Red Hot Chili Peppers - Californication",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/red-hot-chili-peppers-californication-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Alice in Chains - Dirt",
+      "text": "New on the music shelf. Vinyl.",
+      "url": "/music.html",
+      "image": "/images/alice-in-chains-dirt-vinyl.webp",
+      "date": "2026-11-28"
+    },
+    {
+      "type": "x",
+      "title": "Game number 860 acquired",
+      "text": "Happy Black Friday everyone! Game number 860 has been acquired. God of War for the PS4 is my latest pickup. I also picked up It's a Wonderful Life and White Christmas on 4K UHD.",
+      "url": "https://x.com/NostalgiaPro/status/2126423967154278900",
+      "image": "",
+      "date": "2026-11-27"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "It's a Wonderful Life",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/it-s-a-wonderful-life-4k-ultra-hd.webp",
+      "date": "2026-11-27"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "White Christmas",
+      "text": "New on the movie shelf. Sealed 70th Anniversary 4K Ultra HD with slipcover.",
+      "url": "/movies.html",
+      "image": "/images/white-christmas-4k-ultra-hd.webp",
+      "date": "2026-11-27"
+    },
+    {
+      "type": "site",
+      "title": "God of War [PlayStation Hits]",
+      "text": "New on the PlayStation 4 shelf.",
+      "url": "/game/god-of-war-playstation-hits-playstation-4.html",
+      "image": "/images/god-of-war-playstation-hits-playstation-4.webp",
+      "date": "2026-11-27"
+    },
+    {
+      "type": "site",
+      "title": "Trading cards",
+      "text": "Trading cards and binder pages added, including a Kobe 96-97 rookie page, Jordan Bulls pages, and the Krome Lady Death set.",
+      "url": "/cards.html",
+      "image": "/images/cards/thumbs/t044.webp",
+      "date": "2026-11-27"
+    },
+    {
+      "type": "site",
+      "title": "Books",
+      "text": "Novels and strategy guides added, including Batman: Resurrection and the Halo Encyclopedia.",
+      "url": "/books.html",
+      "image": "/images/batman-resurrection-novel.webp",
+      "date": "2026-11-27"
+    },
+    {
+      "type": "site",
+      "title": "Comics and magazines",
+      "text": "Single issues, graphic novels, and magazines added, including Nintendo Power #179.",
+      "url": "/comics.html",
+      "image": "/images/nintendo-power-179-magazine.webp",
+      "date": "2026-11-27"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "World Series Champions 2014: San Francisco Giants",
+      "text": "New on the DVD shelf. Sealed.",
+      "url": "/movies.html",
+      "image": "/images/world-series-champions-2014-san-francisco-giants-dvd.webp",
+      "date": "2026-11-27"
+    },
+    {
+      "type": "x",
+      "title": "Thanksgiving postponed, 859 games",
+      "text": "Our Thanksgiving got postponed until Saturday. 2 more video games have been acquired bringing my total up to 859: Until Dawn (PS4) and God of War III Remastered (PS4).",
+      "url": "https://x.com/NostalgiaPro/status/2126118978749923782",
+      "image": "",
+      "date": "2026-11-26"
+    },
+    {
+      "type": "x",
+      "title": "A Charlie Brown Thanksgiving",
+      "text": "A Charlie Brown Thanksgiving - Full movie! \"We should just be thankful for being together.\" Happy Thanksgiving everyone!",
+      "url": "https://x.com/NostalgiaPro/status/2125967825810653478",
+      "image": "",
+      "date": "2026-11-26"
+    },
+    {
+      "type": "site",
+      "title": "Comics & Books",
+      "text": "15 comics and books added to the shelf.",
+      "url": "/comics.html",
+      "image": "/images/batman-hush-trade-paperback.webp",
+      "date": "2026-11-26"
+    },
+    {
+      "type": "site",
+      "title": "God of War III Remastered [PlayStation Hits]",
+      "text": "New on the PlayStation 4 shelf.",
+      "url": "/game/god-of-war-iii-remastered-playstation-hits-playstation-4.html",
+      "image": "/images/god-of-war-iii-remastered-playstation-hits-playstation-4.webp",
+      "date": "2026-11-26"
+    },
+    {
+      "type": "site",
+      "title": "Until Dawn [PlayStation Hits]",
+      "text": "New on the PlayStation 4 shelf.",
+      "url": "/game/until-dawn-playstation-hits-playstation-4.html",
+      "image": "/images/until-dawn-playstation-hits-playstation-4.webp",
+      "date": "2026-11-26"
+    },
+    {
+      "type": "x",
       "title": "2 more Switch games added",
-      "text": "2 more Switch games have been added to the collection. Picked up Kirby Air Riders and the Super Mario Galaxy 1 and 2 bundle. 7 new games acquired in the last 3 days, bringing my total physical owned game count to 857.",
+      "text": "2 more Switch games have been added to the collection. Picked up Kirby Air Riders and the Super Mario Galaxy 1 and 2 bundle. 7 new games acquired in the last 3 days, bringing my total physical owned game count to 861.",
       "url": "https://x.com/NostalgiaPro/status/2125705594363650156",
       "image": "",
       "date": "2026-11-25"
@@ -157,6 +891,14 @@
       "title": "Hit 1,000 followers on TikTok",
       "text": "Just hit 1,000 followers on TikTok! I created the account earlier in the summer and then completely forgot I had this account until last weekend lol.",
       "url": "https://x.com/NostalgiaPro/status/2123864111792767116",
+      "image": "",
+      "date": "2026-11-20"
+    },
+    {
+      "type": "x",
+      "title": "I admit it. I was wrong about GTA 6",
+      "text": "GTA 6 blew my prediction out of the water. I knew this was going to be the biggest release in history, but I didn't think it would be this big.",
+      "url": "https://x.com/NostalgiaPro/status/2123917481773555785",
       "image": "",
       "date": "2026-11-20"
     },

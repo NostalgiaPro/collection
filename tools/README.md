@@ -38,10 +38,29 @@ python3 tools/build_game_pages.py
 ```
 
 Writes `game/<slug>.html` for every game on the shelf (`<slug>` is the same
-name the photo uses, e.g. `game/contra-nes.html`) and rewrites the game
-section of `sitemap.xml` (between the `game pages` comments; the rest of
-the sitemap is left alone). Pages for games that left the shelf are
-deleted. Each page has:
+name the photo uses, e.g. `game/contra-nes.html`), `games/index.html` (every
+game, A to Z), and rewrites the game section of `sitemap.xml` (between the
+`game pages` comments; the rest of the sitemap is left alone). Pages for
+games that left the shelf are deleted.
+
+`sitemap.xml`'s `<urlset>` declares `xmlns:image` and `xmlns:video`
+(`http://www.google.com/schemas/sitemap-image/1.1` and
+`http://www.google.com/schemas/sitemap-video/1.1`). Each game URL has an
+`<image:image>` for the photo. A game with a high-confidence, non-fuzzy
+YouTube match also has a `<video:video>` (thumbnail, title, description,
+`player_loc`). `lastmod` is the date of that page's take, video, or review
+when one of those exists, otherwise the date already in the sitemap. The
+generated entries do not include `changefreq` or `priority`.
+
+Matched videos and verbatim takes come from `tools/data/seo_games.csv` and
+`tools/data/takes_all_sourced.json` (not published; `tools/` is left out of
+the Pages artifact). A video is embedded only when `match_confidence` is
+`high` and `fuzzy_flag` is empty. A take is quoted only when
+`take_is_verbatim` is `yes` and `hold_note` is empty. Ranking-thread blurbs
+in the takes file are his published words and are quoted too. Nothing on a
+page is a written or paraphrased opinion.
+
+Each page has:
 
 * title, system, condition, beaten status, genre, release date
 * the photo (also used as the X / Facebook share picture; the site's
@@ -54,9 +73,17 @@ deleted. Each page has:
   match as `build_rankings.py` (`game_rankings()`) and `build_overrated.py`
   (`game_overrated()`). Only shown when the game is in at least one ranking
   or on the Overrated page.
-* the ASMR short from `VIDEOS`, embedded (youtube-nocookie.com, lazy
-  loaded, 9:16) with a plain "Watch on YouTube" link
-* RC's X posts about it, quoted in full with the date and a link
+* a matched YouTube video, embedded (youtube-nocookie.com, lazy loaded)
+  with a plain "Watch on YouTube" link. Long videos are 16:9 and start at
+  `youtube_start_sec` when the match is a chapter. Shorts stay 9:16. Fuzzy
+  matches are not embedded
+* "What I think": his verbatim take, in his words, with the source and the
+  date, plus any other ranking-thread blurb. Paraphrases and hold-note
+  games are left out
+* "More <console> games from my shelf": previous and next on that console,
+  then up to eight related games, and a link to the console page
+* RC's X posts about it, quoted in full with the date and a link (not on a
+  hold-note game)
 
 **When to re-run:** after changing the shelf, ticking games beaten on the
 site (the Save button only updates `index.html`), adding a review or list,
@@ -169,8 +196,8 @@ python3 tools/build_console_pages.py
 python3 tools/build_game_pages.py     # refreshes sitemap.xml with the console pages
 ```
 
-Writes `console/<id>.html` for every console with 6 or more games (linked
-from each card on `consoles.html`). Each page has:
+Writes `console/<id>.html` for every console with at least one game (linked
+from each card on `consoles.html`, and from the home page). Each page has:
 
 * RC's own "the library goes deeper" thread for that console, when there
   is one (Genesis, SNES, N64 so far): opening post, the ten games in his
@@ -250,80 +277,36 @@ skipped) and the consoles from `EVENTS` in `anniversaries.html`, each with
 its game or console page and photo. Offline and quick, and
 `build_game_pages.py` runs it at the end, so it keeps up with the shelf.
 
-## `build_daily.py`: data for Daily Shelf and Shelf vs. Mine
+## `build_daily.py`: shelf data for Shelf vs. Mine and the other shelf games
 
 ```
 python3 tools/build_daily.py
 ```
 
-Writes two files that `daily.html` and `match.html` load:
-
-* `data/shelf-games.json`: every game on the shelf (title, system,
-  condition, photo, release year, beaten, genre, whether it has a game page),
-  straight from the `RAW` block in `index.html` via `sitedata.py`.
-* `data/daily.json`: the Daily Shelf schedule, one game per day from
-  `EPOCH` (2026-10-26 is puzzle #1). Only games with a real photo of my copy
-  (`images/<slug>.webp` or `.jpg`, not a stand-in cover) are used. The order
-  is a seeded shuffle (mulberry32, fixed `SEED`) of those games, written out
-  in full, so nothing random happens in the browser and everyone gets the
-  same game on the same day. The day changes at midnight Arizona time.
+Writes `data/shelf-games.json`, which `match.html`, `first.html`,
+`spines.html` and `tonight.html` load: every game on the shelf (title,
+system, condition, photo, release year, beaten, genre, whether it has a game
+page), straight from the `RAW` block in `index.html` via `sitedata.py`.
 
 **When to re-run:** after changing the shelf or adding photos (same time as
-`build_game_pages.py`). It's safe any time: if nothing changed the schedule
-is left byte-for-byte alone; if something did, every day up to and including
-today stays frozen (so the archive and past answers never change), games that
-left the shelf drop out of the future, and newly photographed games are
-slotted into future days. Don't change `EPOCH` or `SEED` after launch (that
-reshuffles everything). If the launch moves to a later date, change `EPOCH`
-in `build_daily.py` and the matching `EPOCH` in the small "Homepage tiles"
-script near the bottom of `index.html`, then re-run.
-
-**Pinned days (`PINS` in `build_daily.py`):** a date can be given a set
-game, e.g. `"2026-10-31": "friday-the-13th-nes"` for Halloween. Pins only
-apply to future days. The pinned game swaps places with whatever day it was
-already on, so every other date keeps its game. Round 3 pinned Oct 31, 2026
-to Friday the 13th (NES); it swapped with Minority Report: Everybody Runs,
-which moved from Oct 31 (#6) to 2027-07-07 (#255). Nothing else moved.
+`build_game_pages.py`).
 
 `shelf-games.json` also has `rv`: the review number on `reviews.html`
 (`/reviews.html#r-N`) for games I've reviewed, else null.
 
-Note: the answers are in a public JSON file, as they have to be on a static
-site. Anyone determined to cheat can; it's an honour system like every other
-daily guessing game.
+## Shelf vs. Mine, Which Came First? and the intro: where things live
 
-## `daily_answers.py`: Daily Shelf answers for a date range
-
-```
-python3 tools/daily_answers.py                          # today
-python3 tools/daily_answers.py 2026-10-26 2026-11-01    # a range, inclusive
-python3 tools/daily_answers.py --week                   # the 7 days ending today
-python3 tools/daily_answers.py --week 2026-11-01 --md   # Markdown list, for the Substack recap
-python3 tools/daily_answers.py 2026-10-26 2026-11-01 --json
-```
-
-Prints puzzle number, date, title, console and release year (when it's on
-file), with a link to the game page in `--md` mode. It reads the same
-`data/daily.json` and `data/shelf-games.json` the page does, so it always
-matches what visitors saw.
-
-## Daily Shelf, Shelf vs. Mine and the intro: where things live
-
-* `daily.html`: the game. Progress, streak and stats are in localStorage
-  (`np-daily-v1`), only games finished on their own day count toward the
-  streak, and `daily.html?n=5` replays puzzle #5 from the archive.
 * `match.html`: Shelf vs. Mine. Ticks are saved in localStorage
   (`np-match-v1`); the share card is drawn on a canvas in the browser.
 * `index.html`: the CRT power-on intro (first visit only, flag
   `np-intro-seen`; skipped for reduced motion and crawlers; "Replay intro" in
   the footer) and the two tiles under the stats bar.
 * `first.html`: Which Came First? (see below).
-* All three pages are in the nav (`NAV` in `pagekit.py`, so generated pages
+* Both games are in the nav (`NAV` in `pagekit.py`, so generated pages
   keep them), `sitemap.xml` and the `sw.js` offline list.
-* The game epoch, 2026-10-26, lives in four places: `EPOCH` in
-  `build_daily.py` (written into `data/daily.json`), `EPOCH` in
-  `first.html`, and the "Homepage tiles" script in `index.html` (twice, as
-  `Date.UTC(2026, 9, 26)`). Change them together, and only before launch.
+* The Which Came First? day number starts at 2026-10-26. That date lives in
+  `EPOCH` in `first.html`, in `np-progress.js` (`Date.UTC(2026, 9, 26)`),
+  and in the "Homepage tiles" script in `index.html`. Change them together.
 
 ## Which Came First? (`first.html`)
 
@@ -341,8 +324,7 @@ in localStorage (`np-first-v1`).
 ## Weekly roundup signup
 
 The "Get the weekly roundup" box (homepage under the tiles, homepage footer,
-Daily Shelf end screen and footer, Shelf vs. Mine and Which Came First?
-footers) is a plain form: it opens
+Shelf vs. Mine and Which Came First? footers) is a plain form: it opens
 `https://nostalgiapro.substack.com/subscribe?email=...` in a new tab, where
 Substack asks the visitor to confirm. Substack's embed iframe was tried and
 came out as a white box on the dark site, so it isn't used. Nothing from
@@ -365,19 +347,6 @@ the URL. Prints the file path. Needs Playwright
 (`pip install playwright && python3 -m playwright install chromium`) and a
 connection for the Google Fonts.
 
-## `daily_teaser.py`: a spoiler-free Daily Shelf teaser
-
-```
-python3 tools/daily_teaser.py 2026-10-26 teaser.png
-python3 tools/daily_teaser.py today teaser.png
-```
-
-Draws that day's photo at the first (most pixelated) blur level, with the
-same code and block size as the game (`BLOCKS[0]` is read from
-`daily.html`), scaled to 900x1200 with hard pixel edges, plus a small
-"DAILY SHELF #N" label. It prints only the puzzle number and the file path,
-never the answer. Same Playwright requirement as `otd_card.py`.
-
 ## Seasonal themes (`data/themes.json`, `themes.css`, `theme.js`)
 
 Every page that loads `/retro.css` also loads `/themes.css` and `/theme.js`
@@ -390,8 +359,7 @@ colours are applied before the page paints.
 
 * Halloween, 10-26 to 10-31: orange and purple, a slow flicker on the
   headline, and a homepage row of horror games from the shelf (the list is
-  in `themes.json`). Friday the 13th is left out of that row on purpose
-  because it's the Oct 31 Daily Shelf answer.
+  in `themes.json`). Friday the 13th is left out of that row.
 * Autumn, 11-01 to 11-30: autumn colours and a homepage strip for Planes,
   Trains and Automobiles (1987) with original pixel art (plane, train,
   station wagon, drawn in `theme.js` as SVG, no stills or logos) plus the
@@ -412,9 +380,9 @@ Bump the `sw.js` cache version when you ship it.
 
 ## Streaks & badges (`streaks.html`, `np-progress.js`)
 
-`np-progress.js` reads what the three games already store (`np-daily-v1`,
-`np-first-v1`, `np-match-v1`), works out current and best streaks, and keeps
-unlocked badges in `np-badges-v1`. Daily Shelf, Which Came First? and Shelf
+`np-progress.js` reads what the two games already store (`np-first-v1`,
+`np-match-v1`), works out current and best streaks, and keeps
+unlocked badges in `np-badges-v1`. Which Came First? and Shelf
 vs. Mine call `NPProgress.check()` when something finishes; a new badge
 shows a small toast that links to `/streaks.html`. Badges are defined in the
 `BADGES` list at the top of the file (name, description, 9x9 pixel icon,
@@ -436,3 +404,29 @@ until it's pressed; then it embeds the channel's uploads playlist from
 youtube-nocookie.com: `embed/videoseries?list=UUdHnuHu3XbvwJhgM5r5ZgIA`
 (channel `UCdHnuHu3XbvwJhgM5r5ZgIA`, @TheNostalgiaPro). The uploads list is
 always newest first, so it needs no updating. Shorts count as uploads too.
+
+## Site-wide bits (added Nov 26, 2026)
+
+* `site_head.py`: the shared `<head>` lines on every public page (favicon,
+  self-hosted fonts from `/fonts/`, the GoatCounter page view `/count.js`).
+  `pagekit.head()` uses it for generated pages; run it after adding a
+  hand-made page. Test folders (`*-test/`, `preview/`) are skipped.
+* `sync_counts.py`: writes the shelf's game and system counts into the
+  hand-made pages' titles, share tags and fallbacks. It also rewrites
+  standing whole-collection lines ("collection of N games", and a homepage
+  feed line that states the total owned) from that same shelf count.
+  `build_game_pages.py` runs it at the end. The tweet text in
+  `tools/data/x_posts.json` stays as posted; `pagekit.clean_post_text`
+  fills in the shelf count when a page is built.
+* `make_og_image.py`: draws the default share image `og-image.png`
+  (1200x630) with the counts from the data. `sync_counts.py` runs it and it
+  only redraws when the counts change (`--force` to redraw anyway). Needs
+  Pillow, fontTools and brotli. The old 846 card is kept as
+  `og-image-846-old.png`.
+* `fetch_video_dates.py`: upload dates for the ASMR shorts
+  (`tools/data/video_dates.json`), used by the game pages' structured data.
+  Re-run when new shorts are added to `VIDEOS`, then `build_game_pages.py`.
+* `growth.js` `STORE_LIVE`: false while the Android app is off Google Play.
+  Set it to true to bring back the Play badge, the rate card and the
+  "Get the Android app" links. `APP_STORE_URL` is the live App Store
+  listing beside it. Leave that empty to show "coming soon" instead.

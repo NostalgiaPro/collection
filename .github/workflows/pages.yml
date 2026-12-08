@@ -51,6 +51,7 @@ jobs:
             --exclude 'growth-test/' \
             --exclude 'preview/' \
             --exclude 'tools/' \
+            --exclude 'favicon-options/' \
             --exclude 'np2-test/' \
             ./ _site/
           mkdir -p "_site/$(dirname "$KEEP")"

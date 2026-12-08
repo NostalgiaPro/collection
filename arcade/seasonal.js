@@ -58,6 +58,12 @@ window.NP_SEASONS = {
     var fa = /[?&]forceapp=([01])/.exec(q);
     if (fa) { if (fa[1] === "1") sessionStorage.setItem("np-twa", "1"); else sessionStorage.removeItem("np-twa"); }
     if ((document.referrer || "").indexOf("android-app://com.thenostalgiapro.shelf") === 0) sessionStorage.setItem("np-twa", "1");
+    if (/[?&]app=(android|ios)\b/i.test(q)) sessionStorage.setItem("np-twa", "1");
+    if (/[?&]app=ios\b/i.test(q) || /NostalgiaProShelf/.test(navigator.userAgent || "")) {
+      sessionStorage.setItem("np-twa", "1");
+      sessionStorage.setItem("np-ios-app", "1");
+      document.documentElement.classList.add("np-ios-app");
+    }
     if (sessionStorage.getItem("np-twa") === "1") {
       document.documentElement.classList.add("np-twa");
       var dl = document.querySelectorAll("[data-donate], .support-strip:not(.feedback-strip)");

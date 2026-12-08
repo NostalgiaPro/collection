@@ -38,6 +38,11 @@
       var q = /[?&]forceapp=([01])/.exec(location.search);
       if (q) { if (q[1] === "1") sessionStorage.setItem("np-twa", "1"); else sessionStorage.removeItem("np-twa"); }
       if ((document.referrer || "").indexOf("android-app://com.thenostalgiapro.shelf") === 0) sessionStorage.setItem("np-twa", "1");
+      if (/[?&]app=(android|ios)\b/i.test(location.search)) sessionStorage.setItem("np-twa", "1");
+      if (/[?&]app=ios\b/i.test(location.search) || /NostalgiaProShelf/.test(navigator.userAgent || "")) {
+        sessionStorage.setItem("np-twa", "1");
+        sessionStorage.setItem("np-ios-app", "1");
+      }
       return sessionStorage.getItem("np-twa") === "1";
     } catch (e) { return false; }
   })();
@@ -518,6 +523,10 @@
       if (G.reset) G.reset();
       state = "title";
       show("title");
+      // Simulator capture only. The public site ignores this unless the iOS app user agent is present.
+      if (/[?&]npstart=1\b/.test(location.search) && /NostalgiaProShelf/.test(navigator.userAgent || "")) {
+        setTimeout(function () { if (state === "title") start(); }, 700);
+      }
       // Fonts are self hosted; redraw once they are ready so canvas text uses them.
       if (document.fonts && document.fonts.load) {
         Promise.all([

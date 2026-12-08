@@ -3,31 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- np-head -->
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
+<link rel="preload" href="/fonts/TitilliumWeb-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/count.js" defer></script>
+<!-- /np-head -->
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#101219">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#15161B">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Star Wars: The Empire Strikes Back for the NES, released in 1992 by JVC Musical Industries, Inc., developed by Sculptured Software. Complete in box. Not beaten yet. One of 857 games in my collection.">
+<meta name="description" content="Star Wars: The Empire Strikes Back for the NES, released in 1992 by JVC Musical Industries, Inc., developed by Sculptured Software. Complete in box. Not beaten yet. 1 of 863 games I own. &quot;This is the one where you took down AT-ATs with a tow cable, on a console that punished you for blinking.&quot;">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="Star Wars: The Empire Strikes Back (NES, 1992) | The Nostalgia Pro">
-<meta property="og:description" content="Star Wars: The Empire Strikes Back for the NES, released in 1992 by JVC Musical Industries, Inc., developed by Sculptured Software. Complete in box. Not beaten yet. One of 857 games in my collection.">
+<meta property="og:title" content="Star Wars: The Empire Strikes Back (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta property="og:description" content="Star Wars: The Empire Strikes Back for the NES, released in 1992 by JVC Musical Industries, Inc., developed by Sculptured Software. Complete in box. Not beaten yet. 1 of 863 games I own. &quot;This is the one where you took down AT-ATs with a tow cable, on a console that punished you for blinking.&quot;">
 <meta property="og:url" content="https://thenostalgiapro.com/game/star-wars-the-empire-strikes-back-nes.html">
 <meta property="og:image" content="https://thenostalgiapro.com/images/star-wars-the-empire-strikes-back-nes.webp">
-<meta property="og:image:alt" content="Star Wars: The Empire Strikes Back for the NES">
+<meta property="og:image:alt" content="Star Wars: The Empire Strikes Back, my complete-in-box NES copy">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="Star Wars: The Empire Strikes Back (NES, 1992) | The Nostalgia Pro">
-<meta name="twitter:description" content="Star Wars: The Empire Strikes Back for the NES, released in 1992 by JVC Musical Industries, Inc., developed by Sculptured Software. Complete in box. Not beaten yet. One of 857 games in my collection.">
+<meta name="twitter:title" content="Star Wars: The Empire Strikes Back (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro">
+<meta name="twitter:description" content="Star Wars: The Empire Strikes Back for the NES, released in 1992 by JVC Musical Industries, Inc., developed by Sculptured Software. Complete in box. Not beaten yet. 1 of 863 games I own. &quot;This is the one where you took down AT-ATs with a tow cable, on a console that punished you for blinking.&quot;">
 <meta name="twitter:image" content="https://thenostalgiapro.com/images/star-wars-the-empire-strikes-back-nes.webp">
 <link rel="canonical" href="https://thenostalgiapro.com/game/star-wars-the-empire-strikes-back-nes.html">
-<title>Star Wars: The Empire Strikes Back (NES, 1992) | The Nostalgia Pro</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Titillium+Web:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<title>Star Wars: The Empire Strikes Back (NES) Review, Gameplay &amp; My Copy | The Nostalgia Pro</title>
+<link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
 <link rel="stylesheet" href="/eras.css">
@@ -120,26 +127,60 @@
     border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .ranks .rx:hover{border-color:var(--hot);color:var(--hot)}
   .short{max-width:360px}
-  .short .frame{position:relative;width:100%;aspect-ratio:9/16;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
-  .short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .short p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
-  .short p a{color:var(--dim)}
-  .short p a:hover{color:var(--hot)}
+  .short .frame,.watch .frame{position:relative;width:100%;background:#0a0c11;border:2px solid var(--line);border-radius:2px;overflow:hidden}
+  .short .frame{aspect-ratio:9/16}
+  .watch{max-width:640px}
+  .watch .frame{aspect-ratio:16/9}
+  .short iframe,.watch iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .short p,.watch p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
+  .short p a,.watch p a{color:var(--dim)}
+  .short p a:hover,.watch p a:hover{color:var(--hot)}
+  h2.barlabel{font-weight:400}
+  h2.barlabel.tight{margin-top:18px}
+  blockquote.take{margin:0 0 8px;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);
+    border-left:4px solid var(--hot);border-radius:2px;white-space:pre-line;font-size:15.5px}
+  .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim)}
+  .take-meta a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line)}
+  .take-meta a:hover{color:var(--hot);border-color:var(--hot)}
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
   footer{margin:56px 0 0;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:13.5px}
   footer a{color:var(--dim)}
+  .photo{height:auto}
   @media (max-width:640px){ .game{grid-template-columns:1fr} .photo,.nophoto{max-width:300px} }
+  .navtoggle{display:none;align-items:center;gap:8px;margin:18px 0 0;background:none;cursor:pointer;
+    border:2px solid var(--line);color:var(--text);font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
+    padding:10px 16px;border-radius:2px;min-height:44px}
+  .navtoggle:hover,.navtoggle[aria-expanded="true"]{border-color:var(--hot);color:var(--hot)}
+  @media (max-width:700px){
+    .navtoggle{display:inline-flex}
+    .navmenu:not(.open) .navrow{display:none}
+    .navmenu .navbtn{min-height:40px}
+  }
+  .elsewhere{margin:44px 0 0;padding:18px 18px 20px;background:var(--bg2);border:1px solid var(--line);border-radius:2px}
+  .elsewhere h2{font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.08em;margin:0 0 4px}
+  .elsewhere p{margin:0 0 12px;color:var(--dim);font-size:14px}
+  .elsewhere ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+  .elsewhere a{display:flex;flex-direction:column;gap:2px;min-height:44px;padding:9px 12px;border:1px solid var(--line);
+    border-left:4px solid var(--a,var(--hot));border-radius:2px;color:var(--text);text-decoration:none;font-size:14px;line-height:1.3}
+  .elsewhere a small{color:var(--dim);font-size:12px}
+  .elsewhere a:hover,.elsewhere a:focus-visible{border-color:var(--a,var(--hot))}
 </style>
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
+<script src="/site-chrome.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/star-wars-the-empire-strikes-back-nes.html#game","name":"Star Wars: The Empire Strikes Back","url":"https://thenostalgiapro.com/game/star-wars-the-empire-strikes-back-nes.html","gamePlatform":"NES","description":"Star Wars: The Empire Strikes Back for the NES, released in 1992 by JVC Musical Industries, Inc., developed by Sculptured Software. Complete in box. Not beaten yet. 1 of 863 games I own. \"This is the one where you took down AT-ATs with a tow cable, on a console that punished you for blinking.\"","image":"https://thenostalgiapro.com/images/star-wars-the-empire-strikes-back-nes.webp","genre":"Platformer","publisher":{"@type":"Organization","name":"JVC Musical Industries, Inc."},"author":{"@type":"Organization","name":"Sculptured Software"},"datePublished":"1992-03","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1},"subjectOf":{"@id":"https://thenostalgiapro.com/game/star-wars-the-empire-strikes-back-nes.html#video"}},{"@type":"VideoObject","@id":"https://thenostalgiapro.com/game/star-wars-the-empire-strikes-back-nes.html#video","name":"Opening my boxed Contra, Empire Strikes Back, and more NES CIB copies (Part 2)","description":"Opening my boxed Contra, Empire Strikes Back, and more NES CIB copies (Part 2). Star Wars: The Empire Strikes Back for the NES.","thumbnailUrl":"https://i.ytimg.com/vi/gGejiFcIVaw/hqdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/gGejiFcIVaw?start=0","contentUrl":"https://www.youtube.com/watch?v=gGejiFcIVaw&t=0s","url":"https://www.youtube.com/watch?v=gGejiFcIVaw&t=0s","uploadDate":"2026-11-22","hasPart":{"@type":"Clip","name":"Star Wars: The Empire Strikes Back","startOffset":0,"url":"https://www.youtube.com/watch?v=gGejiFcIVaw&t=0s"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/console/nes.html"},{"@type":"ListItem","position":3,"name":"Star Wars: The Empire Strikes Back","item":"https://thenostalgiapro.com/game/star-wars-the-empire-strikes-back-nes.html"}]}]}</script>
 </head>
 <body>
 <script src="/eras.js"></script>
 <div class="wrap">
 
 <header>
-  <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1800" height="748" alt="The Nostalgia Pro"></a></p>
-  <div class="navrow">
+  <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1200" height="498" alt="The Nostalgia Pro"></a></p>
+  <nav class="navmenu" aria-label="Site">
+  <button type="button" class="navtoggle" aria-expanded="false" aria-controls="siteNav">&#9776; Menu</button>
+  <div class="navrow" id="siteNav">
     <a class="navbtn" href="/">The shelf</a>
     <a class="navbtn" href="/digital.html">Digital</a>
     <a class="navbtn" href="/reviews.html">Reviews</a>
@@ -147,7 +188,6 @@
     <a class="navbtn" href="/rankings.html">Rankings</a>
     <a class="navbtn" href="/overrated.html">Overrated</a>
     <a class="navbtn" href="/rank.html">Rank games</a>
-    <a class="navbtn" href="/daily.html">Daily Shelf</a>
     <a class="navbtn" href="/match.html">Shelf vs. Mine</a>
     <a class="navbtn" href="/first.html">Which Came First?</a>
     <a class="navbtn" href="/streaks.html">Streaks &amp; badges</a>
@@ -159,15 +199,19 @@
     <a class="navbtn" href="/gaps.html">The gaps</a>
     <a class="navbtn" href="/stats.html">The numbers</a>
   </div>
-  <p class="crumb"><a href="/#nes">&larr; NES shelf</a></p>
+  </nav>
+  <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
+  <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
 </header>
 
 <div class="game" style="--c:#d3d0c8;--ink:#0b0d12">
-  <div><img class="photo" src="/images/star-wars-the-empire-strikes-back-nes.webp" alt="Star Wars: The Empire Strikes Back, NES"></div>
+  <div><img class="photo" src="/images/star-wars-the-empire-strikes-back-nes.webp" width="753" height="1000" alt="Star Wars: The Empire Strikes Back, my complete-in-box NES copy" fetchpriority="high"></div>
   <div>
-    <a class="sysname" href="/#nes">NES</a>
-    <h1>Star Wars: The Empire Strikes Back</h1>
-    <ul class="facts" style="margin-top:22px">
+    <a class="sysname" href="/console/nes.html">NES</a>
+    <h1>Star Wars: The Empire Strikes Back (NES)</h1>
+    <h2 class="barlabel tight">MY COPY</h2>
+    <ul class="facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Platformer</span></li>
@@ -178,33 +222,63 @@
       <li><b>CO-OP</b><span>No</span></li>
     </ul>
     <div class="links">
+      <a href="https://www.youtube.com/watch?v=gGejiFcIVaw&amp;t=0s" target="_blank" rel="noopener">Watch on YouTube</a>
       <a href="/?find=Star%20Wars%3A%20The%20Empire%20Strikes%20Back">Find it on the shelf</a>
       <a href="https://en.wikipedia.org/w/index.php?search=Star%20Wars%3A%20The%20Empire%20Strikes%20Back%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
     </div>
   </div>
 </div>
 
-<p class="barlabel" id="rankings">IN MY RANKINGS</p>
+<h2 class="barlabel">WHAT I THINK</h2>
+<blockquote class="take">&ldquo;This is the one where you took down AT-ATs with a tow cable, on a console that punished you for blinking. The Dagobah swamp alone ended more rentals than it ever finished. It is rough. It is unfair in the exact way only late-80s licensed games knew how to be. And it still made the list over Demolition, Lightsaber Duels, and half a dozen others I own.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2063357836982427835" target="_blank" rel="noopener">RC's X thread &quot;Top 10 Star Wars games&quot; #10</a> &middot; June 6, 2026</p>
+<blockquote class="take">&ldquo;This is the one where you took down AT-ATs with a tow cable, on a console that punished you for blinking. The Dagobah swamp alone ended more rentals than it ever finished. It is rough. It is unfair in the exact way only late-80s licensed games knew how to be.
+
+And it still made the list over Demolition, Lightsaber Duels, and half a dozen others I own. The bottom of this list clears a higher bar than the top of most people's.&rdquo;</blockquote>
+<p class="take-meta"><a href="https://x.com/NostalgiaPro/status/2063357836982427835" target="_blank" rel="noopener">RC's X thread &quot;Top 10 Star Wars games&quot; #10</a> &middot; June 6, 2026</p>
+
+<h2 class="barlabel">WATCH IT</h2>
+<div class="watch">
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/gGejiFcIVaw?start=0" loading="lazy" title="Opening my boxed Contra, Empire Strikes Back, and more NES CIB copies (Part 2)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p><a href="https://www.youtube.com/watch?v=gGejiFcIVaw&amp;t=0s" target="_blank" rel="noopener">Watch on YouTube, starts at 0:00</a></p>
+</div>
+
+<h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>
 <ul class="ranks">
   <li><em>#10</em><a class="rt" href="/rankings.html#star-wars-top-10">Top 10 Star Wars games</a><a class="rx" href="https://x.com/NostalgiaPro/status/2063357836982427835" target="_blank" rel="noopener">View on X</a></li>
   <li><em>A tier</em><a class="rt" href="/rankings.html#nes-tiers-a">NES tier list</a><a class="rx" href="https://x.com/NostalgiaPro/status/2107912909007524104" target="_blank" rel="noopener">View on X</a></li>
 </ul>
 
-<p class="barlabel">MY ASMR SHORT</p>
-<div class="short">
-  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/R_4NyDxaffo" loading="lazy" title="Star Wars: The Empire Strikes Back ASMR short on YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-  <p><a href="https://youtu.be/R_4NyDxaffo" target="_blank" rel="noopener">Watch on YouTube</a></p>
-</div>
-
-<p class="barlabel">ON MY LISTS</p>
+<h2 class="barlabel">ON MY LISTS</h2>
 <ul class="mentions">
   <li><a href="/lists.html#game=Star%20Wars%3A%20The%20Empire%20Strikes%20Back"><em>No. 10</em>Best Star Wars games I own</a></li>
 </ul>
 
+<h2 class="barlabel">MORE NES GAMES FROM MY SHELF</h2>
+<ul class="mentions">
+  <li><a href="/game/roger-clemens-mvp-baseball-nes.html"><em>Previous</em>Roger Clemens' MVP Baseball</a></li>
+  <li><a href="/game/terminator-2-judgment-day-nes.html"><em>Next</em>Terminator 2: Judgment Day</a></li>
+  <li><a href="/game/adventure-island-ii-nes.html">Adventure Island II</a></li>
+  <li><a href="/game/beetlejuice-nes.html">Beetlejuice</a></li>
+  <li><a href="/game/kirby-s-adventure-nes.html">Kirby's Adventure</a></li>
+  <li><a href="/game/ninja-gaiden-iii-the-ancient-ship-of-doom-nes.html">Ninja Gaiden III: The Ancient Ship of Doom</a></li>
+  <li><a href="/game/robocop-2-nes.html">RoboCop 2</a></li>
+  <li><a href="/game/simpsons-bart-vs-the-space-mutants-nes.html">Simpsons: Bart vs. the Space Mutants</a></li>
+  <li><a href="/game/star-wars-nes.html">Star Wars</a></li>
+  <li><a href="/game/batman-the-video-game-nes.html">Batman: The Video Game</a></li>
+  <li><a href="/console/nes.html"><em>All</em>114 NES games on the shelf</a></li>
+</ul>
+
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
 
+<section class="elsewhere" aria-labelledby="elsewhereH">
+  <h2 id="elsewhereH">More from The Nostalgia Pro</h2>
+  <p>Watch my ASMR shorts, get the free weekly roundup, grab a shirt, or play the free arcade.</p>
+  <ul><li><a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" style="--a:#ff3b30" target="_blank" rel="me noopener">YouTube<small>ASMR shorts on real hardware</small></a></li><li><a href="https://www.tiktok.com/@rc.the.nostalgia.pro" style="--a:#25f4ee" target="_blank" rel="me noopener">TikTok<small>The same shorts, every day</small></a></li><li><a href="https://www.instagram.com/thenostalgiapro/" style="--a:#e1306c" target="_blank" rel="me noopener">Instagram<small>The same shorts, as Reels</small></a></li><li><a href="https://club.com/nostalgiapro" style="--a:#6d7cff" target="_blank" rel="me noopener">Club<small>On Club</small></a></li><li><a href="https://nostalgiapro.substack.com" style="--a:#ff6719" target="_blank" rel="me noopener">Substack<small>Free weekly roundup</small></a></li><li><a href="https://shop.thenostalgiapro.com/" style="--a:#ffd166" target="_blank" rel="me noopener">Merch<small>Tees, hats and desk stuff</small></a></li><li><a href="/arcade/" style="--a:#3fbf6a">Arcade<small>Free games, no ads, no login</small></a></li><li><a href="https://x.com/NostalgiaPro" style="--a:#eceae2" target="_blank" rel="me noopener">X<small>@NostalgiaPro</small></a></li></ul>
+</section>
+
 <footer>
-  <p>The Nostalgia Pro. <a href="/">Search all 857 games</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All 863 games, A to Z</a> &middot; <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">@NostalgiaPro on X</a></p>
 </footer>
 
 </div>

@@ -568,11 +568,19 @@ NP.Intro = (function () {
       for (var r = 10; r < 90; r += 3) P(g, X + W / 2 + Math.cos(a) * r, Y + 44 + Math.sin(a) * r * 0.7, 2, 2, 'rgba(255,204,51,.10)');
     }
     T(g, 'ADVERTISEMENT', X + 4, Y + 3, 1, '#d8a0a0');
+    if (NP.CONFIG && NP.CONFIG.HIDE_STORE) {
+      TS(g, 'FREE', X + W / 2, Y + 14, 2, CREAM, INK, 'center');
+      TS(g, 'DEMO', X + W / 2, Y + 32, 4, GOLD, INK, 'center');
+      drawChurro(g, X + 30, Y + 70);
+      T(g, 'THIS DEMO STAYS HERE.', X + W / 2, Y + 86, 1, CREAM, 'center');
+      if (Math.floor(t * 1.6) % 2 === 0) T(g, 'PLAY IT AGAIN.', X + W / 2, Y + 100, 1, GOLD, 'center');
+    } else {
     TS(g, comingSoon() ? 'COMING SOON' : 'ONLY', X + W / 2, Y + 14, 2, CREAM, INK, 'center');
     TS(g, price, X + W / 2, Y + 32, 4, GOLD, INK, 'center');
     drawChurro(g, X + 30, Y + 70);
     T(g, 'LESS THAN A CHURRO.', X + W / 2, Y + 86, 1, CREAM, 'center');
     if (Math.floor(t * 1.6) % 2 === 0) T(g, comingSoon() ? 'OPERATORS WARMING UP.' : 'OPERATORS STANDING BY.', X + W / 2, Y + 100, 1, GOLD, 'center');
+    }
   }
   function drawThanks(g) {
     var X = SCR.x, Y = SCR.y, W = SCR.w;
@@ -586,7 +594,9 @@ NP.Intro = (function () {
     function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
     var soon = !!opts.comingSoon, links = opts.links !== false;
     var btns = '';
-    if (soon) {
+    if (opts.hideStore) {
+      btns += '<div class="ibadge">Free demo</div>';
+    } else if (soon) {
       btns += '<div class="ibadge">Full game coming soon &middot; ' + esc(opts.price) + '</div>';
       if (links) btns += '<a class="ibtn buy" href="' + esc(opts.follow) + '" target="_blank" rel="noopener" data-track="infomercial_follow">Follow for updates</a>';
     } else if (links) {
@@ -598,7 +608,7 @@ NP.Intro = (function () {
       '<div class="merch-line">Yes, this ad is real. The "Is It On The Shelf?" tee is not on your shelf yet.</div>';
     btns += '<button class="ibtn again" data-act="demoagain">Play again</button>';
     app.innerHTML = '<div class="screen infomercial"><div class="info-grid">' +
-      '<div class="tvwrap"><canvas id="infocv" width="320" height="200" aria-label="The TV turns off, then comes back on with an ad for the full version of Nostalgia Pro. ' + (soon ? 'Full game coming soon, ' : 'Only ') + esc(opts.price) + '. Less than a churro."></canvas></div>' +
+      '<div class="tvwrap"><canvas id="infocv" width="320" height="200" aria-label="' + (opts.hideStore ? 'The TV turns off, then comes back on. The free demo stays in the app.' : ('The TV turns off, then comes back on with an ad for the full version of Nostalgia Pro. ' + (soon ? 'Full game coming soon, ' : 'Only ') + esc(opts.price) + '. Less than a churro.')) + '"></canvas></div>' +
       '<div class="info-side"><div class="info-btns">' + btns + '</div>' +
       '<div class="carry"><b>Heads up:</b> ' + (soon
         ? 'when the full version comes out, it will be a separate game. Demo progress will not carry over.'

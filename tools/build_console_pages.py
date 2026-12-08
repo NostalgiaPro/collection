@@ -20,19 +20,22 @@ Two parts per page:
        title contains a name), and the ten games from part 1;
      - on every other console, every game owned, A to Z, nothing left out.
 
-Consoles with fewer than 6 games on the shelf don't get a page. Safe to
-re-run; re-run build_game_pages.py afterwards to refresh sitemap.xml."""
+Every console with at least one game gets a page, including the small
+shelves (Famicom, Switch 2, Game & Watch, Master System, Atari 7800+,
+Intellivision, Arcade1Up) so those games are not left without a console
+page. Safe to re-run; re-run build_game_pages.py afterwards to refresh
+sitemap.xml."""
 import os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sitedata as sd
 import site_config as cfg
-from pagekit import wordmark, head, nav, FOOT_JS, BODY_JS, post_date, clean_post_text, post_block
+from pagekit import wordmark, head, nav, FOOT_JS, BODY_JS, post_date, clean_post_text, post_block, NAV_CSS, FOOT_CSS, elsewhere
 from postmatch import Matcher, SYS_ALIASES
 
 esc = sd.esc
 OUT = os.path.join(sd.ROOT, "console")
-MIN_GAMES = 6       # smaller consoles get no page
+MIN_GAMES = 1       # every console on the shelf gets a page
 
 CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.08em;margin:30px 0 0}
   .crumb a{color:var(--dim);text-decoration:none}
@@ -128,9 +131,15 @@ def build_page(sysinfo, games, thread, matcher):
     n = len(games)
     h = []
     desc = f"All {n} {name} games in my collection" + (", and my thread on the rest of the {0} library.".format(name) if thread else ".")
-    h.append(head(f"{name} | The Nostalgia Pro", desc, f"/console/{sid}.html", None, "980px", CSS))
+    # share picture: the console's best-ranked game that has a photo (else the site card)
+    pick = sorted((g for g in games if sd.photo_for(g["slug"])),
+                  key=lambda g: (min((r[1] for r in g.get("ranks") or [] if isinstance(r[1], int)), default=999), g["title"]))
+    card = pick[0] if pick else None
+    h.append(head(f"{name} | The Nostalgia Pro", desc, f"/console/{sid}.html", sd.photo_for(card["slug"]) if card else None,
+                  "980px", CSS + NAV_CSS + FOOT_CSS,
+                  image_alt=f"{card['title']}, one of my {name} games" if card else None))
     h.append(f'<body style="--c:{color}">\n' + BODY_JS + f'<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
-    h.append(nav("/consoles.html"))
+    h.append(nav("/consoles.html", collapse=True))
     h.append(f'  <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>\n')
     h.append(f'  <h1>{esc(name)}</h1>\n  <p class="standfirst">{n} games on the shelf. '
              f'<a href="/#{sid}" style="color:inherit">See them all on the shelf</a>.</p>\n</header>\n')
@@ -188,6 +197,7 @@ def build_page(sysinfo, games, thread, matcher):
     if famous:
         h.append('<p class="famous" style="margin-top:22px">Left out: ' +
                  ", ".join(f'<a href="/game/{g["slug"]}.html">{esc(g["title"])}</a>' for g in famous) + '.</p>\n')
+    h.append("\n" + elsewhere())
     h.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/consoles.html">All consoles</a> &middot; '
              f'<a href="https://x.com/{cfg.X_HANDLE}" target="_blank" rel="noopener">@{cfg.X_HANDLE} on X</a></p>\n</footer>\n\n</div>\n')
     h.append(FOOT_JS)

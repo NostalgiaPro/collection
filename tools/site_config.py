@@ -16,3 +16,11 @@ IMAGE_TRIES = ["images/{slug}" + IMAGE_EXT, "images/{slug}" + IMAGE_FALLBACK_EXT
 OG_FALLBACK = "/og-image.png"
 
 X_HANDLE = "NostalgiaPro"
+
+# Where the footers send people (game and console pages).
+YOUTUBE_URL = "https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1"
+TIKTOK_URL = "https://www.tiktok.com/@rc.the.nostalgia.pro"
+INSTAGRAM_URL = "https://www.instagram.com/thenostalgiapro/"
+CLUB_URL = "https://club.com/nostalgiapro"
+SUBSTACK_URL = "https://nostalgiapro.substack.com"
+MERCH_URL = "https://shop.thenostalgiapro.com/"

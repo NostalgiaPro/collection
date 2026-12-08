@@ -3,13 +3,15 @@
    frames, Silkscreen labels). Rides the site tokens so eras and themes carry over. */
 .lv{margin:40px 0 0}
 .lv-grp + .lv-grp{margin-top:26px}
-.lv-plat{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:0 0 9px;border-bottom:1px solid var(--line)}
+.lv-plat{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0 0 12px;padding:0 0 9px;border-bottom:1px solid var(--line)}
 .lv-plat h3{margin:0;display:flex;align-items:center;gap:9px;font-family:"Righteous",sans-serif;font-weight:700;
   font-size:12px;line-height:1;letter-spacing:.12em;text-transform:uppercase;color:var(--text)}
 .lv-plat h3 small{font:inherit;font-weight:400;color:var(--dim)}
 .lv-ico{display:block;width:16px;height:16px;flex:none}
 .lv-all{margin-left:auto;font-family:"Righteous",sans-serif;font-size:11px;line-height:1;letter-spacing:.08em;text-transform:uppercase;
   color:var(--dim);text-decoration:none;white-space:nowrap}
+.lv-acts{margin-left:auto;display:flex;align-items:center;gap:14px}
+.lv-acts .lv-all{margin-left:0}
 .lv-all::after{content:"\00A0\25B8"}
 .lv-all:hover,.lv-all:focus-visible{color:var(--hot)}
 
@@ -52,6 +54,34 @@
 /* no thumbnail, or it failed to load: a plain panel with the platform mark */
 .lv-th.lv-nopic{display:flex;align-items:center;justify-content:center}
 .lv-th.lv-nopic .lv-ico{width:28%;height:auto;aspect-ratio:1 / 1;opacity:.7}
+
+/* Instagram follow card. No reel feed in the repo, and no third-party embed.
+   Lettering only: the Instagram camera mark is not used. */
+.lv-ig{order:4}
+.ig-card{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:16px 18px;text-decoration:none;color:var(--text);
+  background:var(--hp-well,#0a0c11);border:3px solid var(--line);box-shadow:4px 4px 0 var(--hot);
+}
+.ig-copy{display:flex;flex-direction:column;gap:6px;min-width:0}
+.ig-k{
+  font-family:"Graduate","Righteous",sans-serif;font-weight:400;
+  font-size:clamp(16px, 2.2vw, 26px);letter-spacing:.03em;line-height:1.25;
+  text-transform:uppercase;color:var(--text);
+}
+.ig-s{font-size:15px;line-height:1.4;color:var(--dim)}
+.ig-btn{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;padding:8px 18px;background:var(--hot);color:var(--hp-on-hot,#12070a);
+  border:2px solid var(--hot);font-family:"Righteous",sans-serif;font-size:13px;
+  letter-spacing:.08em;text-transform:uppercase;
+}
+.ig-card:hover .ig-btn,.ig-card:focus-visible .ig-btn{background:transparent;color:var(--hot)}
+.ig-card:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+@media (max-width:520px){
+  .ig-card{flex-direction:column;align-items:flex-start}
+  .ig-k{font-size:16px}
+}
 
 /* fallback when the feed file will not load */
 .lv-empty{grid-column:1 / -1;display:flex;align-items:center;justify-content:center;min-height:84px;padding:16px;

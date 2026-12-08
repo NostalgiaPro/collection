@@ -3,9 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- np-head -->
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
+<link rel="preload" href="/fonts/TitilliumWeb-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/count.js" defer></script>
+<!-- /np-head -->
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#101219">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#15161B">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
@@ -13,23 +22,21 @@
 <meta name="description" content="What in my collection is having a birthday. Release-date anniversaries for games, films, TV and music, today and in the months ahead.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="The Nostalgia Pro — Anniversaries">
+<meta property="og:title" content="The Nostalgia Pro | Anniversaries">
 <meta property="og:description" content="What in my collection is having a birthday. Release-date anniversaries for games, films, TV and music, today and in the months ahead.">
 <meta property="og:url" content="https://thenostalgiapro.com/anniversaries.html">
 <meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Nostalgia Pro: 848 games on the shelf">
+<meta property="og:image:alt" content="The Nostalgia Pro: 863 games on the shelf">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="The Nostalgia Pro — Anniversaries">
+<meta name="twitter:title" content="The Nostalgia Pro | Anniversaries">
 <meta name="twitter:description" content="What in my collection is having a birthday. Release-date anniversaries for games, films, TV and music, today and in the months ahead.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
 <link rel="canonical" href="https://thenostalgiapro.com/anniversaries.html">
-<title>The Nostalgia Pro &mdash; Anniversaries</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Titillium+Web:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<title>The Nostalgia Pro | Anniversaries</title>
+<link rel="stylesheet" href="/fonts/site.css">
 <link rel="stylesheet" href="/retro.css">
 <link rel="stylesheet" href="/themes.css">
 <link rel="stylesheet" href="/eras.css">
@@ -130,6 +137,9 @@
   .mrow .a.round{color:var(--hot)}
   .note{font-size:13px;color:var(--dim);margin-top:28px;max-width:64ch}
 </style>
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
+<script src="/site-chrome.js" defer></script>
 </head>
 <body>
 <script src="/eras.js"></script>
@@ -147,7 +157,6 @@
     <a class="navbtn" href="rankings.html">Rankings</a>
     <a class="navbtn" href="overrated.html">Overrated</a>
       <a class="navbtn" href="rank.html">Rank games</a>
-      <a class="navbtn" href="daily.html">Daily Shelf</a>
       <a class="navbtn" href="match.html">Shelf vs. Mine</a>
       <a class="navbtn" href="first.html">Which Came First?</a>
       <a class="navbtn" href="streaks.html">Streaks &amp; badges</a>
@@ -736,7 +745,10 @@ const EVENTS = [
   [2,20,2018,"Metal Gear Survive","PlayStation 4",""],
   [6,28,2018,"Bloodborne [PlayStation Hits]","PlayStation 4",""],
   [9,7,2018,"Marvel's Spider-Man [Game of the Year Edition]","PlayStation 4",""],
+  [11,2,2018,"Until Dawn [PlayStation Hits]","PlayStation 4",""],
   [3,26,2019,"MLB The Show 19","PlayStation 4",""],
+  [6,28,2019,"God of War III Remastered [PlayStation Hits]","PlayStation 4",""],
+  [10,4,2019,"God of War [PlayStation Hits]","PlayStation 4",""],
   [10,4,2019,"Gran Turismo Sport (PlayStation Hits)","PlayStation 4",""],
   [10,25,2019,"Call of Duty: Modern Warfare","PlayStation 4",""],
   [9,28,2021,"Streets of Rage 4: Anniversary Edition","PlayStation 4",""],
@@ -945,6 +957,8 @@ const EVENTS = [
   [5,22,2026,"LEGO Batman: Legacy of the Dark Knight","Xbox Series X/S",""],
   [5,27,2026,"007 First Light","Xbox Series X/S",""],
   [8,27,2026,"Metal Gear Solid: Master Collection Vol. 2 [Day One Edition]","Xbox Series X/S",""],
+  [10,6,2026,"Gears of War: E-Day","Xbox Series X/S",""],
+  [10,6,2026,"Star Wars: Galactic Racer","Xbox Series X/S",""],
   [8,0,1989,"Tommy Lasorda Baseball","Sega Genesis",""],
   [8,14,1989,"Altered Beast","Sega Genesis",""],
   [6,28,1990,"Batman: The Video Game","Sega Genesis",""],
@@ -1320,7 +1334,7 @@ const COLORS = {
   "PlayStation 2":"#3b6fd4","PlayStation 3":"#c9a94a","PSP":"#7c869c",
   "PlayStation 4":"#2b8ce0","Xbox":"#8ec63f","Xbox 360":"#5fbf3a","Xbox One":"#3aa832",
   "Xbox Series X/S":"#2ed15a","Sega Genesis":"#e04a3c","Sega Dreamcast":"#f2793f",
-  "Sega Saturn":"#4a63c9","Atari 7800+":"#e07a35","Sega Master System":"#c94a4a","Intellivision":"#d1a83a","PC":"#9aa3b5","VHS":"#e0a33a","DVD":"#4a78d6","Blu-ray":"#2f6fe0","LaserDisc":"#c85cc8","Vinyl":"#d3d0c8","Cassette":"#c97a3a","CD":"#8fb8d6"
+  "Sega Saturn":"#4a63c9","Atari 7800+":"#e07a35","Sega Master System":"#c94a4a","Intellivision":"#d1a83a","PC":"#9aa3b5","VHS":"#e0a33a","DVD":"#4a78d6","Blu-ray":"#2f6fe0","4K Ultra HD":"#6ec8ff","LaserDisc":"#c85cc8","Vinyl":"#d3d0c8","Cassette":"#c97a3a","CD":"#8fb8d6"
 };
 
 const MON=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
