@@ -159,7 +159,8 @@
     ["https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1", "YouTube", "noopener", "YT"],
     ["https://nostalgiapro.substack.com/", "Substack", "noopener", "Sub"],
     ["https://www.tiktok.com/@rc.the.nostalgia.pro", "TikTok", "noopener", "Tik"],
-    ["https://www.instagram.com/thenostalgiapro/", "Instagram", "me noopener", "IG"]
+    ["https://www.instagram.com/thenostalgiapro/", "Instagram", "me noopener", "IG"],
+    ["https://club.com/nostalgiapro", "Club", "me noopener", "Club"]
   ];
   function boot(){
     if (document.querySelector("footer .elsewhere, footer .np-soc")) return;

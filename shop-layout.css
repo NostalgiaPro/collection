@@ -267,6 +267,9 @@ body.np-sub header::before{content:none !important;display:none !important}
   font-family:"Graduate","Righteous",sans-serif;font-size:12px;
   text-decoration:none;color:#F6E1C6;
 }
+body:not(.npskin):not(.y1996) .shopbar .ht-soc[href*="club.com"]{
+  width:auto;min-width:44px;padding:0 8px;font-size:11px;letter-spacing:0;
+}
 body.np-sub header.pagehead{
   position:relative;overflow:hidden;
   margin:0 calc(50% - 50vw) 28px;padding:22px 22px 26px;

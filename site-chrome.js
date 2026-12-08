@@ -29,6 +29,7 @@
         '<a class="ht-soc" href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube">YT</a>' +
         '<a class="ht-soc" href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener" aria-label="TikTok">Tik</a>' +
         '<a class="ht-soc" href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener" aria-label="Instagram">IG</a>' +
+        '<a class="ht-soc" href="https://club.com/nostalgiapro" target="_blank" rel="me noopener" aria-label="Club">Club</a>' +
       '</div></div>';
     var anchor = document.querySelector(".wrap, .page, .crt-frame");
     if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(bar, anchor);
