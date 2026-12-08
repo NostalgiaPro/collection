@@ -1275,6 +1275,9 @@ function loadArt() {
   return Promise.all(names.map(function (name) {
     return new Promise(function (res, rej) {
       const img = new Image();
+      // Githack 301s these files to raw.githubusercontent.com. Without this,
+      // the bitmap is tainted and the phone's WebGL refuses to draw it.
+      img.crossOrigin = "anonymous";
       img.onload = function () {
         const done = function () { res([name, img]); };
         if (img.decode) img.decode().then(done, done);
