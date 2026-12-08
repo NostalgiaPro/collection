@@ -50,7 +50,10 @@ games that left the shelf are deleted.
 YouTube match also has a `<video:video>` (thumbnail, title, description,
 `player_loc`). `lastmod` is the date of that page's take, video, or review
 when one of those exists, otherwise the date already in the sitemap. The
-generated entries do not include `changefreq` or `priority`.
+generated entries do not include `changefreq` or `priority`. Every real
+game page is listed. Redirect stubs are not. HTML under a `*-test` folder
+or `preview/` is marked `<meta name="robots" content="noindex">` and is
+left out of the sitemap.
 
 Matched videos and verbatim takes come from `tools/data/seo_games.csv` and
 `tools/data/takes_all_sourced.json` (not published; `tools/` is left out of
@@ -73,15 +76,26 @@ Each page has:
   match as `build_rankings.py` (`game_rankings()`) and `build_overrated.py`
   (`game_overrated()`). Only shown when the game is in at least one ranking
   or on the Overrated page.
-* a matched YouTube video, embedded (youtube-nocookie.com, lazy loaded)
-  with a plain "Watch on YouTube" link. Long videos are 16:9 and start at
-  `youtube_start_sec` when the match is a chapter. Shorts stay 9:16. Fuzzy
-  matches are not embedded
+* a matched YouTube video. The page shows the thumbnail and loads the
+  youtube-nocookie.com iframe on click, so YouTube's player is not
+  downloaded with the page. A plain "Watch on YouTube" link sits under it.
+  Long videos are 16:9 and start at `youtube_start_sec` when the match is
+  a chapter. Shorts stay 9:16. Fuzzy matches are not embedded
 * "What I think": his verbatim take, in his words, with the source and the
   date, plus any other ranking-thread blurb. Paraphrases and hold-note
   games are left out
-* "More <console> games from my shelf": previous and next on that console,
-  then up to eight related games, and a link to the console page
+* on a page with a verbatim take or a matched video (not a hold-note page):
+  the `<title>`, the H1 and the share title read
+  "Title (System) Review: Played on Original Hardware | The Nostalgia Pro"
+  (the H1 leaves off the site name). The meta description is the first
+  sentence or two of his take when he wrote one, and the factual copy line
+  when the page only has a video. Review JSON-LD uses that take as
+  `reviewBody`. A `reviewRating` is included only when his own score is in
+  the data
+* "More <console> games in the collection" on those review pages: 4 to 6
+  other games on the same system (fewer only when the system has fewer),
+  then the console page. Every other game page keeps "More <console> games
+  from my shelf" (previous, next, up to eight related, and the console page)
 * RC's X posts about it, quoted in full with the date and a link (not on a
   hold-note game)
 
