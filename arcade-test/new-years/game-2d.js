@@ -1472,6 +1472,44 @@
     if (type === "down" && y < BTN.L.y) S.jumpBuf = Math.max(S.jumpBuf, 0.16);
     applyPtrs();
   }
+  function bindMultiTouch() {
+    var canvas = document.getElementById("np-canvas");
+    if (!canvas) return;
+    canvas.style.touchAction = "none";
+    function local(e) {
+      var r = canvas.getBoundingClientRect();
+      var sx = r.width / W, sy = r.height / H;
+      return { x: (e.clientX - r.left) / (sx || 1), y: (e.clientY - r.top) / (sy || 1) };
+    }
+    function down(e) {
+      if (!S || (Sh.state && Sh.state() !== "playing")) return;
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+      var p = local(e);
+      pointer("down", p.x, p.y, e);
+    }
+    function move(e) {
+      if (!ptrs[e.pointerId]) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      var p = local(e);
+      pointer("move", p.x, p.y, e);
+    }
+    function up(e) {
+      if (!ptrs[e.pointerId]) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      try { canvas.releasePointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+      var p = local(e);
+      pointer(e.type === "pointercancel" ? "cancel" : "up", p.x, p.y, e);
+    }
+    canvas.addEventListener("pointerdown", down, true);
+    canvas.addEventListener("pointermove", move, true);
+    canvas.addEventListener("pointerup", up, true);
+    canvas.addEventListener("pointercancel", up, true);
+  }
   function key(type, code) {
     if (!S) return;
     var down = type === "down";
@@ -1705,7 +1743,9 @@
             .concat(S.drops.filter(function (d) { return !d.splat; }).map(function (d) { return { x: d.x + 18, y: d.warn > 0 ? FLOOR : d.y + 12, k: d.warn > 0 ? "warn" : "drop" }; }))
             .concat(S.bars.filter(function (b) { return b.t < b.life; }).map(function (b) { return { x: S.x, y: b.y + 8, k: "bar", top: b.y }; })),
           plats: room().platforms.map(function (p) { return { x: p.x, y: p.y, w: p.w }; }),
-          floor: FLOOR
+          floor: FLOOR,
+          tLeft: S.tLeft, tRight: S.tRight, tJump: S.tJump,
+          kLeft: S.kLeft, kRight: S.kRight, kJump: S.kJump
         };
       },
       calm: function () { S.glitches = []; S.drops = []; S.bars = []; },
@@ -1755,6 +1795,7 @@
     onPause: clearHeld
   });
   mountChrome();
+  bindMultiTouch();
   if (CAST_SHOW) {
     var ov = document.getElementById("np-ov-title");
     if (ov) ov.style.display = "none";
