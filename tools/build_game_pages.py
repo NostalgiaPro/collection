@@ -97,6 +97,50 @@ CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spaci
   @media (max-width:640px){ .game{grid-template-columns:1fr} .photo,.nophoto{max-width:300px} }
 """
 
+# Only on pages that read as a review, so the other game pages stay as they are.
+# On a phone the "Played on original hardware" line sits under the game name.
+REVIEW_CSS = """  @media (max-width:640px){
+    h1 .played{display:block;margin-top:6px;font-size:.78em;letter-spacing:.04em;line-height:1.35}
+  }
+"""
+
+# Click-to-load player. The iframe (and YouTube's scripts) stay off the page
+# until the thumbnail is pressed. The play mark is a plain triangle, not a logo.
+FACADE_CSS = """  .yt-facade{position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;padding:0;border:0;
+    background:#0a0c11;color:var(--text);cursor:pointer}
+  .yt-facade img{width:100%;height:100%;object-fit:cover;display:block}
+  .yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:48px;
+    background:rgba(16,18,25,.88);border:2px solid var(--text);border-radius:6px}
+  .yt-play::after{content:"";position:absolute;left:27px;top:14px;border-style:solid;
+    border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--text)}
+  .yt-facade:hover .yt-play,.yt-facade:focus-visible .yt-play{border-color:var(--hot)}
+  .yt-facade:hover .yt-play::after,.yt-facade:focus-visible .yt-play::after{border-left-color:var(--hot)}
+  .yt-facade:focus-visible{outline:2px solid var(--hot);outline-offset:-4px}
+"""
+
+YT_JS = """<script>
+/* The YouTube player loads on a tap, so the page itself does not pull it in. */
+(function(){
+  document.querySelectorAll(".yt-facade").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var f = document.createElement("iframe");
+      var src = btn.getAttribute("data-src");
+      f.src = src + (src.indexOf("?") === -1 ? "?" : "&") + "autoplay=1";
+      f.title = btn.getAttribute("data-title") || "Video";
+      f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share";
+      f.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+      f.allowFullscreen = true;
+      btn.replaceWith(f);
+    });
+  });
+})();
+</script>
+"""
+
+# Preview and test trees. A robots meta of exactly "noindex", and never a sitemap URL.
+TEST_DIR = re.compile(r"(?:^|/)(?:[^/]*-test|preview)(?:/|$)")
+ROBOTS_META = '<meta name="robots" content="noindex">'
+
 
 VIDEO_DATES = os.path.join(sd.DATA, "video_dates.json")
 
@@ -194,6 +238,16 @@ def first_sentence(text):
     flat = re.sub(r"\s+", " ", text or "").strip()
     m = re.search(r".+?[.!?](?:\s|$)", flat)
     return (m.group(0) if m else flat).strip()
+
+
+def take_description(text):
+    """The first sentence or two of his take, for the meta description.
+    Nothing is added around it."""
+    flat = re.sub(r"\s+", " ", text or "").strip()
+    parts = [p.strip() for p in re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"“])', flat) if p.strip()]
+    if not parts:
+        return flat
+    return " ".join(parts[:2])
 
 
 def condition_clause(g):
@@ -337,9 +391,13 @@ def quotes_for(g, row, takes, review_rec):
     return out
 
 
-def page_title(g, year, video, quotes, score):
+def page_title(g, year, video, quotes, score, reviewish=False):
     brand = " | The Nostalgia Pro"
     name = f"{g['title']} ({g['system']})"
+    # A take or a matched video is a review of the copy on original hardware.
+    # A hold-note page stays on the older factual title: his opinion is not published.
+    if reviewish:
+        return f"{name} Review: Played on Original Hardware{brand}"
     if video or quotes:
         return f"{name} Review, Gameplay & My Copy{brand}"
     if score:
@@ -366,8 +424,9 @@ def content_dates(video, quotes, review_rec, score):
 
 
 def structured_data(g, path, photo, desc, video, quotes, score, review_rec):
-    """schema.org JSON-LD: VideoGame, BreadcrumbList, a Review when this copy
-    has a score and is not on hold, and a VideoObject for a matched video.
+    """schema.org JSON-LD: VideoGame, BreadcrumbList, a VideoObject for a
+    matched video, and a Review when this copy has his take or his score
+    and is not on hold. reviewRating is only present when the score is.
     No Product, no aggregateRating."""
     url = cfg.SITE_URL + path
     game = {"@type": "VideoGame", "@id": url + "#game", "name": g["title"], "url": url,
@@ -403,12 +462,28 @@ def structured_data(g, path, photo, desc, video, quotes, score, review_rec):
                "itemReviewed": {"@id": url + "#game"},
                "reviewRating": {"@type": "Rating", "ratingValue": float(score),
                                 "bestRating": 5, "worstRating": 1}}
-        if review_rec and (review_rec.get("text") or "").strip():
-            rev["reviewBody"] = review_rec["text"]
+        body = (review_rec.get("text") or "").strip() if review_rec else ""
+        if not body and quotes:
+            body = quotes[0]["text"]
+        if body:
+            rev["reviewBody"] = body
         if review_rec and review_rec.get("url"):
             rev["url"] = review_rec["url"]
         if review_rec and review_rec.get("date"):
             rev["datePublished"] = review_rec["date"]
+        graph.append(rev)
+    elif quotes:
+        # His published words, and no rating: a score is only added when one exists.
+        q = quotes[0]
+        rev = {"@type": "Review",
+               "author": {"@type": "Organization", "name": "The Nostalgia Pro"},
+               "publisher": {"@type": "Organization", "name": "The Nostalgia Pro"},
+               "itemReviewed": {"@id": url + "#game"}, "reviewBody": q["text"]}
+        if (q.get("url") or "").startswith("http"):
+            rev["url"] = q["url"]
+        d = norm_date(q.get("date"))
+        if d:
+            rev["datePublished"] = d
         graph.append(rev)
     crumbs = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "The Nostalgia Pro", "item": cfg.SITE_URL + "/"},
@@ -601,24 +676,52 @@ def quote_html(q):
 
 
 def player_html(g, video):
-    """Same lazy iframe as the existing shorts. Long videos are 16:9 and
-    open at the chapter when youtube_start_sec is set. Shorts stay 9:16."""
+    """A thumbnail that loads the youtube-nocookie iframe on a click.
+    Long videos are 16:9 and open at the chapter when youtube_start_sec is
+    set. Shorts stay 9:16. The embed URL is on the button, not an iframe src,
+    so YouTube's player does not download with the page."""
     cls = "short" if video["kind"] == "short" else "watch"
     label = "Watch on YouTube"
     if video.get("start") is not None:
         label = f"Watch on YouTube, starts at {clock(video['start'])}"
+    play = "Play video"
+    if video.get("start") is not None:
+        play = f"Play video, starts at {clock(video['start'])}"
     return (f'<h2 class="barlabel">WATCH IT</h2>\n<div class="{cls}">\n'
-            f'  <div class="frame"><iframe src="{esc(video["embed"])}" loading="lazy" '
-            f'title="{esc(video["title"])}" '
-            f'allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" '
-            f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>\n'
+            f'  <div class="frame"><button type="button" class="yt-facade" data-src="{esc(video["embed"])}" '
+            f'data-title="{esc(video["title"])}" aria-label="{esc(play)}">'
+            f'<img src="{esc(video["thumb"])}" alt="" width="480" height="360" loading="lazy" decoding="async">'
+            f'<span class="yt-play" aria-hidden="true"></span></button></div>\n'
             f'  <p><a href="{esc(video["watch"])}" target="_blank" rel="noopener">{esc(label)}</a></p>\n</div>\n')
 
 
-def more_games_html(g, games, prev, nxt, more):
+def more_games_html(g, games, prev, nxt, more, reviewish=False):
     """One list, same rows as "On my lists". Previous and next sit in that
     list, and the console link is the last row, so nothing renders as a
-    loose pill or a default blue link."""
+    loose pill or a default blue link.
+
+    A review page instead links 4 to 6 other games on the same system
+    (every other game, when the system has fewer than four)."""
+    if reviewish:
+        picked = []
+        seen = {g["slug"]}
+        for x in ([prev] if prev else []) + ([nxt] if nxt else []) + list(more):
+            if not x or x["slug"] in seen:
+                continue
+            seen.add(x["slug"])
+            picked.append(x)
+            if len(picked) == 6:
+                break
+        n = sum(1 for x in games if x["system"] == g["system"])
+        word = "game" if n == 1 else "games"
+        h = [f'\n<h2 class="barlabel">MORE {esc(g["system"].upper())} GAMES IN THE COLLECTION</h2>\n',
+             '<ul class="mentions">\n']
+        for x in picked:
+            h.append(f'  <li><a href="/game/{esc(x["slug"])}.html">{esc(x["title"])}</a></li>\n')
+        h.append(f'  <li><a href="/console/{esc(g["system_id"])}.html"><em>All</em>'
+                 f'{esc(f"{n} {g["system"]} {word} on the shelf")}</a></li>\n')
+        h.append('</ul>\n')
+        return "".join(h)
     n = sum(1 for x in games if x["system"] == g["system"])
     h = [f'\n<h2 class="barlabel">MORE {esc(g["system"].upper())} GAMES FROM MY SHELF</h2>\n']
     rows = []
@@ -651,12 +754,27 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         posts = []
     else:
         review_rec = pack["review_rec"]
-    title = page_title(g, year, video, quotes, score)
-    sentence = first_sentence(quotes[0]["text"]) if quotes else ""
-    desc = describe(g, cond, status, total, score, sentence)
+    # Hold-note copies stay factual. Everything else with a take or a matched
+    # video is a review page: title, H1, his words in the description.
+    reviewish = bool(video or quotes) and not pack["hold"]
+    title = page_title(g, year, video, quotes, score, reviewish)
+    if reviewish and quotes:
+        desc = take_description(quotes[0]["text"])
+    else:
+        sentence = first_sentence(quotes[0]["text"]) if quotes else ""
+        desc = describe(g, cond, status, total, score, sentence)
     alt = photo_alt(g)
     ink = "#0b0d12"
-    h = [head(title, desc, path, photo, "980px", CSS + NAV_CSS + FOOT_CSS, image_alt=alt)]
+    css = CSS + NAV_CSS + FOOT_CSS
+    if reviewish:
+        css += REVIEW_CSS
+    if video:
+        css += FACADE_CSS
+    h = [head(title, desc, path, photo, "980px", css, image_alt=alt)]
+    if reviewish or video:
+        # Same-origin base, so a commit preview (raw.githack.com) still loads
+        # the site's CSS, fonts and photos. On the live site this changes nothing.
+        h[0] = h[0].replace("<head>\n", f'<head>\n<base href="{cfg.SITE_URL}/">\n', 1)
     if score:
         h[0] = h[0].replace('property="og:type" content="website"', 'property="og:type" content="article"', 1)
     h[0] = h[0].replace("</head>\n", structured_data(g, path, photo, desc, video, quotes, score, review_rec) + "</head>\n", 1)
@@ -673,7 +791,11 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         h.append('<div class="nophoto">No photo yet</div>')
     h.append('</div>\n  <div>\n')
     h.append(f'    <a class="sysname" href="/console/{esc(g["system_id"])}.html">{esc(g["system"])}</a>\n')
-    h.append(f'    <h1>{esc(g["title"])} ({esc(g["system"])})</h1>\n')
+    if reviewish:
+        h.append(f'    <h1>{esc(g["title"])} ({esc(g["system"])}) Review: '
+                 f'<span class="played">Played on Original Hardware</span></h1>\n')
+    else:
+        h.append(f'    <h1>{esc(g["title"])} ({esc(g["system"])})</h1>\n')
     h.append('    <h2 class="barlabel tight">MY COPY</h2>\n    <ul class="facts">\n')
     h.append(f'      <li><b>CONDITION</b><span>{esc(cond)}</span></li>\n')
     cls = ' class="yes"' if g["beaten"] else ""
@@ -727,7 +849,7 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         for p in posts:
             h.append(post_block(p, g["color"]) + "\n")
     prev, nxt, more = related
-    h.append(more_games_html(g, pack["all_games"], prev, nxt, more))
+    h.append(more_games_html(g, pack["all_games"], prev, nxt, more, reviewish))
     h.append('\n<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>\n')
     h.append("\n" + elsewhere("Watch my ASMR shorts, get the free weekly roundup, grab a shirt, or play the free arcade."))
     h.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All '
@@ -743,6 +865,8 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
 })();
 </script>
 """)
+    if video:
+        h.append(YT_JS)
     h.append(FOOT_JS)
     return "".join(h)
 
@@ -792,7 +916,9 @@ def write_sitemap(entries):
     or review) when we have one, otherwise the date already in the sitemap.
     Game URLs carry image entries, and matched videos carry video entries.
     changefreq and priority are left off: Google ignores them.
-    The urlset declares the image and video namespaces."""
+    The urlset declares the image and video namespaces.
+    Test and preview URLs are dropped even if a caller passes one."""
+    entries = [e for e in entries if not TEST_DIR.search(e["path"].lstrip("/"))]
     p = os.path.join(sd.ROOT, "sitemap.xml")
     src = open(p, encoding="utf-8").read()
     src = re.sub(r"\n?" + re.escape(SITEMAP_START) + r"[\s\S]*?" + re.escape(SITEMAP_END) + r"\n?", "\n", src)
@@ -942,6 +1068,62 @@ def pick_lastmod(dates, prior):
     return prior
 
 
+def ensure_test_noindex():
+    """Every HTML page under a *-test folder or /preview/ gets exactly
+    <meta name="robots" content="noindex">. Returns how many files changed."""
+    exact = re.compile(r'<meta\s+name="robots"\s+content="noindex"\s*/?\s*>', re.I)
+    loose = re.compile(r'<meta\s+name="robots"\s+content="noindex\s*,\s*nofollow"\s*/?\s*>', re.I)
+    missing = []
+    changed = 0
+    for dp, dn, fn in os.walk(sd.ROOT):
+        rel = os.path.relpath(dp, sd.ROOT).replace(os.sep, "/")
+        if rel.startswith(".git"):
+            dn[:] = []
+            continue
+        if rel == "." or not TEST_DIR.search(rel + "/"):
+            continue
+        for f in fn:
+            if not f.endswith(".html"):
+                continue
+            p = os.path.join(dp, f)
+            src = open(p, encoding="utf-8").read()
+            if exact.search(src):
+                continue
+            new, n = loose.subn(ROBOTS_META, src, count=1)
+            if not n:
+                m = re.search(r"<head[^>]*>\s*", src, re.I)
+                if not m:
+                    missing.append(rel + "/" + f)
+                    continue
+                new = src[:m.end()] + ROBOTS_META + "\n" + src[m.end():]
+            open(p, "w", encoding="utf-8").write(new)
+            if not exact.search(new):
+                missing.append(rel + "/" + f)
+                continue
+            changed += 1
+    if missing:
+        sys.exit("test or preview pages missing a noindex meta:\n" + "\n".join(missing[:30]))
+    return changed
+
+
+def assert_sitemap(games):
+    """Every real game page is listed. Test and preview URLs are not.
+    Redirect stubs are not real game pages and stay out."""
+    src = open(os.path.join(sd.ROOT, "sitemap.xml"), encoding="utf-8").read()
+    locs = re.findall(r"<loc>([^<]+)</loc>", src)
+    bad = []
+    for u in locs:
+        path = u.replace(cfg.SITE_URL, "", 1).lstrip("/")
+        if TEST_DIR.search(path):
+            bad.append(u)
+    if bad:
+        sys.exit("test or preview URL in sitemap.xml:\n" + "\n".join(bad[:20]))
+    have = set(locs)
+    missing = [g["slug"] for g in games if cfg.SITE_URL + "/game/" + g["slug"] + ".html" not in have]
+    if missing:
+        sys.exit(f"{len(missing)} real game pages missing from sitemap.xml, e.g. {missing[:5]}")
+
+
 def check_pages(games, packs):
     """Fail the build if a loose (or otherwise not CIB) page claims a
     complete-in-box copy in the title, the photo alt, or the condition line."""
@@ -960,21 +1142,53 @@ def check_pages(games, packs):
         if re.search(r'href="/#' + re.escape(g["system_id"]) + r'"', html):
             bad.append(f"{g['slug']} still links to /#{g['system_id']}")
         pack = packs[g["slug"]]
-        if pack["video"]:
-            if pack["video"]["embed"] not in html:
-                bad.append(f"{g['slug']} missing embed")
+        reviewish = bool(pack["video"] or pack["quotes"]) and not pack["hold"]
+        h1 = re.search(r"<h1>(.*?)</h1>", html, re.S)
+        h1 = re.sub(r"<[^>]+>", "", h1.group(1)) if h1 else ""
+        if reviewish:
+            if "Review: Played on Original Hardware" not in title:
+                bad.append(f"{g['slug']} title is not a review title: {title}")
+            if "Review: Played on Original Hardware" not in h1:
+                bad.append(f"{g['slug']} h1 is not a review heading: {h1}")
+            if f"MORE {g['system'].upper()} GAMES IN THE COLLECTION" not in html:
+                bad.append(f"{g['slug']} missing collection links")
+            block = re.search(r"GAMES IN THE COLLECTION</h2>\s*<ul class=\"mentions\">(.*?)</ul>", html, re.S)
+            links = re.findall(r'href="(/game/[^"]+\.html)"', block.group(1)) if block else []
+            others = sum(1 for x in games if x["system"] == g["system"] and x["slug"] != g["slug"])
+            want = min(6, others)
+            low = min(4, others)
+            if not (low <= len(links) <= want) or any(g["slug"] + ".html" in href for href in links):
+                bad.append(f"{g['slug']} collection links {len(links)} (wanted {low}-{want})")
         else:
-            if "youtube-nocookie.com/embed/" in html:
+            if "GAMES IN THE COLLECTION" in html:
+                bad.append(f"{g['slug']} collection block on a non-review page")
+        if pack["video"]:
+            if "<iframe" in html:
+                bad.append(f"{g['slug']} loads a YouTube iframe before a click")
+            if pack["video"]["embed"] not in html or "yt-facade" not in html:
+                bad.append(f"{g['slug']} missing click-to-load video")
+        else:
+            if "youtube-nocookie.com/embed/" in html or "yt-facade" in html:
                 bad.append(f"{g['slug']} embedded a video that should have been skipped")
         if pack["hold"]:
             if "WHAT I THINK" in html or '"@type":"Review"' in html:
                 bad.append(f"{g['slug']} hold_note page has an opinion")
         if pack["quotes"] and "WHAT I THINK" not in html:
             bad.append(f"{g['slug']} missing take")
-        if pack["score"] and not pack["hold"] and '"@type":"Review"' not in html:
+        if pack["quotes"] and '"reviewBody"' not in html:
+            bad.append(f"{g['slug']} missing reviewBody")
+        if pack["quotes"] and reviewish:
+            want_desc = esc(take_description(pack["quotes"][0]["text"]))
+            if f'<meta name="description" content="{want_desc}">' not in html:
+                bad.append(f"{g['slug']} meta description is not his take")
+        if pack["score"] and not pack["hold"] and '"reviewRating"' not in html:
+            bad.append(f"{g['slug']} missing Review rating")
+        if '"reviewRating"' in html and not pack["score"]:
+            bad.append(f"{g['slug']} rating without a score")
+        if '"@type":"Review"' in html and not (pack["score"] or pack["quotes"]):
+            bad.append(f"{g['slug']} Review markup without a take or a score")
+        if (pack["score"] or pack["quotes"]) and not pack["hold"] and '"@type":"Review"' not in html:
             bad.append(f"{g['slug']} missing Review markup")
-        if not pack["score"] and '"@type":"Review"' in html:
-            bad.append(f"{g['slug']} Review markup without a score")
     if bad:
         sys.exit("SEO check failed:\n" + "\n".join(bad[:30]))
 
@@ -1078,6 +1292,11 @@ def main():
     entries.sort(key=lambda e: e["path"])
     write_sitemap(entries)
     check_pages(games, packs)
+    noindex_n = ensure_test_noindex()
+    assert_sitemap(games)
+    reviewish_n = sum(1 for g in games if (packs[g["slug"]]["video"] or packs[g["slug"]]["quotes"]) and not packs[g["slug"]]["hold"])
+    print(f"{reviewish_n} review-style pages (a verbatim take and/or a matched video)")
+    print(f"{noindex_n} test or preview pages set to noindex")
     print(f"{len(games)} game pages, {sum(1 for g in games if posts.get(g['slug']) and not packs[g['slug']]['hold'])} with X posts, "
           f"{sum(1 for g in games if mentions.get(g['slug']))} on lists, {stats['reviews']} with Review markup, "
           f"{sum(1 for g in games if sd.photo_for(g['slug']))} with photos, "
