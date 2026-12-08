@@ -166,6 +166,7 @@ def elsewhere(lead="Watch the ASMR shorts, get the weekly roundup, or play the f
         (cfg.YOUTUBE_URL, "YouTube", "ASMR shorts on real hardware", "#ff3b30", ext),
         (cfg.TIKTOK_URL, "TikTok", "The same shorts, every day", "#25f4ee", ext),
         (cfg.INSTAGRAM_URL, "Instagram", "The same shorts, as Reels", "#e1306c", ext),
+        (cfg.CLUB_URL, "Club", "On Club", "#6d7cff", ext),
         (cfg.SUBSTACK_URL, "Substack", "Free weekly roundup", "#ff6719", ext),
         (cfg.MERCH_URL, "Merch", "Tees, hats and desk stuff", "#ffd166", ext),
         ("/arcade/", "Arcade", "Free games, no ads, no login", "#3fbf6a", ""),
