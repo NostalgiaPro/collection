@@ -17,16 +17,45 @@ export function createCast(T) {
     return t;
   }
 
-  function billboard(canvas, height, anchor) {
-    const mat = new T.SpriteMaterial({
-      map: texOf(canvas), transparent: true, alphaTest: 0.45, depthWrite: true, fog: true
+  // Camera-facing planes, not THREE.Sprite. Mobile Chrome drops the sprite
+  // shader (the mall meshes still draw), which hid the hero and every shopper.
+  const geoFoot = new T.PlaneGeometry(1, 1);
+  geoFoot.translate(0, 0.5, 0);
+  const geoMid = new T.PlaneGeometry(1, 1);
+  const _camQ = new T.Quaternion();
+  const _parentQ = new T.Quaternion();
+  const _roll = new T.Quaternion();
+  const _zAxis = new T.Vector3(0, 0, 1);
+  function faceCamera(mesh) {
+    mesh.onBeforeRender = function (renderer, scene, camera) {
+      camera.getWorldQuaternion(_camQ);
+      const parent = mesh.parent;
+      if (parent) {
+        parent.getWorldQuaternion(_parentQ);
+        _parentQ.invert();
+        mesh.quaternion.copy(_parentQ).multiply(_camQ);
+      } else mesh.quaternion.copy(_camQ);
+      const lean = parent ? parent.rotation.z : 0;
+      const sway = mesh.userData.sway || 0;
+      if (lean || sway) {
+        _roll.setFromAxisAngle(_zAxis, lean + sway);
+        mesh.quaternion.multiply(_roll);
+      }
+    };
+  }
+  function makeQuad(map, height, aspect, anchor) {
+    const mat = new T.MeshBasicMaterial({
+      map: map, transparent: true, alphaTest: 0.12, depthWrite: true, fog: false, side: T.DoubleSide
     });
-    const s = new T.Sprite(mat);
+    const mesh = new T.Mesh(anchor === "mid" ? geoMid : geoFoot, mat);
+    mesh.scale.set(height * aspect, height, 1);
+    mesh.userData.h = height;
+    faceCamera(mesh);
+    return mesh;
+  }
+  function billboard(canvas, height, anchor) {
     const aspect = canvas.width / canvas.height;
-    s.scale.set(height * aspect, height, 1);
-    s.center.set(0.5, anchor === "mid" ? 0.5 : 0);
-    s.userData.h = height;
-    return s;
+    return makeQuad(texOf(canvas), height, aspect, anchor);
   }
 
   const SHOP = {
@@ -45,7 +74,16 @@ export function createCast(T) {
   }
   function texOfImage(img) {
     if (texCache.has(img)) return texCache.get(img);
-    const t = new T.Texture(img);
+    // Upload through a canvas. Some phone GPUs drop HTMLImageElement textures
+    // for these PNGs, which made every person invisible while the mall stayed.
+    const w = img.naturalWidth || img.width || 1;
+    const h = img.naturalHeight || img.height || 1;
+    const c = document.createElement("canvas");
+    c.width = w; c.height = h;
+    const g = c.getContext("2d");
+    g.imageSmoothingEnabled = false;
+    g.drawImage(img, 0, 0, w, h);
+    const t = new T.CanvasTexture(c);
     t.magFilter = T.NearestFilter;
     t.minFilter = T.NearestFilter;
     t.generateMipmaps = false;
@@ -79,13 +117,8 @@ export function createCast(T) {
     const frames = pack.frames;
     const h = 1.82 * (o.scale || 1);
     const aspect = pack.w / pack.h;
-    const mat = new T.SpriteMaterial({
-      map: frames[0], transparent: true, alphaTest: 0.5, depthWrite: true, fog: true
-    });
-    const sprite = new T.Sprite(mat);
     // Height is the world size. Width follows the painting, so Santa is never squashed.
-    sprite.scale.set(h * aspect, h, 1);
-    sprite.center.set(0.5, 0);
+    const sprite = makeQuad(frames[0], h, aspect, "foot");
     const root = new T.Group();
     root.add(sprite);
     const emissive = new T.Color(0x2fd0ff);
@@ -166,10 +199,13 @@ export function createCast(T) {
     if (P.shoeId === "lightup" && P.lightA) {
       set = P.shoeL.material[0].emissive.getHex() === 0xff3fa4 ? P.lightB : P.lightA;
     }
-    if (P.sprite.material.map !== set[idx]) P.sprite.material.map = set[idx];
+    if (P.sprite.material.map !== set[idx]) {
+      P.sprite.material.map = set[idx];
+      P.sprite.material.needsUpdate = true;
+    }
     const moving = kind === "run" || kind === "walk" || kind === "skate" || kind === "mop";
     P.sprite.position.y = moving ? Math.abs(Math.sin((ph || 0) * 2)) * 0.045 : 0;
-    P.sprite.material.rotation = moving ? Math.sin(ph || 0) * 0.04 : 0;
+    P.sprite.userData.sway = moving ? Math.sin(ph || 0) * 0.04 : 0;
   }
 
   function pho(col) { return new T.MeshBasicMaterial({ color: new T.Color(col) }); }

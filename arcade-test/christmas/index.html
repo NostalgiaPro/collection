@@ -28,7 +28,10 @@
   #np-ov-over .np-actions { padding-bottom: max(20px, env(safe-area-inset-bottom, 0px)); }
   #np-ov-over .np-small { margin-bottom: max(56px, env(safe-area-inset-bottom, 0px)); }
 }
-body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 4px); bottom: auto; }
+/* Trophy toasts sit above the jump pad, not over the timer and the hi-score. */
+body .npt-wrap, body .npt-wrap.npt-low {
+  top: auto; bottom: calc(env(safe-area-inset-bottom) + 132px);
+}
 @media (max-width: 340px) { .np-bar { gap: 6px; padding: 6px; } .np-back { padding: 0 8px; } }
 @media (orientation: landscape) and (max-height: 500px) {
   .np-app { flex-direction: row; }
@@ -39,7 +42,7 @@ body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 4px); bottom: auto
   .np-flash span { font-size: 12px; margin-top: 4px; }
   .np-ov { padding: 10px; }
   #np-ov-over .np-actions { grid-template-columns: 1fr 1fr; }
-  body .npt-wrap, body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 8px); bottom: auto; }
+  body .npt-wrap, body .npt-wrap.npt-low { top: calc(env(safe-area-inset-top) + 72px); bottom: auto; }
 }
 /* Shoe picker on the title card */
 .msd3-shoes { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 0 0 12px; }

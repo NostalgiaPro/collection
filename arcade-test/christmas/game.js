@@ -32,6 +32,7 @@ const ESC = { z0: 1080, z1: 1190 }, FOUNTAIN_Z = 1430;
 const TURBO_T = 2.6, TURBO_K = 1.55;
 const TIME_BONUS = 400;
 const PTS = { coin: 20, sample: 30, bag: 50, slip: 75, box: 100, piece: 500, token: 2500, cane: 100 };
+const PICKUP = { coin: 1, sample: 1, bag: 1, slip: 1, box: 1, piece: 1, token: 1, cane: 1 };
 const STREAK_STEP = 15, MULT_MAX = 4;
 const CALLOUTS = ["BARGAIN HUNTER!", "BLACK BELT SHOPPER!", "MAXIMUM ALLOWANCE!", "DOORBUSTER DYNAMO!", "LAYAWAY LEGEND!"];
 const BUMP_LINES = ["Excuse me, ma'am!", "Watch the bags!", "Sorry, sir!", "Pardon the elbows!", "Coming through!"];
@@ -238,6 +239,7 @@ function update(dt) {
     if (o.t === "cart") cartAI(o, dz, dt);
     if (o.t === "mist") o.on = dz < 22;
     if (!o.passed && dz < -o.dep - 0.3) passed(o);
+    if (PICKUP[o.t]) continue;
     if (o.hit || o.passed || Math.abs(dz) > o.dep + 0.3) continue;
     if (!touches(o, S.lp)) continue;
     if (o.low && h > LOW_CLEAR) continue;
@@ -248,8 +250,11 @@ function update(dt) {
     const it = S.I[i], iz = it.z - S.z;
     if (iz < -2) continue;
     if (iz > 3) break;
-    if (it.got || Math.abs(iz) > 0.9 || Math.abs(S.lp - it.lane) > 0.45) continue;
-    if (it.air ? h < AIR_GRAB : h > 1.0) continue;
+    if (it.got || !PICKUP[it.t] || Math.abs(iz) > 0.9 || Math.abs(S.lp - it.lane) > 0.45) continue;
+    // Ground toys score while you are on the floor. Floating ones score only
+    // after a jump has cleared a low obstacle, so a pickup is never a bump.
+    if (it.air) { if (h <= LOW_CLEAR || h >= AIR_GRAB) continue; }
+    else if (h > LOW_CLEAR) continue;
     grab(it);
   }
   S.left = Math.max(0, S.left - dt);
@@ -1048,7 +1053,11 @@ function syncWorld(dt, state, t) {
 
 /* ---------------- HUD (2D canvas on top of the 3D view) ---------------- */
 function txt(c, s, x, y, size, col, align, glow) {
-  c.font = size + "px " + HUD_FONT; c.textAlign = align || "left"; c.textBaseline = "top";
+  // Press Start 2P at 24px and up draws blank on Android Chrome (the glyph
+  // box collapses). Silkscreen keeps the clock, the countdown, and GO visible.
+  c.font = (size >= 16 ? "700 " + size + "px " + UI_FONT : size + "px " + HUD_FONT);
+  c.textAlign = align || "left"; c.textBaseline = "top";
+  c.shadowBlur = 0;
   c.fillStyle = "rgba(0,0,0,.9)"; c.fillText(s, x + 2, y + 2);
   if (glow) { c.shadowColor = glow; c.shadowBlur = 8; }
   c.fillStyle = col || "#eceae2"; c.fillText(s, x, y); c.shadowBlur = 0;
@@ -1266,7 +1275,11 @@ function loadArt() {
   return Promise.all(names.map(function (name) {
     return new Promise(function (res, rej) {
       const img = new Image();
-      img.onload = function () { res([name, img]); };
+      img.onload = function () {
+        const done = function () { res([name, img]); };
+        if (img.decode) img.decode().then(done, done);
+        else done();
+      };
       img.onerror = function () { rej(new Error(name)); };
       img.src = "sprites/" + name + ".png";
     });
