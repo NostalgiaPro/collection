@@ -18,7 +18,11 @@ window.NP_SEASONS = {
       kicker: "SEASONAL SPECIAL: THANKSGIVING", genre: "Thanksgiving travel dash", fmt: "pts",
       hook: "Three rides, one card-table seat, three pies on your lap. Tap to the beat in the air, hold steady on the rails, hop lanes on the road. Make it home before the gravy.",
       art: "thanksgiving", cover: "covers/25-gravy-or-bust" },
-    { id: "winter", label: "Winter holidays", start: "12-08", end: "12-28", status: "soon", name: "", href: "", accent: "#3ff0ff" },
+    { id: "christmas", label: "Christmas", start: "12-08", end: "12-28", status: "live",
+      slug: "mall-santa-dash", name: "Mall Santa Dash '94", href: "mall-santa-dash/", accent: "#3fd07a",
+      kicker: "SEASONAL SPECIAL: CHRISTMAS", genre: "Christmas mall runner, 1994", fmt: "pts",
+      hook: "Christmas Eve, 5:58 PM. The gates come down at 6. Hop lanes through the food court, jump the wet floor signs, and reach the toy store for the last Ultra-Bot.",
+      art: "christmas", cover: "covers/26-mall-santa-dash" },
     { id: "new-year", label: "New Year", start: "12-29", end: "01-04", status: "soon", name: "", href: "", accent: "#ffd23f" },
     { id: "valentines", label: "Valentine's Day", start: "02-07", end: "02-15", status: "soon", name: "", href: "", accent: "#ff3fa4" },
     { id: "big-game", label: "Big game football Sunday", start: "01-24", end: "02-16", status: "soon", name: "", href: "", accent: "#9bff3f" },
@@ -100,6 +104,17 @@ window.NP_SEASONS = {
       '<rect x="58" y="76" width="10" height="7" fill="#141218"/><rect x="88" y="76" width="10" height="7" fill="#141218"/><rect x="56" y="68" width="5" height="3" fill="#fff1d6"/><rect x="95" y="68" width="5" height="3" fill="#ff4b3e"/>' +
       '<rect x="66" y="48" width="22" height="4" fill="#f6f4ee"/><rect x="68" y="44" width="18" height="4" fill="#f6f4ee"/><rect x="70" y="40" width="14" height="4" fill="#f6f4ee"/><rect x="66" y="51" width="22" height="1" fill="#e0662a"/><rect x="68" y="47" width="18" height="1" fill="#e0662a"/><rect x="70" y="43" width="14" height="1" fill="#e0662a"/>' +
       '<rect x="64" y="52" width="2" height="5" fill="#a8aab4"/><rect x="88" y="52" width="2" height="5" fill="#a8aab4"/>' +
+      '</svg>',
+    christmas: '<svg viewBox="0 0 160 90" shape-rendering="crispEdges" aria-hidden="true">' +
+      '<rect width="160" height="90" fill="#141026"/><rect y="0" width="160" height="10" fill="#1d1838"/><rect y="10" width="160" height="2" fill="#3fd07a"/>' +
+      '<rect x="4" y="6" width="4" height="4" fill="#ff4b3e"/><rect x="24" y="6" width="4" height="4" fill="#ffd23f"/><rect x="44" y="6" width="4" height="4" fill="#3ff0ff"/><rect x="64" y="6" width="4" height="4" fill="#ff3fa4"/><rect x="92" y="6" width="4" height="4" fill="#ff4b3e"/><rect x="112" y="6" width="4" height="4" fill="#ffd23f"/><rect x="132" y="6" width="4" height="4" fill="#3ff0ff"/><rect x="152" y="6" width="4" height="4" fill="#ff3fa4"/>' +
+      '<rect x="0" y="16" width="46" height="34" fill="#22284a"/><rect x="4" y="18" width="38" height="6" fill="#ff3fa4"/><rect x="4" y="28" width="38" height="20" fill="#3ff0ff" opacity=".45"/>' +
+      '<rect x="114" y="16" width="46" height="34" fill="#22284a"/><rect x="118" y="18" width="38" height="6" fill="#ffd23f"/><rect x="118" y="28" width="38" height="20" fill="#ff8a1f" opacity=".4"/>' +
+      '<rect y="50" width="160" height="40" fill="#2a2d38"/><path d="M70 50 L90 50 L160 90 L0 90Z" fill="#3a3e4c"/>' +
+      '<rect x="72" y="56" width="16" height="4" fill="#f6f4ee"/><rect x="74" y="52" width="12" height="4" fill="#e4343e"/><rect x="84" y="50" width="3" height="3" fill="#f6f4ee"/>' +
+      '<rect x="73" y="60" width="14" height="8" fill="#f1c28e"/><rect x="76" y="62" width="2" height="2" fill="#1b1b28"/><rect x="82" y="62" width="2" height="2" fill="#1b1b28"/>' +
+      '<rect x="71" y="70" width="18" height="10" fill="#e4343e"/><rect x="71" y="75" width="18" height="2" fill="#1b1b22"/><rect x="79" y="75" width="2" height="2" fill="#ffd23f"/>' +
+      '<rect x="72" y="80" width="6" height="6" fill="#1b1b22"/><rect x="82" y="78" width="6" height="6" fill="#1b1b22"/>' +
       '</svg>',
   };
   function best(slug, fmtName) {
