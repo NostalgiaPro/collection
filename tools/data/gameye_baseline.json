@@ -6865,6 +6865,14 @@
       "site_title": "Until Dawn [PlayStation Hits]",
       "ge_title": "Until Dawn [PlayStation Hits]",
       "ge_platform_id": 46
+    },
+    {
+      "uuid": "01a21e92-7584-7310-9708-d4fc62fdc458",
+      "item_id": 63418,
+      "site_system": "PlayStation 4",
+      "site_title": "God of War [PlayStation Hits]",
+      "ge_title": "God of War [PlayStation Hits]",
+      "ge_platform_id": 46
     }
   ],
   "uuids": [
@@ -7725,7 +7733,8 @@
     "01a21134-c6e2-70ca-93a0-0fc66ad52d28",
     "01a21134-c6e7-72f4-9401-1f5a89ca201f",
     "01a21a69-554d-772f-816a-7c0a6cd06765",
-    "01a21a69-5551-71c5-9d6d-719da0a6c3c0"
+    "01a21a69-5551-71c5-9d6d-719da0a6c3c0",
+    "01a21e92-7584-7310-9708-d4fc62fdc458"
   ],
   "item_ids": [
     37,
@@ -8488,6 +8497,7 @@
     61611,
     61752,
     62812,
+    63418,
     64835,
     65272,
     65858,
@@ -8626,5 +8636,5 @@
       "kind": "variant"
     }
   ],
-  "updated_at": "2026-11-25T20:58:37Z"
+  "updated_at": "2026-12-08T01:08:26Z"
 }
