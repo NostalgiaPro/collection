@@ -139,13 +139,19 @@ python3 tools/build_reviews.py && python3 tools/build_game_pages.py
 ```
 
 Builds `reviews.html` from `tools/data/reviews.json`: every numbered review
-from X with the full post text (word for word), the score, the date
+with the full post text (word for word), the score, the date
 (America/Phoenix), the photo from the post (600px .webp in `images/reviews/`),
-a "Read on X" link and links to the game pages. Newest first, with sorting by
+a link to its own page at `/reviews/no-N-slug.html`, a "Read on X" link when
+the post is on X, and links to the game pages. Newest first, with sorting by
 number, rating or title and a console filter. It also rewrites `REVIEWED` in
-`index.html` and `REVIEWS` in `lists.html` so the shelf and list badges match.
-Game pages read the same JSON, so re-run `build_game_pages.py` after it.
-Nothing is fetched.
+`index.html`, `REVIEWS` in `lists.html`, and the review-page block in
+`sitemap.xml`. Game pages read the same JSON, so re-run `build_game_pages.py`
+after it.
+
+`sync_substack_reviews.py` fetches new "Honest and Unpopular Reviews No. N"
+posts from the Substack archive, appends them, and runs this builder. It
+writes nothing if a numbered post cannot be parsed. The daily workflow is
+`.github/workflows/substack-reviews.yml`.
 
 ## `build_digital.py`: digital games I've beaten
 

@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Allow: /reviews/
 Disallow: /np2-test/
 Disallow: /arcade-test/
 Disallow: /eras-test/

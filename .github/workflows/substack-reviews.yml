@@ -1,0 +1,69 @@
+name: Substack reviews
+
+# Adds new Honest and Unpopular Reviews from the Substack archive and
+# publishes one static page per review. Direct commit to main. A parse
+# failure exits before any file is written, so a bad post is not half-added.
+on:
+  schedule:
+    # 1:15 AM America/Phoenix (no DST) = 08:15 UTC, after that day's posts.
+    - cron: "15 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: substack-reviews
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install "pillow>=10"
+
+      - name: Sync reviews from Substack
+        id: sync
+        run: |
+          set -euo pipefail
+          python3 tools/sync_substack_reviews.py | tee /tmp/substack-reviews.log
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push if changed
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "substack-reviews[bot]"
+          git config user.email "substack-reviews[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Reviews: add new Honest and Unpopular Reviews from Substack"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 15
+          done
+          exit 1
+
+      - name: Trigger Pages deploy
+        if: steps.sync.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # A push made with the workflow token does not start pages.yml.
+          if [ -f .github/workflows/pages.yml ]; then
+            gh workflow run pages.yml --ref main || echo "could not start pages.yml"
+          fi
