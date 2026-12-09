@@ -51,6 +51,12 @@ def nkey(t):
     return re.sub(r"[^a-z0-9]+", " ", t).strip()
 
 
+def review_page_path(n, title):
+    """Static review page. The slug keeps his title, punctuation stripped."""
+    slug_ = re.sub(r"[^a-z0-9]+", "-", fold(title)).strip("-")
+    return f"/reviews/no-{n}-{slug_}.html"
+
+
 # Gameye facts copied onto each shelf game, with the value a game gets when
 # game_facts.json has nothing for it. A blank string means Gameye has no value.
 FACT_DEFAULTS = {
@@ -140,7 +146,9 @@ def load_shelf():
         g["genre"] = genres.get(title + "|" + cur["name"])
         k = nkey(title)
         g["nkey"] = k
-        g["review"] = reviewed.get(k)            # [number, score]
+        # A title on two consoles (Ocarina of Time on N64 and Switch 2) keeps
+        # a system key so the two reviews don't share one score.
+        g["review"] = reviewed.get(k + "|" + cur["name"]) or reviewed.get(k)
         g["ranks"] = ranked.get(k) or []         # [[list title, position], ...]
         g["video"] = videos.get(k + "|" + cur["name"])
         g["released"] = released.get(k + "|" + cur["name"])

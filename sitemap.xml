@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/reviews.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -414,6 +414,528 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
+  <!-- review pages: written by tools/build_reviews.py -->
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-1-adventure-island.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/01-adventure-island.webp</image:loc>
+      <image:title>Adventure Island</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-2-adventures-of-dino-riki.html</loc>
+    <lastmod>2026-06-28</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/02-adventures-of-dino-riki.webp</image:loc>
+      <image:title>Adventures of Dino Riki</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-3-the-adventures-of-gilligan-s-island.html</loc>
+    <lastmod>2026-06-29</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/03-the-adventures-of-gilligan-s-island.webp</image:loc>
+      <image:title>The Adventures of Gilligan's Island</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-4-batman-the-video-game.html</loc>
+    <lastmod>2026-06-30</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/04-batman-the-video-game.webp</image:loc>
+      <image:title>Batman: The Video Game</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-5-the-legend-of-zelda.html</loc>
+    <lastmod>2026-07-01</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/05-the-legend-of-zelda.webp</image:loc>
+      <image:title>The Legend of Zelda</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-6-mega-man-2.html</loc>
+    <lastmod>2026-07-02</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/06-mega-man-2.webp</image:loc>
+      <image:title>Mega Man 2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-7-r-c-pro-am.html</loc>
+    <lastmod>2026-07-13</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/07-r-c-pro-am.webp</image:loc>
+      <image:title>R.C. Pro-Am</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-8-bill-ted-s-excellent-video-game-adventure.html</loc>
+    <lastmod>2026-07-14</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/08-bill-ted-s-excellent-video-game-adventure.webp</image:loc>
+      <image:title>Bill &amp; Ted's Excellent Video Game Adventure</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-9-predator.html</loc>
+    <lastmod>2026-07-15</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/09-predator.webp</image:loc>
+      <image:title>Predator</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-10-super-mario-world-2-yoshi-s-island.html</loc>
+    <lastmod>2026-08-02</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/10-super-mario-world-2-yoshi-s-island.webp</image:loc>
+      <image:title>Super Mario World 2: Yoshi's Island</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html</loc>
+    <lastmod>2026-08-04</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp</image:loc>
+      <image:title>The Legend of Zelda: Ocarina of Time</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-12-super-mario-kart.html</loc>
+    <lastmod>2026-08-05</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/12-super-mario-kart.webp</image:loc>
+      <image:title>Super Mario Kart</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-13-metroid-prime.html</loc>
+    <lastmod>2026-08-06</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/13-metroid-prime.webp</image:loc>
+      <image:title>Metroid Prime</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-14-mvp-baseball-2005.html</loc>
+    <lastmod>2026-08-07</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/14-mvp-baseball-2005.webp</image:loc>
+      <image:title>MVP Baseball 2005</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-15-final-fantasy-vii.html</loc>
+    <lastmod>2026-08-08</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/15-final-fantasy-vii.webp</image:loc>
+      <image:title>Final Fantasy VII</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-16-zelda-ii-the-adventure-of-link.html</loc>
+    <lastmod>2026-08-10</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/16-zelda-ii-the-adventure-of-link.webp</image:loc>
+      <image:title>Zelda II: The Adventure of Link</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-17-wave-race-64.html</loc>
+    <lastmod>2026-08-11</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/17-wave-race-64.webp</image:loc>
+      <image:title>Wave Race 64</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-18-super-mario-64.html</loc>
+    <lastmod>2026-08-12</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/18-super-mario-64.webp</image:loc>
+      <image:title>Super Mario 64</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-19-super-mario-world.html</loc>
+    <lastmod>2026-08-13</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/19-super-mario-world.webp</image:loc>
+      <image:title>Super Mario World</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-20-mega-man-legends.html</loc>
+    <lastmod>2026-08-14</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/20-mega-man-legends.webp</image:loc>
+      <image:title>Mega Man Legends</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-21-gran-turismo.html</loc>
+    <lastmod>2026-08-17</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/21-gran-turismo.webp</image:loc>
+      <image:title>Gran Turismo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-22-captain-america-and-the-avengers.html</loc>
+    <lastmod>2026-08-20</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/22-captain-america-and-the-avengers.webp</image:loc>
+      <image:title>Captain America and the Avengers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-23-mario-kart-64.html</loc>
+    <lastmod>2026-08-21</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/23-mario-kart-64.webp</image:loc>
+      <image:title>Mario Kart 64</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-24-paperboy.html</loc>
+    <lastmod>2026-08-23</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/24-paperboy.webp</image:loc>
+      <image:title>Paperboy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-25-galaga-demons-of-death.html</loc>
+    <lastmod>2026-08-24</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/25-galaga-demons-of-death.webp</image:loc>
+      <image:title>Galaga: Demons of Death</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-26-goldeneye-007.html</loc>
+    <lastmod>2026-08-25</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/26-goldeneye-007.webp</image:loc>
+      <image:title>GoldenEye 007</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-27-popeye.html</loc>
+    <lastmod>2026-08-26</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/27-popeye.webp</image:loc>
+      <image:title>Popeye</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-28-gun.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/28-gun.webp</image:loc>
+      <image:title>Gun</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-29-metal-gear-solid.html</loc>
+    <lastmod>2026-08-28</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/29-metal-gear-solid.webp</image:loc>
+      <image:title>Metal Gear Solid</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-30-killer-instinct.html</loc>
+    <lastmod>2026-08-30</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/30-killer-instinct.webp</image:loc>
+      <image:title>Killer Instinct</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-31-sega-dreamcast.html</loc>
+    <lastmod>2026-08-31</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/31-sega-dreamcast.webp</image:loc>
+      <image:title>Sega Dreamcast</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-32-star-fox-adventures.html</loc>
+    <lastmod>2026-09-01</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/32-star-fox-adventures.webp</image:loc>
+      <image:title>Star Fox Adventures</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-33-star-wars-episode-i-racer.html</loc>
+    <lastmod>2026-09-02</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/33-star-wars-episode-i-racer.webp</image:loc>
+      <image:title>Star Wars Episode I: Racer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-34-metal-gear-solid-4-guns-of-the-patriots.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/34-metal-gear-solid-4-guns-of-the-patriots.webp</image:loc>
+      <image:title>Metal Gear Solid 4: Guns of the Patriots</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-35-007-tomorrow-never-dies.html</loc>
+    <lastmod>2026-09-04</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/35-007-tomorrow-never-dies.webp</image:loc>
+      <image:title>007 Tomorrow Never Dies</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-36-tetris.html</loc>
+    <lastmod>2026-09-05</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/36-tetris.webp</image:loc>
+      <image:title>Tetris</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-37-x-men-legends.html</loc>
+    <lastmod>2026-09-06</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/37-x-men-legends.webp</image:loc>
+      <image:title>X-Men Legends</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-38-x-men-origins-wolverine.html</loc>
+    <lastmod>2026-09-07</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/38-x-men-origins-wolverine.webp</image:loc>
+      <image:title>X-Men Origins: Wolverine</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-39-the-legend-of-zelda-majora-s-mask.html</loc>
+    <lastmod>2026-09-08</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/39-the-legend-of-zelda-majora-s-mask.webp</image:loc>
+      <image:title>The Legend of Zelda: Majora's Mask</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-40-sony-playstation.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/40-sony-playstation.webp</image:loc>
+      <image:title>Sony PlayStation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-41-halo-reach.html</loc>
+    <lastmod>2026-09-14</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/41-halo-reach.webp</image:loc>
+      <image:title>Halo: Reach</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-42-diddy-kong-racing.html</loc>
+    <lastmod>2026-09-15</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/42-diddy-kong-racing.webp</image:loc>
+      <image:title>Diddy Kong Racing</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-43-perfect-dark.html</loc>
+    <lastmod>2026-09-16</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/43-perfect-dark.webp</image:loc>
+      <image:title>Perfect Dark</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-44-streets-of-rage-2.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/44-streets-of-rage-2.webp</image:loc>
+      <image:title>Streets of Rage 2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-45-star-fox.html</loc>
+    <lastmod>2026-09-18</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/45-star-fox.webp</image:loc>
+      <image:title>Star Fox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-46-halo-combat-evolved.html</loc>
+    <lastmod>2026-09-21</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/46-halo-combat-evolved.webp</image:loc>
+      <image:title>Halo: Combat Evolved</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-47-mario-kart-double-dash.html</loc>
+    <lastmod>2026-09-22</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/47-mario-kart-double-dash.webp</image:loc>
+      <image:title>Mario Kart: Double Dash!!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-48-super-mario-bros-2.html</loc>
+    <lastmod>2026-09-23</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/48-super-mario-bros-2.webp</image:loc>
+      <image:title>Super Mario Bros. 2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-49-batman-returns.html</loc>
+    <lastmod>2026-09-24</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/49-batman-returns.webp</image:loc>
+      <image:title>Batman Returns</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-50-street-fighter-ii-turbo.html</loc>
+    <lastmod>2026-09-25</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/50-street-fighter-ii-turbo.webp</image:loc>
+      <image:title>Street Fighter II Turbo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-51-pilotwings-64.html</loc>
+    <lastmod>2026-09-26</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/51-pilotwings-64.webp</image:loc>
+      <image:title>Pilotwings 64</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-52-gears-of-war.html</loc>
+    <lastmod>2026-09-28</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/52-gears-of-war.webp</image:loc>
+      <image:title>Gears of War</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-53-nintendo-64.html</loc>
+    <lastmod>2026-09-29</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/53-nintendo-64.webp</image:loc>
+      <image:title>Nintendo 64</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-54-contra.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/54-contra.webp</image:loc>
+      <image:title>Contra</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-55-fable-ii.html</loc>
+    <lastmod>2026-10-04</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/55-fable-ii.webp</image:loc>
+      <image:title>Fable II</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-56-teenage-mutant-ninja-turtles-tournament-fighters.html</loc>
+    <lastmod>2026-10-05</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/56-teenage-mutant-ninja-turtles-tournament-fighters.webp</image:loc>
+      <image:title>Teenage Mutant Ninja Turtles: Tournament Fighters</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-57-michael-jordan-chaos-in-the-windy-city.html</loc>
+    <lastmod>2026-10-06</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/57-michael-jordan-chaos-in-the-windy-city.webp</image:loc>
+      <image:title>Michael Jordan: Chaos in the Windy City</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-58-disney-epic-mickey-rebrushed.html</loc>
+    <lastmod>2026-10-08</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/58-disney-epic-mickey-rebrushed.webp</image:loc>
+      <image:title>Disney Epic Mickey: Rebrushed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-59-max-payne-3.html</loc>
+    <lastmod>2026-10-25</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/59-max-payne-3.webp</image:loc>
+      <image:title>Max Payne 3</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-60-sony-playstation-2.html</loc>
+    <lastmod>2026-10-26</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/60-sony-playstation-2.webp</image:loc>
+      <image:title>Sony PlayStation 2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-62-halo-2.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/62-halo-2.webp</image:loc>
+      <image:title>Halo 2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-64-legend-of-zelda-ocarina-of-time.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/64-legend-of-zelda-ocarina-of-time.webp</image:loc>
+      <image:title>Legend of Zelda: Ocarina of Time</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-65-lego-batman-legacy-of-the-dark-knight.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/65-lego-batman-legacy-of-the-dark-knight.webp</image:loc>
+      <image:title>LEGO Batman: Legacy of the Dark Knight</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-66-resident-evil-requiem.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/66-resident-evil-requiem.webp</image:loc>
+      <image:title>Resident Evil Requiem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-67-clive-barker-s-hellraiser-revival.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/67-clive-barker-s-hellraiser-revival.webp</image:loc>
+      <image:title>Clive Barker's Hellraiser: Revival</image:title>
+    </image:image>
+  </url>
+  <!-- /review pages -->
   <!-- game pages: written by tools/build_game_pages.py -->
   <url>
     <loc>https://thenostalgiapro.com/console/arcade1up.html</loc>
@@ -529,7 +1051,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/xbox-series-x-s.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/xbox.html</loc>
@@ -1934,7 +2456,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/game/clive-barker-s-hellraiser-revival-xbox-series-x-s.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image>
       <image:loc>https://thenostalgiapro.com/images/clive-barker-s-hellraiser-revival-xbox-series-x-s.webp</image:loc>
       <image:title>Clive Barker's Hellraiser: Revival, my sealed Xbox Series X/S copy</image:title>
@@ -3337,7 +3859,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/game/halo-2-xbox.html</loc>
-    <lastmod>2026-05-29</lastmod>
+    <lastmod>2026-11-09</lastmod>
     <image:image>
       <image:loc>https://thenostalgiapro.com/images/halo-2-xbox.webp</image:loc>
       <image:title>Halo 2, my complete-in-box Xbox copy</image:title>
@@ -3986,7 +4508,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/game/legend-of-zelda-ocarina-of-time-nintendo-switch-2.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <image:image>
       <image:loc>https://thenostalgiapro.com/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp</image:loc>
       <image:title>Legend of Zelda: Ocarina of Time, my Nintendo Switch 2 copy</image:title>
@@ -4009,7 +4531,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/game/lego-batman-legacy-of-the-dark-knight-xbox-series-x-s.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <image:image>
       <image:loc>https://thenostalgiapro.com/images/lego-batman-legacy-of-the-dark-knight-xbox-series-x-s.webp</image:loc>
       <image:title>LEGO Batman: Legacy of the Dark Knight, my complete-in-box Xbox Series X/S copy</image:title>
@@ -5810,7 +6332,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/game/resident-evil-requiem-xbox-series-x-s.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <image:image>
       <image:loc>https://thenostalgiapro.com/images/resident-evil-requiem-xbox-series-x-s.webp</image:loc>
       <image:title>Resident Evil Requiem, my sealed Xbox Series X/S copy</image:title>
@@ -8286,7 +8808,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/games/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <!-- end game pages -->
 </urlset>

@@ -200,8 +200,14 @@ def item(r, colors, onlists):
     rating = (f'<span class="rating {band(v)}">{fmt_score(v)}/5</span>' if v is not None
               else '<span class="rating rnone">no score</span>')
     url = r.get("url")
-    links = ([f'<a class="onx" href="{esc(url)}" target="_blank" rel="noopener">Read on X &#x2197;</a>'] if url
-             else ['<span class="offx">Not on X</span>'])
+    links = [f'<a href="{esc(sd.review_page_path(r["n"], r["title"]))}">Review page</a>']
+    if url:
+        links.append(f'<a class="onx" href="{esc(url)}" target="_blank" rel="noopener">Read on X &#x2197;</a>')
+    sub = r.get("substack_url")
+    if sub:
+        links.append(f'<a href="{esc(sub)}" target="_blank" rel="noopener">Read on Substack &#x2197;</a>')
+    if not url and not sub:
+        links.append('<span class="offx">Not on X</span>')
     many = len(r["shelf"]) > 1
     for s in r["shelf"]:
         label = f'Game page: {s["title"]} ({s["system"]})' if many else "Game page"
@@ -229,16 +235,209 @@ def item(r, colors, onlists):
             f'</details></li>\n')
 
 
-def sync_index(revs):
-    """REVIEWED in index.html: shelf nkey -> [number, score], for the shelf rows."""
-    rv = {}
+PAGE_CSS = """  .dek{color:var(--dim);font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;margin:12px 0 0}
+  .review{margin:22px 0 0;max-width:68ch}
+  .review p{margin:0 0 1em;font-size:17px;line-height:1.65}
+  .shot{margin:22px 0 0;max-width:360px}
+  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#0a0c11}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+  .links a{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
+    border:1px solid var(--line);border-radius:2px;padding:6px 10px}
+  .links a:hover,.links a:focus-visible{border-color:var(--hot);color:var(--hot);outline:none}
+"""
+
+SITEMAP_START = "  <!-- review pages: written by tools/build_reviews.py -->\n"
+SITEMAP_END = "  <!-- /review pages -->\n"
+
+
+def xml(s):
+    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def page_heading(r):
+    """Visible title, without the site name. Score is 4/5, not 4.0/5."""
+    plat = " / ".join(r["systems"])
+    bit = f"{r['title']} ({plat})" if plat else r["title"]
+    score = fmt_score(r["score"])
+    if score is not None:
+        return f"{bit} Review - {score}/5"
+    return f"{bit} Review"
+
+
+def html_title(r):
+    return page_heading(r) + " | The Nostalgia Pro"
+
+
+def meta_desc(text):
+    """The first sentence of the review itself, for the meta description."""
+    lines = []
+    for ln in text.splitlines():
+        ln = ln.strip()
+        if not ln or ln.lower().startswith("honest and unpopular reviews"):
+            continue
+        lines.append(ln)
+    if lines and "." not in lines[0] and len(lines[0]) < 90:
+        lines = lines[1:]
+    blob = " ".join(lines)
+    m = re.match(r".+?[.!](?:\s|$)", blob)
+    sent = (m.group(0) if m else blob).strip()
+    if len(sent) > 180:
+        sent = sent[:177].rsplit(" ", 1)[0]
+    return sent
+
+
+def review_paragraphs(text):
+    parts = []
+    for chunk in re.split(r"\n\s*\n", text.strip()):
+        lines = [ln.strip() for ln in chunk.split("\n") if ln.strip()]
+        if not lines:
+            continue
+        parts.append("<p>" + "<br>\n".join(esc(ln) for ln in lines) + "</p>\n")
+    return "".join(parts)
+
+
+def review_jsonld(r):
+    url = sd.cfg.SITE_URL + sd.review_page_path(r["n"], r["title"])
+    plat = r["systems"][0] if r["systems"] else r["title"]
+    image = None
+    if r.get("image"):
+        image = sd.cfg.SITE_URL + "/" + r["image"]["src"].lstrip("/")
+    item = {"@type": "VideoGame", "name": r["title"], "gamePlatform": plat}
+    if image:
+        item["image"] = image
+    rev = {
+        "@context": "https://schema.org",
+        "@type": "Review",
+        "url": url,
+        "name": page_heading(r),
+        "datePublished": r["date"],
+        "author": {"@type": "Organization", "name": "The Nostalgia Pro"},
+        "itemReviewed": item,
+        "reviewBody": r["text"],
+    }
+    if r.get("score") is not None:
+        rev["reviewRating"] = {"@type": "Rating", "ratingValue": r["score"],
+                               "bestRating": 5, "worstRating": 1}
+    if image:
+        rev["image"] = image
+    raw = json.dumps(rev, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    return f'<script type="application/ld+json">\n{raw}\n</script>\n'
+
+
+def review_page(r):
+    path = sd.review_page_path(r["n"], r["title"])
+    image = None
+    if r.get("image"):
+        image = "/" + r["image"]["src"].lstrip("/")
+    doc = head(html_title(r), meta_desc(r["text"]), path, image, "760px", PAGE_CSS,
+               f"{r['title']}, the photo from the post")
+    doc = doc.replace("</head>\n", review_jsonld(r) + "</head>\n", 1)
+    h = [doc, "<body>\n", BODY_JS, '<div class="wrap">\n\n<header>\n  ', wordmark(), "\n"]
+    h.append(f"  <h1>{esc(page_heading(r))}</h1>\n")
+    plat = " / ".join(r["systems"])
+    when = f'<time datetime="{r["date"]}">{nice_date(r["date"])}</time>'
+    bits = [esc(x) for x in (plat,) if x]
+    bits.append(when)
+    h.append(f'  <p class="dek">{" &middot; ".join(bits)}</p>\n')
+    h.append(nav("/reviews.html"))
+    h.append("</header>\n\n")
+    if image:
+        im = r["image"]
+        h.append(f'<figure class="shot"><img src="{esc(image)}" width="{im["w"]}" height="{im["h"]}" '
+                 f'alt="{esc(r["title"])}, the photo from the post"></figure>\n')
+    h.append('<div class="review">\n')
+    h.append(review_paragraphs(r["text"]))
+    h.append("</div>\n")
+    links = [f'<a href="/reviews.html#r-{r["n"]}">All reviews</a>']
+    if r.get("url"):
+        links.append(f'<a href="{esc(r["url"])}" target="_blank" rel="noopener">Read on X</a>')
+    if r.get("substack_url"):
+        links.append(f'<a href="{esc(r["substack_url"])}" target="_blank" rel="noopener">Read on Substack</a>')
+    for s in r["shelf"]:
+        links.append(f'<a href="/game/{esc(s["slug"])}.html">{esc(s["title"])} on the shelf</a>')
+    if r["kind"] == "console" and r["systems"]:
+        links.append(f'<a href="/console/{sd.sys_id(r["systems"][0])}.html">{esc(r["systems"][0])} on the shelf</a>')
+    h.append('<p class="links">' + "".join(links) + "</p>\n")
+    h.append('\n</div>\n')
+    h.append(FOOT_JS)
+    return "".join(h)
+
+
+def write_review_pages(revs):
+    d = os.path.join(sd.ROOT, "reviews")
+    os.makedirs(d, exist_ok=True)
+    keep = set()
     for r in revs:
-        keys = {sd.nkey(s["title"]) for s in r["shelf"]} or {sd.nkey(r["title"])}
-        for k in sorted(keys):
-            rv[k] = [r["n"], r["score"]]
+        name = os.path.basename(sd.review_page_path(r["n"], r["title"]))
+        keep.add(name)
+        with open(os.path.join(d, name), "w", encoding="utf-8") as f:
+            f.write(review_page(r))
+    for fn in os.listdir(d):
+        if fn.startswith("no-") and fn.endswith(".html") and fn not in keep:
+            os.remove(os.path.join(d, fn))
+
+
+def sync_review_sitemap(revs):
+    """One sitemap URL per review page, lastmod = the day it was posted."""
+    p = os.path.join(sd.ROOT, "sitemap.xml")
+    src = open(p, encoding="utf-8").read()
+    newest = max(r["date"] for r in revs)
+    src2, n = re.subn(
+        r"(<loc>https://thenostalgiapro.com/reviews\.html</loc>\s*<lastmod>)[^<]+(</lastmod>)",
+        rf"\g<1>{newest}\2", src, count=1)
+    if n != 1:
+        raise SystemExit("sitemap is missing the reviews.html lastmod")
+    src = src2
+    rows = [SITEMAP_START]
+    for r in sorted(revs, key=lambda r: r["n"]):
+        loc = sd.cfg.SITE_URL + sd.review_page_path(r["n"], r["title"])
+        rows.append("  <url>\n")
+        rows.append(f"    <loc>{xml(loc)}</loc>\n")
+        rows.append(f"    <lastmod>{r['date']}</lastmod>\n")
+        if r.get("image"):
+            img = sd.cfg.SITE_URL + "/" + r["image"]["src"].lstrip("/")
+            rows.append("    <image:image>\n")
+            rows.append(f"      <image:loc>{xml(img)}</image:loc>\n")
+            rows.append(f"      <image:title>{xml(r['title'])}</image:title>\n")
+            rows.append("    </image:image>\n")
+        rows.append("  </url>\n")
+    rows.append(SITEMAP_END)
+    block = "".join(rows)
+    if SITEMAP_START in src:
+        src = re.sub(re.escape(SITEMAP_START) + r"[\s\S]*?" + re.escape(SITEMAP_END),
+                     lambda _m: block, src, count=1)
+    else:
+        marker = "  <!-- game pages: written by tools/build_game_pages.py -->"
+        if marker not in src:
+            raise SystemExit("sitemap is missing the game pages marker")
+        src = src.replace(marker, block + marker, 1)
+    with open(p, "w", encoding="utf-8") as f:
+        f.write(src)
+
+
+def sync_index(revs):
+    """REVIEWED in index.html: shelf nkey -> [number, score], for the shelf rows.
+
+    The same title on two consoles also gets "nkey|System" so each copy keeps
+    its own review. The bare title key is written only when every copy agrees.
+    """
+    rv = {}
+    by_title = {}
+    for r in revs:
+        if r["shelf"]:
+            for s in r["shelf"]:
+                k = sd.nkey(s["title"])
+                rv[k + "|" + s["system"]] = [r["n"], r["score"]]
+                by_title.setdefault(k, set()).add((r["n"], r["score"]))
+        else:
+            rv[sd.nkey(r["title"])] = [r["n"], r["score"]]
+    for k, sigs in by_title.items():
+        if len(sigs) == 1:
+            n, sc = next(iter(sigs))
+            rv[k] = [n, sc]
     p = os.path.join(sd.ROOT, "index.html")
     src = open(p, encoding="utf-8").read()
-    new = "const REVIEWED = " + json.dumps(rv, separators=(",", ":"), ensure_ascii=False) + ";"
+    new = "const REVIEWED = " + json.dumps(rv, separators=(",", ":"), ensure_ascii=False, sort_keys=True) + ";"
     src2 = re.sub(r"const REVIEWED = \{.*?\};", lambda m: new, src, count=1)
     if src2 != src:
         open(p, "w", encoding="utf-8").write(src2)
@@ -277,13 +476,13 @@ def build():
     fives = sum(1 for v in scored if v == 5)
     nums = [r["n"] for r in revs]
     gaps = [n for n in range(1, max(nums) + 1) if n not in nums]
-    desc = (f"My Honest and Unpopular Reviews from X, all {len(revs)} of them: the full review, "
+    desc = (f"My Honest and Unpopular Reviews, all {len(revs)} of them: the full review, "
             f"the score out of five, and a link to the post.")
     h = [head("The Nostalgia Pro | Honest and Unpopular Reviews", desc, "/reviews.html", None, "940px", CSS)]
     h.append('<body>\n' + BODY_JS + '<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
     h.append("  <h1>Honest and Unpopular Reviews</h1>\n")
-    h.append("  <p class=\"standfirst\">Every game I've reviewed on X, newest first. Open one to read the whole review, "
-             "or go to the post on X. Filter by console, or sort by number, rating or title.</p>\n")
+    h.append("  <p class=\"standfirst\">Every game I've reviewed, newest first. Open one to read the whole review, "
+             "or go to the post. Filter by console, or sort by number, rating or title.</p>\n")
     h.append(nav("/reviews.html"))
     h.append('  <div class="scores">\n'
              f'    <div class="score"><b>{len(revs)}</b><span>reviews</span></div>\n'
@@ -305,11 +504,13 @@ def build():
     for r in sorted(revs, key=lambda r: (r["date"], r.get("time") or ""), reverse=True):
         h.append(item(r, colors, onlists))
     h.append('</ol>\n<p class="empty" id="empty" hidden>Nothing reviewed on that one yet.</p>\n\n')
-    h.append('<p class="note">Each review is copied word for word from my post on X. Scores are out of five.</p>\n\n</div>\n')
+    h.append('<p class="note">Each review is copied word for word from my post. Scores are out of five.</p>\n\n</div>\n')
     h.append(JS)
     h.append(FOOT_JS)
     with open(os.path.join(sd.ROOT, "reviews.html"), "w", encoding="utf-8") as f:
         f.write("".join(h))
+    write_review_pages(revs)
+    sync_review_sitemap(revs)
     sync_index(revs)
     sync_lists(revs)
     add_to_sitemap("/reviews.html")

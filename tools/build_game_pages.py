@@ -591,7 +591,7 @@ def review_for(reviews, matcher):
     out = {}
     for n, t, s, v, slugs, url in reviews:
         for sl in slugs:
-            out[sl] = (n, v, url)
+            out[sl] = (n, v, url, t)
     return out
 
 
@@ -808,7 +808,8 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         h.append(f'      <li><b>RELEASED</b><span>{rel}</span></li>\n')
     h.append(fact_rows(g))
     if score and review:
-        h.append(f'      <li><b>MY REVIEW</b><span><a href="/reviews.html#r-{review[0]}" style="color:inherit">'
+        href = sd.review_page_path(review[0], review[3])
+        h.append(f'      <li><b>MY REVIEW</b><span><a href="{esc(href)}" style="color:inherit">'
                  f'{format_score(score)} out of 5 &middot; Honest and Unpopular Reviews No. {review[0]}</a></span></li>\n')
     elif score:
         h.append(f'      <li><b>MY REVIEW</b><span>{format_score(score)} out of 5</span></li>\n')
@@ -818,10 +819,10 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         h.append(f'      <a href="{esc(video["watch"])}" target="_blank" rel="noopener">{link}</a>\n')
     h.append(f'      <a href="/?find={esc(_q(g["title"]))}">Find it on the shelf</a>\n')
     if score and review:
+        href = sd.review_page_path(review[0], review[3])
+        h.append(f'      <a href="{esc(href)}">Read my review</a>\n')
         if review[2]:
-            h.append(f'      <a href="{esc(review[2])}" target="_blank" rel="noopener">Read my review on X</a>\n')
-        else:   # not on X: the review lives on reviews.html
-            h.append(f'      <a href="/reviews.html#r-{review[0]}">Read my review</a>\n')
+            h.append(f'      <a href="{esc(review[2])}" target="_blank" rel="noopener">Read it on X</a>\n')
     h.append(f'      <a href="https://en.wikipedia.org/w/index.php?search={_q(g["title"] + " video game")}" target="_blank" rel="noopener">Look it up on Wikipedia</a>\n')
     h.append('    </div>\n  </div>\n</div>\n')
     if quotes:
@@ -836,7 +837,7 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         h.append(rank_rows(overrated))
         if score and review:
             h.append(rank_rows([{"place": f"No. {review[0]}", "title": "Honest and Unpopular Reviews",
-                                 "href": f"/reviews.html#r-{review[0]}", "x": review[2]}]))
+                                 "href": sd.review_page_path(review[0], review[3]), "x": review[2]}]))
         h.append('</ul>\n')
     if mentions:
         h.append('\n<h2 class="barlabel">ON MY LISTS</h2>\n<ul class="mentions">\n')
@@ -1236,6 +1237,11 @@ def main():
         score = (row.get("review_score") or "").strip() if row else ""
         if score and row and (row.get("hold_note") or "").strip():
             score = ""
+        # The numbered review is the score. The sheet can be empty or stale
+        # (the Switch 2 Ocarina row still said 4 after No. 64 gave it a 5).
+        held = bool(row and (row.get("hold_note") or "").strip())
+        if rec and rec.get("score") is not None and not held:
+            score = rec["score"]
         pack = {"video": video, "quotes": quotes, "score": score or None, "review_rec": rec,
                 "hold": bool(row and (row.get("hold_note") or "").strip()), "all_games": games}
         packs[g["slug"]] = pack
