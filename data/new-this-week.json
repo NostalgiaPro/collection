@@ -8,6 +8,15 @@
   ],
   "items": [
     {
+      "type": "site",
+      "category": "movie",
+      "title": "Planes, Trains and Automobiles [Steelbook]",
+      "text": "New on the movie shelf. Sealed 4K Ultra HD.",
+      "url": "/movies.html",
+      "image": "/images/planes-trains-and-automobiles-steelbook-4k-ultra-hd.webp",
+      "date": "2026-12-08"
+    },
+    {
       "type": "x",
       "title": "Here are my top 5 XBOX 360 games I own. Pretty sure most of you will disagree with my",
       "text": "Here are my top 5 XBOX 360 games I own. Pretty sure most of you will disagree with my number one. I'll say this, number one is one of my most played multiplayer games of all time.",
@@ -70,6 +79,14 @@
       "url": "https://nostalgiapro.substack.com/p/reviews-and-rankings-nov-30-to-dec",
       "image": "",
       "date": "2026-12-07"
+    },
+    {
+      "type": "site",
+      "title": "John Carpenter's Toxic Commando",
+      "text": "New on the Xbox Series X shelf.",
+      "url": "/game/john-carpenter-s-toxic-commando-xbox-series-x-s.html",
+      "image": "/images/john-carpenter-s-toxic-commando-xbox-series-x-s.webp",
+      "date": "2026-12-06"
     },
     {
       "type": "site",
@@ -769,7 +786,7 @@
     {
       "type": "x",
       "title": "2 more Switch games added",
-      "text": "2 more Switch games have been added to the collection. Picked up Kirby Air Riders and the Super Mario Galaxy 1 and 2 bundle. 7 new games acquired in the last 3 days, bringing my total physical owned game count to 861.",
+      "text": "2 more Switch games have been added to the collection. Picked up Kirby Air Riders and the Super Mario Galaxy 1 and 2 bundle. 7 new games acquired in the last 3 days, bringing my total physical owned game count to 864.",
       "url": "https://x.com/NostalgiaPro/status/2125705594363650156",
       "image": "",
       "date": "2026-11-25"

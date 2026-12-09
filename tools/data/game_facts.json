@@ -12087,5 +12087,18 @@
       "region": "United States of America",
       "region_abbr": "USA"
     }
+,
+    "john-carpenter-s-toxic-commando-xbox-series-x-s": {
+      "title": "John Carpenter's Toxic Commando",
+      "system": "Xbox Series X/S",
+      "nkey": "john carpenter s toxic commando",
+      "publisher": "Focus Entertainment",
+      "developer": "Saber Interactive",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
+    }
   }
 }
