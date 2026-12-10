@@ -101,6 +101,15 @@ CSS = """  .scores{display:flex;flex-wrap:wrap;margin:24px 0 0;border:2px solid 
     .body{grid-template-columns:1fr;padding:2px 14px 16px 14px;gap:14px}
     .body figure{order:-1;max-width:220px}
   }
+  /* "Shop the merch" strip at the bottom of the page body. */
+  .shopstrip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 18px;
+    margin:36px 0 0;padding:18px 20px;background:var(--bg2);border:1px solid var(--line);border-left:6px solid var(--hot);border-radius:2px}
+  .shopstrip p{margin:0;font-family:"Righteous",sans-serif;font-size:18px;letter-spacing:.04em;line-height:1.3}
+  .shopstrip small{display:block;margin-top:4px;font-family:"Titillium Web",system-ui,sans-serif;font-weight:400;
+    font-size:14px;letter-spacing:0;color:var(--dim)}
+  .shopstrip a{display:inline-block;font-family:"Righteous",sans-serif;font-size:14px;letter-spacing:.06em;
+    color:#F6E1C6;background:var(--hot);border:2px solid var(--hot);border-radius:2px;padding:10px 18px;text-decoration:none}
+  .shopstrip a:hover,.shopstrip a:focus-visible{filter:brightness(1.15);outline:2px solid var(--text);outline-offset:2px}
 """
 
 JS = """<script>
@@ -244,6 +253,15 @@ PAGE_CSS = """  .dek{color:var(--dim);font-family:"Righteous",sans-serif;font-si
   .links a{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
     border:1px solid var(--line);border-radius:2px;padding:6px 10px}
   .links a:hover,.links a:focus-visible{border-color:var(--hot);color:var(--hot);outline:none}
+  /* "Shop the merch" strip at the bottom of the page body. */
+  .shopstrip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 18px;
+    margin:36px 0 0;padding:18px 20px;background:var(--bg2);border:1px solid var(--line);border-left:6px solid var(--hot);border-radius:2px}
+  .shopstrip p{margin:0;font-family:"Righteous",sans-serif;font-size:18px;letter-spacing:.04em;line-height:1.3}
+  .shopstrip small{display:block;margin-top:4px;font-family:"Titillium Web",system-ui,sans-serif;font-weight:400;
+    font-size:14px;letter-spacing:0;color:var(--dim)}
+  .shopstrip a{display:inline-block;font-family:"Righteous",sans-serif;font-size:14px;letter-spacing:.06em;
+    color:#F6E1C6;background:var(--hot);border:2px solid var(--hot);border-radius:2px;padding:10px 18px;text-decoration:none}
+  .shopstrip a:hover,.shopstrip a:focus-visible{filter:brightness(1.15);outline:2px solid var(--text);outline-offset:2px}
 """
 
 SITEMAP_START = "  <!-- review pages: written by tools/build_reviews.py -->\n"
@@ -324,6 +342,14 @@ def review_jsonld(r):
     return f'<script type="application/ld+json">\n{raw}\n</script>\n'
 
 
+def shop_strip():
+    """A visible merch strip for the bottom of the page body."""
+    return ('<aside class="shopstrip" aria-label="Merch">\n'
+            '  <p>Shop the merch<small>Tees, hats, caps and desk stuff.</small></p>\n'
+            f'  <a href="{esc(sd.cfg.MERCH_URL)}" target="_blank" rel="noopener">Shop the merch &rarr;</a>\n'
+            '</aside>\n')
+
+
 def review_page(r):
     path = sd.review_page_path(r["n"], r["title"])
     image = None
@@ -358,6 +384,7 @@ def review_page(r):
     if r["kind"] == "console" and r["systems"]:
         links.append(f'<a href="/console/{sd.sys_id(r["systems"][0])}.html">{esc(r["systems"][0])} on the shelf</a>')
     h.append('<p class="links">' + "".join(links) + "</p>\n")
+    h.append(shop_strip())
     h.append('\n</div>\n')
     h.append(FOOT_JS)
     return "".join(h)
@@ -504,7 +531,9 @@ def build():
     for r in sorted(revs, key=lambda r: (r["date"], r.get("time") or ""), reverse=True):
         h.append(item(r, colors, onlists))
     h.append('</ol>\n<p class="empty" id="empty" hidden>Nothing reviewed on that one yet.</p>\n\n')
-    h.append('<p class="note">Each review is copied word for word from my post. Scores are out of five.</p>\n\n</div>\n')
+    h.append('<p class="note">Each review is copied word for word from my post. Scores are out of five.</p>\n\n')
+    h.append(shop_strip())
+    h.append('</div>\n')
     h.append(JS)
     h.append(FOOT_JS)
     with open(os.path.join(sd.ROOT, "reviews.html"), "w", encoding="utf-8") as f:
