@@ -6873,6 +6873,30 @@
       "site_title": "God of War [PlayStation Hits]",
       "ge_title": "God of War [PlayStation Hits]",
       "ge_platform_id": 46
+    },
+    {
+      "uuid": "01a24efa-547b-7042-91fd-11efd0d4ef94",
+      "item_id": 186169,
+      "site_system": "Xbox Series X/S",
+      "site_title": "Gears of War: E-Day",
+      "ge_title": "Gears of War: E-Day",
+      "ge_platform_id": 106
+    },
+    {
+      "uuid": "01a25990-61e3-7674-8e68-6c835e964be3",
+      "item_id": 181099,
+      "site_system": "Xbox Series X/S",
+      "site_title": "John Carpenter's Toxic Commando",
+      "ge_title": "John Carpenter's Toxic Commando",
+      "ge_platform_id": 106
+    },
+    {
+      "uuid": "01a24efa-547f-710e-a2a1-af3277e24dfe",
+      "item_id": 191746,
+      "site_system": "Xbox Series X/S",
+      "site_title": "Star Wars: Galactic Racer",
+      "ge_title": "Star Wars: Galactic Racer",
+      "ge_platform_id": 106
     }
   ],
   "uuids": [
@@ -7734,7 +7758,10 @@
     "01a21134-c6e7-72f4-9401-1f5a89ca201f",
     "01a21a69-554d-772f-816a-7c0a6cd06765",
     "01a21a69-5551-71c5-9d6d-719da0a6c3c0",
-    "01a21e92-7584-7310-9708-d4fc62fdc458"
+    "01a21e92-7584-7310-9708-d4fc62fdc458",
+    "01a24efa-547b-7042-91fd-11efd0d4ef94",
+    "01a24efa-547f-710e-a2a1-af3277e24dfe",
+    "01a25990-61e3-7674-8e68-6c835e964be3"
   ],
   "item_ids": [
     37,
@@ -8589,13 +8616,16 @@
     173682,
     180180,
     180345,
+    181099,
     181765,
     184186,
     184310,
     185427,
+    186169,
     187185,
     191283,
-    191679
+    191679,
+    191746
   ],
   "variant_count": 4,
   "variants": [
@@ -8636,5 +8666,5 @@
       "kind": "variant"
     }
   ],
-  "updated_at": "2026-12-08T01:08:26Z"
+  "updated_at": "2026-12-10T02:13:34Z"
 }
