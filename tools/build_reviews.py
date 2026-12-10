@@ -286,6 +286,19 @@ def meta_desc(text):
     return sent
 
 
+def review_meta_desc(r):
+    """"<Game> (<console>) review, 4.5/5." then the review's own first sentence, under ~160 characters."""
+    plat = " / ".join(r["systems"])
+    score = fmt_score(r["score"])
+    lead = f"{r['title']}" + (f" ({plat})" if plat else "") + " review"
+    lead += f", {score}/5." if score is not None else "."
+    sent = meta_desc(r["text"])
+    room = 160 - len(lead) - 1
+    if len(sent) > room:
+        sent = sent[:max(room - 1, 0)].rsplit(" ", 1)[0].rstrip(",;:-") + "\u2026"
+    return (lead + " " + sent).strip()
+
+
 def review_paragraphs(text):
     parts = []
     for chunk in re.split(r"\n\s*\n", text.strip()):
@@ -329,7 +342,7 @@ def review_page(r):
     image = None
     if r.get("image"):
         image = "/" + r["image"]["src"].lstrip("/")
-    doc = head(html_title(r), meta_desc(r["text"]), path, image, "760px", PAGE_CSS,
+    doc = head(html_title(r), review_meta_desc(r), path, image, "760px", PAGE_CSS,
                f"{r['title']}, the photo from the post")
     doc = doc.replace("</head>\n", review_jsonld(r) + "</head>\n", 1)
     h = [doc, "<body>\n", BODY_JS, '<div class="wrap">\n\n<header>\n  ', wordmark(), "\n"]

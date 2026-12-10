@@ -130,12 +130,13 @@ def build_page(sysinfo, games, thread, matcher):
     name, sid, color = sysinfo["name"], sysinfo["id"], sysinfo["color"]
     n = len(games)
     h = []
-    desc = f"All {n} {name} games in my collection" + (", and my thread on the rest of the {0} library.".format(name) if thread else ".")
+    games_txt = "1 game" if n == 1 else f"{n} games"
+    desc = f"My {name} collection: {games_txt} I own, with the condition of each copy" + (", and my thread on the rest of the {0} library.".format(name) if thread else ".")
     # share picture: the console's best-ranked game that has a photo (else the site card)
     pick = sorted((g for g in games if sd.photo_for(g["slug"])),
                   key=lambda g: (min((r[1] for r in g.get("ranks") or [] if isinstance(r[1], int)), default=999), g["title"]))
     card = pick[0] if pick else None
-    h.append(head(f"{name} | The Nostalgia Pro", desc, f"/console/{sid}.html", sd.photo_for(card["slug"]) if card else None,
+    h.append(head(f"{name} Game Collection ({games_txt}) | The Nostalgia Pro", desc, f"/console/{sid}.html", sd.photo_for(card["slug"]) if card else None,
                   "980px", CSS + NAV_CSS + FOOT_CSS,
                   image_alt=f"{card['title']}, one of my {name} games" if card else None))
     h.append(f'<body style="--c:{color}">\n' + BODY_JS + f'<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
