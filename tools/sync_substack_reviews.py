@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
-"""Add new Honest and Unpopular Reviews from the Substack archive.
+"""Add new Honest and Unpopular Reviews from Substack.
 
     python3 tools/sync_substack_reviews.py
     python3 tools/sync_substack_reviews.py --dry-run
 
-Reads https://nostalgiapro.substack.com/api/v1/archive (paginated) and, for
-each post titled "Honest and Unpopular Reviews No. N" that is not already in
-tools/data/reviews.json, fetches the post, copies the review word for word,
-files it on the shelf console, and saves the game photo as a 600px .webp.
+Reads the public feed at https://nostalgiapro.substack.com/feed (title, link,
+date, and the post HTML). The archive JSON API is used only when the feed
+cannot be read, or a feed item has no body. Every request sends a browser
+User-Agent and Accept headers and is retried with backoff. If Substack blocks
+the client, the run logs a warning and exits without writing.
+
+For each post titled "Honest and Unpopular Reviews No. N" that is not already
+in tools/data/reviews.json, the review is copied word for word, filed on the
+shelf console, and the game photo is saved as a 600px .webp.
 
 Nothing is written until every new post has parsed. A post that is not a
 numbered review is skipped. A numbered review that is missing a game, a
@@ -29,17 +34,30 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sitedata as sd
 
+FEED = "https://nostalgiapro.substack.com/feed"
 ARCHIVE = "https://nostalgiapro.substack.com/api/v1/archive?sort=new&limit=20"
 POST = "https://nostalgiapro.substack.com/api/v1/posts/"
+# A normal desktop browser. Substack rejects the default Python user agent
+# and the JSON API from GitHub-hosted runner IPs.
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36")
+      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+ACCEPT_FEED = "application/rss+xml, application/xml, text/xml, */*;q=0.8"
+ACCEPT_JSON = "application/json, text/plain, */*"
+ACCEPT_IMAGE = "image/avif,image/webp,image/apng,image/*,*/*;q=0.8"
+CONTENT_TAG = "{http://purl.org/rss/1.0/modules/content/}encoded"
+# First try plus a couple of retries.
+ATTEMPTS = 3
 PHX = timezone(timedelta(hours=-7))
 TITLE_RE = re.compile(r"Honest and Unpopular Reviews No\.?\s*(\d+)\b", re.I)
 SCORE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:/|out of)\s*5", re.I)
@@ -98,16 +116,156 @@ class ParseError(Exception):
     pass
 
 
+class SubstackBlocked(Exception):
+    """Substack refused the client (403, or an HTML block page) after retries."""
+
+
+def _is_substack(url):
+    host = urllib.parse.urlparse(url).netloc.lower()
+    return host == "nostalgiapro.substack.com" or (
+        host.endswith(".substack.com") and "nostalgiapro" in host)
+
+
+def _block_page(data):
+    if not data:
+        return False
+    sample = data[:1500].lstrip().lower()
+    if sample.startswith((b"<?xml", b"<rss", b"{", b"[", b"\xff\xd8", b"\x89png")):
+        return False
+    if sample.startswith((b"<!doctype html", b"<html")):
+        return True
+    return b"cloudflare" in sample or b"access denied" in sample or b"just a moment" in sample
+
+
+def fetch(url, accept, timeout=40):
+    """GET url. Browser User-Agent and Accept on every try; backoff between tries."""
+    last = None
+    substack = _is_substack(url)
+    headers = {
+        "User-Agent": UA,
+        "Accept": accept,
+        "Accept-Language": "en-US,en;q=0.9",
+    }
+    for attempt in range(ATTEMPTS):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = r.read()
+            if substack and _block_page(data):
+                last = SubstackBlocked(f"block page from {url}")
+            else:
+                return data
+        except urllib.error.HTTPError as e:
+            try:
+                body = e.read()
+            finally:
+                e.close()
+            retryable = e.code in (401, 403, 429, 500, 502, 503, 504) or _block_page(body)
+            if substack and (e.code in (401, 403, 429) or _block_page(body)):
+                if e.code == 403:
+                    last = SubstackBlocked(f"HTTP 403 Forbidden from {url}")
+                else:
+                    last = SubstackBlocked(f"HTTP {e.code} from {url}")
+            elif retryable:
+                last = e
+            else:
+                raise
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            last = e
+        if attempt + 1 < ATTEMPTS:
+            delay = 2 * (attempt + 1)
+            print(f"warning: {last}; retrying in {delay}s", file=sys.stderr)
+            time.sleep(delay)
+    if isinstance(last, SubstackBlocked):
+        raise last
+    raise last
+
+
 def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return json.load(r)
+    return json.loads(fetch(url, ACCEPT_JSON, timeout=40).decode("utf-8"))
 
 
 def get_bytes(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    return fetch(url, ACCEPT_IMAGE, timeout=60)
+
+
+def _plain(s):
+    s = htmllib.unescape(s or "")
+    s = re.sub(r"<[^>]+>", "", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _rss_date(pub):
+    if not pub:
+        return None
+    try:
+        dt = parsedate_to_datetime(pub.strip())
+    except (TypeError, ValueError, IndexError):
+        return None
+    if dt is None:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00")
+
+
+def parse_feed(raw):
+    """Map RSS items onto the post dict build_record already reads."""
+    root = ET.fromstring(raw)
+    posts = []
+    seen = set()
+    for it in root.findall("./channel/item"):
+        link = (it.findtext("link") or "").strip()
+        guid = (it.findtext("guid") or link).strip()
+        if guid in seen:
+            continue
+        seen.add(guid)
+        slug = urllib.parse.unquote(urllib.parse.urlparse(link).path.rstrip("/").split("/")[-1])
+        posts.append({
+            "id": guid,
+            "title": _plain(it.findtext("title") or ""),
+            "subtitle": _plain(it.findtext("description") or ""),
+            "slug": slug,
+            "canonical_url": link,
+            "post_date": _rss_date(it.findtext("pubDate") or ""),
+            "body_html": it.findtext(CONTENT_TAG) or "",
+        })
+    return posts
+
+
+def full_post(post):
+    """Feed items already include the body. The post API fills anything missing."""
+    if post.get("body_html") and post.get("post_date") and post.get("title"):
+        return post
+    slug = post.get("slug")
+    if not slug:
+        raise ParseError("numbered review has no slug")
+    print(f"feed item {slug} has no body; using the archive API")
+    return get_json(POST + urllib.parse.quote(slug))
+
+
+def load_posts():
+    """Recent posts from the public feed, then the archive API if the feed fails."""
+    feed_err = None
+    try:
+        posts = parse_feed(fetch(FEED, ACCEPT_FEED, timeout=40))
+        if posts:
+            print(f"source: feed ({len(posts)} posts)")
+            return posts
+        feed_err = "feed had no posts"
+    except SubstackBlocked as e:
+        feed_err = str(e)
+    except (ET.ParseError, urllib.error.URLError, urllib.error.HTTPError,
+            TimeoutError, OSError, ValueError) as e:
+        feed_err = str(e)
+    print(f"warning: Substack feed was not usable ({feed_err}); trying the archive API",
+          file=sys.stderr)
+    try:
+        posts = archive_posts()
+    except SubstackBlocked as e:
+        raise SubstackBlocked(f"{feed_err}; archive API also blocked ({e})") from e
+    print(f"source: archive API ({len(posts)} posts)")
+    return posts
 
 
 def archive_posts():
@@ -421,7 +579,7 @@ def write_all(revs, new_records, blobs):
 
 def main():
     dry = "--dry-run" in sys.argv
-    posts = archive_posts()
+    posts = load_posts()
     numbered = []
     for p in posts:
         m = TITLE_RE.search(p.get("title") or "")
@@ -444,18 +602,18 @@ def main():
     print("adding " + ", ".join(f"No. {n}" for n in missing))
     systems, games = sd.load_shelf()
     overrides = load_overrides()
-    by_slug = {}
+    by_n = {}
     for p in posts:
         m = TITLE_RE.search(p.get("title") or "")
         if m and int(m.group(1)) in missing:
-            by_slug[int(m.group(1))] = p["slug"]
+            by_n[int(m.group(1))] = p
     prepared = []
     # Parse every new review before writing any of them.
     for n in missing:
-        slug = by_slug.get(n)
-        if not slug:
-            raise ParseError(f"No. {n} disappeared from the archive")
-        full = get_json(POST + slug)
+        post = by_n.get(n)
+        if not post:
+            raise ParseError(f"No. {n} disappeared from the Substack listing")
+        full = full_post(post)
         try:
             rec, blob = build_record(full, systems, games, overrides)
         except ParseError as e:
@@ -477,6 +635,10 @@ def main():
 if __name__ == "__main__":
     try:
         sys.exit(main())
+    except SubstackBlocked as e:
+        print(f"warning: Substack blocked the request ({e}). "
+              "Leaving every file unchanged.", file=sys.stderr)
+        sys.exit(0)
     except ParseError as e:
         print(f"error: {e}", file=sys.stderr)
         sys.exit(1)

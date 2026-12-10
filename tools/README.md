@@ -149,8 +149,10 @@ number, rating or title and a console filter. It also rewrites `REVIEWED` in
 after it.
 
 `sync_substack_reviews.py` fetches new "Honest and Unpopular Reviews No. N"
-posts from the Substack archive, appends them, and runs this builder. It
-writes nothing if a numbered post cannot be parsed. The daily workflow is
+posts from the Substack RSS feed (the archive API only if the feed cannot
+be read), appends them, and runs this builder. It writes nothing if a
+numbered post cannot be parsed, and if Substack blocks the request it logs
+a warning and exits without changing files. The scheduled workflow is
 `.github/workflows/substack-reviews.yml`.
 
 ## `build_digital.py`: digital games I've beaten

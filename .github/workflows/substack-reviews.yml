@@ -1,12 +1,16 @@
 name: Substack reviews
 
-# Adds new Honest and Unpopular Reviews from the Substack archive and
+# Adds new Honest and Unpopular Reviews from the Substack feed and
 # publishes one static page per review. Direct commit to main. A parse
 # failure exits before any file is written, so a bad post is not half-added.
+# If Substack blocks the client, the sync exits 0 and leaves files alone.
 on:
   schedule:
     # 1:15 AM America/Phoenix (no DST) = 08:15 UTC, after that day's posts.
     - cron: "15 8 * * *"
+    # GitHub often delays or drops that run, so try again later the same day.
+    - cron: "47 16 * * *"
+    - cron: "47 23 * * *"
   workflow_dispatch:
 
 permissions:
