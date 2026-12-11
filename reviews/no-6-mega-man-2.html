@@ -97,6 +97,15 @@
   .links a{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
     border:1px solid var(--line);border-radius:2px;padding:6px 10px}
   .links a:hover,.links a:focus-visible{border-color:var(--hot);color:var(--hot);outline:none}
+  /* "Shop the merch" strip at the bottom of the page body. */
+  .shopstrip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 18px;
+    margin:36px 0 0;padding:18px 20px;background:var(--bg2);border:1px solid var(--line);border-left:6px solid var(--hot);border-radius:2px}
+  .shopstrip p{margin:0;font-family:"Righteous",sans-serif;font-size:18px;letter-spacing:.04em;line-height:1.3}
+  .shopstrip small{display:block;margin-top:4px;font-family:"Titillium Web",system-ui,sans-serif;font-weight:400;
+    font-size:14px;letter-spacing:0;color:var(--dim)}
+  .shopstrip a{display:inline-block;font-family:"Righteous",sans-serif;font-size:14px;letter-spacing:.06em;
+    color:#F6E1C6;background:var(--hot);border:2px solid var(--hot);border-radius:2px;padding:10px 18px;text-decoration:none}
+  .shopstrip a:hover,.shopstrip a:focus-visible{filter:brightness(1.15);outline:2px solid var(--text);outline-offset:2px}
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
@@ -170,6 +179,10 @@ Mega Man 2 (NES)</p>
 <p>I rate this one a 3 out of 5.</p>
 </div>
 <p class="links"><a href="/reviews.html#r-6">All reviews</a><a href="https://x.com/NostalgiaPro/status/2072777099207954472" target="_blank" rel="noopener">Read on X</a><a href="/game/mega-man-2-nes.html">Mega Man 2 on the shelf</a></p>
+<aside class="shopstrip" aria-label="Merch">
+  <p>Shop the merch<small>Tees, hats, caps and desk stuff.</small></p>
+  <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop the merch &rarr;</a>
+</aside>
 
 </div>
 <script>
