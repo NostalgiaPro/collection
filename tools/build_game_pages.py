@@ -9,9 +9,10 @@ tools/data/x_posts.json. Publisher, developer, players, co-op and region come
 from tools/data/game_facts.json, and release dates missing from index.html
 come from tools/data/released_fills.json (both joined in sitedata.py). Safe
 to run again any time: it rewrites every page, deletes pages for games no
-longer on the shelf, and rewrites the game section of sitemap.xml. Run it
-after changing the shelf, ticking games beaten, adding a list, or adding
-posts."""
+longer on the shelf, and refreshes the console and A-to-Z section of
+sitemap.xml. Individual /game/ pages are noindex, follow and are not
+listed. Run it after changing the shelf, ticking games beaten, adding a
+list, or adding posts."""
 import csv, json, os, re, sys
 from datetime import date
 
@@ -140,6 +141,9 @@ YT_JS = """<script>
 # Preview and test trees. A robots meta of exactly "noindex", and never a sitemap URL.
 TEST_DIR = re.compile(r"(?:^|/)(?:[^/]*-test|preview)(?:/|$)")
 ROBOTS_META = '<meta name="robots" content="noindex">'
+# Shelf copies stay live and linked. They are thin pages (title, console,
+# condition), so they are not indexed and they are left out of the sitemap.
+GAME_ROBOTS = '<meta name="robots" content="noindex, follow">'
 
 
 VIDEO_DATES = os.path.join(sd.DATA, "video_dates.json")
@@ -777,6 +781,8 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         h[0] = h[0].replace("<head>\n", f'<head>\n<base href="{cfg.SITE_URL}/">\n', 1)
     if score:
         h[0] = h[0].replace('property="og:type" content="website"', 'property="og:type" content="article"', 1)
+    if 'name="robots"' not in h[0]:
+        h[0] = h[0].replace("<head>\n", "<head>\n" + GAME_ROBOTS + "\n", 1)
     h[0] = h[0].replace("</head>\n", structured_data(g, path, photo, desc, video, quotes, score, review_rec) + "</head>\n", 1)
     h.append(f'<body>\n' + BODY_JS + '<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
     h.append(nav(collapse=True))
@@ -886,7 +892,7 @@ def redirect_page(new_slug):
     dest = f"/game/{new_slug}.html"
     url = cfg.SITE_URL + dest
     return (
-        "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n"
+        "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n" + GAME_ROBOTS + "\n<meta charset=\"utf-8\">\n"
         "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
         f"<title>Redirect | The Nostalgia Pro</title>\n"
         f"<link rel=\"canonical\" href=\"{url}\">\n"
@@ -913,13 +919,14 @@ def existing_lastmods():
 
 
 def write_sitemap(entries):
-    """Rewrite the game section. lastmod is a real content date (take, video,
-    or review) when we have one, otherwise the date already in the sitemap.
-    Game URLs carry image entries, and matched videos carry video entries.
-    changefreq and priority are left off: Google ignores them.
-    The urlset declares the image and video namespaces.
+    """Rewrite the console and A-to-Z section between the game-pages markers.
+    Individual /game/ URLs are dropped: those pages are noindex, follow.
+    lastmod is a real content date when the caller has one, otherwise the
+    date already in the sitemap. changefreq and priority are left off.
+    The urlset declares the image and video namespaces (review pages use them).
     Test and preview URLs are dropped even if a caller passes one."""
     entries = [e for e in entries if not TEST_DIR.search(e["path"].lstrip("/"))]
+    entries = [e for e in entries if not e["path"].startswith("/game/")]
     p = os.path.join(sd.ROOT, "sitemap.xml")
     src = open(p, encoding="utf-8").read()
     src = re.sub(r"\n?" + re.escape(SITEMAP_START) + r"[\s\S]*?" + re.escape(SITEMAP_END) + r"\n?", "\n", src)
@@ -1108,21 +1115,29 @@ def ensure_test_noindex():
 
 
 def assert_sitemap(games):
-    """Every real game page is listed. Test and preview URLs are not.
-    Redirect stubs are not real game pages and stay out."""
+    """Individual /game/ pages stay out (they are noindex, follow).
+    Test and preview URLs stay out. Console pages and /games/ stay in.
+    Redirect stubs stay out. `games` is the shelf the pages were built from."""
     src = open(os.path.join(sd.ROOT, "sitemap.xml"), encoding="utf-8").read()
     locs = re.findall(r"<loc>([^<]+)</loc>", src)
     bad = []
+    game_locs = []
     for u in locs:
-        path = u.replace(cfg.SITE_URL, "", 1).lstrip("/")
-        if TEST_DIR.search(path):
+        path = u.replace(cfg.SITE_URL, "", 1)
+        if not path.startswith("/"):
+            path = "/" + path
+        if TEST_DIR.search(path.lstrip("/")):
             bad.append(u)
+        if path.startswith("/game/"):
+            game_locs.append(u)
     if bad:
         sys.exit("test or preview URL in sitemap.xml:\n" + "\n".join(bad[:20]))
-    have = set(locs)
-    missing = [g["slug"] for g in games if cfg.SITE_URL + "/game/" + g["slug"] + ".html" not in have]
-    if missing:
-        sys.exit(f"{len(missing)} real game pages missing from sitemap.xml, e.g. {missing[:5]}")
+    if game_locs:
+        sys.exit(f"{len(game_locs)} game pages still in sitemap.xml, e.g. {game_locs[:5]}")
+    if cfg.SITE_URL + "/games/" not in locs:
+        sys.exit("/games/ missing from sitemap.xml")
+    if not games:
+        sys.exit("sitemap check ran with no shelf games")
 
 
 def check_pages(games, packs):
@@ -1131,6 +1146,8 @@ def check_pages(games, packs):
     bad = []
     for g in games:
         html = open(os.path.join(OUT, g["slug"] + ".html"), encoding="utf-8").read()
+        if '<meta name="robots" content="noindex, follow">' not in html:
+            bad.append(f"{g['slug']} missing noindex, follow")
         c = (g.get("cond") or "").strip().lower()
         title = re.search(r"<title>(.*?)</title>", html).group(1)
         alt = re.search(r'class="photo"[^>]*alt="([^"]*)"', html)
@@ -1215,6 +1232,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     keep = set()
     packs = {}
+    game_lastmods = []
     stats = {"video": 0, "video_new": 0, "video_same": 0, "video_swapped": 0, "video_removed": 0,
              "takes": 0, "reviews": 0}
     skipped = {"fuzzy": [], "paraphrase": [], "hold": []}
@@ -1271,9 +1289,8 @@ def main():
         dates = content_dates(video, quotes, rec if pack["score"] else None, pack["score"])
         lastmod = pick_lastmod(dates, prior.get(path))
         by_system_dates.setdefault(g["system_id"], []).append(lastmod)
-        photo = sd.photo_for(g["slug"])
-        entries.append({"path": path, "lastmod": lastmod, "image": photo,
-                        "image_title": photo_alt(g) if photo else None, "video": video})
+        # Thin shelf pages stay linked from the site and out of the sitemap.
+        game_lastmods.append(lastmod)
     for old, new in REDIRECTS.items():
         name = old + ".html"
         keep.add(name)
@@ -1293,7 +1310,7 @@ def main():
             path = "/console/" + fn
             dates = [d for d in by_system_dates.get(sid, []) if d]
             entries.append({"path": path, "lastmod": max(dates) if dates else prior.get(path)})
-    game_dates = [e["lastmod"] for e in entries if e.get("lastmod")]
+    game_dates = [d for d in game_lastmods if d]
     entries.append({"path": "/games/", "lastmod": max(game_dates) if game_dates else prior.get("/games/")})
     entries.sort(key=lambda e: e["path"])
     write_sitemap(entries)
@@ -1303,6 +1320,7 @@ def main():
     reviewish_n = sum(1 for g in games if (packs[g["slug"]]["video"] or packs[g["slug"]]["quotes"]) and not packs[g["slug"]]["hold"])
     print(f"{reviewish_n} review-style pages (a verbatim take and/or a matched video)")
     print(f"{noindex_n} test or preview pages set to noindex")
+    print(f"{len(games)} game pages are noindex, follow and omitted from the sitemap")
     print(f"{len(games)} game pages, {sum(1 for g in games if posts.get(g['slug']) and not packs[g['slug']]['hold'])} with X posts, "
           f"{sum(1 for g in games if mentions.get(g['slug']))} on lists, {stats['reviews']} with Review markup, "
           f"{sum(1 for g in games if sd.photo_for(g['slug']))} with photos, "
