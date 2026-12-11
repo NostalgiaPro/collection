@@ -466,6 +466,8 @@ def build():
     h.append('<body>\n' + BODY_JS + '<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
     h.append("  <h1>Rankings</h1>\n")
     h.append("  <p class=\"standfirst\">Every ranking I've posted on X, word for word, with a link back to each post.</p>\n")
+    from build_best import rankings_links_html
+    h.append(rankings_links_html())
     h.append(nav("/rankings.html"))
     h.append("</header>\n\n")
     h.append('<nav class="jump" aria-label="Jump to a list">\n<p>JUMP TO</p>\n<ul>\n' + "\n".join(jump) + "\n</ul>\n</nav>\n\n")

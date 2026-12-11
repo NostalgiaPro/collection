@@ -10,7 +10,7 @@ import site_config as cfg
 import site_head
 
 NAV = [("/", "The shelf"), ("/digital.html", "Digital"), ("/reviews.html", "Reviews"), ("/lists.html", "Lists"),
-       ("/rankings.html", "Rankings"), ("/overrated.html", "Overrated"),
+       ("/rankings.html", "Rankings"), ("/best/", "Best games"), ("/overrated.html", "Overrated"),
        ("/rank.html", "Rank games"), ("/match.html", "Shelf vs. Mine"), ("/first.html", "Which Came First?"),
        ("/streaks.html", "Streaks &amp; badges"), ("/spines.html", "Spine shelf"), ("/tonight.html", "Play tonight"),
        ("/anniversaries.html", "Anniversaries"),
