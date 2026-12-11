@@ -401,6 +401,8 @@ a.score:hover::after,a.score:focus-visible::after{opacity:1}
   letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
 
 /* the board holds two rows: games (drawScores) on top, the other shelves under it */
+.hp-collect{--a:var(--hp-gold);margin:0 0 14px}
+.hp-counter .hp-collect + .hp-board{margin-top:0}
 .hp-board{position:relative;margin:48px 0 0;background:var(--hp-well);border:2px solid var(--line);border-top:3px solid var(--hot);
   border-radius:var(--hp-r);overflow:hidden;box-shadow:inset 0 14px 22px -14px rgba(0,0,0,.8)}
 .hp-board .scores,.ht .hp-board .scores{margin:0;background:none;border:0;border-radius:0;box-shadow:none}
@@ -1874,7 +1876,12 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     <!-- /latest headlines -->
 
     <!-- THE COUNTER: search, verdict, scoreboard, console grid. Same width as the game card. -->
-    <div class="hp-counter shopstats">
+    <div class="hp-counter shopstats" aria-labelledby="hpCollectH">
+    <div class="hp-collect">
+      <span class="hp-news-tag">The shelf</span>
+      <h2 class="hp-news-title" id="hpCollectH">My collection</h2>
+      <p class="hp-news-text">Everything on my shelf, by the numbers.</p>
+    </div>
     <div class="hp-board">
       <div class="scores" id="scores"></div>
       <!-- Other shelves. The numbers below are the 27 Nov 2026 snapshot and only a fallback:
