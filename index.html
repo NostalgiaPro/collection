@@ -246,6 +246,8 @@ a.ht-soc:visited{color:var(--text)}
 .hp-news-date{font-family:"Righteous",sans-serif;font-size:10px;line-height:1.4;letter-spacing:.08em;color:var(--dim)}
 .hp-news-utext{margin:0;font-size:14.5px;line-height:1.45;color:var(--dim)}
 .hp-news-utext b{color:var(--text);font-weight:600}
+.hp-news-utext a{color:var(--text);text-decoration:none}
+.hp-news-utext a:hover,.hp-news-utext a:focus-visible{color:var(--hot)}
 @supports (color:color-mix(in srgb,red,blue)){
   .hp-news-utext{color:color-mix(in srgb,var(--text) 72%,var(--dim))}
 }
@@ -1738,6 +1740,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
         <a href="#npGame">Game</a>
         <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
         <a href="#videos">Videos</a>
+        <a href="/news/">News</a>
         <div class="ht-tm ht-tm-a"><button type="button" class="ht-tmbtn" aria-expanded="false" aria-controls="htTmPanel"><svg class="ht-px" viewBox="0 0 8 7" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="0" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="0" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="1" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="5" y="1" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="2" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="6" y="2" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="4" y="3" width="1" height="1" fill="#ff4b3e" class="r"/><rect x="6" y="3" width="1" height="1" fill="#eceae2" class="w"/><rect x="0" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="6" y="4" width="1" height="1" fill="#eceae2" class="w"/><rect x="1" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="5" y="5" width="1" height="1" fill="#eceae2" class="w"/><rect x="2" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="3" y="6" width="1" height="1" fill="#eceae2" class="w"/><rect x="4" y="6" width="1" height="1" fill="#eceae2" class="w"/></svg><span>Time Machine</span><b class="ht-tmcur">Now</b></button><div class="ht-tmpanel" id="htTmPanel" hidden role="group" aria-label="Pick an era"></div></div>
       </nav>
       </details>
@@ -1816,6 +1819,58 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     <div id="verdict" role="status" aria-live="polite"></div>
     </div>
   </section>
+
+    <!-- latest headlines: written by tools/build_news.py -->
+    <section class="hp-news" id="hpHeadlines" aria-labelledby="hpNewsH">
+      <div class="hp-news-item">
+        <div class="hp-news-head">
+          <span class="hp-news-tag">Gaming news</span>
+          <h2 class="hp-news-title" id="hpNewsH">Latest Headlines</h2>
+          <p class="hp-news-text">The newest stories from the gaming outlets. Each headline links to the original article.</p>
+        </div>
+        <div class="hp-news-acts">
+          <a class="hp-news-cta" href="/news/">All gaming news <span aria-hidden="true">&#8599;</span></a>
+        </div>
+        <ul class="hp-news-updates" aria-label="Latest headlines">
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">Polygon</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:36:33Z">Dec 11, 9:36 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.polygon.com/hollow-knight-silksong-sea-of-sorrow-dlc-how-to-start/" rel="noopener noreferrer"><b>How to start the Silksong Sea of Sorrow DLC</b></a></p>
+        </li>
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">IGN</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:33:41Z">Dec 11, 9:33 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date" rel="noopener noreferrer"><b>Star Wars: Knights of the Old Republic Remake Dev Says It Hasn't Signed Any Xbox Game Pass Day One Deals Yet</b></a></p>
+        </li>
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">Polygon</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:32:28Z">Dec 11, 9:32 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.polygon.com/lord-of-the-rings-legolas-trailer-lotr-crystal-dynamics-middle-earth/" rel="noopener noreferrer"><b>'Lord of the Rings' Fans Are Officially Getting the Legolas Game They've Dreamed Of</b></a></p>
+        </li>
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">GameSpot</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:21:07Z">Dec 11, 9:21 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/" rel="noopener noreferrer"><b>The Duskbloods Is Getting Switch 2 Console, And It Looks Incredible</b></a></p>
+        </li>
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">GameSpot</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:11:19Z">Dec 11, 9:11 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.gamespot.com/articles/kingdom-hearts-4-teased-final-fantasys-return-before-vincent-rose-from-the-dead/" rel="noopener noreferrer"><b>Kingdom Hearts 4 Teased Final Fantasy’s Return Before Vincent Rose From The Dead</b></a></p>
+        </li>
+        </ul>
+      </div>
+    </section>
+    <!-- /latest headlines -->
 
     <!-- THE COUNTER: search, verdict, scoreboard, console grid. Same width as the game card. -->
     <div class="hp-counter shopstats">
@@ -2560,7 +2615,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
 
     <!-- SITE DIRECTORY -->
     <div class="sitenav o1-nav">
-      <details class="o1-group"><summary class="o1-lbl">Games</summary><div class="o1-links"><a class="shelflink o1-pill" href="/shelf.html">Virtual shelf</a><a class="shelflink o1-pill" href="/digital.html">Digital</a><a class="shelflink o1-pill" href="/consoles.html">Consoles</a><a class="shelflink o1-pill" href="/gaps.html">The gaps</a><a class="shelflink o1-pill" href="/stats.html">The numbers</a><a class="shelflink o1-pill" href="/match.html">Shelf vs. Mine</a><a class="shelflink o1-pill" href="/first.html">Which Came First?</a><a class="shelflink o1-pill" href="/streaks.html">Streaks &amp; badges</a><a class="shelflink o1-pill" href="/spines.html">Spine shelf</a><a class="shelflink o1-pill" href="/tonight.html">Play tonight</a></div></details>
+      <details class="o1-group"><summary class="o1-lbl">Games</summary><div class="o1-links"><a class="shelflink o1-pill" href="/news/">News</a><a class="shelflink o1-pill" href="/shelf.html">Virtual shelf</a><a class="shelflink o1-pill" href="/digital.html">Digital</a><a class="shelflink o1-pill" href="/consoles.html">Consoles</a><a class="shelflink o1-pill" href="/gaps.html">The gaps</a><a class="shelflink o1-pill" href="/stats.html">The numbers</a><a class="shelflink o1-pill" href="/match.html">Shelf vs. Mine</a><a class="shelflink o1-pill" href="/first.html">Which Came First?</a><a class="shelflink o1-pill" href="/streaks.html">Streaks &amp; badges</a><a class="shelflink o1-pill" href="/spines.html">Spine shelf</a><a class="shelflink o1-pill" href="/tonight.html">Play tonight</a></div></details>
       <details class="o1-group"><summary class="o1-lbl">Reviews &amp; lists</summary><div class="o1-links"><a class="shelflink o1-pill" href="/reviews.html">Reviews</a><a class="shelflink o1-pill" href="/lists.html">Lists</a><a class="shelflink o1-pill" href="/rankings.html">Rankings</a><a class="shelflink o1-pill" href="/overrated.html">Overrated</a><a class="shelflink o1-pill" href="/rank.html">Rank games</a></div></details>
       <details class="o1-group"><summary class="o1-lbl">Other shelves</summary><div class="o1-links"><a class="shelflink o1-pill" href="/movies.html">Movies</a><a class="shelflink o1-pill" href="/tv.html">TV</a><a class="shelflink o1-pill" href="/music.html">Music</a><a class="shelflink o1-pill" href="/boardgames.html">Board games</a><a class="shelflink o1-pill" href="/comics.html">Comics</a><a class="shelflink o1-pill" href="/books.html">Books</a><a class="shelflink o1-pill" href="/cards.html">Trading cards</a></div></details>
       <div class="o1-col">
@@ -2596,6 +2651,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
       <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
       <a class="applink" data-np-applink hidden href="https://play.google.com/store/apps/details?id=com.thenostalgiapro.shelf" target="_blank" rel="noopener">Get the Android app</a>
       <a class="applink" data-np-applink hidden href="https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360" target="_blank" rel="noopener">Get the iOS app</a>
+      <a href="/news/">News</a>
       <a href="/media.html">Partnerships</a>
     </div>
     <p class="introline"><a href="#" id="replayIntro" onclick="event.preventDefault();window.npIntro&&npIntro()">Replay intro</a></p>
