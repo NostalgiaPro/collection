@@ -39,21 +39,20 @@ python3 tools/build_game_pages.py
 
 Writes `game/<slug>.html` for every game on the shelf (`<slug>` is the same
 name the photo uses, e.g. `game/contra-nes.html`), `games/index.html` (every
-game, A to Z), and rewrites the game section of `sitemap.xml` (between the
-`game pages` comments; the rest of the sitemap is left alone). Pages for
-games that left the shelf are deleted.
+game, A to Z), and rewrites the console and A-to-Z section of `sitemap.xml`
+(between the `game pages` comments; the rest of the sitemap is left alone).
+Pages for games that left the shelf are deleted.
 
-`sitemap.xml`'s `<urlset>` declares `xmlns:image` and `xmlns:video`
-(`http://www.google.com/schemas/sitemap-image/1.1` and
-`http://www.google.com/schemas/sitemap-video/1.1`). Each game URL has an
-`<image:image>` for the photo. A game with a high-confidence, non-fuzzy
-YouTube match also has a `<video:video>` (thumbnail, title, description,
-`player_loc`). `lastmod` is the date of that page's take, video, or review
-when one of those exists, otherwise the date already in the sitemap. The
-generated entries do not include `changefreq` or `priority`. Every real
-game page is listed. Redirect stubs are not. HTML under a `*-test` folder
-or `preview/` is marked `<meta name="robots" content="noindex">` and is
-left out of the sitemap.
+Each `/game/<slug>.html` page gets `<meta name="robots" content="noindex, follow">`.
+Those pages stay live and linked from the shelf, consoles, reviews and lists.
+They are not listed in `sitemap.xml`. The block between the `game pages`
+comments lists the console pages and `/games/` only. Redirect stubs are not
+listed either. `sitemap.xml`'s `<urlset>` declares `xmlns:image` and
+`xmlns:video` (`http://www.google.com/schemas/sitemap-image/1.1` and
+`http://www.google.com/schemas/sitemap-video/1.1`) because review pages use
+image entries. The generated console and A-to-Z entries do not include
+`changefreq` or `priority`. HTML under a `*-test` folder or `preview/` is
+marked `<meta name="robots" content="noindex">` and is left out of the sitemap.
 
 Matched videos and verbatim takes come from `tools/data/seo_games.csv` and
 `tools/data/takes_all_sourced.json` (not published; `tools/` is left out of
