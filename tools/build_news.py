@@ -3,7 +3,8 @@
 
     python3 tools/build_news.py
 
-Writes news/index.html, data/news.json, and the /news/ line in sitemap.xml.
+Writes news/index.html, the newest five headlines in index.html, data/news.json,
+and the /news/ line in sitemap.xml.
 If every feed fails, the last good page is left in place.
 
 Trailer search uses the YouTube Data API when YOUTUBE_API_KEY is set
@@ -26,7 +27,10 @@ import site_config as cfg
 ROOT = sd.ROOT
 JSON_PATH = os.path.join(ROOT, "data", "news.json")
 HTML_PATH = os.path.join(ROOT, "news", "index.html")
+HOME_PATH = os.path.join(ROOT, "index.html")
 SITEMAP = os.path.join(ROOT, "sitemap.xml")
+HOME_START = "<!-- latest headlines: written by tools/build_news.py -->"
+HOME_END = "<!-- /latest headlines -->"
 PHOENIX = dt.timezone(dt.timedelta(hours=-7))
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
@@ -349,6 +353,83 @@ def render(data):
     return page
 
 
+def short_when(when):
+    """Publication time in Arizona, short enough for the homepage row."""
+    local = phoenix(when)
+    hour = local.hour % 12 or 12
+    ampm = "AM" if local.hour < 12 else "PM"
+    mon = MONTHS[local.month - 1][:3]
+    return "%s %d, %d:%02d %s" % (mon, local.day, hour, local.minute, ampm)
+
+
+def home_block(stories):
+    """Static homepage HTML for the newest stories. No trailers, no excerpts."""
+    rows = []
+    for story in stories[:5]:
+        when = story["published"]
+        if isinstance(when, str):
+            when = nf.parse_date(when)
+        if not when:
+            continue
+        url = story.get("url") or ""
+        if not (url.startswith("https://") or url.startswith("http://")):
+            continue
+        rows.append(
+            "        <li>\n"
+            "          <div class=\"hp-news-when\">\n"
+            "            <span class=\"hp-news-label\">%s</span>\n"
+            "            <time class=\"hp-news-date\" datetime=\"%s\">%s</time>\n"
+            "          </div>\n"
+            "          <p class=\"hp-news-utext\"><a href=\"%s\" rel=\"noopener noreferrer\"><b>%s</b></a></p>\n"
+            "        </li>" % (
+                sd.esc(story["outlet"]),
+                sd.esc(nf.isoformat(when)),
+                sd.esc(short_when(when)),
+                sd.esc(url),
+                sd.esc(story["headline"]),
+            )
+        )
+    if not rows:
+        raise SystemExit("no headlines to put on the homepage")
+    return (
+        "    <section class=\"hp-news\" id=\"hpHeadlines\" aria-labelledby=\"hpNewsH\">\n"
+        "      <div class=\"hp-news-item\">\n"
+        "        <div class=\"hp-news-head\">\n"
+        "          <span class=\"hp-news-tag\">Gaming news</span>\n"
+        "          <h2 class=\"hp-news-title\" id=\"hpNewsH\">Latest Headlines</h2>\n"
+        "          <p class=\"hp-news-text\">The newest stories from the gaming outlets. Each headline links to the original article.</p>\n"
+        "        </div>\n"
+        "        <div class=\"hp-news-acts\">\n"
+        "          <a class=\"hp-news-cta\" href=\"/news/\">All gaming news <span aria-hidden=\"true\">&#8599;</span></a>\n"
+        "        </div>\n"
+        "        <ul class=\"hp-news-updates\" aria-label=\"Latest headlines\">\n"
+        + "\n".join(rows) + "\n"
+        "        </ul>\n"
+        "      </div>\n"
+        "    </section>"
+    )
+
+
+def write_home(stories):
+    """Replace the marked block in index.html. Returns True if the file changed."""
+    with open(HOME_PATH, encoding="utf-8") as f:
+        src = f.read()
+    if src.count(HOME_START) != 1 or src.count(HOME_END) != 1:
+        raise SystemExit("index.html must contain the latest headlines markers once each")
+    block = home_block(stories)
+    pattern = re.compile(re.escape(HOME_START) + r"[\s\S]*?" + re.escape(HOME_END))
+    new, n = pattern.subn(HOME_START + "\n" + block + "\n    " + HOME_END, src, count=1)
+    if n != 1:
+        raise SystemExit("could not update the homepage headlines")
+    if "youtube" in block.lower() or "<iframe" in block.lower():
+        raise SystemExit("homepage headlines must not embed a trailer")
+    if new == src:
+        return False
+    with open(HOME_PATH, "w", encoding="utf-8") as f:
+        f.write(new)
+    return True
+
+
 def nice_when(when):
     local = phoenix(when)
     hour = local.hour % 12 or 12
@@ -408,16 +489,24 @@ def main():
             card.setdefault("game", None)
     data = serializable(cards, now)
     previous = load_previous()
-    if previous and signature(previous) == signature(data):
+    changed = not previous or signature(previous) != signature(data)
+    if changed:
+        write_json(data)
+        os.makedirs(os.path.dirname(HTML_PATH), exist_ok=True)
+        with open(HTML_PATH, "w", encoding="utf-8") as f:
+            f.write(render(data))
+        touch_sitemap(phoenix(now).date().isoformat())
+    home_changed = write_home(data["stories"])
+    if not changed and not home_changed:
         print("unchanged")
         return 0
-    write_json(data)
-    os.makedirs(os.path.dirname(HTML_PATH), exist_ok=True)
-    page = render(data)
-    with open(HTML_PATH, "w", encoding="utf-8") as f:
-        f.write(page)
-    touch_sitemap(phoenix(now).date().isoformat())
-    print("wrote %s and %s" % (os.path.relpath(HTML_PATH, ROOT), os.path.relpath(JSON_PATH, ROOT)))
+    wrote = []
+    if changed:
+        wrote.append(os.path.relpath(HTML_PATH, ROOT))
+        wrote.append(os.path.relpath(JSON_PATH, ROOT))
+    if home_changed:
+        wrote.append("index.html")
+    print("wrote " + ", ".join(wrote))
     return 0
 
 

@@ -160,6 +160,26 @@ def test_gaming_filter():
     check("gaming-only feeds keep every item", nf.is_gaming("Studio posts a photo", [], True))
 
 
+def test_home_block():
+    import build_news
+    stories = []
+    for i in range(6):
+        stories.append({
+            "headline": "Story %d headline" % i,
+            "url": "https://www.ign.com/articles/story-%d" % i,
+            "outlet": "IGN",
+            "published": "2026-12-11T16:%02d:00Z" % i,
+            "trailer": {"id": "abcdefghijk", "title": "nope", "channel": "X", "url": "https://www.youtube.com/watch?v=abcdefghijk"},
+        })
+    html = build_news.home_block(stories)
+    check("homepage keeps five headlines", html.count("<li>") == 5)
+    check("homepage links the original article", "https://www.ign.com/articles/story-0" in html)
+    check("homepage names the outlet", "IGN" in html and "hp-news-label" in html)
+    check("homepage has a time", "datetime=" in html and ("AM" in html or "PM" in html))
+    check("homepage links to the news page", 'href="/news/"' in html and "All gaming news" in html)
+    check("homepage has no trailer embed", "iframe" not in html.lower() and "youtube" not in html.lower())
+
+
 def test_channel_rank():
     check("Rockstar is a publisher", nf.channel_rank("Rockstar Games", "/@RockstarGames") == 0)
     check("Nintendo of America is a platform", nf.channel_rank("Nintendo of America", "/@NintendoAmerica") == 0)
@@ -175,6 +195,7 @@ if __name__ == "__main__":
     test_trailers()
     test_shelf()
     test_gaming_filter()
+    test_home_block()
     test_channel_rank()
     if FAILS:
         print("\n%d failed" % len(FAILS))

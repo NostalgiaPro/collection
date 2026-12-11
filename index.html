@@ -246,6 +246,8 @@ a.ht-soc:visited{color:var(--text)}
 .hp-news-date{font-family:"Righteous",sans-serif;font-size:10px;line-height:1.4;letter-spacing:.08em;color:var(--dim)}
 .hp-news-utext{margin:0;font-size:14.5px;line-height:1.45;color:var(--dim)}
 .hp-news-utext b{color:var(--text);font-weight:600}
+.hp-news-utext a{color:var(--text);text-decoration:none}
+.hp-news-utext a:hover,.hp-news-utext a:focus-visible{color:var(--hot)}
 @supports (color:color-mix(in srgb,red,blue)){
   .hp-news-utext{color:color-mix(in srgb,var(--text) 72%,var(--dim))}
 }
@@ -1817,6 +1819,58 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     <div id="verdict" role="status" aria-live="polite"></div>
     </div>
   </section>
+
+    <!-- latest headlines: written by tools/build_news.py -->
+    <section class="hp-news" id="hpHeadlines" aria-labelledby="hpNewsH">
+      <div class="hp-news-item">
+        <div class="hp-news-head">
+          <span class="hp-news-tag">Gaming news</span>
+          <h2 class="hp-news-title" id="hpNewsH">Latest Headlines</h2>
+          <p class="hp-news-text">The newest stories from the gaming outlets. Each headline links to the original article.</p>
+        </div>
+        <div class="hp-news-acts">
+          <a class="hp-news-cta" href="/news/">All gaming news <span aria-hidden="true">&#8599;</span></a>
+        </div>
+        <ul class="hp-news-updates" aria-label="Latest headlines">
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">Polygon</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:36:33Z">Dec 11, 9:36 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.polygon.com/hollow-knight-silksong-sea-of-sorrow-dlc-how-to-start/" rel="noopener noreferrer"><b>How to start the Silksong Sea of Sorrow DLC</b></a></p>
+        </li>
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">IGN</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:33:41Z">Dec 11, 9:33 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date" rel="noopener noreferrer"><b>Star Wars: Knights of the Old Republic Remake Dev Says It Hasn't Signed Any Xbox Game Pass Day One Deals Yet</b></a></p>
+        </li>
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">Polygon</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:32:28Z">Dec 11, 9:32 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.polygon.com/lord-of-the-rings-legolas-trailer-lotr-crystal-dynamics-middle-earth/" rel="noopener noreferrer"><b>'Lord of the Rings' Fans Are Officially Getting the Legolas Game They've Dreamed Of</b></a></p>
+        </li>
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">GameSpot</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:21:07Z">Dec 11, 9:21 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/" rel="noopener noreferrer"><b>The Duskbloods Is Getting Switch 2 Console, And It Looks Incredible</b></a></p>
+        </li>
+        <li>
+          <div class="hp-news-when">
+            <span class="hp-news-label">GameSpot</span>
+            <time class="hp-news-date" datetime="2026-12-11T16:11:19Z">Dec 11, 9:11 AM</time>
+          </div>
+          <p class="hp-news-utext"><a href="https://www.gamespot.com/articles/kingdom-hearts-4-teased-final-fantasys-return-before-vincent-rose-from-the-dead/" rel="noopener noreferrer"><b>Kingdom Hearts 4 Teased Final Fantasy’s Return Before Vincent Rose From The Dead</b></a></p>
+        </li>
+        </ul>
+      </div>
+    </section>
+    <!-- /latest headlines -->
 
     <!-- THE COUNTER: search, verdict, scoreboard, console grid. Same width as the game card. -->
     <div class="hp-counter shopstats">
