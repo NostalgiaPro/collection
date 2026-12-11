@@ -1,0 +1,73 @@
+name: Gaming news
+
+# Refreshes /news/ from public gaming RSS feeds and official YouTube trailers.
+# No key required. Set the repository secret YOUTUBE_API_KEY to use the
+# YouTube Data API for trailer search instead of public search.
+on:
+  schedule:
+    # Every 3 hours. GitHub may start a scheduled run late.
+    - cron: "25 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: gaming-news
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build news
+        id: build
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          set -euo pipefail
+          python3 tools/test_news.py
+          python3 tools/build_news.py
+          if git diff --quiet -- data/news.json news/index.html sitemap.xml; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push if changed
+        if: steps.build.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "gaming-news[bot]"
+          git config user.email "gaming-news[bot]@users.noreply.github.com"
+          git add data/news.json news/index.html sitemap.xml
+          git commit -m "Gaming news: refresh feed (auto)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 15
+          done
+          exit 1
+
+      - name: Trigger Pages deploy workflow if there is one
+        if: steps.build.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for f in $(grep -l "actions/deploy-pages" .github/workflows/*.yml .github/workflows/*.yaml 2>/dev/null || true); do
+            if grep -q "workflow_dispatch" "$f"; then
+              echo "starting $(basename "$f")"
+              gh workflow run "$(basename "$f")" --ref main || echo "could not start $(basename "$f")"
+            else
+              echo "WARNING: $(basename "$f") has no workflow_dispatch trigger; news commit may not deploy"
+            fi
+          done

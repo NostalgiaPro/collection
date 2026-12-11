@@ -950,6 +950,12 @@
     </image:image>
   </url>
   <!-- /review pages -->
+  <url>
+    <loc>https://thenostalgiapro.com/news/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- game pages: written by tools/build_game_pages.py -->
   <url>
     <loc>https://thenostalgiapro.com/console/arcade1up.html</loc>
