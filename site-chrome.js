@@ -22,6 +22,7 @@
         '<a href="/#npGame">Game</a>' +
         '<a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>' +
         '<a href="/#videos">Videos</a>' +
+        '<a href="/news/">News</a>' +
         '<a href="/time-machine.html">Time Machine</a>' +
       '</nav></details>' +
       '<div class="ht-social shop-soc" role="navigation" aria-label="Nostalgia Pro elsewhere">' +
@@ -53,6 +54,18 @@
     }
     if (header && !header.classList.contains("hd") && !play) header.classList.add("pagehead");
     document.body.classList.add(play ? "np-play" : "np-sub");
+    var path = location.pathname.replace(/\/index\.html$/, "/");
+    if (path === "/news" || path === "/news/") {
+      var here = bar.querySelector('a[href="/news/"]');
+      if (here) here.setAttribute("aria-current", "page");
+    }
+    var foot = document.querySelector("footer .elsewhere");
+    if (foot && !foot.querySelector('a[href="/news/"]')) {
+      var newsLink = document.createElement("a");
+      newsLink.href = "/news/";
+      newsLink.textContent = "News";
+      foot.appendChild(newsLink);
+    }
     var d = bar.querySelector(".shopmenu");
     var mq = window.matchMedia("(min-width:801px)");
     function sync(){ d.open = !!mq.matches; }
