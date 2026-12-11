@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-10T03:32:57Z",
+ "updated": "2026-12-11T06:07:05Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
  },
  "youtube": [
+  {
+   "id": "xzOS6v6_TSc",
+   "kind": "video",
+   "title": "Super Mario Bros. 3 – Super Mario All-Stars (SNES)",
+   "url": "https://www.youtube.com/watch?v=xzOS6v6_TSc",
+   "thumb": "https://i.ytimg.com/vi/xzOS6v6_TSc/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/xzOS6v6_TSc/hqdefault.jpg",
+   "published": "2026-12-10T16:00:29Z"
+  },
   {
    "id": "c5PjjDYun8o",
    "kind": "video",
@@ -51,13 +60,31 @@
    "published": "2026-12-04T02:20:17Z"
   },
   {
-   "id": "m0BD607WSGE",
-   "kind": "video",
-   "title": "Batman Returns (Sega Genesis)",
-   "url": "https://www.youtube.com/watch?v=m0BD607WSGE",
-   "thumb": "https://i.ytimg.com/vi/m0BD607WSGE/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/m0BD607WSGE/hqdefault.jpg",
-   "published": "2026-12-04T01:30:00Z"
+   "id": "i2EotT7J5kY",
+   "kind": "short",
+   "title": "Dr. Mario 64, Gameplay start on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/i2EotT7J5kY",
+   "thumb": "https://i.ytimg.com/vi/i2EotT7J5kY/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/i2EotT7J5kY/hqdefault.jpg",
+   "published": "2026-12-11T01:00:02Z"
+  },
+  {
+   "id": "CR9-t_OC4Vo",
+   "kind": "short",
+   "title": "Deadly Arts, title screen on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/CR9-t_OC4Vo",
+   "thumb": "https://i.ytimg.com/vi/CR9-t_OC4Vo/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/CR9-t_OC4Vo/hqdefault.jpg",
+   "published": "2026-12-10T22:00:01Z"
+  },
+  {
+   "id": "w5ILIk2vqXc",
+   "kind": "short",
+   "title": "Perfect Dark, Choose your reality on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/w5ILIk2vqXc",
+   "thumb": "https://i.ytimg.com/vi/w5ILIk2vqXc/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/w5ILIk2vqXc/hqdefault.jpg",
+   "published": "2026-12-10T19:00:03Z"
   },
   {
    "id": "DBNyvFC6ksc",
@@ -85,33 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/kUA4yq3yUSY/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/kUA4yq3yUSY/hqdefault.jpg",
    "published": "2026-12-09T19:00:17Z"
-  },
-  {
-   "id": "em3mgauq9s8",
-   "kind": "short",
-   "title": "WCW Mayhem on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/em3mgauq9s8",
-   "thumb": "https://i.ytimg.com/vi/em3mgauq9s8/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/em3mgauq9s8/hqdefault.jpg",
-   "published": "2026-12-09T16:00:35Z"
-  },
-  {
-   "id": "JXnX69KQiXM",
-   "kind": "short",
-   "title": "Yoshi's Story, the intro on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/JXnX69KQiXM",
-   "thumb": "https://i.ytimg.com/vi/JXnX69KQiXM/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/JXnX69KQiXM/hqdefault.jpg",
-   "published": "2026-12-09T01:00:03Z"
-  },
-  {
-   "id": "u3Xhv5FWFmw",
-   "kind": "short",
-   "title": "Star Wars: Rogue Squadron on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/u3Xhv5FWFmw",
-   "thumb": "https://i.ytimg.com/vi/u3Xhv5FWFmw/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/u3Xhv5FWFmw/hqdefault.jpg",
-   "published": "2026-12-08T22:00:29Z"
   }
  ],
  "tiktok": [
@@ -119,49 +119,49 @@
    "id": "7717031210769222925",
    "title": "Some of the Nostalgia Pro merch. Which one are you grabbing?",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717031210769222925",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/a63186be4b304fa8b23b2cd41cb411a5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797044400&x-signature=HPBbh9fq8Ws5VOZxB8slEjMZmi0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
-   "thumb_expires": 1797044400,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/a63186be4b304fa8b23b2cd41cb411a5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797141600&x-signature=27O4c%2F7ZQ2Q55XuHeMcJ36U84ww%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+   "thumb_expires": 1797141600,
    "published": "2026-12-08T20:22:23Z"
   },
   {
-   "id": "7715904083000823053",
-   "title": "Batman Forever on a real SNES",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7715904083000823053",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owuUnMrgU6WMHCt8EAdRvkW7lhreKAeeQgiCE0~tplv-tiktokx-origin.image?dr=9636&x-expires=1797044400&x-signature=JyC4PnacWdCdN5FWDOxBX%2BHDjR4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797044400,
-   "published": "2026-12-05T19:28:34Z"
+   "id": "7716646919606521102",
+   "title": "Double Dragon on a real NES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7716646919606521102",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owRgkgJcAAHeH0SvrLeyhWGCfxLlkIEmiVExEc~tplv-tiktokx-origin.image?dr=9636&x-expires=1797141600&x-signature=tFVb8lUTFHHMo4q38ZvqmUWlHAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797141600,
+   "published": "2026-12-07T19:31:09Z"
   },
   {
-   "id": "7714420269988744479",
-   "title": "Jaws on a real NES",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714420269988744479",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osHKIfSVFCpyj8DmD6gFFDGCIfIGrLEBEAAxPA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797044400&x-signature=tOm3RE%2FUmqOLh5ges1AzKU9FlMI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797044400,
-   "published": "2026-12-01T19:30:36Z"
+   "id": "7714789830751735070",
+   "title": "The Bugs Bunny Birthday Blowout on a real NES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714789830751735070",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMQqQWfEICOfmArIJkQAILIHDcGtOIBm7eUZJk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797141600&x-signature=qYks9OTP%2BP26htZqKJ0ueZzTGJg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797141600,
+   "published": "2026-12-02T19:24:41Z"
   },
   {
-   "id": "7714141621268368670",
-   "title": "Friday the 13th on a real NES",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714141621268368670",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okr8IOPCADE2Zg8ODIXBfFweLDSjOIutViDBLB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797044400&x-signature=ZY%2BtiIDnJCDmj1WXsAMZiSNYzJ0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797044400,
-   "published": "2026-12-01T01:29:18Z"
+   "id": "7714789558197456141",
+   "title": "The Jungle Book on a real SNES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714789558197456141",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4MAQSSgwDAM4rsOUHFpDVrC4C2gBBwEQVffgE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797141600&x-signature=wKomsqeQ6%2FFuNFohBlsjnpdydas%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797141600,
+   "published": "2026-12-02T19:23:38Z"
   },
   {
-   "id": "7714141330804428045",
-   "title": "Mega Man 2 on a real NES",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714141330804428045",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIaV8DEIeTl3YOSrCxJFIcgIDfABFDBwCB8riI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797044400&x-signature=YPyxuLpbroaiQ1pdQ2jiq0YeVEI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797044400,
-   "published": "2026-12-01T01:28:11Z"
+   "id": "7714789296133147918",
+   "title": "Mike Tyson's Punch-Out!! on a real NES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714789296133147918",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0IQIBDGVc3EApBrviMjfSguof0CoiIgSIGBBq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797141600&x-signature=Sh9X9EEXW5URvZPDCjR0kMwtWGQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797141600,
+   "published": "2026-12-02T19:22:37Z"
   },
   {
-   "id": "7714096130384039182",
-   "title": "Maximum Carnage on a real SNES",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714096130384039182",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8abjWzLEypfAFgo2CkQmAHewGrGCQDlEQZfra~tplv-tiktokx-origin.image?dr=9636&x-expires=1797044400&x-signature=Lk9hE2%2B%2FDu4VN01fJQRq8NZEIjw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797044400,
-   "published": "2026-11-30T22:32:47Z"
+   "id": "7714592116558646542",
+   "title": "College Slam SNES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714592116558646542",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okf9t7Nw91aIIwiavZGiyB8BAdMChIKP45pABB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797141600&x-signature=llr8%2BGBKOYsxEQL6ICcFH8wPNj0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797141600,
+   "published": "2026-12-02T06:37:28Z"
   }
  ]
 }
