@@ -194,6 +194,23 @@ match, see the top of the script and `ALIASES` there), a console to its
 console page. Adds `rankings.html` to `sitemap.xml` once. Nothing is
 fetched.
 
+## `build_best.py`: best games by console
+
+```
+python3 tools/build_best.py
+```
+
+Writes `/best/` and one indexable page per console that has a published
+ranking of at least five games (`/best/ps1-games.html` and the rest). The
+order is that ranking. N64 is the top 10 followed by 20 through 11. A score
+is added only when Honest and Unpopular Reviews scores that same copy. The
+line under a game is the ranking's reason, word for word, or the first line
+of the review when the ranking has no reason. Consoles without that ranking
+are skipped. The pages go in `sitemap.xml` and are linked from
+`rankings.html`, the matching console page, and the menu. `build_rankings.py`
+and `build_console_pages.py` emit the same links; re-run this after either
+of those if a rebuild drops them. It does not change game pages.
+
 ## `build_overrated.py`: the Overrated page
 
 ```

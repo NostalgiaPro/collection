@@ -143,7 +143,12 @@ def build_page(sysinfo, games, thread, matcher):
     h.append(nav("/consoles.html", collapse=True))
     h.append(f'  <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>\n')
     h.append(f'  <h1>{esc(name)}</h1>\n  <p class="standfirst">{n} games on the shelf. '
-             f'<a href="/#{sid}" style="color:inherit">See them all on the shelf</a>.</p>\n</header>\n')
+             f'<a href="/#{sid}" style="color:inherit">See them all on the shelf</a>.</p>\n')
+    from build_best import console_best_block
+    block = console_best_block(name)
+    if block:
+        h.append(block)
+    h.append("</header>\n")
 
     shown = set()
     if thread:

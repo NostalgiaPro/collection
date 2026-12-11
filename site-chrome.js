@@ -17,6 +17,7 @@
       '<details class="shopmenu"><summary>Menu</summary>' +
       '<nav class="shopnav" aria-label="Primary">' +
         '<a href="/#theshelf">Shelf</a>' +
+        '<a href="/best/">Best games</a>' +
         '<a href="/arcade/">Arcade</a>' +
         '<a href="/#npGame">Game</a>' +
         '<a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>' +
