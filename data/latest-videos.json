@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-12T06:05:24Z",
+ "updated": "2026-12-12T06:08:23Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
  },
  "youtube": [
+  {
+   "id": "lZILQFmj8fI",
+   "kind": "video",
+   "title": "Star Wars Galactic Racer Full Gameplay Xbox Series X",
+   "url": "https://www.youtube.com/watch?v=lZILQFmj8fI",
+   "thumb": "https://i.ytimg.com/vi/lZILQFmj8fI/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/lZILQFmj8fI/hqdefault.jpg",
+   "published": "2026-12-11T17:30:36Z"
+  },
   {
    "id": "xzOS6v6_TSc",
    "kind": "video",
@@ -51,13 +60,40 @@
    "published": "2026-12-04T03:10:16Z"
   },
   {
-   "id": "X7STF9ic6ko",
-   "kind": "video",
-   "title": "Barkley Shut Up and Jam 2 (Sega Genesis)",
-   "url": "https://www.youtube.com/watch?v=X7STF9ic6ko",
-   "thumb": "https://i.ytimg.com/vi/X7STF9ic6ko/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/X7STF9ic6ko/hqdefault.jpg",
-   "published": "2026-12-04T02:20:17Z"
+   "id": "NjJvL9Efhzc",
+   "kind": "short",
+   "title": "Lethal Weapon on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/NjJvL9Efhzc",
+   "thumb": "https://i.ytimg.com/vi/NjJvL9Efhzc/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/NjJvL9Efhzc/hqdefault.jpg",
+   "published": "2026-12-12T01:00:22Z"
+  },
+  {
+   "id": "LjUCESfGhA0",
+   "kind": "short",
+   "title": "Madden NFL '94 on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/LjUCESfGhA0",
+   "thumb": "https://i.ytimg.com/vi/LjUCESfGhA0/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/LjUCESfGhA0/hqdefault.jpg",
+   "published": "2026-12-11T22:00:21Z"
+  },
+  {
+   "id": "Ui0YJATG4VM",
+   "kind": "short",
+   "title": "Ready 2 Rumble Boxing, the intro on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/Ui0YJATG4VM",
+   "thumb": "https://i.ytimg.com/vi/Ui0YJATG4VM/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/Ui0YJATG4VM/hqdefault.jpg",
+   "published": "2026-12-11T19:00:21Z"
+  },
+  {
+   "id": "dgL_tQBaJxg",
+   "kind": "short",
+   "title": "Mario Kart 64, Luigi Raceway start on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/dgL_tQBaJxg",
+   "thumb": "https://i.ytimg.com/vi/dgL_tQBaJxg/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/dgL_tQBaJxg/hqdefault.jpg",
+   "published": "2026-12-11T16:00:28Z"
   },
   {
    "id": "i2EotT7J5kY",
@@ -76,42 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/CR9-t_OC4Vo/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/CR9-t_OC4Vo/hqdefault.jpg",
    "published": "2026-12-10T22:00:01Z"
-  },
-  {
-   "id": "w5ILIk2vqXc",
-   "kind": "short",
-   "title": "Perfect Dark, Choose your reality on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/w5ILIk2vqXc",
-   "thumb": "https://i.ytimg.com/vi/w5ILIk2vqXc/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/w5ILIk2vqXc/hqdefault.jpg",
-   "published": "2026-12-10T19:00:03Z"
-  },
-  {
-   "id": "DBNyvFC6ksc",
-   "kind": "short",
-   "title": "California Speed on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/DBNyvFC6ksc",
-   "thumb": "https://i.ytimg.com/vi/DBNyvFC6ksc/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/DBNyvFC6ksc/hqdefault.jpg",
-   "published": "2026-12-10T01:00:30Z"
-  },
-  {
-   "id": "IW-c4Ka-AcU",
-   "kind": "short",
-   "title": "Blues Brothers 2000, Elwood in prison on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/IW-c4Ka-AcU",
-   "thumb": "https://i.ytimg.com/vi/IW-c4Ka-AcU/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/IW-c4Ka-AcU/hqdefault.jpg",
-   "published": "2026-12-09T22:00:26Z"
-  },
-  {
-   "id": "kUA4yq3yUSY",
-   "kind": "short",
-   "title": "Star Fox 64, title screen on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/kUA4yq3yUSY",
-   "thumb": "https://i.ytimg.com/vi/kUA4yq3yUSY/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/kUA4yq3yUSY/hqdefault.jpg",
-   "published": "2026-12-09T19:00:17Z"
   }
  ],
  "tiktok": [
@@ -135,7 +135,7 @@
    "id": "7717025141829405965",
    "title": "Mario Kart 64 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717025141829405965",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQswYCAQIhGAMktLMsCUwWwHRVxHrECMQeySef~tplv-tiktokx-origin.image?dr=9636&x-expires=1797228000&x-signature=ostBNokdK0BBhimdkF3muI354MU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQswYCAQIhGAMktLMsCUwWwHRVxHrECMQeySef~tplv-tiktokx-origin.image?dr=9636&x-expires=1797228000&x-signature=o0%2FX5i4z0F7TJHNr759Rn8oHNcA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "thumb_expires": 1797228000,
    "published": "2026-12-08T19:58:50Z"
   },
@@ -151,7 +151,7 @@
    "id": "7714789830751735070",
    "title": "The Bugs Bunny Birthday Blowout on a real NES",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714789830751735070",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMQqQWfEICOfmArIJkQAILIHDcGtOIBm7eUZJk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797228000&x-signature=RtflE53upjoxmEuNv19J1%2B%2FRc%2FY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMQqQWfEICOfmArIJkQAILIHDcGtOIBm7eUZJk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797228000&x-signature=8YLHi%2FFrte9nVRcsF39bQSYUbWo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "thumb_expires": 1797228000,
    "published": "2026-12-02T19:24:41Z"
   },
@@ -159,7 +159,7 @@
    "id": "7714789558197456141",
    "title": "The Jungle Book on a real SNES",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7714789558197456141",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4MAQSSgwDAM4rsOUHFpDVrC4C2gBBwEQVffgE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797228000&x-signature=HqILdyvx%2FLAhoAqUTCaAycwk7Rw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4MAQSSgwDAM4rsOUHFpDVrC4C2gBBwEQVffgE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797228000&x-signature=GCdS0WpKXlSKzUNMcsyOb%2BeWC5k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "thumb_expires": 1797228000,
    "published": "2026-12-02T19:23:38Z"
   }
