@@ -8,6 +8,15 @@
   ],
   "items": [
     {
+      "type": "site",
+      "category": "tv",
+      "title": "The Legend of Zelda: The Complete Series",
+      "text": "On the TV shelf. The 1989 DiC animated series, on DVD.",
+      "url": "/tv.html",
+      "image": "/images/the-legend-of-zelda-the-complete-series-dvd.webp",
+      "date": "2026-12-12"
+    },
+    {
       "type": "substack",
       "title": "Honest and Unpopular Reviews No. 69",
       "text": "007 First Light (XBOX Series X)",
