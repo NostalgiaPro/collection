@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T06:11:57Z",
+  "generated": "2026-12-12T06:12:47Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -48,10 +48,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
@@ -199,7 +199,12 @@
       "also": [],
       "shelf": [],
       "game": "Resident Evil Fragments",
-      "trailer": null
+      "trailer": {
+        "id": "0-NZIHo5isw",
+        "title": "Resident Evil Fragments - Trailer di annuncio",
+        "channel": "Official Capcom Europe",
+        "url": "https://www.youtube.com/watch?v=0-NZIHo5isw"
+      }
     },
     {
       "headline": "BioShock Movie Is Not A Cash Grab, Boss Says",
@@ -238,10 +243,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
