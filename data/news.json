@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T09:51:39Z",
+  "generated": "2026-12-12T09:52:36Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -140,10 +140,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
@@ -199,7 +199,12 @@
       "also": [],
       "shelf": [],
       "game": "Resident Evil Fragments",
-      "trailer": null
+      "trailer": {
+        "id": "hE3CJsMi4ew",
+        "title": "Resident Evil Fragments - Reveal Trailer",
+        "channel": "Official Capcom Europe",
+        "url": "https://www.youtube.com/watch?v=hE3CJsMi4ew"
+      }
     },
     {
       "headline": "BioShock Movie Is Not A Cash Grab, Boss Says",
