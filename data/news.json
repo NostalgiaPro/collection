@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T05:01:34Z",
+  "generated": "2026-12-13T05:02:24Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -78,10 +78,10 @@
       ],
       "game": "Cyberpunk 2077",
       "trailer": {
-        "id": "yW_l5nKLrqM",
-        "title": "Cyberpunk 2077 — Official Launch Trailer — V",
-        "channel": "Epic Games",
-        "url": "https://www.youtube.com/watch?v=yW_l5nKLrqM"
+        "id": "F1nxEGme7e8",
+        "title": "Cyberpunk 2077 - Launch Trailer",
+        "channel": "BANDAI NAMCO Europe",
+        "url": "https://www.youtube.com/watch?v=F1nxEGme7e8"
       }
     },
     {
@@ -403,10 +403,10 @@
       "shelf": [],
       "game": "Star Wars: Knights Of The Old Republic Remake",
       "trailer": {
-        "id": "IB3B7MAv15w",
-        "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
+        "id": "N3QvufO4wa4",
+        "title": "Star Wars: Knights of the Old Republic Remake - Official Announcement Trailer | The Game Awards 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=N3QvufO4wa4"
       }
     }
   ]
