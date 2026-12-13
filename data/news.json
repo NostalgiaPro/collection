@@ -1,7 +1,357 @@
 {
-  "generated": "2026-12-12T09:54:21Z",
+  "generated": "2026-12-13T04:46:22Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "PS5's NTE Adds Spider-Man Traversal Before Ananta, Teases 'Biggest Expansion Since Launch'",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch",
+      "outlet": "Push Square",
+      "published": "2026-12-13T01:30:00Z",
+      "excerpt": "Four new locations coming in v2.0 next year. This is where the rubber meets the road for Hotta Studio’s NTE .",
+      "also": [],
+      "shelf": [],
+      "game": "Teases 'Biggest Expansion Since Launch'",
+      "trailer": null
+    },
+    {
+      "headline": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
+      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-13T01:05:00Z",
+      "excerpt": "Official support page confirms. There was hope Spyro: A Realm Beyond might be a proper physical release for Switch 2, but it seems this is not the case.",
+      "also": [],
+      "shelf": [],
+      "game": "Spyro: A Realm Beyond",
+      "trailer": {
+        "id": "idauzFPM0fo",
+        "title": "Spyro: A Realm Beyond - Gameplay Reveal Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=idauzFPM0fo"
+      }
+    },
+    {
+      "headline": "Halo PS5 Gets One Last Hurrah with Massive Free Firefight Update",
+      "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update",
+      "outlet": "Push Square",
+      "published": "2026-12-13T00:45:00Z",
+      "excerpt": "This is bigger than expected. In hindsight, it doesn’t really feel like Halo: Campaign Evolved had the impact we all expected it to have on the PS5.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More",
+      "url": "https://www.ign.com/articles/best-deals-for-december-12-2026",
+      "outlet": "IGN",
+      "published": "2026-12-12T21:15:49Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "The Best Deals Today: Lego Batman",
+      "trailer": null
+    },
+    {
+      "headline": "Sony Pictures Animation Creates Original Short for Fortnite Winterfest",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
+      "outlet": "Push Square",
+      "published": "2026-12-12T19:00:00Z",
+      "excerpt": "Event gets underway on 17th December. Sony Pictures Animation – the award-winning studio behind KPop Demon Hunters and the Spider-Verse trilogy – has created a new original short to promote Fortnite’s annual Winterfest event.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+      "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+      "outlet": "Eurogamer",
+      "published": "2026-12-12T18:59:20Z",
+      "excerpt": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and documentation that modders rely on.",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Cyberpunk 2077",
+          "system": "Xbox One",
+          "href": "/game/cyberpunk-2077-xbox-one.html"
+        }
+      ],
+      "game": "Cyberpunk 2077",
+      "trailer": {
+        "id": "F1nxEGme7e8",
+        "title": "Cyberpunk 2077 - Launch Trailer",
+        "channel": "BANDAI NAMCO Europe",
+        "url": "https://www.youtube.com/watch?v=F1nxEGme7e8"
+      }
+    },
+    {
+      "headline": "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals",
+      "url": "https://www.polygon.com/wishlister-dec-12/",
+      "outlet": "Polygon",
+      "published": "2026-12-12T18:44:58Z",
+      "excerpt": "December marks the Game Awards, but also lots of smaller showcases too. Here are six games to Wishlist from non-TGA shows.",
+      "also": [],
+      "shelf": [],
+      "game": "6 Upcoming Steam Games To Wishlist From Game Awards Season",
+      "trailer": null
+    },
+    {
+      "headline": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+      "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+      "outlet": "Eurogamer",
+      "published": "2026-12-12T18:20:20Z",
+      "excerpt": "Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day.",
+      "also": [],
+      "shelf": [],
+      "game": "Crimson Desert",
+      "trailer": {
+        "id": "YHhwdyWkwTQ",
+        "title": "Crimson Desert - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=YHhwdyWkwTQ"
+      }
+    },
+    {
+      "headline": "Nintendo Always Gets Snubbed at the Game Awards",
+      "url": "https://www.polygon.com/switchboard-game-awards-zelda-ocarina-of-time-art-direction/",
+      "outlet": "Polygon",
+      "published": "2026-12-12T18:00:17Z",
+      "excerpt": "But at TGA 2026, The Legend of Zelda: Ocarina of Time's one win in Art Direction made an emphatic point",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Resident Evil's Most Iconic Zombie Is Getting an Official Origin Story in 2027",
+      "url": "https://www.polygon.com/resident-evil-fragments-turning-around-zombie-origin-capcom-2027/",
+      "outlet": "Polygon",
+      "published": "2026-12-12T17:31:18Z",
+      "excerpt": "Capcom's Resident Evil Fragments is finally giving RE1's iconic \"Turning Around Zombie\" an origin story.",
+      "also": [],
+      "shelf": [],
+      "game": "Resident Evil's Most Iconic Zombie",
+      "trailer": null
+    },
+    {
+      "headline": "Poll: Are You Hyped for December's 9 New PS Plus Games?",
+      "url": "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games",
+      "outlet": "Push Square",
+      "published": "2026-12-12T17:30:00Z",
+      "excerpt": "Plus or minus? The final PS Plus Extra and PS Plus Premium update of 2026 is here — and I think most would agree that it's been a strong year for Sony's second-tier subscription.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/10plus-new-xbox-games-are-launching-today-plus-a-free-dlc-drop-for-silksong-december-11"
+        },
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-plus-december-2026-games"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Until Dawn 2 Looks Like an Absolutely Essential PS5 Exclusive in New Gameplay",
+      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay",
+      "outlet": "Push Square",
+      "published": "2026-12-12T17:00:00Z",
+      "excerpt": "Teen slasher script seems spot on. Until Dawn 2 has been bubbling under the radar a little bit, but based on this live Alama Drafthouse gameplay demo , it’s going to be an essential PS5 exclusive.",
+      "also": [],
+      "shelf": [],
+      "game": "Until Dawn 2",
+      "trailer": {
+        "id": "FxiJooWolt4",
+        "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
+      }
+    },
+    {
+      "headline": "The Cosmere RPG: Mistborn Expansion Review",
+      "url": "https://www.ign.com/articles/the-cosmere-rpg-mistborn-expansion-review",
+      "outlet": "IGN",
+      "published": "2026-12-12T16:45:00Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "The Cosmere RPG: Mistborn Expansion",
+      "trailer": null
+    },
+    {
+      "headline": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
+      "url": "https://www.polygon.com/marvels-wolverine-playstation-ending-sequel-potential-liam-mcintyre/",
+      "outlet": "Polygon",
+      "published": "2026-12-12T16:31:17Z",
+      "excerpt": "Marvel’s Wolverine actor reveals the ending was shot multiple ways to leave the door open for a potential sequel should PlayStation want it",
+      "also": [],
+      "shelf": [],
+      "game": "Wolverine",
+      "trailer": {
+        "id": "kjGPN9JIxdY",
+        "title": "Marvel’s Wolverine | Launch Trailer | PS5",
+        "channel": "PlayStation Italia",
+        "url": "https://www.youtube.com/watch?v=kjGPN9JIxdY"
+      }
+    },
+    {
+      "headline": "IGN Community Awards 2026",
+      "url": "https://www.ign.com/articles/ign-community-awards-2026",
+      "outlet": "IGN",
+      "published": "2026-12-12T16:00:00Z",
+      "excerpt": "The IGN Community's awards for their favorite Games, Movies, and TV Shows in 2026.",
+      "also": [],
+      "shelf": [],
+      "game": "IGN Community Awards 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People",
+      "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-12T16:00:00Z",
+      "excerpt": "The new GOAT? 8BitDo’s original Arcade Controller is, in my opinion, the best option for those looking to dip their toes into the world of leverless controllers.",
+      "also": [],
+      "shelf": [],
+      "game": "Arcade Controller Pro For Switch 1",
+      "trailer": null
+    },
+    {
+      "headline": "Talking Point: What Do You Think We'll See From Xbox In 2027?",
+      "url": "https://www.purexbox.com/features/talking-point-what-do-you-think-well-see-from-xbox-in-2027",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-12T16:00:00Z",
+      "excerpt": "More console exclusives? A new handheld?",
+      "also": [
+        {
+          "outlet": "Push Square",
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662"
+        }
+      ],
+      "shelf": [],
+      "game": "Talking Point",
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+      "url": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
+      "outlet": "IGN",
+      "published": "2026-12-12T14:30:00Z",
+      "excerpt": "GTA 6 feels nothing like GTA 5, and that's just one of the reasons why we love it.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-online-summer-2027"
+        }
+      ],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Six Games Are Confirmed For Xbox Game Pass In January 2027 So Far",
+      "url": "https://www.purexbox.com/news/2026/12/six-games-are-confirmed-for-xbox-game-pass-in-january-2027-so-far",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-12T14:30:00Z",
+      "excerpt": "Looking into the new year at what's to come. We've made a habit of casting our gaze ahead and sharing with you an early look at what's in store for January 2027's Xbox Game Pass lineup.",
+      "also": [],
+      "shelf": [],
+      "game": "Xbox Game Pass In January 2027",
+      "trailer": null
+    },
+    {
+      "headline": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-12T13:00:00Z",
+      "excerpt": "The major expansion arrives in 2027. Back in September, Bandai Namco announced Digimon Story Time Stranger would be getting a major DLC expansion ' A Hero's Eternal Legacy ' in 2027 .",
+      "also": [],
+      "shelf": [],
+      "game": "Digimon Story Time Stranger: A Hero",
+      "trailer": {
+        "id": "ZZPt34BFNOQ",
+        "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy | Story Trailer",
+        "channel": "Bandai Namco Entertainment America",
+        "url": "https://www.youtube.com/watch?v=ZZPt34BFNOQ"
+      }
+    },
+    {
+      "headline": "These 20+ Games Are Coming To Xbox Next Week (December 14-18)",
+      "url": "https://www.purexbox.com/news/2026/12/these-20plus-games-are-coming-to-xbox-next-week-december-14-18",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-12T13:00:00Z",
+      "excerpt": "Including three Game Pass titles! Welcome to your Xbox games roundup for December 14-18 !",
+      "also": [],
+      "shelf": [],
+      "game": "These 20",
+      "trailer": null
+    },
+    {
+      "headline": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+      "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+      "outlet": "Eurogamer",
+      "published": "2026-12-12T12:35:50Z",
+      "excerpt": "A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was \"misleading\" players.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Talking Point: What Are You Playing This Weekend? (December 12-13)",
+      "url": "https://www.purexbox.com/features/talking-point-what-are-you-playing-this-weekend-december-12-13",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-12T12:00:00Z",
+      "excerpt": "Going on tour? Happy weekend to all who celebrate, and welcome back to your weekly WAYP.",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december"
+        }
+      ],
+      "shelf": [],
+      "game": "Talking Point",
+      "trailer": null
+    },
+    {
+      "headline": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+      "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+      "outlet": "Eurogamer",
+      "published": "2026-12-12T11:44:40Z",
+      "excerpt": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Microsoft survey.",
+      "also": [],
+      "shelf": [],
+      "game": "Xbox employees' confidence in leadership",
+      "trailer": null
+    },
+    {
+      "headline": "007 First Light tops 5 million sales",
+      "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+      "outlet": "Eurogamer",
+      "published": "2026-12-12T11:04:10Z",
+      "excerpt": "007 First Light has sold more than 5 million copies.",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+        }
+      ],
+      "shelf": [],
+      "game": "007 First Light",
+      "trailer": {
+        "id": "gDvbGANDH4E",
+        "title": "007 First Light - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=gDvbGANDH4E"
+      }
+    },
     {
       "headline": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
       "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
@@ -28,10 +378,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
@@ -58,335 +408,6 @@
         "channel": "XBOX",
         "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
       }
-    },
-    {
-      "headline": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
-      "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-12T04:30:00Z",
-      "excerpt": "Bond's mission gets underway on Switch 2 next March. IO Interactive hasn't slowed down since the launch of the excellent 007 First Light , with regular game updates and free content.",
-      "also": [],
-      "shelf": [],
-      "game": "'00 Mission' And Surpasses Five Million Sales",
-      "trailer": null
-    },
-    {
-      "headline": "Professor Layton and the New World of Steam Review So Far",
-      "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
-      "outlet": "IGN",
-      "published": "2026-12-12T01:01:26Z",
-      "excerpt": "A brain teasing revival with a cautiously optimistic start.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "PS Plus Version of Ratchet & Clank Adding Suprise Gameplay Tweak on PS5, PS4",
-      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4",
-      "outlet": "Push Square",
-      "published": "2026-12-12T01:00:00Z",
-      "excerpt": "Bolt from the blue. Insomniac Games is going the extra mile and more with its upcoming re-release of PS2 Ratchet & Clank , coming to PS5 and PS4 on 15th December via PS Plus Premium .",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Talking Point: What Are You Playing This Weekend? - Issue 662",
-      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662",
-      "outlet": "Push Square",
-      "published": "2026-12-12T00:00:00Z",
-      "excerpt": "Coin pushers. Forgive us but it's a short and sweet WAYP this time.",
-      "also": [],
-      "shelf": [],
-      "game": "Talking Point",
-      "trailer": null
-    },
-    {
-      "headline": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
-      "url": "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
-      "outlet": "IGN",
-      "published": "2026-12-11T23:20:29Z",
-      "excerpt": "CD Projekt Red officially cast Lady Gaga in The Witcher 4, and this creepy new behind-the-scenes video makes it look like she'll fit right in with its dark fantasy world.",
-      "also": [
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/why-the-witcher-4-has-lady-gaga-in-a-major-role/"
-        }
-      ],
-      "shelf": [],
-      "game": "Lady Gaga Films Her Witcher 4",
-      "trailer": null
-    },
-    {
-      "headline": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
-      "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17/",
-      "outlet": "Polygon",
-      "published": "2026-12-11T22:48:28Z",
-      "excerpt": "Check out the free games you can try out this week across all digital platforms.",
-      "also": [],
-      "shelf": [],
-      "game": "and Xbox Right Now (Dec. 11-17)",
-      "trailer": null
-    },
-    {
-      "headline": "Path of Exile 2 Review So Far",
-      "url": "https://www.ign.com/articles/path-of-exile-2-review",
-      "outlet": "IGN",
-      "published": "2026-12-11T21:37:07Z",
-      "excerpt": "The 1.0 version of this deep ARPG already feels like it's fulfilled a whole lot of its potential.",
-      "also": [],
-      "shelf": [],
-      "game": "Exile 2",
-      "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
-      }
-    },
-    {
-      "headline": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
-      "url": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
-      "outlet": "Polygon",
-      "published": "2026-12-11T21:06:19Z",
-      "excerpt": "Palworld is free to play on Steam this weekend. Here’s how to claim it, what the game is about, and how your save carries over.",
-      "also": [],
-      "shelf": [],
-      "game": "Brilliant 'Pokémon With Guns' Game",
-      "trailer": null
-    },
-    {
-      "headline": "Four Xbox-Published Games Have Been Announced To Date For 2027",
-      "url": "https://www.purexbox.com/news/2026/12/four-xbox-published-games-have-been-announced-to-date-for-2027",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-11T21:00:00Z",
-      "excerpt": "Plus a big expansion for January. With The Game Awards 2026 now in the books, we've gone from three to four Xbox-published games for next year as things stand, and we're very excited to get our hands on all of them over the next 12 months.",
-      "also": [],
-      "shelf": [],
-      "game": "Four Xbox-Published Games",
-      "trailer": null
-    },
-    {
-      "headline": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
-      "url": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
-      "outlet": "IGN",
-      "published": "2026-12-11T20:57:41Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "This Awesome Duskbloods-Themed Switch 2",
-      "trailer": null
-    },
-    {
-      "headline": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
-      "url": "https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
-      "outlet": "IGN",
-      "published": "2026-12-11T19:50:55Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "Spyro: A Realm Beyond - Here’s What",
-      "trailer": null
-    },
-    {
-      "headline": "Resident Evil Fragments Is an Anthology Anime from Different Studios and Directors",
-      "url": "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors",
-      "outlet": "Push Square",
-      "published": "2026-12-11T19:30:00Z",
-      "excerpt": "MAPPA among those involved. A theme at The Game Awards overnight was anthologies.",
-      "also": [],
-      "shelf": [],
-      "game": "Resident Evil Fragments",
-      "trailer": {
-        "id": "hE3CJsMi4ew",
-        "title": "Resident Evil Fragments - Reveal Trailer",
-        "channel": "Official Capcom Europe",
-        "url": "https://www.youtube.com/watch?v=hE3CJsMi4ew"
-      }
-    },
-    {
-      "headline": "BioShock Movie Is Not A Cash Grab, Boss Says",
-      "url": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
-      "outlet": "GameSpot",
-      "published": "2026-12-11T19:12:41Z",
-      "excerpt": "BioShock series boss Rod Fergusson has provided an update on the long-in-development BioShock movie at Netflix, saying it's not a cash grab.",
-      "also": [],
-      "shelf": [],
-      "game": "BioShock Movie",
-      "trailer": null
-    },
-    {
-      "headline": "Until Dawn 2 Is Coming to PS5 in January – Here’s Where You Can Preorder It",
-      "url": "https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
-      "outlet": "IGN",
-      "published": "2026-12-11T18:45:39Z",
-      "excerpt": "Preorders are live for Until Dawn 2, which is coming to PS5 on January 28. Here's where it's available to preorder right now and what comes in each edition.",
-      "also": [],
-      "shelf": [],
-      "game": "Until Dawn 2",
-      "trailer": {
-        "id": "FxiJooWolt4",
-        "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
-      }
-    },
-    {
-      "headline": "Injustice 3 Trailer: Every Hero and Villain in the DC Game",
-      "url": "https://www.ign.com/articles/injustice-3-trailer-every-hero-and-villain-in-the-dc-game",
-      "outlet": "IGN",
-      "published": "2026-12-11T18:41:53Z",
-      "excerpt": "From series veterans like Batman and Superman to surprise newcomers like Static and Beast Boy, let's break down every DC hero and villain in the Injustice 3 trailer.",
-      "also": [],
-      "shelf": [],
-      "game": "Injustice 3",
-      "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
-      }
-    },
-    {
-      "headline": "Poll: What Was the Best PS5 Announcement at The Game Awards 2026?",
-      "url": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026",
-      "outlet": "Push Square",
-      "published": "2026-12-11T18:30:00Z",
-      "excerpt": "Make Geoff proud. Now that the dust's just about settled on Geoff Keighly's annual celebration of gaming (and expensive advertising), it's time to sit down and ponder the absolute best parts of The Game Awards 2026 .",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
-      "url": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
-      "outlet": "GameSpot",
-      "published": "2026-12-11T18:25:36Z",
-      "excerpt": "One of the big reveals from The Game Awards was the first trailer for the next BioShock game, Memento Mori . The trailer was puzzling to say the least, and that was by design, according to the developers.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/we-saw-all-the-rumours-bioshock-memento-moris-trailer-deliberately-wants-to-confuse-you"
-        },
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/bioshock-4-game-awards-2k-reveal"
-        }
-      ],
-      "shelf": [],
-      "game": "The BioShock Memento Mori",
-      "trailer": {
-        "id": "T1RlMtOMBek",
-        "title": "BioShock Memento Mori - Reveal Teaser | PlayStation Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=T1RlMtOMBek"
-      }
-    },
-    {
-      "headline": "God Bless The Ring, Tifa Is Bringing Ehrgeiz Back In Street Fighter 6",
-      "url": "https://www.gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6/",
-      "outlet": "GameSpot",
-      "published": "2026-12-11T18:09:24Z",
-      "excerpt": "Capcom-- when it wasn't busy not winning --dropped a new Street Fighter 6 trailer at The Game Awards, showing off Final Fantasy 7's Tifa Lockhart in action.",
-      "also": [],
-      "shelf": [],
-      "game": "Ehrgeiz Back In Street Fighter 6",
-      "trailer": null
-    },
-    {
-      "headline": "Impressions: Pokémon Pokopia's Dazzling Decorations Has Turned Me Into A Diva",
-      "url": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-11T18:00:00Z",
-      "excerpt": "Foretress to impress. You know you're too deep into Pokopia 's Dazzling Decorations when you're stressing about what colour top hat to give Hitmonchan, or whether to put a ribbon on Turtwig's head or tail.",
-      "also": [],
-      "shelf": [],
-      "game": "Impressions: Pokémon Pokopia",
-      "trailer": null
-    },
-    {
-      "headline": "The Fan Reaction to Tales of the Abyss Reprise Has Been Absolutely Brutal",
-      "url": "https://www.pushsquare.com/news/2026/12/the-fan-reaction-to-tales-of-the-abyss-reprise-has-been-absolutely-brutal",
-      "outlet": "Push Square",
-      "published": "2026-12-11T18:00:00Z",
-      "excerpt": "Out of Luke. As noted in my coverage of last night's reveal, Tales of the Abyss is one of the most respected instalments in Bandai Namco's RPG series — especially amongst hardcore fans.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027",
-      "url": "https://www.pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027",
-      "outlet": "Push Square",
-      "published": "2026-12-11T17:30:00Z",
-      "excerpt": "Caught in the crossfire. In a way, I find Crossfire a bit of an enigma.",
-      "also": [],
-      "shelf": [],
-      "game": "Coming to PS5 in 2027",
-      "trailer": null
-    },
-    {
-      "headline": "Star Wars: KOTOR Remake Dev Explains Why Xbox Game Pass Mention Was Removed",
-      "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-dev-explains-why-xbox-game-pass-mention-was-removed",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-11T17:12:00Z",
-      "excerpt": "\"There are lots of people that interact with the assets that get uploaded\". Yesterday, there was all kinds of buzz about a trailer that had leaked on the Xbox Store for the Star Wars: Knights of the Old Republic Remake , and how it mentioned at the end that the game would be coming to Xbox Game Pass.",
-      "also": [],
-      "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic",
-      "trailer": {
-        "id": "IB3B7MAv15w",
-        "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
-      }
-    },
-    {
-      "headline": "CD Projekt Red On Why “Larger Than Life” Lady Gaga is a Perfect Fit for The Witcher 4",
-      "url": "https://www.ign.com/articles/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfect-fit-for-the-witcher-4",
-      "outlet": "IGN",
-      "published": "2026-12-11T17:11:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "The Witcher 4",
-      "trailer": {
-        "id": "-98iY1V__Dk",
-        "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
-      }
-    },
-    {
-      "headline": "The Lord of the Rings: Legolas Details Reveal What Kind of Game Crystal Dynamics Is Making",
-      "url": "https://www.ign.com/articles/the-lord-of-the-rings-legolas-details-reveal-what-kind-of-game-crystal-dynamics-is-making",
-      "outlet": "IGN",
-      "published": "2026-12-11T17:05:33Z",
-      "excerpt": "Crystal Dynamics has revealed more about The Lord of the Rings: Legolas and what kind of game it's going to be.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "The Best Mobile Games Of 2026 For iOS And Android",
-      "url": "https://www.gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android/",
-      "outlet": "GameSpot",
-      "published": "2026-12-11T17:00:00Z",
-      "excerpt": "Mobile games are denigrated by some due to some bad apples--those inundated with timers, ads, currencies, and push notifications that all care about you as a user rather than as a player .",
-      "also": [],
-      "shelf": [],
-      "game": "The Best Mobile Games Of 2026",
-      "trailer": null
     }
   ]
 }
