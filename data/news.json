@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T05:14:55Z",
+  "generated": "2026-12-13T05:15:52Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -78,10 +78,10 @@
       ],
       "game": "Cyberpunk 2077",
       "trailer": {
-        "id": "F1nxEGme7e8",
-        "title": "Cyberpunk 2077 - Launch Trailer",
-        "channel": "BANDAI NAMCO Europe",
-        "url": "https://www.youtube.com/watch?v=F1nxEGme7e8"
+        "id": "nLhWWoAaZ0Q",
+        "title": "Cyberpunk 2077 - Official Launch Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=nLhWWoAaZ0Q"
       }
     },
     {
@@ -378,10 +378,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "RIhLqlL8yV8",
+        "id": "bswr3rZY-GI",
         "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "channel": "Warner Bros. Games UK ",
+        "url": "https://www.youtube.com/watch?v=bswr3rZY-GI"
       }
     },
     {
