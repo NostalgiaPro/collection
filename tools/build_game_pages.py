@@ -33,7 +33,7 @@ REDIRECTS = {
     "super-mario-galaxy-1-2-nintendo-switch": "super-mario-galaxy-super-mario-galaxy-2-nintendo-switch",
 }
 
-COND = {"cib": "Complete in box", "cib+": "Complete in box", "loose": "Loose", "sealed": "Sealed"}
+COND = {"cib": "Complete in box", "cib+": "Complete in box", "loose": "Loose", "sealed": "Sealed", "owned": "My Copy"}
 
 CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.08em;margin:30px 0 0}
   .crumb a{color:var(--dim);text-decoration:none}
