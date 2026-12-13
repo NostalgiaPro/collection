@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-13T04:47:33Z",
+ "updated": "2026-12-13T22:03:06Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
  },
  "youtube": [
+  {
+   "id": "W9fntIp7X2g",
+   "kind": "video",
+   "title": "Bram Stoker's Dracula (Sega Genesis)",
+   "url": "https://www.youtube.com/watch?v=W9fntIp7X2g",
+   "thumb": "https://i.ytimg.com/vi/W9fntIp7X2g/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/W9fntIp7X2g/hqdefault.jpg",
+   "published": "2026-12-13T16:00:18Z"
+  },
   {
    "id": "lZILQFmj8fI",
    "kind": "video",
@@ -51,13 +60,22 @@
    "published": "2026-12-04T03:50:36Z"
   },
   {
-   "id": "3PzUIypVqTs",
-   "kind": "video",
-   "title": "Batman: Revenge of the Joker (Sega Genesis)",
-   "url": "https://www.youtube.com/watch?v=3PzUIypVqTs",
-   "thumb": "https://i.ytimg.com/vi/3PzUIypVqTs/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/3PzUIypVqTs/hqdefault.jpg",
-   "published": "2026-12-04T03:10:16Z"
+   "id": "8aqqAvCOgdo",
+   "kind": "short",
+   "title": "The Legend of Zelda on a real NES and CRT",
+   "url": "https://www.youtube.com/shorts/8aqqAvCOgdo",
+   "thumb": "https://i.ytimg.com/vi/8aqqAvCOgdo/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/8aqqAvCOgdo/hqdefault.jpg",
+   "published": "2026-12-13T22:00:33Z"
+  },
+  {
+   "id": "kqmuFoxAf7s",
+   "kind": "short",
+   "title": "Quake II, Jacket armor on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/kqmuFoxAf7s",
+   "thumb": "https://i.ytimg.com/vi/kqmuFoxAf7s/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/kqmuFoxAf7s/hqdefault.jpg",
+   "published": "2026-12-13T19:00:08Z"
   },
   {
    "id": "Mhgg974ifTc",
@@ -94,74 +112,56 @@
    "thumb": "https://i.ytimg.com/vi/yp0ieyTRk4A/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/yp0ieyTRk4A/hqdefault.jpg",
    "published": "2026-12-12T16:00:29Z"
-  },
-  {
-   "id": "NjJvL9Efhzc",
-   "kind": "short",
-   "title": "Lethal Weapon on a real SNES and CRT",
-   "url": "https://www.youtube.com/shorts/NjJvL9Efhzc",
-   "thumb": "https://i.ytimg.com/vi/NjJvL9Efhzc/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/NjJvL9Efhzc/hqdefault.jpg",
-   "published": "2026-12-12T01:00:22Z"
-  },
-  {
-   "id": "LjUCESfGhA0",
-   "kind": "short",
-   "title": "Madden NFL '94 on a real SNES and CRT",
-   "url": "https://www.youtube.com/shorts/LjUCESfGhA0",
-   "thumb": "https://i.ytimg.com/vi/LjUCESfGhA0/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/LjUCESfGhA0/hqdefault.jpg",
-   "published": "2026-12-11T22:00:21Z"
   }
  ],
  "tiktok": [
   {
+   "id": "7717135716475473166",
+   "title": "The life of a collector. Time to clean the carts!",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717135716475473166",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYACxFvTXG6CDjmDVfXBMeC1gSEaDIdQkr50Qq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=YyDAphpSepJnSHmjkKwHOupHIKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797372000,
+   "published": "2026-12-09T03:07:56Z"
+  },
+  {
+   "id": "7717135358793633037",
+   "title": "Super Street Fighter II: The New Challengers on my SNES and a CRT. Capcom, 1994.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717135358793633037",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oUAsJ7xSgiIccWYYgaB44UPF1l0xBjPIAixIu~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=T3dq0fBc21OfCJ6Fi3a1DV9blHM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797372000,
+   "published": "2026-12-09T03:06:32Z"
+  },
+  {
    "id": "7717134981583097102",
    "title": "Street Fighter II: The World Warrior on my SNES and a CRT. Capcom, 1992.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717134981583097102",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIABSjg3IIlFoPNgF4aiAYBUW0iEgTxhJLxAF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797307200&x-signature=x0MeAsfgQHFptP%2FNRPLArL%2B3G2s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797307200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIABSjg3IIlFoPNgF4aiAYBUW0iEgTxhJLxAF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=tG9LzxqvDYLycMIREyVX%2FW8JX50%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797372000,
    "published": "2026-12-09T03:05:04Z"
   },
   {
    "id": "7717134568834239758",
    "title": "Final Fantasy: Mystic Quest on my SNES and a CRT. Square Soft, 1992.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717134568834239758",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQE8MXIAkUALTIYxQ4rNJMeealGJHCZIeBQWdY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797307200&x-signature=00GFXpKNTitpn86RTrtcBn0VxUU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797307200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQE8MXIAkUALTIYxQ4rNJMeealGJHCZIeBQWdY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=%2FlBxHUT2ysDh2S1JClMRMuKK7eI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797372000,
    "published": "2026-12-09T03:03:28Z"
   },
   {
-   "id": "7717029966600228109",
-   "title": "Top 5 Xbox 360 games I own",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717029966600228109",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8AHBgfYl7WIeCTIfIGMEI7LkMZrItLATOhECs~tplv-tiktokx-origin.image?dr=9636&x-expires=1797307200&x-signature=d7z4uQbIA61FyU88p1QS4YRSUQU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797307200,
-   "published": "2026-12-08T20:17:34Z"
+   "id": "7717027792432418061",
+   "title": "NFL Quarterback Club 98 on a real N64",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717027792432418061",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ogAPxw7aAjWZlsqgBCImAgA84IhUid8B4Ylhi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=0yE1YTWcSfugsmOBUrVkEsYe%2FMs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797372000,
+   "published": "2026-12-08T20:09:08Z"
   },
   {
    "id": "7717026776131685645",
    "title": "Madden NFL 2001 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717026776131685645",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQQUCVBreGwxLFYK3OwDjgCCSyDfAAHcHQJFEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797307200&x-signature=I3s6RlW9ZvaoBrNDWKMkQ00us1M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797307200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQQUCVBreGwxLFYK3OwDjgCCSyDfAAHcHQJFEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=cIMkycyTDeciY4uUIDtrRe3BNaE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797372000,
    "published": "2026-12-08T20:05:11Z"
-  },
-  {
-   "id": "7717026256981724430",
-   "title": "Extreme-G on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717026256981724430",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osRMDfueEEzkQpYXhCWAFCPYQirMAer0wHoUuZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797307200&x-signature=vJvHlDVnQ%2BPGQvHOwvBX%2FmGRF2M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797307200,
-   "published": "2026-12-08T20:03:10Z"
-  },
-  {
-   "id": "7717025705992768781",
-   "title": "Turok: Rage Wars on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717025705992768781",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8fnYJZABBAijswx8sBrp1IijIVDOYKsDiEBsb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797307200&x-signature=zzQYbQReL8sbqAoICb%2FJ8zLNQ%2Fk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1797307200,
-   "published": "2026-12-08T20:01:02Z"
   }
  ]
 }
