@@ -365,6 +365,52 @@ def video_for(g, row):
             "thumb": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"}
 
 
+# Length in seconds of each compilation video that game pages mark up with
+# key-moment Clips (YouTube lengthSeconds, read Dec 13, 2026). Used for the
+# endOffset of the last Clip of each video.
+VIDEO_DURATIONS = {
+    "As5GouoF3CU": 809,
+    "gGejiFcIVaw": 790,
+    "f7tmq-iNQOE": 407,
+    "x6L18BGJajM": 645,
+    "VCVykUCtr_4": 767,
+    "fN9ABI9UkUY": 548,
+    "KCXawcfvSmQ": 607,
+    "mrshPGXdmTo": 613,
+    "XS3kNIIfGmw": 692,
+    "J3WmPS7lbhs": 1137,
+}
+
+
+CLIP_ENDS = {}  # (youtube id, startOffset) -> endOffset, filled by set_clip_ends
+
+
+def set_clip_ends(videos):
+    """Give every chapter Clip an endOffset (seconds). A Clip ends where the
+    next Clip of the same video starts (any chapter start on that video, from
+    any game page). The last Clip ends at the video's duration. With no known
+    duration, the last Clip gets the video's longest gap between chapter
+    starts, or 60 seconds when it is the only Clip, never less than
+    startOffset + 1."""
+    by_video = {}
+    for v in videos:
+        if v and v.get("start") is not None:
+            by_video.setdefault(v["id"], set()).add(v["start"])
+    for v in videos:
+        if not v or v.get("start") is None:
+            continue
+        starts = sorted(by_video[v["id"]])
+        later = [s for s in starts if s > v["start"]]
+        if later:
+            end = later[0]
+        else:
+            end = VIDEO_DURATIONS.get(v["id"])
+            if end is None or end <= v["start"]:
+                gaps = [b - a for a, b in zip(starts, starts[1:])]
+                end = v["start"] + (max(gaps) if gaps else 60)
+        CLIP_ENDS[(v["id"], v["start"])] = max(int(end), v["start"] + 1)
+
+
 def quotes_for(g, row, takes, review_rec):
     """His exact published words. Nothing is written or paraphrased.
     A hold_note game stays factual. A paraphrase stays off the page.
@@ -456,8 +502,12 @@ def structured_data(g, path, photo, desc, video, quotes, score, review_rec):
         if video.get("upload"):
             vo["uploadDate"] = video["upload"]
         if video.get("start") is not None:
-            vo["hasPart"] = {"@type": "Clip", "name": g["title"], "startOffset": video["start"],
-                             "url": video["watch"]}
+            clip = {"@type": "Clip", "name": g["title"], "startOffset": video["start"]}
+            end = CLIP_ENDS.get((video["id"], video["start"]))
+            if end is not None:
+                clip["endOffset"] = end
+            clip["url"] = video["watch"]
+            vo["hasPart"] = clip
         game["subjectOf"] = {"@id": url + "#video"}
         graph.append(vo)
     if score:
@@ -1232,6 +1282,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     keep = set()
     packs = {}
+    set_clip_ends([video_for(g, seo_rows.get(g["slug"])) for g in games])
     game_lastmods = []
     stats = {"video": 0, "video_new": 0, "video_same": 0, "video_swapped": 0, "video_removed": 0,
              "takes": 0, "reviews": 0}
