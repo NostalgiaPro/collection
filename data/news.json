@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:41:10Z",
+  "generated": "2026-12-14T14:41:57Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -181,10 +181,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "k1BfQnATN5U",
-        "title": "Path of Exile 2 - Official 1.0 Launch Trailer",
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=k1BfQnATN5U"
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
       }
     },
     {
@@ -272,12 +272,7 @@
       ],
       "shelf": [],
       "game": "Rocksteady",
-      "trailer": {
-        "id": "bjce9C64btY",
-        "title": "Nickelodeon All-Star Brawl 2 - Official Rocksteady Reveal Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=bjce9C64btY"
-      }
+      "trailer": null
     },
     {
       "headline": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
