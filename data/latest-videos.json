@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:58:27Z",
+ "updated": "2026-12-14T14:40:24Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,15 @@
    "published": "2026-12-04T03:50:36Z"
   },
   {
+   "id": "pnZKSVwfOLM",
+   "kind": "short",
+   "title": "Toxic Commando (Xbox Series X)",
+   "url": "https://www.youtube.com/shorts/pnZKSVwfOLM",
+   "thumb": "https://i.ytimg.com/vi/pnZKSVwfOLM/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/pnZKSVwfOLM/hqdefault.jpg",
+   "published": "2026-12-14T04:00:17Z"
+  },
+  {
    "id": "EENZ-UrFnsg",
    "kind": "short",
    "title": "Diddy Kong Racing, 5th to 2nd on a real N64 and CRT",
@@ -103,15 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/AeXBSUrcCGc/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/AeXBSUrcCGc/hqdefault.jpg",
    "published": "2026-12-12T22:00:33Z"
-  },
-  {
-   "id": "zpB_N7Hb43o",
-   "kind": "short",
-   "title": "Wave Race 64, Leading lap 2 on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/zpB_N7Hb43o",
-   "thumb": "https://i.ytimg.com/vi/zpB_N7Hb43o/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/zpB_N7Hb43o/hqdefault.jpg",
-   "published": "2026-12-12T19:00:05Z"
   }
  ],
  "tiktok": [
