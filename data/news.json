@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:40:22Z",
+  "generated": "2026-12-14T14:41:10Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -272,7 +272,12 @@
       ],
       "shelf": [],
       "game": "Rocksteady",
-      "trailer": null
+      "trailer": {
+        "id": "bjce9C64btY",
+        "title": "Nickelodeon All-Star Brawl 2 - Official Rocksteady Reveal Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=bjce9C64btY"
+      }
     },
     {
       "headline": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
