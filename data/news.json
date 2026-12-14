@@ -1,7 +1,174 @@
 {
-  "generated": "2026-12-13T22:05:27Z",
+  "generated": "2026-12-14T03:58:55Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
+      "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
+      "outlet": "Polygon",
+      "published": "2026-12-14T03:23:16Z",
+      "excerpt": "Rainbow Six Mobile is shutting down in 2027, Ubisoft announced just months after the Android and iOS R6 game officially launched.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 Spin On This walkthrough: Tyrone’s final Kitty Litter mission",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/",
+      "outlet": "VGC",
+      "published": "2026-12-14T01:06:28Z",
+      "excerpt": "Find out how to complete the GTA 6 Spin On This mission, locate the motel laboratory key, destroy the vats, chase Rocky and unlock all rewards.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out This Week (14th-20th December)",
+      "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-this-week-14th-20th-december",
+      "outlet": "Push Square",
+      "published": "2026-12-14T01:00:00Z",
+      "excerpt": "Silver Palace! Sunsoft Is Back!",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/these-20plus-games-are-coming-to-xbox-next-week-december-14-18"
+        },
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-plus-december-2026-games"
+        }
+      ],
+      "shelf": [],
+      "game": "Guide: These 25+ PS5 & PS Plus Games",
+      "trailer": null
+    },
+    {
+      "headline": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+      "url": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "outlet": "IGN",
+      "published": "2026-12-14T00:19:00Z",
+      "excerpt": "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid, has announced it is shutting down.",
+      "also": [],
+      "shelf": [],
+      "game": "Dev Behind Power Rangers: Battle for the Grid",
+      "trailer": null
+    },
+    {
+      "headline": "Honkai: Star Rail Fills Time Before Major PS5 Update with Zenless Zone Zero Crossover",
+      "url": "https://www.pushsquare.com/news/2026/12/honkai-star-rail-fills-time-before-major-ps5-update-with-zenless-zone-zero-crossover",
+      "outlet": "Push Square",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": "Zenless Zone Zero players already have an opportunity to try out Honkai: Star Rail character Robin, with Kafka coming in the new year. So now it’s the turn of Honkai: Star Rail players to get to grips with Zenless Zone Zero units.",
+      "also": [],
+      "shelf": [],
+      "game": "Honkai: Star Rail Fills Time Before Major",
+      "trailer": null
+    },
+    {
+      "headline": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
+      "url": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
+      "outlet": "IGN",
+      "published": "2026-12-13T23:16:21Z",
+      "excerpt": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic"
+        }
+      ],
+      "shelf": [],
+      "game": "' Confirms It Has Been Taken Down",
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/",
+      "outlet": "VGC",
+      "published": "2026-12-13T23:00:53Z",
+      "excerpt": "Find all 20 Kitty Litter lab locations in GTA 6 with our complete guide. Discover every drug lab, the Balsero keypad code and how to unlock Spin On This",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Should you kill or spare Halifax in GTA 6?",
+      "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
+      "outlet": "VGC",
+      "published": "2026-12-13T23:00:05Z",
+      "excerpt": "What happens if you shoot Benjamin Halifax?",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists"
+        }
+      ],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-13T23:00:00Z",
+      "excerpt": "Update: \"First look\" scheduled for April. : Following rumours and stories, we've now got an official confirmation that The Simpsons Hit & Run will be getting a remaster in summer 2027 . Read the full article on nintendolife.com",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Simpsons: Hit & Run",
+          "system": "GameCube",
+          "href": "/game/simpsons-hit-run-gamecube.html"
+        }
+      ],
+      "game": "Remaster In Summer 2027",
+      "trailer": null
+    },
+    {
+      "headline": "The Best Deals Today: Hyrule Warriors: Age of Imprisonment, Astro Bot, Control Resonant, and More",
+      "url": "https://www.ign.com/articles/best-deals-for-december-13-2026",
+      "outlet": "IGN",
+      "published": "2026-12-13T22:38:58Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Control Resonant",
+          "system": "Xbox Series X/S",
+          "href": "/game/control-resonant-xbox-series-x-s.html"
+        }
+      ],
+      "game": "The Best Deals Today: Hyrule Warriors",
+      "trailer": null
+    },
+    {
+      "headline": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
+      "url": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
+      "outlet": "Polygon",
+      "published": "2026-12-13T22:07:36Z",
+      "excerpt": "Fortnite reveals exclusive sneak peek at Avengers: Doomsday ahead of new in-game crossover event with Marvel.",
+      "also": [],
+      "shelf": [],
+      "game": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive",
+      "trailer": null
+    },
     {
       "headline": "Fire Emblem: Fortune’s Weave Fans Need to Play This Epic RPG With a Massive Cast",
       "url": "https://www.polygon.com/fire-emblem-fortunes-weave-suikoden-2/",
@@ -19,6 +186,22 @@
       }
     },
     {
+      "headline": "All Paranormal, Hidden and Secret missions in GTA 6",
+      "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+      "outlet": "VGC",
+      "published": "2026-12-13T20:00:06Z",
+      "excerpt": "All of GTA 6's weird and creepy missions",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
       "headline": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
       "url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
       "outlet": "VGC",
@@ -33,28 +216,6 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
-    },
-    {
-      "headline": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
-      "url": "https://www.polygon.com/post-malone-sundown-announcement-context/",
-      "outlet": "Polygon",
-      "published": "2026-12-13T17:51:22Z",
-      "excerpt": "Post Malone is bringing his love for Magic: The Gathering to a game with cowboy robots",
-      "also": [],
-      "shelf": [],
-      "game": "Post Malone",
-      "trailer": null
-    },
-    {
-      "headline": "Critical Role Star Explains How Many Players Make the Ideal D&D Party",
-      "url": "https://www.polygon.com/critical-role-perfect-size-table-for-dungeons-and-dragons/",
-      "outlet": "Polygon",
-      "published": "2026-12-13T17:00:16Z",
-      "excerpt": "Everyone has a different opinion on the ideal 'Dungeons & Dragons' table size, but we have to agree with this 'Critical Role' star.",
-      "also": [],
-      "shelf": [],
-      "game": "Critical Role",
-      "trailer": null
     },
     {
       "headline": "Here's What The New Ancestors Upgrade Looks Like On Xbox Series X|S",
@@ -249,151 +410,6 @@
       "also": [],
       "shelf": [],
       "game": "Teases 'Biggest Expansion Since Launch'",
-      "trailer": null
-    },
-    {
-      "headline": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
-      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-13T01:05:00Z",
-      "excerpt": "Official support page confirms. There was hope Spyro: A Realm Beyond might be a proper physical release for Switch 2 following the initial reveal of the box art , but it seems this is not the case.",
-      "also": [],
-      "shelf": [],
-      "game": "Spyro: A Realm Beyond",
-      "trailer": {
-        "id": "idauzFPM0fo",
-        "title": "Spyro: A Realm Beyond - Gameplay Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=idauzFPM0fo"
-      }
-    },
-    {
-      "headline": "Halo PS5 Gets One Last Hurrah with Massive Free Firefight Update",
-      "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update",
-      "outlet": "Push Square",
-      "published": "2026-12-13T00:45:00Z",
-      "excerpt": "This is bigger than expected. In hindsight, it doesn’t really feel like Halo: Campaign Evolved had the impact we all expected it to have on the PS5.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More",
-      "url": "https://www.ign.com/articles/best-deals-for-december-12-2026",
-      "outlet": "IGN",
-      "published": "2026-12-12T21:15:49Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "The Best Deals Today: Lego Batman",
-      "trailer": null
-    },
-    {
-      "headline": "Sony Pictures Animation Creates Original Short for Fortnite Winterfest",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
-      "outlet": "Push Square",
-      "published": "2026-12-12T19:00:00Z",
-      "excerpt": "Event gets underway on 17th December. Sony Pictures Animation – the award-winning studio behind KPop Demon Hunters and the Spider-Verse trilogy – has created a new original short to promote Fortnite’s annual Winterfest event.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-      "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-      "outlet": "Eurogamer",
-      "published": "2026-12-12T18:59:20Z",
-      "excerpt": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and documentation that modders rely on.",
-      "also": [],
-      "shelf": [
-        {
-          "title": "Cyberpunk 2077",
-          "system": "Xbox One",
-          "href": "/game/cyberpunk-2077-xbox-one.html"
-        }
-      ],
-      "game": "Cyberpunk 2077",
-      "trailer": {
-        "id": "F1nxEGme7e8",
-        "title": "Cyberpunk 2077 - Launch Trailer",
-        "channel": "BANDAI NAMCO Europe",
-        "url": "https://www.youtube.com/watch?v=F1nxEGme7e8"
-      }
-    },
-    {
-      "headline": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
-      "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
-      "outlet": "Eurogamer",
-      "published": "2026-12-12T18:20:20Z",
-      "excerpt": "Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day.",
-      "also": [],
-      "shelf": [],
-      "game": "Crimson Desert",
-      "trailer": {
-        "id": "YHhwdyWkwTQ",
-        "title": "Crimson Desert - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=YHhwdyWkwTQ"
-      }
-    },
-    {
-      "headline": "Poll: Are You Hyped for December's 9 New PS Plus Games?",
-      "url": "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games",
-      "outlet": "Push Square",
-      "published": "2026-12-12T17:30:00Z",
-      "excerpt": "Plus or minus? The final PS Plus Extra and PS Plus Premium update of 2026 is here — and I think most would agree that it's been a strong year for Sony's second-tier subscription.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/10plus-new-xbox-games-are-launching-today-plus-a-free-dlc-drop-for-silksong-december-11"
-        },
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-plus-december-2026-games"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Until Dawn 2 Looks Like an Absolutely Essential PS5 Exclusive in New Gameplay",
-      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay",
-      "outlet": "Push Square",
-      "published": "2026-12-12T17:00:00Z",
-      "excerpt": "Teen slasher script seems spot on. Until Dawn 2 has been bubbling under the radar a little bit, but based on this live Alama Drafthouse gameplay demo , it’s going to be an essential PS5 exclusive.",
-      "also": [],
-      "shelf": [],
-      "game": "Until Dawn 2",
-      "trailer": {
-        "id": "FxiJooWolt4",
-        "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
-      }
-    },
-    {
-      "headline": "The Cosmere RPG: Mistborn Expansion Review",
-      "url": "https://www.ign.com/articles/the-cosmere-rpg-mistborn-expansion-review",
-      "outlet": "IGN",
-      "published": "2026-12-12T16:45:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "The Cosmere RPG: Mistborn Expansion",
-      "trailer": null
-    },
-    {
-      "headline": "IGN Community Awards 2026",
-      "url": "https://www.ign.com/articles/ign-community-awards-2026",
-      "outlet": "IGN",
-      "published": "2026-12-12T16:00:00Z",
-      "excerpt": "The IGN Community's awards for their favorite Games, Movies, and TV Shows in 2026.",
-      "also": [],
-      "shelf": [],
-      "game": "IGN Community Awards 2026",
       "trailer": null
     }
   ]
