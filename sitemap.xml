@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/reviews.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -949,6 +949,22 @@
       <image:title>Pragmata</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-69-007-first-light.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/69-007-first-light.webp</image:loc>
+      <image:title>007 First Light</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-70-star-wars-galactic-racer.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/70-star-wars-galactic-racer.webp</image:loc>
+      <image:title>Star Wars: Galactic Racer</image:title>
+    </image:image>
+  </url>
   <!-- /review pages -->
   <url>
     <loc>https://thenostalgiapro.com/best/</loc>
@@ -1013,7 +1029,7 @@
   <!-- game pages: written by tools/build_game_pages.py -->
   <url>
     <loc>https://thenostalgiapro.com/console/arcade1up.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2025-12-08</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/atari-7800-.html</loc>
@@ -1025,11 +1041,11 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/game-boy-color.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/game-boy.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/game-watch.html</loc>
@@ -1037,7 +1053,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/gamecube.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-09-27</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/intellivision.html</loc>
@@ -1045,15 +1061,15 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/nes.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/nintendo-3ds.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-09-08</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/nintendo-64.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/nintendo-ds.html</loc>
@@ -1061,11 +1077,11 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/nintendo-switch-2.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-19</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/nintendo-switch.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-09-08</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/pc.html</loc>
@@ -1073,19 +1089,19 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/playstation-1.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-09-04</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/playstation-2.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-06-23</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/playstation-3.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-09-07</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/playstation-4.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-06-04</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/psp.html</loc>
@@ -1093,11 +1109,11 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/sega-dreamcast.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-08-12</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/sega-genesis.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/sega-master-system.html</loc>
@@ -1105,35 +1121,35 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/sega-saturn.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-08-12</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/snes.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/wii.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-06-04</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/xbox-360.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-10-25</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/xbox-one.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-10-08</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/xbox-series-x-s.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/xbox.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-11-16</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/games/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <!-- end game pages -->
 </urlset>
