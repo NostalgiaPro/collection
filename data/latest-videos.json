@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:03:06Z",
+ "updated": "2026-12-14T03:58:27Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,15 @@
    "published": "2026-12-04T03:50:36Z"
   },
   {
+   "id": "EENZ-UrFnsg",
+   "kind": "short",
+   "title": "Diddy Kong Racing, 5th to 2nd on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/EENZ-UrFnsg",
+   "thumb": "https://i.ytimg.com/vi/EENZ-UrFnsg/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/EENZ-UrFnsg/hqdefault.jpg",
+   "published": "2026-12-14T01:00:38Z"
+  },
+  {
    "id": "8aqqAvCOgdo",
    "kind": "short",
    "title": "The Legend of Zelda on a real NES and CRT",
@@ -103,65 +112,56 @@
    "thumb": "https://i.ytimg.com/vi/zpB_N7Hb43o/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/zpB_N7Hb43o/hqdefault.jpg",
    "published": "2026-12-12T19:00:05Z"
-  },
-  {
-   "id": "yp0ieyTRk4A",
-   "kind": "short",
-   "title": "Turok: Rage Wars on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/yp0ieyTRk4A",
-   "thumb": "https://i.ytimg.com/vi/yp0ieyTRk4A/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/yp0ieyTRk4A/hqdefault.jpg",
-   "published": "2026-12-12T16:00:29Z"
   }
  ],
  "tiktok": [
   {
+   "id": "7717136004204776717",
+   "title": "Street Fighter II Turbo: Hyper Fighting on my SNES and a CRT. Capcom, 1993.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717136004204776717",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osBCGDfEfgGLrlgSNQBYVHAq26QdFgCFDsoMjx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=f8D7vxxyTr28TfgZtOp9scvOWiM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797390000,
+   "published": "2026-12-09T03:09:03Z"
+  },
+  {
    "id": "7717135716475473166",
    "title": "The life of a collector. Time to clean the carts!",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717135716475473166",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYACxFvTXG6CDjmDVfXBMeC1gSEaDIdQkr50Qq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=YyDAphpSepJnSHmjkKwHOupHIKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797372000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYACxFvTXG6CDjmDVfXBMeC1gSEaDIdQkr50Qq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=KsahOii47SzF9PXUEmUUrSFbpIA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797390000,
    "published": "2026-12-09T03:07:56Z"
   },
   {
    "id": "7717135358793633037",
    "title": "Super Street Fighter II: The New Challengers on my SNES and a CRT. Capcom, 1994.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717135358793633037",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oUAsJ7xSgiIccWYYgaB44UPF1l0xBjPIAixIu~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=T3dq0fBc21OfCJ6Fi3a1DV9blHM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797372000,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oUAsJ7xSgiIccWYYgaB44UPF1l0xBjPIAixIu~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=SFJgIacCuiR9uWRsQqS7S1lwwKI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797390000,
    "published": "2026-12-09T03:06:32Z"
   },
   {
    "id": "7717134981583097102",
    "title": "Street Fighter II: The World Warrior on my SNES and a CRT. Capcom, 1992.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717134981583097102",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIABSjg3IIlFoPNgF4aiAYBUW0iEgTxhJLxAF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=tG9LzxqvDYLycMIREyVX%2FW8JX50%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797372000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIABSjg3IIlFoPNgF4aiAYBUW0iEgTxhJLxAF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=8ZMmiIIneOA2N4oLG%2FhMzK%2Bh7cg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797390000,
    "published": "2026-12-09T03:05:04Z"
   },
   {
    "id": "7717134568834239758",
    "title": "Final Fantasy: Mystic Quest on my SNES and a CRT. Square Soft, 1992.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717134568834239758",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQE8MXIAkUALTIYxQ4rNJMeealGJHCZIeBQWdY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=%2FlBxHUT2ysDh2S1JClMRMuKK7eI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797372000,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQE8MXIAkUALTIYxQ4rNJMeealGJHCZIeBQWdY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=riEW33xuZ5p1BATLmbDdB35ZASM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797390000,
    "published": "2026-12-09T03:03:28Z"
   },
   {
-   "id": "7717027792432418061",
-   "title": "NFL Quarterback Club 98 on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717027792432418061",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ogAPxw7aAjWZlsqgBCImAgA84IhUid8B4Ylhi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=0yE1YTWcSfugsmOBUrVkEsYe%2FMs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797372000,
-   "published": "2026-12-08T20:09:08Z"
-  },
-  {
-   "id": "7717026776131685645",
-   "title": "Madden NFL 2001 on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717026776131685645",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQQUCVBreGwxLFYK3OwDjgCCSyDfAAHcHQJFEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797372000&x-signature=cIMkycyTDeciY4uUIDtrRe3BNaE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797372000,
-   "published": "2026-12-08T20:05:11Z"
+   "id": "7717064979895160077",
+   "title": "Conquest of the Crystal Palace on a real NES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717064979895160077",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owGYVI6KrISjCEDkhBGF2wSEI8DBeRAA6gfqc2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=zDatupUsGQsc1%2F2FvXGt%2FAf1134%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1797390000,
+   "published": "2026-12-08T22:33:26Z"
   }
  ]
 }
