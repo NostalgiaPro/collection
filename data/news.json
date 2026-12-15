@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:33:27Z",
+  "generated": "2026-12-15T12:34:22Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -327,10 +327,10 @@
       "shelf": [],
       "game": "Modern Warfare 4",
       "trailer": {
-        "id": "A1rhKIdDTto",
-        "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation Asia",
-        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
+        "id": "xixym-ICJrg",
+        "title": "Call of Duty: Modern Warfare 4 | Reveal Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=xixym-ICJrg"
       }
     },
     {
@@ -354,10 +354,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
@@ -413,10 +413,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     }
   ]
