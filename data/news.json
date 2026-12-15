@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:07:28Z",
+  "generated": "2026-12-15T12:08:27Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -188,10 +188,10 @@
       "shelf": [],
       "game": "Danganronpa 2",
       "trailer": {
-        "id": "TyoN7CG_dR0",
-        "title": "Danganronpa 2 Trailer | E3 2014 | PS Vita",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=TyoN7CG_dR0"
+        "id": "0dnk7pHyU1o",
+        "title": "Danganronpa 2 Trailer - E3 2014",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=0dnk7pHyU1o"
       }
     },
     {
@@ -359,10 +359,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "EeIM7goVfSA",
-        "title": "Injustice 3 - Official Announcement Trailer | PlayStation Spain",
-        "channel": "PlayStation España",
-        "url": "https://www.youtube.com/watch?v=EeIM7goVfSA"
+        "id": "GVoqsA0ee-A",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games Nordic",
+        "url": "https://www.youtube.com/watch?v=GVoqsA0ee-A"
       }
     },
     {
@@ -375,10 +375,10 @@
       "shelf": [],
       "game": "Elden Ring",
       "trailer": {
-        "id": "AKXiKBnzpBQ",
-        "title": "ELDEN RING Official Launch Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=AKXiKBnzpBQ"
+        "id": "OT8if6DXOFQ",
+        "title": "ELDEN RING – Overview Trailer",
+        "channel": "BANDAI NAMCO Europe",
+        "url": "https://www.youtube.com/watch?v=OT8if6DXOFQ"
       }
     },
     {
@@ -418,10 +418,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "EeIM7goVfSA",
-        "title": "Injustice 3 - Official Announcement Trailer | PlayStation Spain",
-        "channel": "PlayStation España",
-        "url": "https://www.youtube.com/watch?v=EeIM7goVfSA"
+        "id": "GVoqsA0ee-A",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games Nordic",
+        "url": "https://www.youtube.com/watch?v=GVoqsA0ee-A"
       }
     }
   ]
