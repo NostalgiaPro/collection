@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T10:23:12Z",
+  "generated": "2026-12-15T10:24:01Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -146,10 +146,10 @@
       "shelf": [],
       "game": "Modern Warfare 4",
       "trailer": {
-        "id": "ACCEWVw8h3g",
-        "title": "Call of Duty: Modern Warfare 4 - Official PC Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=ACCEWVw8h3g"
+        "id": "A1rhKIdDTto",
+        "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation Asia",
+        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
       }
     },
     {
@@ -225,12 +225,7 @@
       ],
       "shelf": [],
       "game": "Injustice 3",
-      "trailer": {
-        "id": "GVoqsA0ee-A",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games Nordic",
-        "url": "https://www.youtube.com/watch?v=GVoqsA0ee-A"
-      }
+      "trailer": null
     },
     {
       "headline": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
@@ -284,12 +279,7 @@
       "also": [],
       "shelf": [],
       "game": "Injustice 3",
-      "trailer": {
-        "id": "GVoqsA0ee-A",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games Nordic",
-        "url": "https://www.youtube.com/watch?v=GVoqsA0ee-A"
-      }
+      "trailer": null
     },
     {
       "headline": "Giving KOTOR Remake’s Protagonist A Voice Took Trust… And A Lot Of Text Messages",
