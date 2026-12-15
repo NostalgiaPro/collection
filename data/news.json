@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:16:02Z",
+  "generated": "2026-12-15T12:17:02Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -71,10 +71,10 @@
       "shelf": [],
       "game": "Grand Theft Auto 6",
       "trailer": {
-        "id": "8L0CzL2V72c",
-        "title": "Grand Theft Auto VI - Features Trailer | PS5 Games",
+        "id": "Qqzj-j4qk0E",
+        "title": "Grand Theft Auto VI - Launch Trailer | PS5 Games",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=8L0CzL2V72c"
+        "url": "https://www.youtube.com/watch?v=Qqzj-j4qk0E"
       }
     },
     {
@@ -113,10 +113,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -128,7 +128,12 @@
       "also": [],
       "shelf": [],
       "game": "Dead By Daylight",
-      "trailer": null
+      "trailer": {
+        "id": "UNQ53sZ9CPI",
+        "title": "Dead by Daylight – Release Date Trailer | PS4",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=UNQ53sZ9CPI"
+      }
     },
     {
       "headline": "Two Games Are Available Today Across Various Tiers Of Xbox Game Pass (December 15)",
@@ -183,10 +188,10 @@
       "shelf": [],
       "game": "Danganronpa 2",
       "trailer": {
-        "id": "TyoN7CG_dR0",
-        "title": "Danganronpa 2 Trailer | E3 2014 | PS Vita",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=TyoN7CG_dR0"
+        "id": "0dnk7pHyU1o",
+        "title": "Danganronpa 2 Trailer - E3 2014",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=0dnk7pHyU1o"
       }
     },
     {
@@ -311,10 +316,10 @@
       "shelf": [],
       "game": "Modern Warfare 4",
       "trailer": {
-        "id": "A1rhKIdDTto",
+        "id": "OZ8H9Z5hP6w",
         "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation Asia",
-        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=OZ8H9Z5hP6w"
       }
     },
     {
