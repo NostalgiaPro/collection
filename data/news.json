@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:14:07Z",
+  "generated": "2026-12-15T12:15:04Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -71,10 +71,10 @@
       "shelf": [],
       "game": "Grand Theft Auto 6",
       "trailer": {
-        "id": "Qqzj-j4qk0E",
-        "title": "Grand Theft Auto VI - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=Qqzj-j4qk0E"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -334,22 +334,6 @@
       "trailer": null
     },
     {
-      "headline": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
-      "url": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
-      "outlet": "Polygon",
-      "published": "2026-12-14T22:36:33Z",
-      "excerpt": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
-      "also": [],
-      "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic",
-      "trailer": {
-        "id": "IB3B7MAv15w",
-        "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
-      }
-    },
-    {
       "headline": "Guide: Injustice 3 Roster: All Confirmed Characters & Rumours",
       "url": "https://www.pushsquare.com/guides/injustice-3-roster-all-characters",
       "outlet": "Push Square",
@@ -422,6 +406,22 @@
         "title": "Injustice 3 | Official Reveal Trailer",
         "channel": "Warner Bros. Games ANZ",
         "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+      }
+    },
+    {
+      "headline": "Giving KOTOR Remake’s Protagonist A Voice Took Trust… And A Lot Of Text Messages",
+      "url": "https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/",
+      "outlet": "GameSpot",
+      "published": "2026-12-14T20:00:00Z",
+      "excerpt": "The remake of Knights of the Old Republic is adding modern touches like revised cinematics, and that means for the first time the protagonist will be a fully voiced role.",
+      "also": [],
+      "shelf": [],
+      "game": "Star Wars: Knights of the Old Republic",
+      "trailer": {
+        "id": "IB3B7MAv15w",
+        "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
       }
     }
   ]
