@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:17:02Z",
+  "generated": "2026-12-15T12:17:56Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -71,10 +71,10 @@
       "shelf": [],
       "game": "Grand Theft Auto 6",
       "trailer": {
-        "id": "Qqzj-j4qk0E",
-        "title": "Grand Theft Auto VI - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=Qqzj-j4qk0E"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -113,10 +113,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -187,12 +187,7 @@
       "also": [],
       "shelf": [],
       "game": "Danganronpa 2",
-      "trailer": {
-        "id": "0dnk7pHyU1o",
-        "title": "Danganronpa 2 Trailer - E3 2014",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=0dnk7pHyU1o"
-      }
+      "trailer": null
     },
     {
       "headline": "5 December 2026 PS Plus Extra, Premium Games Available to Download Now",
