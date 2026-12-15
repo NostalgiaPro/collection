@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:27:29Z",
+  "generated": "2026-12-15T12:28:27Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -11,49 +11,6 @@
       "also": [],
       "shelf": [],
       "game": "The Game Awards’ Biggest Reveal",
-      "trailer": null
-    },
-    {
-      "headline": "New PS5 Firmware Update Is Available Now, Here's What It Does",
-      "url": "https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-is-available-now-heres-what-it-does",
-      "outlet": "Push Square",
-      "published": "2026-12-15T12:00:00Z",
-      "excerpt": "What does version 26.08-14.42.00 do? Callooh callay, it's firmware update day!",
-      "also": [],
-      "shelf": [],
-      "game": "Here's What It Does",
-      "trailer": null
-    },
-    {
-      "headline": "Stage Tour Gets Its First Update Since Release, Here Are The Patch Notes",
-      "url": "https://www.purexbox.com/news/2026/12/stage-tour-gets-its-first-update-since-release-here-are-the-patch-notes",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-15T12:00:00Z",
-      "excerpt": "\"We’ve also heard you loud and clear on custom button bindings\". The team at RedOctane Games have shared their first update for Stage Tour since the full release on December 10th, with today's patch arriving in the form of a hotfix on all platforms except Nintendo Switch 2.",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes"
-        }
-      ],
-      "shelf": [],
-      "game": "Stage Tour",
-      "trailer": {
-        "id": "kyawsvqy1rw",
-        "title": "Stage Tour - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=kyawsvqy1rw"
-      }
-    },
-    {
-      "headline": "Beyond Game of the Year: The games that deserve a second look in 2026",
-      "url": "https://www.videogameschronicle.com/news/beyond-game-of-the-year-the-games-that-deserve-a-second-look-in-2026/",
-      "outlet": "VGC",
-      "published": "2026-12-15T11:44:43Z",
-      "excerpt": "SPONSORED: With The Game Awards 2026 over, these are the other games worth discovering before the year ends",
-      "also": [],
-      "shelf": [],
-      "game": "Beyond Game of the Year",
       "trailer": null
     },
     {
@@ -136,87 +93,6 @@
       }
     },
     {
-      "headline": "Two Games Are Available Today Across Various Tiers Of Xbox Game Pass (December 15)",
-      "url": "https://www.purexbox.com/news/2026/12/two-games-are-available-today-across-various-tiers-of-xbox-game-pass-december-15",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-15T11:00:00Z",
-      "excerpt": "After this, there's only one Game Pass addition left to go! We're now around the halfway point for the month, and today we've got two of the final three Xbox Game Pass titles of 2026 for you.",
-      "also": [],
-      "shelf": [],
-      "game": "December 15",
-      "trailer": null
-    },
-    {
-      "headline": "As Power Rangers: Battle for the Grid prepares to be delisted, its studio is closing down",
-      "url": "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/",
-      "outlet": "VGC",
-      "published": "2026-12-15T10:54:33Z",
-      "excerpt": "\"After 15 years, nWay is closing its doors\", CEO announces",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down"
-        }
-      ],
-      "shelf": [],
-      "game": "As Power Rangers: Battle for the Grid",
-      "trailer": null
-    },
-    {
-      "headline": "Three more SNES games arrive on Switch Online, including one Japanese game getting its first Western release",
-      "url": "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/",
-      "outlet": "VGC",
-      "published": "2026-12-15T10:33:41Z",
-      "excerpt": "Dragon View, Mr Nutz and Umihara Kawase are now available on Nintendo Classics",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Danganronpa 2's Cosy 'Island Mode' Returns In Upcoming Remake",
-      "url": "https://www.nintendolife.com/news/2026/12/danganronpa-2s-cosy-island-mode-returns-in-upcoming-remake",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-15T10:30:00Z",
-      "excerpt": "Goodbye Boredom. Spike Chunsoft has offered up some new information on Danganronpa 2x2 ahead of its release on 14th January 2027 .",
-      "also": [],
-      "shelf": [],
-      "game": "Danganronpa 2",
-      "trailer": null
-    },
-    {
-      "headline": "5 December 2026 PS Plus Extra, Premium Games Available to Download Now",
-      "url": "https://www.pushsquare.com/news/2026/12/5-december-2026-ps-plus-extra-premium-games-available-to-download-now",
-      "outlet": "Push Square",
-      "published": "2026-12-15T10:00:00Z",
-      "excerpt": "The final main drop of 2026 is here. Sony is now rolling out its final batch of PS Plus Extra and PS Plus Premium games for 2026, with half of its December titles now available to download.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-plus-december-2026-games"
-        }
-      ],
-      "shelf": [],
-      "game": "December 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Stage Tour Updated On \"All Platforms Except Nintendo Switch 2\"",
-      "url": "https://www.nintendolife.com/news/2026/12/stage-tour-updated-on-all-platforms-except-nintendo-switch-2",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-15T09:45:00Z",
-      "excerpt": "Well that's good, isn't it. RedOctane Games has released a hotfix for Stage Tour following a rocky, disappointing launch.",
-      "also": [],
-      "shelf": [],
-      "game": "All Platforms Except Nintendo Switch 2",
-      "trailer": null
-    },
-    {
       "headline": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
       "url": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
       "outlet": "Eurogamer",
@@ -238,70 +114,6 @@
       }
     },
     {
-      "headline": "Capcom Gifts Onimusha: Way Of The Sword Players Free Outfit And Items",
-      "url": "https://www.nintendolife.com/news/2026/12/capcom-gifts-onimusha-way-of-the-sword-players-free-outfit-and-items",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-15T04:30:00Z",
-      "excerpt": "Celebrating two million sales. Following the news last week about Onimusha: Way of the Sword slicing past two million sales worldwide, Capcom is now offering some in-game items to celebrate this special milestone.",
-      "also": [],
-      "shelf": [],
-      "game": "Capcom Gifts Onimusha: Way Of The Sword Players Free Outfit And Items",
-      "trailer": null
-    },
-    {
-      "headline": "PSA: You Can Now Turn Off The Border Graphic In Switch Online's SNES App",
-      "url": "https://www.nintendolife.com/news/2026/12/psa-you-can-now-turn-off-the-border-graphic-in-switch-onlines-snes-app",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-15T02:30:00Z",
-      "excerpt": "Here's how to do it. Last month, Nintendo released an update for the Switch Online GameCube app, allowing users to turn off the border graphic from the settings menu.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Still 'No Plans' for Second Cyberpunk 2077 Expansion Despite The Witcher 3's Revival",
-      "url": "https://www.pushsquare.com/news/2026/12/still-no-plans-for-second-cyberpunk-2077-expansion-despite-the-witcher-3s-revival",
-      "outlet": "Push Square",
-      "published": "2026-12-15T02:00:00Z",
-      "excerpt": "Phantom (Liberty) pain. CD Projekt Red has reiterated that it has no plans to craft another Cyberpunk 2077 expansion.",
-      "also": [],
-      "shelf": [],
-      "game": "Second Cyberpunk 2077",
-      "trailer": null
-    },
-    {
-      "headline": "PS Plus Premium's Ratchet & Clank Re-Release Has a PS5 Platinum",
-      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-premiums-ratchet-and-clank-re-release-has-a-ps5-platinum",
-      "outlet": "Push Square",
-      "published": "2026-12-15T01:30:00Z",
-      "excerpt": "Here's how you'll get it. Sony’s emulated retro re-releases tend to always include Trophies these days, and PS Plus Premium’s highly anticipated version of Ratchet & Clank will be no different.",
-      "also": [],
-      "shelf": [],
-      "game": "PS Plus Premium",
-      "trailer": null
-    },
-    {
-      "headline": "'I Don't Like the Community': Saros Star Says He May Not Act in Games Anymore",
-      "url": "https://www.pushsquare.com/news/2026/12/i-dont-like-the-community-saros-star-says-he-may-not-act-in-games-anymore",
-      "outlet": "Push Square",
-      "published": "2026-12-15T01:00:00Z",
-      "excerpt": "\"The audience already has knives out\". Saros star Rahul Kohli – who played Arjun Devraj in Housemarque’s acclaimed roguelite shooter – says he may not star in another game, because he doesn’t “like the community”.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games"
-        },
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/saros-actor-reacts-to-backlash-and-how-gaming-is-a-battleground/"
-        }
-      ],
-      "shelf": [],
-      "game": "I Don't Like the Community': Saros",
-      "trailer": null
-    },
-    {
       "headline": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
       "url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
       "outlet": "IGN",
@@ -311,38 +123,27 @@
       "shelf": [],
       "game": "Modern Warfare 4",
       "trailer": {
-        "id": "A1rhKIdDTto",
+        "id": "OZ8H9Z5hP6w",
         "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation Asia",
-        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=OZ8H9Z5hP6w"
       }
     },
     {
-      "headline": "Guide: Silver Palace Launch Guide: Redemption Codes, Tips & Tricks, Accounts, & More",
-      "url": "https://www.pushsquare.com/guides/silver-palace-guide",
-      "outlet": "Push Square",
-      "published": "2026-12-15T00:00:00Z",
-      "excerpt": "How to get started with Silver Palace. Silver Palace is a new Victorian-themed action RPG for PS5, PC, and mobile.",
-      "also": [],
+      "headline": "'I Don't Like the Community' — Rahul Kohli Says Angry Saros Fans Put Him Off of Acting in Video Games",
+      "url": "https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
+      "outlet": "IGN",
+      "published": "2026-12-14T22:23:01Z",
+      "excerpt": "Rahul Kohli isn’t keen on coming back to the gaming business, admitting that fans’ negative reactions to him starring in Saros put a bad taste in his mouth for future game performances.",
+      "also": [
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/saros-actor-reacts-to-backlash-and-how-gaming-is-a-battleground/"
+        }
+      ],
       "shelf": [],
-      "game": "Silver Palace Launch Guide: Redemption Codes",
+      "game": "Acting",
       "trailer": null
-    },
-    {
-      "headline": "Guide: Injustice 3 Roster: All Confirmed Characters & Rumours",
-      "url": "https://www.pushsquare.com/guides/injustice-3-roster-all-characters",
-      "outlet": "Push Square",
-      "published": "2026-12-14T22:30:00Z",
-      "excerpt": "Every superhero and supervillain so far. Injustice 3 is the thrilling “cinematic climax” to Mortal Kombat dev NetherRealm’s DC fighting franchise, promising an “expansive roster of superheroes and supervillains”, including “fan-favourites and new characters making their Injustice debut”.",
-      "also": [],
-      "shelf": [],
-      "game": "Injustice 3",
-      "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
-      }
     },
     {
       "headline": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
@@ -418,6 +219,201 @@
         "channel": "XBOX",
         "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
       }
+    },
+    {
+      "headline": "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
+      "url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
+      "outlet": "IGN",
+      "published": "2026-12-14T19:56:09Z",
+      "excerpt": "The development team behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear — they aren’t using any of it, even for coding.",
+      "also": [],
+      "shelf": [],
+      "game": "Star Wars: Knights of the Old Republic",
+      "trailer": {
+        "id": "IB3B7MAv15w",
+        "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
+      }
+    },
+    {
+      "headline": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
+      "url": "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
+      "outlet": "Eurogamer",
+      "published": "2026-12-14T19:34:00Z",
+      "excerpt": "In an age where sequels can sometimes take an entire console generation to come out, Spyro: A Realm Beyond is taking flight after a relatively brief two-year development cycle - and that's without the use of AI. But, how?",
+      "also": [],
+      "shelf": [],
+      "game": "many years\"",
+      "trailer": null
+    },
+    {
+      "headline": "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
+      "url": "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
+      "outlet": "IGN",
+      "published": "2026-12-14T19:12:58Z",
+      "excerpt": "While World of Warcraft Forever is still riding high after a record-breaking launch, the modern version of WoW has been struggling due to buggy and repetitive content. Now, Blizzard is delaying its next major patch to hopefully give it some more time in the oven.",
+      "also": [],
+      "shelf": [],
+      "game": "Blizzard Delays WoW Midnight Season 3",
+      "trailer": null
+    },
+    {
+      "headline": "Former Claire Redfield Actor Alyson Court Faces Backlash Over Shady Tweet Toward Character's New Resident Evil Veronica Performer",
+      "url": "https://www.ign.com/articles/former-claire-redfield-actor-alyson-court-faces-backlash-over-shady-tweet-toward-characters-new-resident-evil-veronica-performer",
+      "outlet": "IGN",
+      "published": "2026-12-14T19:09:43Z",
+      "excerpt": "Alyson Court, the voice actor who originally played Claire Redfield, is at the center of a viral controversy after publicly calling out the character’s new performer in Resident Evil: Veronica.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Nintendo To Copycat Games On The eShop: GTFO",
+      "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
+      "outlet": "GameSpot",
+      "published": "2026-12-14T18:56:46Z",
+      "excerpt": "Nintendo has seemingly updated its content guidelines for developers with the aim of cracking down on copycat games on the eShop. GameDiscoverCo's Simon Carless shared an image of the new guidelines, which reportedly go into effect on January 6, 2027.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware"
+        }
+      ],
+      "shelf": [],
+      "game": "Nintendo To Copycat Games On The eShop: GTFO",
+      "trailer": null
+    },
+    {
+      "headline": "Wizards of the Coast Just Issued the Biggest Commander Rules Change in Years",
+      "url": "https://www.ign.com/articles/wizards-of-the-coast-just-issued-the-biggest-commander-rules-change-in-years",
+      "outlet": "IGN",
+      "published": "2026-12-14T18:47:06Z",
+      "excerpt": "At the beginning of 2025, Wizards of the Coast introduced the bracket system to the popular Commander format. giving players a common way to communicate the power levels of their decks. But just two years later, the company has completely upended the bracket system yet again.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "For Today Only, Death Stranding 2: On the Beach for PS5 Drops to $29.99 at Best Buy",
+      "url": "https://www.ign.com/articles/death-stranding-2-ps5-deal-december-2026",
+      "outlet": "IGN",
+      "published": "2026-12-14T18:20:00Z",
+      "excerpt": "Delivery simulator on steroids.",
+      "also": [],
+      "shelf": [],
+      "game": "Death Stranding 2: On the Beach",
+      "trailer": {
+        "id": "4b6hcN5vZsw",
+        "title": "Death Stranding 2: On the Beach - Announce Trailer | PC Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=4b6hcN5vZsw"
+      }
+    },
+    {
+      "headline": "Bandai Namco CEO Reveals Exclusive Details on Armored Core Crossplay, Tales of the Abyss Remake, Elden Ring Movie, and More",
+      "url": "https://www.ign.com/articles/armored-core-elden-ring-bandai-namco-ceo-interview",
+      "outlet": "IGN",
+      "published": "2026-12-14T18:00:00Z",
+      "excerpt": "Bandai Namco CEO Nao Udagawa breaks down Armored Core: Prisoner's Vigil crossplay, the Tales of the Abyss remake, the Elden Ring movie, Pac-Man and more.",
+      "also": [],
+      "shelf": [],
+      "game": "and More",
+      "trailer": null
+    },
+    {
+      "headline": "Mass Effect Veteran Says BioWare Closure Was “Awful,” Hopes The Franchise Can Be Sold",
+      "url": "https://www.gamespot.com/articles/mass-effect-veteran-says-bioware-closure-was-awful-hopes-the-franchise-can-be-sold/",
+      "outlet": "GameSpot",
+      "published": "2026-12-14T17:29:47Z",
+      "excerpt": "One of the biggest stories in gaming this year was the closure of iconic and esteemed RPG studio BioWare and the cancellation of the next Mass Effect.",
+      "also": [],
+      "shelf": [],
+      "game": "Mass Effect Veteran",
+      "trailer": null
+    },
+    {
+      "headline": "The 20 Best Roguelike Games",
+      "url": "https://www.ign.com/articles/top-10-roguelikes",
+      "outlet": "IGN",
+      "published": "2026-12-14T17:00:00Z",
+      "excerpt": "Discover the 20 best roguelike games to play right now, from tactical deckbuilders to brutal dungeon crawlers that will hook you for just one more run.",
+      "also": [],
+      "shelf": [],
+      "game": "The 20 Best Roguelike Games",
+      "trailer": null
+    },
+    {
+      "headline": "Lady Gaga on Playing Aurelia in The Witcher 4 – 'I Really Want to Respect and Honor The Witcher Fans'",
+      "url": "https://www.ign.com/articles/lady-gaga-on-playing-aurelia-in-the-witcher-4-i-really-want-to-respect-and-honor-the-witcher-fans",
+      "outlet": "IGN",
+      "published": "2026-12-14T17:00:00Z",
+      "excerpt": "CD Projekt Red's next big RPG has star power like never before; Lady Gaga tells us all about what it was like to play Aurelia in The Witcher 4.",
+      "also": [],
+      "shelf": [],
+      "game": "The Witcher 4",
+      "trailer": {
+        "id": "-98iY1V__Dk",
+        "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
+      }
+    },
+    {
+      "headline": "Tired Of Game Demo Slop? Discovery Days Wants To Help You Find The Good Stuff",
+      "url": "https://www.gamespot.com/articles/tired-of-game-demo-slop-discovery-days-wants-to-help-you-find-the-good-stuff/",
+      "outlet": "GameSpot",
+      "published": "2026-12-14T17:00:00Z",
+      "excerpt": "It's no secret that finding a good game demo is harder than ever. Steam Next Fest used to be the premier destination for getting an early look at games, but this year it devolved into a dumpster fire of slop .",
+      "also": [],
+      "shelf": [],
+      "game": "Tired Of Game Demo Slop? Discovery Days",
+      "trailer": null
+    },
+    {
+      "headline": "Injustice 3 Has A New Batman, And He’s Already Got Some Experience Under The Cowl",
+      "url": "https://www.gamespot.com/articles/injustice-3-has-a-new-batman-and-hes-already-got-some-experience-under-the-cowl/",
+      "outlet": "GameSpot",
+      "published": "2026-12-14T16:33:22Z",
+      "excerpt": "NetherRealm's first two Injustice games were a reunion for the world's finest heroes, as both Kevin Conroy and George Newbern reprised their roles as Batman and Superman, respectively, in the fighting games.",
+      "also": [],
+      "shelf": [],
+      "game": "Injustice 3",
+      "trailer": {
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+      }
+    },
+    {
+      "headline": "You Can Now Preorder The Stunning Duskbloods Limited Edition Nintendo Switch 2 In The UK",
+      "url": "https://www.ign.com/articles/duskbloods-limited-edition-nintendo-switch-2-preorders-uk",
+      "outlet": "IGN",
+      "published": "2026-12-14T16:27:51Z",
+      "excerpt": "Pre-order The Duskbloods Limited Edition Nintendo Switch 2 for £434.85 at ShopTo, or £426.15 with Gold membership, ahead of its 18 March 2027 release.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2"
+        }
+      ],
+      "shelf": [],
+      "game": "Duskbloods Limited Edition Nintendo Switch 2",
+      "trailer": null
+    },
+    {
+      "headline": "Best Buy’s Latest 12 Days of Gaming Deal Drop Includes Over 50% off Silent Hill: Townfall on PS5",
+      "url": "https://www.ign.com/articles/best-buys-latest-12-days-of-gaming-deal-drop-includes-over-50-off-silent-hill-townfall-on-ps5",
+      "outlet": "IGN",
+      "published": "2026-12-14T16:26:02Z",
+      "excerpt": "Best Buy's latest deal drop for its 12 Days of Gaming sale event includes Silent Hill: Townfall, which is over 50% off at the retailer (down to $22.99) for one day only.",
+      "also": [],
+      "shelf": [],
+      "game": "Best Buy",
+      "trailer": null
     }
   ]
 }
