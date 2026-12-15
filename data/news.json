@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-15T12:34:22Z",
+  "generated": "2026-12-15T12:35:19Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro",
+      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-is-a-30fps-only-game-on-base-ps5-and-ps5-pro",
+      "outlet": "Push Square",
+      "published": "2026-12-15T12:30:00Z",
+      "excerpt": "No graphics options available. Next month's promising PS5 horror game Until Dawn 2 will only run at 30 frames-per-second, even if you're using a PS5 Pro, it's been revealed.",
+      "also": [],
+      "shelf": [],
+      "game": "Until Dawn 2",
+      "trailer": {
+        "id": "FxiJooWolt4",
+        "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
+      }
+    },
     {
       "headline": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service",
       "url": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/",
@@ -199,10 +215,10 @@
       "shelf": [],
       "game": "Danganronpa 2",
       "trailer": {
-        "id": "TyoN7CG_dR0",
-        "title": "Danganronpa 2 Trailer | E3 2014 | PS Vita",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=TyoN7CG_dR0"
+        "id": "0dnk7pHyU1o",
+        "title": "Danganronpa 2 Trailer - E3 2014",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=0dnk7pHyU1o"
       }
     },
     {
@@ -327,10 +343,10 @@
       "shelf": [],
       "game": "Modern Warfare 4",
       "trailer": {
-        "id": "xixym-ICJrg",
-        "title": "Call of Duty: Modern Warfare 4 | Reveal Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=xixym-ICJrg"
+        "id": "OZ8H9Z5hP6w",
+        "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=OZ8H9Z5hP6w"
       }
     },
     {
@@ -401,22 +417,6 @@
         "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
-      }
-    },
-    {
-      "headline": "Injustice 3: Here’s What Comes in Each Edition",
-      "url": "https://www.ign.com/articles/injustice-3-where-to-buy",
-      "outlet": "IGN",
-      "published": "2026-12-14T20:37:20Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "Injustice 3",
-      "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     }
   ]
