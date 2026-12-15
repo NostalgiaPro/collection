@@ -1,66 +1,163 @@
 {
-  "generated": "2026-12-14T14:44:25Z",
+  "generated": "2026-12-15T10:17:54Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
-      "headline": "Halo: Campaign Evolved Gets Free Firefight Winter Update This Week, Full Patch Notes Revealed",
-      "url": "https://www.purexbox.com/news/2026/12/halo-campaign-evolved-gets-free-firefight-winter-update-this-week-full-patch-notes-revealed",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-14T14:30:00Z",
-      "excerpt": "Firefight and Theatre Mode added! Who's ready for a Halo: Campaign Evolved update?",
+      "headline": "5 December 2026 PS Plus Extra, Premium Games Available to Download Now",
+      "url": "https://www.pushsquare.com/news/2026/12/5-december-2026-ps-plus-extra-premium-games-available-to-download-now",
+      "outlet": "Push Square",
+      "published": "2026-12-15T10:00:00Z",
+      "excerpt": "The final main drop of 2026 is here. Sony is now rolling out its final batch of PS Plus Extra and PS Plus Premium games for 2026, with half of its December titles now available to download.",
       "also": [
         {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/"
-        },
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update"
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-plus-december-2026-games"
         }
       ],
       "shelf": [],
-      "game": "Halo: Campaign Evolved",
+      "game": "December 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Stage Tour Updated On \"All Platforms Except Nintendo Switch 2\"",
+      "url": "https://www.nintendolife.com/news/2026/12/stage-tour-updated-on-all-platforms-except-nintendo-switch-2",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-15T09:45:00Z",
+      "excerpt": "Well that's good, isn't it. RedOctane Games has released a hotfix for Stage Tour following a rocky, disappointing launch.",
+      "also": [],
+      "shelf": [],
+      "game": "All Platforms Except Nintendo Switch 2",
+      "trailer": null
+    },
+    {
+      "headline": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
+      "url": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
+      "outlet": "Eurogamer",
+      "published": "2026-12-15T09:28:20Z",
+      "excerpt": "The Witcher 4 is very much Ciri's game, and the start of a new Ciri-led trilogy. While Geralt of Rivia - the protagonist of all other games in the series - does return, we won't actually be able to control him in the game.",
+      "also": [
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/"
+        }
+      ],
+      "shelf": [],
+      "game": "The Witcher 4",
       "trailer": {
-        "id": "A2irdPhMUxQ",
-        "title": "Halo: Campaign Evolved - Firefight Update Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=A2irdPhMUxQ"
+        "id": "-98iY1V__Dk",
+        "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
       }
     },
     {
-      "headline": "Super Mario Galaxy Movie Helps Universal Reach A Box Office Milestone For Only The Second Time",
-      "url": "https://www.gamespot.com/articles/super-mario-galaxy-movie-helps-universal-reach-a-box-office-milestone-for-only-the-second-time/",
-      "outlet": "GameSpot",
-      "published": "2026-12-14T14:26:24Z",
-      "excerpt": "The year is coming to a close, and one film studio is doing better than the rest: Universal, thanks in part to Nintendo's The Super Mario Galaxy Movie . Universal has become the first studio to pass $2 billion at the domestic box office alone for 2026.",
+      "headline": "Capcom Gifts Onimusha: Way Of The Sword Players Free Outfit And Items",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-gifts-onimusha-way-of-the-sword-players-free-outfit-and-items",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-15T04:30:00Z",
+      "excerpt": "Celebrating two million sales. Following the news last week about Onimusha: Way of the Sword slicing past two million sales worldwide, Capcom is now offering some in-game items to celebrate this special milestone.",
+      "also": [],
+      "shelf": [],
+      "game": "Capcom Gifts Onimusha: Way Of The Sword Players Free Outfit And Items",
+      "trailer": null
+    },
+    {
+      "headline": "PSA: You Can Now Turn Off The Border Graphic In Switch Online's SNES App",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-you-can-now-turn-off-the-border-graphic-in-switch-onlines-snes-app",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-15T02:30:00Z",
+      "excerpt": "Here's how to do it. Last month, Nintendo released an update for the Switch Online GameCube app, allowing users to turn off the border graphic from the settings menu.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
-      "url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
-      "outlet": "Eurogamer",
-      "published": "2026-12-14T14:26:10Z",
-      "excerpt": "Aside from the studio's inimitable sense of weirdery, If there's one thing you can count on Control and Alan Wake developer Remedy Entertainment to do, it's to surprise players with each new game.",
+      "headline": "Still 'No Plans' for Second Cyberpunk 2077 Expansion Despite The Witcher 3's Revival",
+      "url": "https://www.pushsquare.com/news/2026/12/still-no-plans-for-second-cyberpunk-2077-expansion-despite-the-witcher-3s-revival",
+      "outlet": "Push Square",
+      "published": "2026-12-15T02:00:00Z",
+      "excerpt": "Phantom (Liberty) pain. CD Projekt Red has reiterated that it has no plans to craft another Cyberpunk 2077 expansion.",
       "also": [],
-      "shelf": [
-        {
-          "title": "Control Resonant",
-          "system": "Xbox Series X/S",
-          "href": "/game/control-resonant-xbox-series-x-s.html"
-        }
-      ],
-      "game": "There",
+      "shelf": [],
+      "game": "Second Cyberpunk 2077",
       "trailer": null
     },
     {
-      "headline": "Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station",
-      "url": "https://www.gamespot.com/articles/avenged-sevenfold-singer-suggests-slayers-kerry-king-dumped-the-band-from-gta-6-radio-station/",
-      "outlet": "GameSpot",
-      "published": "2026-12-14T14:24:16Z",
-      "excerpt": "Kerry King and Tom Araya of the metal band Slayer are the hosts for GTA 6 's in-game radio station The Chamber 106.6 , and King has shared some further details about the process, and how he wanted to cut out bands that Rockstar suggested.",
+      "headline": "PS Plus Premium's Ratchet & Clank Re-Release Has a PS5 Platinum",
+      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-premiums-ratchet-and-clank-re-release-has-a-ps5-platinum",
+      "outlet": "Push Square",
+      "published": "2026-12-15T01:30:00Z",
+      "excerpt": "Here's how you'll get it. Sony’s emulated retro re-releases tend to always include Trophies these days, and PS Plus Premium’s highly anticipated version of Ratchet & Clank will be no different.",
+      "also": [],
+      "shelf": [],
+      "game": "PS Plus Premium",
+      "trailer": null
+    },
+    {
+      "headline": "Nintendo Expands Switch Online's SNES Library With Three More Titles",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-15T01:15:00Z",
+      "excerpt": "December game updates have arrived. We're halfway through December and Nintendo has this week released a new retro update for its Switch Online service, adding three more titles to the Super Nintendo library.",
+      "also": [],
+      "shelf": [],
+      "game": "Nintendo Expands Switch Online",
+      "trailer": null
+    },
+    {
+      "headline": "Power Rangers: Battle For The Grid Developer nWay Shuts Down",
+      "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-15T01:05:00Z",
+      "excerpt": "The game was delisted from digital stores last week. : After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today. The game's online services will also be shut down on 31st December 2026 .",
+      "also": [],
+      "shelf": [],
+      "game": "Power Rangers: Battle For The Grid",
+      "trailer": null
+    },
+    {
+      "headline": "'I Don't Like the Community': Saros Star Says He May Not Act in Games Anymore",
+      "url": "https://www.pushsquare.com/news/2026/12/i-dont-like-the-community-saros-star-says-he-may-not-act-in-games-anymore",
+      "outlet": "Push Square",
+      "published": "2026-12-15T01:00:00Z",
+      "excerpt": "\"The audience already has knives out\". Saros star Rahul Kohli – who played Arjun Devraj in Housemarque’s acclaimed roguelite shooter – says he may not star in another game, because he doesn’t “like the community”.",
+      "also": [
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games"
+        },
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/saros-actor-reacts-to-backlash-and-how-gaming-is-a-battleground/"
+        }
+      ],
+      "shelf": [],
+      "game": "I Don't Like the Community': Saros",
+      "trailer": null
+    },
+    {
+      "headline": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
+      "url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
+      "outlet": "IGN",
+      "published": "2026-12-15T00:43:38Z",
+      "excerpt": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps.",
+      "also": [],
+      "shelf": [],
+      "game": "Modern Warfare 4",
+      "trailer": {
+        "id": "ACCEWVw8h3g",
+        "title": "Call of Duty: Modern Warfare 4 - Official PC Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=ACCEWVw8h3g"
+      }
+    },
+    {
+      "headline": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+      "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "outlet": "IGN",
+      "published": "2026-12-15T00:17:02Z",
+      "excerpt": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
       "also": [],
       "shelf": [],
       "game": "Grand Theft Auto VI",
@@ -72,38 +169,38 @@
       }
     },
     {
-      "headline": "Good News: Final Fantasy 7 Revelation Won’t Be A 200GB Download. Bad News: It’s Much Bigger",
-      "url": "https://www.gamespot.com/articles/good-news-final-fantasy-7-revelation-wont-be-a-200gb-download-bad-news-its-much-bigger/",
-      "outlet": "GameSpot",
-      "published": "2026-12-14T14:11:42Z",
-      "excerpt": "With Final Fantasy 7 Revelation now mere months away, publisher Square Enix has revealed the official PC requirements for it. As previously hinted at , the final chapter in the Final Fantasy 7 Remake trilogy is going to be massive , and you're going to need to reserve a whopping 250GB of space for it on your drive.",
+      "headline": "Hollow Knight: Silksong Update Announced, Here Are The Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-15T00:05:00Z",
+      "excerpt": "Fixes, fixes, and more fixes. Last week, Aussie developer Team Cherry released its free content update Sea of Sorrow for the outstanding Hollow Knight: Silksong .",
       "also": [],
       "shelf": [],
-      "game": "Final Fantasy 7",
+      "game": "Hollow Knight: Silksong",
       "trailer": {
-        "id": "T5qF29xPdNY",
-        "title": "FINAL FANTASY VII REVELATION Trailer #4 | The Battle for the Planet",
-        "channel": "スクウェア・エニックス",
-        "url": "https://www.youtube.com/watch?v=T5qF29xPdNY"
+        "id": "6XGeJwsUP9c",
+        "title": "Hollow Knight: Silksong - Release Trailer",
+        "channel": "Team Cherry",
+        "url": "https://www.youtube.com/watch?v=6XGeJwsUP9c"
       }
     },
     {
-      "headline": "Language-Learning Dungeon Crawler 'Shujinkou' Gets A Switch Demo Today",
-      "url": "https://www.nintendolife.com/news/2026/12/language-learning-dungeon-crawler-shujinkou-gets-a-switch-demo-today",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-14T14:01:00Z",
-      "excerpt": "\"a substantial introduction\". Rice Games' Shujinkou is getting a free demo on the Nintendo eShop later today.",
+      "headline": "Guide: Silver Palace Launch Guide: Redemption Codes, Tips & Tricks, Accounts, & More",
+      "url": "https://www.pushsquare.com/guides/silver-palace-guide",
+      "outlet": "Push Square",
+      "published": "2026-12-15T00:00:00Z",
+      "excerpt": "How to get started with Silver Palace. Silver Palace is a new Victorian-themed action RPG for PS5, PC, and mobile.",
       "also": [],
       "shelf": [],
-      "game": "Language-Learning Dungeon Crawler 'Shujinkou'",
+      "game": "Silver Palace Launch Guide: Redemption Codes",
       "trailer": null
     },
     {
-      "headline": "The Star Wars: KOTOR Remake Is Being Designed ‘The Way BioWare Thought 20 Years Ago’",
-      "url": "https://www.polygon.com/star-wars-kotor-remake-bioware-interview/",
+      "headline": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
+      "url": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
       "outlet": "Polygon",
-      "published": "2026-12-14T14:00:18Z",
-      "excerpt": "The developers behind Star Wars: Knights of the Old Republic Remake reflect on the pressure of remaking a BioWare classic after the studio's closure.",
+      "published": "2026-12-14T22:36:33Z",
+      "excerpt": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
       "also": [],
       "shelf": [],
       "game": "Star Wars: Knights of the Old Republic",
@@ -115,43 +212,91 @@
       }
     },
     {
-      "headline": "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years",
-      "url": "https://www.polygon.com/star-wars-kotor-remake-interview/",
-      "outlet": "Polygon",
-      "published": "2026-12-14T14:00:18Z",
-      "excerpt": "The directors behind Star Wars: Knights of the Old Republic Remake explains what's new in their take on the classic RPG.",
-      "also": [],
-      "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic",
-      "trailer": {
-        "id": "IB3B7MAv15w",
-        "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
-      }
-    },
-    {
-      "headline": "‘We Didn’t Change Anything for Sake of Change’ – Star Wars: Knights of the Old Republic Directors Explain How They’ve Handled Remaking One of Gaming’s Great RPGs",
-      "url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-explain-campfire-principle-of-remaking-biowares-masterpiece",
-      "outlet": "IGN",
-      "published": "2026-12-14T14:00:00Z",
-      "excerpt": "Star Wars: Knights of the Old Republic is either my 1a or 1b favorite RPG of all-time (along with Mass Effect 1), and so as I sat down with Saber Interactive's Ivan Zorkić and Uroš Banješević, the co-directors of the KOTOR Remake, one of the things I was most curious about was…",
+      "headline": "Guide: Injustice 3 Roster: All Confirmed Characters & Rumours",
+      "url": "https://www.pushsquare.com/guides/injustice-3-roster-all-characters",
+      "outlet": "Push Square",
+      "published": "2026-12-14T22:30:00Z",
+      "excerpt": "Every superhero and supervillain so far. Injustice 3 is the thrilling “cinematic climax” to Mortal Kombat dev NetherRealm’s DC fighting franchise, promising an “expansive roster of superheroes and supervillains”, including “fan-favourites and new characters making their Injustice debut”.",
       "also": [
         {
           "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story"
+          "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"
         }
       ],
       "shelf": [],
-      "game": null,
+      "game": "Injustice 3",
+      "trailer": {
+        "id": "EeIM7goVfSA",
+        "title": "Injustice 3 - Official Announcement Trailer | PlayStation Spain",
+        "channel": "PlayStation España",
+        "url": "https://www.youtube.com/watch?v=EeIM7goVfSA"
+      }
+    },
+    {
+      "headline": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
+      "url": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
+      "outlet": "IGN",
+      "published": "2026-12-14T21:42:22Z",
+      "excerpt": "Back in August, Xbox implemented its disc to digital program, which lets you claim a digital license of games you own a disc for. And now, some games published by Bandai Namco, like Elden Ring, support the feature.",
+      "also": [],
+      "shelf": [],
+      "game": "Elden Ring",
+      "trailer": {
+        "id": "AKXiKBnzpBQ",
+        "title": "ELDEN RING Official Launch Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=AKXiKBnzpBQ"
+      }
+    },
+    {
+      "headline": "Infinity Ward Co-Studio Head Jack O'Hara Talks Call of Duty Live-Service, Remasters, and Much More",
+      "url": "https://www.ign.com/articles/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
+      "outlet": "IGN",
+      "published": "2026-12-14T21:04:11Z",
+      "excerpt": "Infinity Ward co-studio head Jack O'Hara sat down with IGN to talk about Call of Duty's ambitious live service aspirations, his thoughts on remasters and single-player DLC, and much more.",
+      "also": [],
+      "shelf": [],
+      "game": "Infinity Ward Co-Studio Head Jack O'Hara",
       "trailer": null
     },
     {
-      "headline": "Star Wars: KOTOR Remake Will Still Have Visible Light Side and Dark Side Meters to Show How Good Or Evil You Are",
-      "url": "https://www.ign.com/articles/star-wars-kotor-remake-will-still-have-visible-light-side-and-dark-side-meters-to-show-how-good-or-evil-you-are",
+      "headline": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+      "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+      "outlet": "Eurogamer",
+      "published": "2026-12-14T20:45:50Z",
+      "excerpt": "Oscar-nominated actor, noted Bayonetta enjoyer and global pop star Lady Gaga is set to portray what appears to be a central villain in The Witcher 4 . I doubt many people saw that coming at all, but the unexpected collaboration might not be as random as it first looks.",
+      "also": [],
+      "shelf": [],
+      "game": "The Witcher 4",
+      "trailer": {
+        "id": "-98iY1V__Dk",
+        "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
+      }
+    },
+    {
+      "headline": "Injustice 3: Here’s What Comes in Each Edition",
+      "url": "https://www.ign.com/articles/injustice-3-where-to-buy",
       "outlet": "IGN",
-      "published": "2026-12-14T14:00:00Z",
-      "excerpt": "One of the ways that BioWare Montreal's Mass Effect Andromeda went wrong in following up BioWare Edmonton's Mass Effect trilogy was in how it handled players being good or evil. In the trilogy, players loved being able to clearly see in the user interface exactly how good (Paragon) or evil (Renegade) they were being.",
+      "published": "2026-12-14T20:37:20Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "Injustice 3",
+      "trailer": {
+        "id": "EeIM7goVfSA",
+        "title": "Injustice 3 - Official Announcement Trailer | PlayStation Spain",
+        "channel": "PlayStation España",
+        "url": "https://www.youtube.com/watch?v=EeIM7goVfSA"
+      }
+    },
+    {
+      "headline": "Giving KOTOR Remake’s Protagonist A Voice Took Trust… And A Lot Of Text Messages",
+      "url": "https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/",
+      "outlet": "GameSpot",
+      "published": "2026-12-14T20:00:00Z",
+      "excerpt": "The remake of Knights of the Old Republic is adding modern touches like revised cinematics, and that means for the first time the protagonist will be a fully voiced role.",
       "also": [],
       "shelf": [],
       "game": "Star Wars: Knights of the Old Republic",
@@ -163,184 +308,25 @@
       }
     },
     {
-      "headline": "Path of Exile 2's 1.0 Release Reaches Ridiculous Player Count Across PS5 and Other Platforms",
-      "url": "https://www.pushsquare.com/news/2026/12/path-of-exile-2s-1-0-release-reaches-ridiculous-player-count-across-ps5-and-other-platforms",
+      "headline": "Poll: What Are Your Most Anticipated PS5 Games of 2027?",
+      "url": "https://www.pushsquare.com/features/poll-what-are-your-most-anticipated-ps5-games-of-2027",
       "outlet": "Push Square",
-      "published": "2026-12-14T14:00:00Z",
-      "excerpt": "Exiled no more. Path of Exile 2 launched in full last Friday, and as expected, it's proven to be a colossal hit over its first weekend.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/path-of-exile-2-review"
-        }
-      ],
-      "shelf": [],
-      "game": "Exile 2",
-      "trailer": {
-        "id": "k1BfQnATN5U",
-        "title": "Path of Exile 2 - Official 1.0 Launch Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=k1BfQnATN5U"
-      }
-    },
-    {
-      "headline": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
-      "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
-      "outlet": "Eurogamer",
-      "published": "2026-12-14T13:06:30Z",
-      "excerpt": "I am a big fan of the Nioh games. You can probably tell from my review of this year's Nioh 3 ; I called it a \"historical high\" for developer Team Ninja, noting that I was particularly impressed by how \"the series, after three iterations, has finally refined its formula to the point of excellence\".",
-      "also": [],
-      "shelf": [],
-      "game": "Nioh 4",
-      "trailer": null
-    },
-    {
-      "headline": "Talking Point: Microsoft's Recent Marketing Strategy Hints At The End Of 'Day One' Releases On Xbox Game Pass",
-      "url": "https://www.purexbox.com/news/2026/12/talking-point-microsofts-recent-marketing-strategy-hints-at-the-end-of-day-one-releases-on-xbox-game-pass",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-14T13:00:00Z",
-      "excerpt": "No more hits on day one? The Game Awards aired in LA last week, and I was amongst the silly buggers here in the UK who stayed up until 4:30 in the morning, working to round up all the Xbox announcements for you .",
-      "also": [],
-      "shelf": [],
-      "game": "Talking Point: Microsoft",
-      "trailer": null
-    },
-    {
-      "headline": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events",
-      "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
-      "outlet": "VGC",
-      "published": "2026-12-14T12:18:18Z",
-      "excerpt": "2026's Selected Titles included Out Run, Streets of Rage and Nights",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
-      "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
-      "outlet": "Eurogamer",
-      "published": "2026-12-14T12:11:00Z",
-      "excerpt": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive.",
+      "published": "2026-12-14T20:00:00Z",
+      "excerpt": "A huge year ahead on PS5. Believe it or not, we're now nearing the very end of 2026, and it's fair to say that it's been a year of ups and downs for both the PS5 and the wider industry.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "The Reason Why CD Projekt Red Finds Casting A-List Stars 'Extremely Valuable'",
-      "url": "https://www.ign.com/articles/the-reason-why-cd-projekt-red-finds-casting-a-list-stars-extremely-valuable",
+      "headline": "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
+      "url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
       "outlet": "IGN",
-      "published": "2026-12-14T12:07:35Z",
-      "excerpt": "CD Projekt Red keeps casting A-list stars like Lady Gaga and Keanu Reeves because \"they’re capable of bringing additional layers of believability.\"",
+      "published": "2026-12-14T19:56:09Z",
+      "excerpt": "The development team behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear — they aren’t using any of it, even for coding.",
       "also": [],
       "shelf": [],
-      "game": "The Reason Why CD Projekt Red",
-      "trailer": null
-    },
-    {
-      "headline": "Here Are The Final Three Xbox Game Pass Additions For 2026",
-      "url": "https://www.purexbox.com/news/2026/12/here-are-the-final-three-xbox-game-pass-additions-for-2026",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-14T12:00:00Z",
-      "excerpt": "Three new for Premium, one new for Ultimate & PC. Welcome to a new week!",
-      "also": [],
-      "shelf": [],
-      "game": "Xbox Game Pass Additions For 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Rocksteady's New Batman: Arkham Game Could Be Closer Than You Think",
-      "url": "https://www.polygon.com/batman-arkham-rocksteady-rumors/",
-      "outlet": "Polygon",
-      "published": "2026-12-14T11:55:24Z",
-      "excerpt": "Leakers suggest that Rocksteady is working on a new Batman: Arkham game, and it could arrive by 2028.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3"
-        }
-      ],
-      "shelf": [],
-      "game": "Rocksteady",
-      "trailer": null
-    },
-    {
-      "headline": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-      "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
-      "outlet": "Eurogamer",
-      "published": "2026-12-14T11:38:50Z",
-      "excerpt": "Given its critical acclaim and commercial success , it's hard to imagine Pragmata as anything but a huge hit for Capcom. Things didn't always look so rosy, however, especially during the game's extended development period, when early player feedback wasn't encouraging.",
-      "also": [],
-      "shelf": [],
-      "game": "but the end result was clearly worth it",
-      "trailer": null
-    },
-    {
-      "headline": "Magic Fans Complain About the Game's Biggest Tournament Becoming 'Pay to Win'",
-      "url": "https://www.polygon.com/magic-arena-pro-tour-qualifiers-best-of-one-pay-to-win/",
-      "outlet": "Polygon",
-      "published": "2026-12-14T11:08:26Z",
-      "excerpt": "Magic will introduce Arena Pro Tour Qualifiers in 2027, and they will allegedly feature best-of-one rules.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Top 10 Most Valuable Pokémon Cards of 2026",
-      "url": "https://www.ign.com/articles/top-most-valuable-pokemon-cards-2026",
-      "outlet": "IGN",
-      "published": "2026-12-14T11:07:00Z",
-      "excerpt": "Discover the 10 most valuable Pokémon TCG cards of 2026, from Mega Rayquaza ex and exclusive tournament promos to the $4,180 RGB Rare Mew.",
-      "also": [],
-      "shelf": [],
-      "game": "Top 10",
-      "trailer": null
-    },
-    {
-      "headline": "Xbox Is Reversing Player Bans For Earning A GTA 6 Achievement",
-      "url": "https://www.purexbox.com/news/2026/12/xbox-is-reversing-player-bans-for-earning-a-gta-6-achievement",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-14T11:00:00Z",
-      "excerpt": "Talk about pouring cold water. Xbox's automated ban-bot is making the headlines again, this time dishing out player suspensions for the horrific crime of simply playing GTA 6 .",
-      "also": [
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement"
-        }
-      ],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
-      "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
-      "outlet": "Eurogamer",
-      "published": "2026-12-14T10:11:50Z",
-      "excerpt": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as much last week.",
-      "also": [],
-      "shelf": [],
-      "game": "Star Wars Knights of the Old Republic Remake",
+      "game": "Star Wars: Knights of the Old Republic",
       "trailer": {
         "id": "IB3B7MAv15w",
         "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
@@ -349,69 +335,64 @@
       }
     },
     {
-      "headline": "UK Charts: Stage Tour Brings The Rhythm Genre Back Into The Top Ten",
-      "url": "https://www.nintendolife.com/news/2026/12/uk-charts-stage-tour-brings-the-rhythm-genre-back-into-the-top-ten",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-14T09:45:00Z",
-      "excerpt": "The latest UK charts data is in, and surprise surprise, the top 3 remain unchanged once again. Grand Theft Auto VI continues to sell despite being a code in a box, but Zelda: Ocarina of Time is proving to be Nintendo's big hit for the Christmas period.",
+      "headline": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
+      "url": "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
+      "outlet": "Eurogamer",
+      "published": "2026-12-14T19:34:00Z",
+      "excerpt": "In an age where sequels can sometimes take an entire console generation to come out, Spyro: A Realm Beyond is taking flight after a relatively brief two-year development cycle - and that's without the use of AI. But, how?",
       "also": [],
       "shelf": [],
-      "game": "UK Charts: Stage Tour",
+      "game": "many years\"",
       "trailer": null
     },
     {
-      "headline": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
-      "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
-      "outlet": "Eurogamer",
-      "published": "2026-12-14T09:43:10Z",
-      "excerpt": "Halo: Campaign Evolved is getting a massive update tomorrow, 15th December, on Xbox, PlayStation, and PC.",
+      "headline": "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
+      "url": "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
+      "outlet": "IGN",
+      "published": "2026-12-14T19:12:58Z",
+      "excerpt": "While World of Warcraft Forever is still riding high after a record-breaking launch, the modern version of WoW has been struggling due to buggy and repetitive content. Now, Blizzard is delaying its next major patch to hopefully give it some more time in the oven.",
       "also": [],
       "shelf": [],
-      "game": "Halo: Campaign Evolved",
-      "trailer": {
-        "id": "QZuXIlx2zFQ",
-        "title": "Halo: Campaign Evolved | Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=QZuXIlx2zFQ"
-      }
+      "game": "Blizzard Delays WoW Midnight Season 3",
+      "trailer": null
     },
     {
-      "headline": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
-      "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
-      "outlet": "Eurogamer",
-      "published": "2026-12-14T09:15:40Z",
-      "excerpt": "Escape from Tarkov, the punishing extraction shooter credited with kickstarting the entire extraction subgenre, is currently unplayable. Developer Battlestate Games announced a sudden server maintenance on Sunday , which was initially expected to last around six hours.",
+      "headline": "Former Claire Redfield Actor Alyson Court Faces Backlash Over Shady Tweet Toward Character's New Resident Evil Veronica Performer",
+      "url": "https://www.ign.com/articles/former-claire-redfield-actor-alyson-court-faces-backlash-over-shady-tweet-toward-characters-new-resident-evil-veronica-performer",
+      "outlet": "IGN",
+      "published": "2026-12-14T19:09:43Z",
+      "excerpt": "Alyson Court, the voice actor who originally played Claire Redfield, is at the center of a viral controversy after publicly calling out the character’s new performer in Resident Evil: Veronica.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
-      "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
-      "outlet": "Polygon",
-      "published": "2026-12-14T03:23:16Z",
-      "excerpt": "Rainbow Six Mobile is shutting down in 2027, Ubisoft announced just months after the Android and iOS R6 game officially launched.",
+      "headline": "Here Are The Top 10 Xbox Games Of 2026 According To Metacritic",
+      "url": "https://www.purexbox.com/news/2026/12/here-are-the-top-10-xbox-games-of-2026-according-to-metacritic",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-14T19:00:00Z",
+      "excerpt": "Lots of worthy GOTY candidates! It's not long now until we publish our Pure Xbox Game of the Year roundup for 2026, but with over a week still to go, we thought we'd take a moment to look at the games Metacritic is listing as the top 10 Xbox games of the year.",
       "also": [],
       "shelf": [],
-      "game": null,
+      "game": "Xbox Games Of 2026",
       "trailer": null
     },
     {
-      "headline": "GTA 6 Spin On This walkthrough: Tyrone’s final Kitty Litter mission",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/",
-      "outlet": "VGC",
-      "published": "2026-12-14T01:06:28Z",
-      "excerpt": "Find out how to complete the GTA 6 Spin On This mission, locate the motel laboratory key, destroy the vats, chase Rocky and unlock all rewards.",
-      "also": [],
+      "headline": "Nintendo To Copycat Games On The eShop: GTFO",
+      "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
+      "outlet": "GameSpot",
+      "published": "2026-12-14T18:56:46Z",
+      "excerpt": "Nintendo has seemingly updated its content guidelines for developers with the aim of cracking down on copycat games on the eShop. GameDiscoverCo's Simon Carless shared an image of the new guidelines, which reportedly go into effect on January 6, 2027.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware"
+        }
+      ],
       "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
+      "game": "Nintendo To Copycat Games On The eShop: GTFO",
+      "trailer": null
     }
   ]
 }
