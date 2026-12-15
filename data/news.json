@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T10:17:54Z",
+  "generated": "2026-12-15T10:18:55Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -114,7 +114,12 @@
       "also": [],
       "shelf": [],
       "game": "Power Rangers: Battle For The Grid",
-      "trailer": null
+      "trailer": {
+        "id": "BG8tsLy6kjs",
+        "title": "Power Rangers: Battle for the Grid - Announcement Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BG8tsLy6kjs"
+      }
     },
     {
       "headline": "'I Don't Like the Community': Saros Star Says He May Not Act in Games Anymore",
