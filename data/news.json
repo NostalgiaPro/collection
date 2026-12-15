@@ -1,7 +1,199 @@
 {
-  "generated": "2026-12-15T10:28:23Z",
+  "generated": "2026-12-15T12:07:28Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10",
+      "url": "https://www.polygon.com/ace-attorney-trilogy-next-chapter/",
+      "outlet": "Polygon",
+      "published": "2026-12-15T12:00:17Z",
+      "excerpt": "If you're curious why Ace Attorney: Next Chapter was such a huge reveal at The Game Awards, check out the games that started it all",
+      "also": [],
+      "shelf": [],
+      "game": "The Game Awards’ Biggest Reveal",
+      "trailer": null
+    },
+    {
+      "headline": "New PS5 Firmware Update Is Available Now, Here's What It Does",
+      "url": "https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-is-available-now-heres-what-it-does",
+      "outlet": "Push Square",
+      "published": "2026-12-15T12:00:00Z",
+      "excerpt": "What does version 26.08-14.42.00 do? Callooh callay, it's firmware update day!",
+      "also": [],
+      "shelf": [],
+      "game": "Here's What It Does",
+      "trailer": null
+    },
+    {
+      "headline": "Stage Tour Gets Its First Update Since Release, Here Are The Patch Notes",
+      "url": "https://www.purexbox.com/news/2026/12/stage-tour-gets-its-first-update-since-release-here-are-the-patch-notes",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-15T12:00:00Z",
+      "excerpt": "\"We’ve also heard you loud and clear on custom button bindings\". The team at RedOctane Games have shared their first update for Stage Tour since the full release on December 10th, with today's patch arriving in the form of a hotfix on all platforms except Nintendo Switch 2.",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes"
+        }
+      ],
+      "shelf": [],
+      "game": "Stage Tour",
+      "trailer": {
+        "id": "kyawsvqy1rw",
+        "title": "Stage Tour - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=kyawsvqy1rw"
+      }
+    },
+    {
+      "headline": "Beyond Game of the Year: The games that deserve a second look in 2026",
+      "url": "https://www.videogameschronicle.com/news/beyond-game-of-the-year-the-games-that-deserve-a-second-look-in-2026/",
+      "outlet": "VGC",
+      "published": "2026-12-15T11:44:43Z",
+      "excerpt": "SPONSORED: With The Game Awards 2026 over, these are the other games worth discovering before the year ends",
+      "also": [],
+      "shelf": [],
+      "game": "Beyond Game of the Year",
+      "trailer": null
+    },
+    {
+      "headline": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "outlet": "Eurogamer",
+      "published": "2026-12-15T11:28:50Z",
+      "excerpt": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech.",
+      "also": [
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai"
+        }
+      ],
+      "shelf": [],
+      "game": "Grand Theft Auto 6",
+      "trailer": {
+        "id": "Qqzj-j4qk0E",
+        "title": "Grand Theft Auto VI - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=Qqzj-j4qk0E"
+      }
+    },
+    {
+      "headline": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+      "outlet": "Eurogamer",
+      "published": "2026-12-15T11:20:00Z",
+      "excerpt": "Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creation, and even extends to code.",
+      "also": [
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/"
+        }
+      ],
+      "shelf": [],
+      "game": "Star Wars: Knights of The Old Republic Remake",
+      "trailer": {
+        "id": "IB3B7MAv15w",
+        "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
+      }
+    },
+    {
+      "headline": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "outlet": "Eurogamer",
+      "published": "2026-12-15T11:07:40Z",
+      "excerpt": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 .",
+      "also": [
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements"
+        }
+      ],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Dead By Daylight’s Survivors Are Getting A Zombie Apocalypse Of Their Own",
+      "url": "https://www.gamespot.com/articles/dead-by-daylight-survivors-are-getting-a-zombie-apocalypse-of-their-own/",
+      "outlet": "GameSpot",
+      "published": "2026-12-15T11:00:00Z",
+      "excerpt": "Another Dead by Daylight crossover has been announced, but this time, the popular online survival-horror game is the one that's making a leap into a different title.",
+      "also": [],
+      "shelf": [],
+      "game": "Dead By Daylight",
+      "trailer": {
+        "id": "UNQ53sZ9CPI",
+        "title": "Dead by Daylight – Release Date Trailer | PS4",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=UNQ53sZ9CPI"
+      }
+    },
+    {
+      "headline": "Two Games Are Available Today Across Various Tiers Of Xbox Game Pass (December 15)",
+      "url": "https://www.purexbox.com/news/2026/12/two-games-are-available-today-across-various-tiers-of-xbox-game-pass-december-15",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-15T11:00:00Z",
+      "excerpt": "After this, there's only one Game Pass addition left to go! We're now around the halfway point for the month, and today we've got two of the final three Xbox Game Pass titles of 2026 for you.",
+      "also": [],
+      "shelf": [],
+      "game": "December 15",
+      "trailer": null
+    },
+    {
+      "headline": "As Power Rangers: Battle for the Grid prepares to be delisted, its studio is closing down",
+      "url": "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/",
+      "outlet": "VGC",
+      "published": "2026-12-15T10:54:33Z",
+      "excerpt": "\"After 15 years, nWay is closing its doors\", CEO announces",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down"
+        }
+      ],
+      "shelf": [],
+      "game": "As Power Rangers: Battle for the Grid",
+      "trailer": null
+    },
+    {
+      "headline": "Three more SNES games arrive on Switch Online, including one Japanese game getting its first Western release",
+      "url": "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/",
+      "outlet": "VGC",
+      "published": "2026-12-15T10:33:41Z",
+      "excerpt": "Dragon View, Mr Nutz and Umihara Kawase are now available on Nintendo Classics",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Danganronpa 2's Cosy 'Island Mode' Returns In Upcoming Remake",
+      "url": "https://www.nintendolife.com/news/2026/12/danganronpa-2s-cosy-island-mode-returns-in-upcoming-remake",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-15T10:30:00Z",
+      "excerpt": "Goodbye Boredom. Spike Chunsoft has offered up some new information on Danganronpa 2x2 ahead of its release on 14th January 2027 .",
+      "also": [],
+      "shelf": [],
+      "game": "Danganronpa 2",
+      "trailer": {
+        "id": "TyoN7CG_dR0",
+        "title": "Danganronpa 2 Trailer | E3 2014 | PS Vita",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=TyoN7CG_dR0"
+      }
+    },
     {
       "headline": "5 December 2026 PS Plus Extra, Premium Games Available to Download Now",
       "url": "https://www.pushsquare.com/news/2026/12/5-december-2026-ps-plus-extra-premium-games-available-to-download-now",
@@ -95,28 +287,6 @@
       "trailer": null
     },
     {
-      "headline": "Nintendo Expands Switch Online's SNES Library With Three More Titles",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-15T01:15:00Z",
-      "excerpt": "December game updates have arrived. We're halfway through December and Nintendo has this week released a new retro update for its Switch Online service, adding three more titles to the Super Nintendo library.",
-      "also": [],
-      "shelf": [],
-      "game": "Nintendo Expands Switch Online",
-      "trailer": null
-    },
-    {
-      "headline": "Power Rangers: Battle For The Grid Developer nWay Shuts Down",
-      "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-15T01:05:00Z",
-      "excerpt": "The game was delisted from digital stores last week. : After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today. The game's online services will also be shut down on 31st December 2026 .",
-      "also": [],
-      "shelf": [],
-      "game": "Power Rangers: Battle For The Grid",
-      "trailer": null
-    },
-    {
       "headline": "'I Don't Like the Community': Saros Star Says He May Not Act in Games Anymore",
       "url": "https://www.pushsquare.com/news/2026/12/i-dont-like-the-community-saros-star-says-he-may-not-act-in-games-anymore",
       "outlet": "Push Square",
@@ -153,38 +323,6 @@
       }
     },
     {
-      "headline": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-      "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
-      "outlet": "IGN",
-      "published": "2026-12-15T00:17:02Z",
-      "excerpt": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Hollow Knight: Silksong Update Announced, Here Are The Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-15T00:05:00Z",
-      "excerpt": "Fixes, fixes, and more fixes. Last week, Aussie developer Team Cherry released its free content update Sea of Sorrow for the outstanding Hollow Knight: Silksong .",
-      "also": [],
-      "shelf": [],
-      "game": "Hollow Knight: Silksong",
-      "trailer": {
-        "id": "6XGeJwsUP9c",
-        "title": "Hollow Knight: Silksong - Release Trailer",
-        "channel": "Team Cherry",
-        "url": "https://www.youtube.com/watch?v=6XGeJwsUP9c"
-      }
-    },
-    {
       "headline": "Guide: Silver Palace Launch Guide: Redemption Codes, Tips & Tricks, Accounts, & More",
       "url": "https://www.pushsquare.com/guides/silver-palace-guide",
       "outlet": "Push Square",
@@ -217,19 +355,14 @@
       "outlet": "Push Square",
       "published": "2026-12-14T22:30:00Z",
       "excerpt": "Every superhero and supervillain so far. Injustice 3 is the thrilling “cinematic climax” to Mortal Kombat dev NetherRealm’s DC fighting franchise, promising an “expansive roster of superheroes and supervillains”, including “fan-favourites and new characters making their Injustice debut”.",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"
-        }
-      ],
+      "also": [],
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "id": "EeIM7goVfSA",
+        "title": "Injustice 3 - Official Announcement Trailer | PlayStation Spain",
+        "channel": "PlayStation España",
+        "url": "https://www.youtube.com/watch?v=EeIM7goVfSA"
       }
     },
     {
@@ -285,114 +418,11 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "id": "EeIM7goVfSA",
+        "title": "Injustice 3 - Official Announcement Trailer | PlayStation Spain",
+        "channel": "PlayStation España",
+        "url": "https://www.youtube.com/watch?v=EeIM7goVfSA"
       }
-    },
-    {
-      "headline": "Giving KOTOR Remake’s Protagonist A Voice Took Trust… And A Lot Of Text Messages",
-      "url": "https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/",
-      "outlet": "GameSpot",
-      "published": "2026-12-14T20:00:00Z",
-      "excerpt": "The remake of Knights of the Old Republic is adding modern touches like revised cinematics, and that means for the first time the protagonist will be a fully voiced role.",
-      "also": [],
-      "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic",
-      "trailer": {
-        "id": "IB3B7MAv15w",
-        "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
-      }
-    },
-    {
-      "headline": "Poll: What Are Your Most Anticipated PS5 Games of 2027?",
-      "url": "https://www.pushsquare.com/features/poll-what-are-your-most-anticipated-ps5-games-of-2027",
-      "outlet": "Push Square",
-      "published": "2026-12-14T20:00:00Z",
-      "excerpt": "A huge year ahead on PS5. Believe it or not, we're now nearing the very end of 2026, and it's fair to say that it's been a year of ups and downs for both the PS5 and the wider industry.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
-      "url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
-      "outlet": "IGN",
-      "published": "2026-12-14T19:56:09Z",
-      "excerpt": "The development team behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear — they aren’t using any of it, even for coding.",
-      "also": [],
-      "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic",
-      "trailer": {
-        "id": "IB3B7MAv15w",
-        "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
-      }
-    },
-    {
-      "headline": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
-      "url": "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
-      "outlet": "Eurogamer",
-      "published": "2026-12-14T19:34:00Z",
-      "excerpt": "In an age where sequels can sometimes take an entire console generation to come out, Spyro: A Realm Beyond is taking flight after a relatively brief two-year development cycle - and that's without the use of AI. But, how?",
-      "also": [],
-      "shelf": [],
-      "game": "many years\"",
-      "trailer": null
-    },
-    {
-      "headline": "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
-      "url": "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
-      "outlet": "IGN",
-      "published": "2026-12-14T19:12:58Z",
-      "excerpt": "While World of Warcraft Forever is still riding high after a record-breaking launch, the modern version of WoW has been struggling due to buggy and repetitive content. Now, Blizzard is delaying its next major patch to hopefully give it some more time in the oven.",
-      "also": [],
-      "shelf": [],
-      "game": "Blizzard Delays WoW Midnight Season 3",
-      "trailer": null
-    },
-    {
-      "headline": "Former Claire Redfield Actor Alyson Court Faces Backlash Over Shady Tweet Toward Character's New Resident Evil Veronica Performer",
-      "url": "https://www.ign.com/articles/former-claire-redfield-actor-alyson-court-faces-backlash-over-shady-tweet-toward-characters-new-resident-evil-veronica-performer",
-      "outlet": "IGN",
-      "published": "2026-12-14T19:09:43Z",
-      "excerpt": "Alyson Court, the voice actor who originally played Claire Redfield, is at the center of a viral controversy after publicly calling out the character’s new performer in Resident Evil: Veronica.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Here Are The Top 10 Xbox Games Of 2026 According To Metacritic",
-      "url": "https://www.purexbox.com/news/2026/12/here-are-the-top-10-xbox-games-of-2026-according-to-metacritic",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-14T19:00:00Z",
-      "excerpt": "Lots of worthy GOTY candidates! It's not long now until we publish our Pure Xbox Game of the Year roundup for 2026, but with over a week still to go, we thought we'd take a moment to look at the games Metacritic is listing as the top 10 Xbox games of the year.",
-      "also": [],
-      "shelf": [],
-      "game": "Xbox Games Of 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Nintendo To Copycat Games On The eShop: GTFO",
-      "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
-      "outlet": "GameSpot",
-      "published": "2026-12-14T18:56:46Z",
-      "excerpt": "Nintendo has seemingly updated its content guidelines for developers with the aim of cracking down on copycat games on the eShop. GameDiscoverCo's Simon Carless shared an image of the new guidelines, which reportedly go into effect on January 6, 2027.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware"
-        }
-      ],
-      "shelf": [],
-      "game": "Nintendo To Copycat Games On The eShop: GTFO",
-      "trailer": null
     }
   ]
 }
