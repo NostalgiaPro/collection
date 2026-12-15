@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:40:24Z",
+ "updated": "2026-12-15T10:17:22Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,42 @@
    "published": "2026-12-04T03:50:36Z"
   },
   {
+   "id": "bBVsZoWLKkA",
+   "kind": "short",
+   "title": "Jack Nicklaus Golf, my boxed NES copy on a real NES and CRT",
+   "url": "https://www.youtube.com/shorts/bBVsZoWLKkA",
+   "thumb": "https://i.ytimg.com/vi/bBVsZoWLKkA/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/bBVsZoWLKkA/hqdefault.jpg",
+   "published": "2026-12-15T01:00:18Z"
+  },
+  {
+   "id": "t7QyoyaGgic",
+   "kind": "short",
+   "title": "Ken Griffey Jr. on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/t7QyoyaGgic",
+   "thumb": "https://i.ytimg.com/vi/t7QyoyaGgic/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/t7QyoyaGgic/hqdefault.jpg",
+   "published": "2026-12-14T22:00:07Z"
+  },
+  {
+   "id": "9QlxmGDCUpg",
+   "kind": "short",
+   "title": "Extreme-G on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/9QlxmGDCUpg",
+   "thumb": "https://i.ytimg.com/vi/9QlxmGDCUpg/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/9QlxmGDCUpg/hqdefault.jpg",
+   "published": "2026-12-14T19:00:01Z"
+  },
+  {
+   "id": "jntk5JIzSnY",
+   "kind": "short",
+   "title": "Batman Beyond: Return of the Joker on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/jntk5JIzSnY",
+   "thumb": "https://i.ytimg.com/vi/jntk5JIzSnY/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/jntk5JIzSnY/hqdefault.jpg",
+   "published": "2026-12-14T16:00:08Z"
+  },
+  {
    "id": "pnZKSVwfOLM",
    "kind": "short",
    "title": "Toxic Commando (Xbox Series X)",
@@ -76,92 +112,56 @@
    "thumb": "https://i.ytimg.com/vi/EENZ-UrFnsg/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/EENZ-UrFnsg/hqdefault.jpg",
    "published": "2026-12-14T01:00:38Z"
-  },
-  {
-   "id": "8aqqAvCOgdo",
-   "kind": "short",
-   "title": "The Legend of Zelda on a real NES and CRT",
-   "url": "https://www.youtube.com/shorts/8aqqAvCOgdo",
-   "thumb": "https://i.ytimg.com/vi/8aqqAvCOgdo/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/8aqqAvCOgdo/hqdefault.jpg",
-   "published": "2026-12-13T22:00:33Z"
-  },
-  {
-   "id": "kqmuFoxAf7s",
-   "kind": "short",
-   "title": "Quake II, Jacket armor on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/kqmuFoxAf7s",
-   "thumb": "https://i.ytimg.com/vi/kqmuFoxAf7s/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/kqmuFoxAf7s/hqdefault.jpg",
-   "published": "2026-12-13T19:00:08Z"
-  },
-  {
-   "id": "Mhgg974ifTc",
-   "kind": "short",
-   "title": "Cliffhanger, the snow stage on a real SNES and CRT",
-   "url": "https://www.youtube.com/shorts/Mhgg974ifTc",
-   "thumb": "https://i.ytimg.com/vi/Mhgg974ifTc/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/Mhgg974ifTc/hqdefault.jpg",
-   "published": "2026-12-13T01:00:04Z"
-  },
-  {
-   "id": "AeXBSUrcCGc",
-   "kind": "short",
-   "title": "NFL Quarterback Club 98 on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/AeXBSUrcCGc",
-   "thumb": "https://i.ytimg.com/vi/AeXBSUrcCGc/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/AeXBSUrcCGc/hqdefault.jpg",
-   "published": "2026-12-12T22:00:33Z"
   }
  ],
  "tiktok": [
   {
+   "id": "7717395330941062414",
+   "title": "NBA Jam 2000 on a real N64",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717395330941062414",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oI4NihasBQAax3ZyxjUOlBiIAN9vSNQITmMag~tplv-tiktokx-origin.image?dr=9636&x-expires=1797501600&x-signature=rAQQaBGWnEjVCtcEmqy7VDsaCXw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1797501600,
+   "published": "2026-12-09T19:55:22Z"
+  },
+  {
+   "id": "7717136726371650830",
+   "title": "Mortal Kombat II on my SNES and a CRT. Acclaim, 1994.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717136726371650830",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okIYY1oBgAGyawKUxpIAwiiBNxBqWjAIAfkhwp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797501600&x-signature=Q863tuw561JKhgv%2Fkbox%2B594Vjw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1797501600,
+   "published": "2026-12-09T03:11:51Z"
+  },
+  {
+   "id": "7717136364692671757",
+   "title": "Teenage Mutant Ninja Turtles: Tournament Fighters on my SNES and a CRT. Konami, 1993.",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717136364692671757",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oEYKeFBVSDrIGsCZxgM3ARxAIfNp4LDE4SI7MB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797501600&x-signature=zCohJP6A68bvpKkPQOmzOkAm2rE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1797501600,
+   "published": "2026-12-09T03:10:26Z"
+  },
+  {
    "id": "7717136004204776717",
    "title": "Street Fighter II Turbo: Hyper Fighting on my SNES and a CRT. Capcom, 1993.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717136004204776717",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osBCGDfEfgGLrlgSNQBYVHAq26QdFgCFDsoMjx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=f8D7vxxyTr28TfgZtOp9scvOWiM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797390000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osBCGDfEfgGLrlgSNQBYVHAq26QdFgCFDsoMjx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797501600&x-signature=k6RgDAswvWps%2F3yfYQxmS57iNGI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1797501600,
    "published": "2026-12-09T03:09:03Z"
   },
   {
    "id": "7717135716475473166",
    "title": "The life of a collector. Time to clean the carts!",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717135716475473166",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYACxFvTXG6CDjmDVfXBMeC1gSEaDIdQkr50Qq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=KsahOii47SzF9PXUEmUUrSFbpIA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797390000,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oYACxFvTXG6CDjmDVfXBMeC1gSEaDIdQkr50Qq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797501600&x-signature=TTNhemBXyX4lVTiiYKLIZNQQf%2FQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1797501600,
    "published": "2026-12-09T03:07:56Z"
   },
   {
    "id": "7717135358793633037",
    "title": "Super Street Fighter II: The New Challengers on my SNES and a CRT. Capcom, 1994.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717135358793633037",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oUAsJ7xSgiIccWYYgaB44UPF1l0xBjPIAixIu~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=SFJgIacCuiR9uWRsQqS7S1lwwKI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797390000,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oUAsJ7xSgiIccWYYgaB44UPF1l0xBjPIAixIu~tplv-tiktokx-origin.image?dr=9636&x-expires=1797501600&x-signature=syhXJTikKXBjZ5zmgBSIGLgbbvQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1797501600,
    "published": "2026-12-09T03:06:32Z"
-  },
-  {
-   "id": "7717134981583097102",
-   "title": "Street Fighter II: The World Warrior on my SNES and a CRT. Capcom, 1992.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717134981583097102",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIABSjg3IIlFoPNgF4aiAYBUW0iEgTxhJLxAF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=8ZMmiIIneOA2N4oLG%2FhMzK%2Bh7cg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797390000,
-   "published": "2026-12-09T03:05:04Z"
-  },
-  {
-   "id": "7717134568834239758",
-   "title": "Final Fantasy: Mystic Quest on my SNES and a CRT. Square Soft, 1992.",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717134568834239758",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQE8MXIAkUALTIYxQ4rNJMeealGJHCZIeBQWdY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=riEW33xuZ5p1BATLmbDdB35ZASM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797390000,
-   "published": "2026-12-09T03:03:28Z"
-  },
-  {
-   "id": "7717064979895160077",
-   "title": "Conquest of the Crystal Palace on a real NES",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717064979895160077",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owGYVI6KrISjCEDkhBGF2wSEI8DBeRAA6gfqc2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797390000&x-signature=zDatupUsGQsc1%2F2FvXGt%2FAf1134%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1797390000,
-   "published": "2026-12-08T22:33:26Z"
   }
  ]
 }
