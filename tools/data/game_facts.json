@@ -12099,6 +12099,18 @@
       "co_op": "",
       "region": "United States of America",
       "region_abbr": "USA"
+    },
+    "marvel-cosmic-invasion-nintendo-switch-2": {
+      "title": "Marvel Cosmic Invasion",
+      "system": "Nintendo Switch 2",
+      "nkey": "marvel cosmic invasion",
+      "publisher": "Dotemu",
+      "developer": "Tribute Games",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
     }
   }
 }
