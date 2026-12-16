@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/reviews.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -965,6 +965,14 @@
       <image:title>Star Wars: Galactic Racer</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-71-gears-of-war-e-day.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/71-gears-of-war-e-day.webp</image:loc>
+      <image:title>Gears of War: E-Day</image:title>
+    </image:image>
+  </url>
   <!-- /review pages -->
   <url>
     <loc>https://thenostalgiapro.com/best/</loc>
@@ -1141,7 +1149,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/xbox-series-x-s.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/xbox.html</loc>
@@ -1149,7 +1157,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/games/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <!-- end game pages -->
 </urlset>
