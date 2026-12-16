@@ -873,7 +873,6 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     if video:
         link = "Watch my ASMR short on YouTube" if video["kind"] == "short" else "Watch on YouTube"
         h.append(f'      <a href="{esc(video["watch"])}" target="_blank" rel="noopener">{link}</a>\n')
-    h.append(f'      <a href="/?find={esc(_q(g["title"]))}">Find it on the shelf</a>\n')
     if score and review:
         href = sd.review_page_path(review[0], review[3])
         h.append(f'      <a href="{esc(href)}">Read my review</a>\n')
