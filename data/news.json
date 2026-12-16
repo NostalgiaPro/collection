@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-16T23:07:09Z",
+  "generated": "2026-12-16T23:08:07Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Bungie Veteran Officially Joins New Halo Studio",
+      "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
+      "outlet": "Polygon",
+      "published": "2026-12-16T23:06:21Z",
+      "excerpt": "The next Halo game just got some help from a Bungie veteran who has worked on Halo 2, Halo 3, and Destiny. CJ Cowan joins Methodical Games.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-as-narrative-lead-by-new-halo-studio-methodical-games"
+        }
+      ],
+      "shelf": [],
+      "game": "Bungie Veteran Officially Joins New Halo",
+      "trailer": null
+    },
     {
       "headline": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
       "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
@@ -37,10 +53,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
       }
     },
     {
@@ -66,22 +82,6 @@
       "trailer": null
     },
     {
-      "headline": "Bungie Veteran Hired As Narrative Lead By New 'Halo Studio' Methodical Games",
-      "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-as-narrative-lead-by-new-halo-studio-methodical-games",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-16T21:00:00Z",
-      "excerpt": "CJ Cowan joins Methodical Games. Activision's new dedicated Halo team, Methodical Games , just hired a former Bungie veteran with previous experience working on the original Halo titles.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
       "headline": "GOTY 2027 Is Already Looking Seriously Competitive",
       "url": "https://www.polygon.com/goty-2027-game-awards-preview/",
       "outlet": "Polygon",
@@ -93,14 +93,14 @@
       "trailer": null
     },
     {
-      "headline": "Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free",
-      "url": "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/",
-      "outlet": "Polygon",
-      "published": "2026-12-16T19:47:22Z",
-      "excerpt": "Executives at 1047 say they know they messed up with Splitgate and Empulse, and promise to do better on future FPS releases",
+      "headline": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
+      "url": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
+      "outlet": "IGN",
+      "published": "2026-12-16T19:40:50Z",
+      "excerpt": "An ex-Bungie creative lead is returning to the Halo franchise under Activision's new studio, Methodical Games.",
       "also": [],
       "shelf": [],
-      "game": "Says Next Shooter Will Be Free",
+      "game": "Ex-Bungie Creative",
       "trailer": null
     },
     {
@@ -324,7 +324,12 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": null
+      "trailer": {
+        "id": "HY_quiW967g",
+        "title": "Mark Hamill as the Old Man from Squadron 42 - Star Citizen Official Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=HY_quiW967g"
+      }
     },
     {
       "headline": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
