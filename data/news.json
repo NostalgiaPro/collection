@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:12:08Z",
+  "generated": "2026-12-16T06:13:05Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -282,7 +282,12 @@
       "also": [],
       "shelf": [],
       "game": "World Of Warcraft",
-      "trailer": null
+      "trailer": {
+        "id": "Xwr_xeFjrno",
+        "title": "World of Warcraft Cinematic",
+        "channel": "BlizzardDE",
+        "url": "https://www.youtube.com/watch?v=Xwr_xeFjrno"
+      }
     },
     {
       "headline": "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal",
