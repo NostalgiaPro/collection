@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T17:29:15Z",
+  "generated": "2026-12-16T17:30:30Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -93,12 +93,7 @@
       ],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": {
-        "id": "SiCD3Q-eJnk",
-        "title": "Squadron 42 | Official Release Date Reveal Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=SiCD3Q-eJnk"
-      }
+      "trailer": null
     },
     {
       "headline": "Beloved Gaming Handheld Officially Gets Rare Price Cut",
@@ -366,10 +361,10 @@
       "shelf": [],
       "game": "Grand Theft Auto 6",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "Qqzj-j4qk0E",
+        "title": "Grand Theft Auto VI - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=Qqzj-j4qk0E"
       }
     },
     {
