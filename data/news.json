@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T23:12:56Z",
+  "generated": "2026-12-16T23:13:58Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -53,10 +53,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
       }
     },
     {
@@ -194,10 +194,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BSIytHG3-Xo",
+        "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -215,10 +215,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BSIytHG3-Xo",
+        "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -324,12 +324,7 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": {
-        "id": "HY_quiW967g",
-        "title": "Mark Hamill as the Old Man from Squadron 42 - Star Citizen Official Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=HY_quiW967g"
-      }
+      "trailer": null
     },
     {
       "headline": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
@@ -385,10 +380,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BSIytHG3-Xo",
+        "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
