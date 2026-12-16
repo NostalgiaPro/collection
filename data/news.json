@@ -1,7 +1,70 @@
 {
-  "generated": "2026-12-16T21:21:52Z",
+  "generated": "2026-12-16T23:07:09Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
+      "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+      "outlet": "Push Square",
+      "published": "2026-12-16T23:00:00Z",
+      "excerpt": "That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store .",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer"
+        },
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date"
+        }
+      ],
+      "shelf": [],
+      "game": "Mega Man: Dual Override",
+      "trailer": {
+        "id": "KVAwSrOLGg0",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+      }
+    },
+    {
+      "headline": "Path of Exile 2 Hasn't Even Been Out For a Week, But Grinding Gear Games is Already Supporting it With a Long List of Fixes",
+      "url": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
+      "outlet": "IGN",
+      "published": "2026-12-16T22:34:19Z",
+      "excerpt": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone. But rather than rest on its laurels, developer Grinding Gear Games already has a huge list of changes it's making to the game.",
+      "also": [],
+      "shelf": [],
+      "game": "Exile 2",
+      "trailer": {
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+      }
+    },
+    {
+      "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amidst Franchise Shake-Ups",
+      "url": "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
+      "outlet": "IGN",
+      "published": "2026-12-16T22:28:07Z",
+      "excerpt": "Halo Studios boss Pierre Hintze has exited the company following big changes for the franchise.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art",
+      "url": "https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers/",
+      "outlet": "Polygon",
+      "published": "2026-12-16T21:31:18Z",
+      "excerpt": "In an exclusive reveal to Polygon, Critical Role's Aabria Iyengar unveils beautiful concept art for Campaign 4.",
+      "also": [],
+      "shelf": [],
+      "game": "Critical Role Campaign 4",
+      "trailer": null
+    },
     {
       "headline": "Bungie Veteran Hired As Narrative Lead By New 'Halo Studio' Methodical Games",
       "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-as-narrative-lead-by-new-halo-studio-methodical-games",
@@ -87,17 +150,6 @@
       "also": [],
       "shelf": [],
       "game": "World of Warcraft Forever's Hardcore Mode",
-      "trailer": null
-    },
-    {
-      "headline": "Dimension 20's Next Season 'Heroless' Officially Announced",
-      "url": "https://www.polygon.com/dimension-20-heroless-new-season-announced-trailer-release-date/",
-      "outlet": "Polygon",
-      "published": "2026-12-16T18:43:31Z",
-      "excerpt": "Dropout has revealed the next season of Dimension 20. Heroless will premiere in January and feature newcomers like Gianmarco Soresi and Lisa Gilroy.",
-      "also": [],
-      "shelf": [],
-      "game": "Dimension 20",
       "trailer": null
     },
     {
@@ -272,12 +324,7 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": {
-        "id": "Dw74sprmsBg",
-        "title": "Squadron 42 - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Dw74sprmsBg"
-      }
+      "trailer": null
     },
     {
       "headline": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
@@ -370,61 +417,6 @@
         "channel": "PlayStation",
         "url": "https://www.youtube.com/watch?v=J2981jRKk0c"
       }
-    },
-    {
-      "headline": "Festive Cards from PS Studios and Beyond Bring Some Cheerful Holiday Spirit",
-      "url": "https://www.pushsquare.com/news/2026/12/festive-cards-from-ps-studios-and-beyond-bring-some-cheerful-holiday-spirit",
-      "outlet": "Push Square",
-      "published": "2026-12-16T16:00:00Z",
-      "excerpt": "Season's greetings. Christmas is almost upon us, and PlayStation is keeping up its holiday tradition with dozens of festive greetings cards from PS Studios and many third-party partners.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal",
-      "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
-      "outlet": "Push Square",
-      "published": "2026-12-16T15:30:00Z",
-      "excerpt": "Keighley allegedly told Saber to pay. If you thought the conclusion to this year’s The Game Awards was a bit odd, that’s because a leak up-ended the event’s plans.",
-      "also": [],
-      "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic",
-      "trailer": {
-        "id": "J2981jRKk0c",
-        "title": "Star Wars Knights of the Old Republic Remake - Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=J2981jRKk0c"
-      }
-    },
-    {
-      "headline": "Electronic Arts Set To Merge With Saudi Arabia's Savvy Games Group",
-      "url": "https://www.purexbox.com/news/2026/12/electronic-arts-set-to-merge-with-saudi-arabias-savvy-games-group",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-16T15:30:00Z",
-      "excerpt": "EA CEO Andrew Wilson will helm Savvy Entertainment. EA joins Saudi Arabia's Savvy Games Group to launch a new media company called Savvy Entertainment, helmed by EA boss Andrew Wilson.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger"
-        },
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment"
-        },
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ea-to-merge-with-saudi-arabias-savvy-games-group"
-        }
-      ],
-      "shelf": [],
-      "game": "Electronic Arts Set To Merge With Saudi Arabia",
-      "trailer": null
     }
   ]
 }
