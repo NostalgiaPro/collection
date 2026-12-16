@@ -1,28 +1,12 @@
 {
-  "generated": "2026-12-16T23:09:07Z",
+  "generated": "2026-12-16T23:10:10Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
-    {
-      "headline": "Bungie Veteran Officially Joins New Halo Studio",
-      "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
-      "outlet": "Polygon",
-      "published": "2026-12-16T23:06:21Z",
-      "excerpt": "The next Halo game just got some help from a Bungie veteran who has worked on Halo 2, Halo 3, and Destiny. CJ Cowan joins Methodical Games.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-as-narrative-lead-by-new-halo-studio-methodical-games"
-        }
-      ],
-      "shelf": [],
-      "game": "Bungie Veteran Officially Joins New Halo",
-      "trailer": null
-    },
     {
       "headline": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
       "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
       "outlet": "Push Square",
-      "published": "2026-12-16T23:00:00Z",
+      "published": "2026-12-17T00:00:00Z",
       "excerpt": "That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store .",
       "also": [
         {
@@ -44,6 +28,22 @@
       }
     },
     {
+      "headline": "Bungie Veteran Officially Joins New Halo Studio",
+      "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
+      "outlet": "Polygon",
+      "published": "2026-12-16T23:06:21Z",
+      "excerpt": "The next Halo game just got some help from a Bungie veteran who has worked on Halo 2, Halo 3, and Destiny. CJ Cowan joins Methodical Games.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-as-narrative-lead-by-new-halo-studio-methodical-games"
+        }
+      ],
+      "shelf": [],
+      "game": "Bungie Veteran Officially Joins New Halo",
+      "trailer": null
+    },
+    {
       "headline": "Path of Exile 2 Hasn't Even Been Out For a Week, But Grinding Gear Games is Already Supporting it With a Long List of Fixes",
       "url": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
       "outlet": "IGN",
@@ -53,10 +53,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
@@ -324,12 +324,7 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": {
-        "id": "HY_quiW967g",
-        "title": "Mark Hamill as the Old Man from Squadron 42 - Star Citizen Official Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=HY_quiW967g"
-      }
+      "trailer": null
     },
     {
       "headline": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
