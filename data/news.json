@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:08:18Z",
+  "generated": "2026-12-16T06:09:15Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -256,10 +256,10 @@
       "shelf": [],
       "game": "Stranger Than Heaven",
       "trailer": {
-        "id": "Dz3vtzcacbM",
-        "title": "STRANGER THAN HEAVEN - Announcement Teaser Trailer",
+        "id": "FWZwa6CC_YA",
+        "title": "STRANGER THAN HEAVEN - Story Trailer Compilation",
         "channel": "SEGA",
-        "url": "https://www.youtube.com/watch?v=Dz3vtzcacbM"
+        "url": "https://www.youtube.com/watch?v=FWZwa6CC_YA"
       }
     },
     {
@@ -282,7 +282,12 @@
       "also": [],
       "shelf": [],
       "game": "World Of Warcraft",
-      "trailer": null
+      "trailer": {
+        "id": "Xwr_xeFjrno",
+        "title": "World of Warcraft Cinematic",
+        "channel": "BlizzardDE",
+        "url": "https://www.youtube.com/watch?v=Xwr_xeFjrno"
+      }
     },
     {
       "headline": "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal",
