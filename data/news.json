@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:15:52Z",
+  "generated": "2026-12-17T11:16:48Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -33,12 +33,7 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": {
-        "id": "QX8ia2uYLtE",
-        "title": "New Tekken Official Teaser Announcement",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
-      }
+      "trailer": null
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -210,10 +205,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
