@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:42:24Z",
+  "generated": "2026-12-17T18:43:21Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -23,6 +23,22 @@
       "shelf": [],
       "game": "There",
       "trailer": null
+    },
+    {
+      "headline": "The Duskbloods Will Be Fortnite for Goths (and Deep-Sea Divers)",
+      "url": "https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers",
+      "outlet": "IGN",
+      "published": "2026-12-17T18:00:00Z",
+      "excerpt": "The Duskbloods is FromSoftware's second go at a dedicated PvPvE game, but this time it looks much more full-blooded than Elden Ring Nightreign - will it be 2027's Fortnite for goths?",
+      "also": [],
+      "shelf": [],
+      "game": "The Duskbloods",
+      "trailer": {
+        "id": "qZuKlmlkROI",
+        "title": "The Duskbloods – Nintendo Switch 2 – The Game Awards 2026 Trailer",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=qZuKlmlkROI"
+      }
     },
     {
       "headline": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
@@ -78,10 +94,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
+        "id": "BSIytHG3-Xo",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
       }
     },
     {
@@ -99,10 +115,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
+        "id": "BSIytHG3-Xo",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
       }
     },
     {
@@ -122,22 +138,6 @@
       }
     },
     {
-      "headline": "GTA 6 Trading Card Preorders Open December 18, With Limited Stock Coming to IGN Store",
-      "url": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
-      "outlet": "IGN",
-      "published": "2026-12-17T17:00:00Z",
-      "excerpt": "Preorders for the official GTA 6: Sports Trading Card Collection from Rockstar Games and Panini open soon, with limited boxes available at the IGN Store. Here's all the info you need to know.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
       "headline": "Clutch Is an Interesting Blend of Forza Horizon, Need for Speed, and 007 | IGN Preview",
       "url": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview",
       "outlet": "IGN",
@@ -147,6 +147,22 @@
       "shelf": [],
       "game": "Forza Horizon",
       "trailer": null
+    },
+    {
+      "headline": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
+      "url": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
+      "outlet": "IGN",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Preorders for the official GTA 6: Sports Trading Card Collection from Rockstar Games and Panini open soon, with limited boxes available at the IGN Store. Here's all the info you need to know.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "BSIytHG3-Xo",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+      }
     },
     {
       "headline": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
@@ -208,10 +224,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
@@ -240,10 +256,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
+        "id": "BSIytHG3-Xo",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
       }
     },
     {
@@ -267,10 +283,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
+        "id": "BSIytHG3-Xo",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
       }
     },
     {
@@ -283,10 +299,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
+        "id": "BSIytHG3-Xo",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
       }
     },
     {
@@ -299,10 +315,10 @@
       "shelf": [],
       "game": "Expedition 33",
       "trailer": {
-        "id": "2VaLOc1FpSo",
-        "title": "Clair Obscur: Expedition 33 - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=2VaLOc1FpSo"
+        "id": "ARspaarxpog",
+        "title": "Clair Obscur: Expedition 33 | Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=ARspaarxpog"
       }
     },
     {
@@ -369,17 +385,6 @@
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
       }
-    },
-    {
-      "headline": "Overcooked creators’ next delightful co-op game, Stage Fright, feels like their next surprise hit",
-      "url": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/",
-      "outlet": "VGC",
-      "published": "2026-12-17T15:22:40Z",
-      "excerpt": "10 years after sharing an E3 meeting room, the developers of Overcooked showed me their next big idea",
-      "also": [],
-      "shelf": [],
-      "game": "feels like their next surprise hit",
-      "trailer": null
     }
   ]
 }
