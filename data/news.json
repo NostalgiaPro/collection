@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:08:55Z",
+  "generated": "2026-12-17T11:09:53Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -110,10 +110,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "RPiT-s4i0rw",
-        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
+        "id": "tqpbMLVa9EI",
+        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
+        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
       }
     },
     {
@@ -223,17 +223,6 @@
       "trailer": null
     },
     {
-      "headline": "Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art",
-      "url": "https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers/",
-      "outlet": "Polygon",
-      "published": "2026-12-16T21:31:18Z",
-      "excerpt": "In an exclusive reveal to Polygon, Critical Role's Aabria Iyengar unveils beautiful concept art for Campaign 4.",
-      "also": [],
-      "shelf": [],
-      "game": "Critical Role Campaign 4",
-      "trailer": null
-    },
-    {
       "headline": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
       "url": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
       "outlet": "IGN",
@@ -260,10 +249,10 @@
       ],
       "game": "And 3",
       "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
@@ -412,6 +401,17 @@
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=BS281osYsQw"
       }
+    },
+    {
+      "headline": "GTA V Is $9.99 Today Only in Best Buy’s 12 Days of Gaming Sale",
+      "url": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
+      "outlet": "IGN",
+      "published": "2026-12-16T17:20:43Z",
+      "excerpt": "Best Buy's 12 Days of Gaming sale features a one-day-only deal on GTA V for $9.99, alongside discounts on Sonic Frontiers and select LEGO Minecraft sets.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
     }
   ]
 }
