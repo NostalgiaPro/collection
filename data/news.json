@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T00:42:20Z",
+  "generated": "2026-12-17T00:43:18Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -74,7 +74,12 @@
       "also": [],
       "shelf": [],
       "game": "Exile 2",
-      "trailer": null
+      "trailer": {
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+      }
     },
     {
       "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
@@ -135,7 +140,12 @@
         }
       ],
       "game": "And 3",
-      "trailer": null
+      "trailer": {
+        "id": "pmnSKYhV1FI",
+        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+      }
     },
     {
       "headline": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
@@ -336,7 +346,12 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": null
+      "trailer": {
+        "id": "Dw74sprmsBg",
+        "title": "Squadron 42 - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Dw74sprmsBg"
+      }
     },
     {
       "headline": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
