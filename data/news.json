@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T23:13:58Z",
+  "generated": "2026-12-17T00:26:36Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -28,6 +28,28 @@
       }
     },
     {
+      "headline": "Mega Man: Dual Override English Voice Actors Officially Revealed",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-16T23:30:00Z",
+      "excerpt": "Meet the cast. Capcom just aired Mega Man's anniversary special and apart from a release date for Mega Man: Dual Override , it's also revealed the English voice cast in the game.",
+      "also": [],
+      "shelf": [],
+      "game": "Mega Man: Dual Override English Voice Actors",
+      "trailer": null
+    },
+    {
+      "headline": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
+      "url": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
+      "outlet": "IGN",
+      "published": "2026-12-16T23:18:41Z",
+      "excerpt": "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
       "headline": "Bungie Veteran Officially Joins New Halo Studio",
       "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
       "outlet": "Polygon",
@@ -44,7 +66,7 @@
       "trailer": null
     },
     {
-      "headline": "Path of Exile 2 Hasn't Even Been Out For a Week, But Grinding Gear Games is Already Supporting it With a Long List of Fixes",
+      "headline": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
       "url": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
       "outlet": "IGN",
       "published": "2026-12-16T22:34:19Z",
@@ -60,7 +82,7 @@
       }
     },
     {
-      "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amidst Franchise Shake-Ups",
+      "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
       "url": "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
       "outlet": "IGN",
       "published": "2026-12-16T22:28:07Z",
@@ -119,10 +141,10 @@
       ],
       "game": "And 3",
       "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "id": "pmnSKYhV1FI",
+        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
       }
     },
     {
@@ -384,38 +406,6 @@
         "title": "Grand Theft Auto VI Launch Trailer",
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Stage Tour Review",
-      "url": "https://www.ign.com/articles/stage-tour-review",
-      "outlet": "IGN",
-      "published": "2026-12-16T16:00:00Z",
-      "excerpt": "Stage Tour is a traditional music game refreshingly free of FOMO garbage, but it too many bugs and too few iconic tracks to be the life of the party yet.",
-      "also": [],
-      "shelf": [],
-      "game": "Stage Tour",
-      "trailer": {
-        "id": "kyawsvqy1rw",
-        "title": "Stage Tour - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=kyawsvqy1rw"
-      }
-    },
-    {
-      "headline": "Report Claims Geoff Keighley Almost Pulled Star Wars: KOTOR Remake From The Game Awards",
-      "url": "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-16T16:00:00Z",
-      "excerpt": "A previous leak nearly derailed it. A new report from Bloomberg claims that Geoff Keighley almost pulled the trailer for Star Wars: Knights of the Old Republic Remake from The Game Awards after it leaked ahead of time.",
-      "also": [],
-      "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic",
-      "trailer": {
-        "id": "J2981jRKk0c",
-        "title": "Star Wars Knights of the Old Republic Remake - Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=J2981jRKk0c"
       }
     }
   ]
