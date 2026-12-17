@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-17T20:44:40Z",
+  "generated": "2026-12-17T22:21:30Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
+      "url": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/",
+      "outlet": "Polygon",
+      "published": "2026-12-17T21:33:14Z",
+      "excerpt": "For people who like good RPGs, saving money, and spending time with their favorite characters, deals don’t get much better than this.",
+      "also": [],
+      "shelf": [],
+      "game": "Marvel's Baldur",
+      "trailer": null
+    },
     {
       "headline": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
       "url": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
@@ -67,10 +78,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+        "id": "JUUXKN7Kh9Y",
+        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
       }
     },
     {
@@ -147,17 +158,6 @@
       "also": [],
       "shelf": [],
       "game": "We Don't Need to Push a Generational Transition': PS6",
-      "trailer": null
-    },
-    {
-      "headline": "Sega’s Massive Like a Dragon Spinoff Is Officially Playable Now Ahead of 2027 Release",
-      "url": "https://www.polygon.com/stranger-than-heaven-playable-prologue-released/",
-      "outlet": "Polygon",
-      "published": "2026-12-17T17:52:58Z",
-      "excerpt": "Stranger Than Heaven, the latest from Yakuza developer RGG Studios, just got a free prologue on PS5 and Xbox.",
-      "also": [],
-      "shelf": [],
-      "game": "2027 Release",
       "trailer": null
     },
     {
@@ -306,10 +306,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+        "id": "JUUXKN7Kh9Y",
+        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
       }
     },
     {
