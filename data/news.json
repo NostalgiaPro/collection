@@ -1,7 +1,93 @@
 {
-  "generated": "2026-12-17T00:46:33Z",
+  "generated": "2026-12-17T10:14:44Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator",
+      "url": "https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/",
+      "outlet": "VGC",
+      "published": "2026-12-17T10:00:51Z",
+      "excerpt": "Tetsuo Hara returns to Pokémon in the next set, Flowing Fists",
+      "also": [],
+      "shelf": [],
+      "game": "Here’s Pokémon",
+      "trailer": null
+    },
+    {
+      "headline": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
+      "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+      "outlet": "Eurogamer",
+      "published": "2026-12-17T09:48:30Z",
+      "excerpt": "Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite auto-shooter, and in typical fashion, it has an absurd amount of stuff.",
+      "also": [],
+      "shelf": [],
+      "game": "Vampire Survivors",
+      "trailer": {
+        "id": "oG4Sx0HlX3o",
+        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
+      }
+    },
+    {
+      "headline": "Your Switch 'Year In Review' For 2026 Will Arrive Next Month",
+      "url": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T05:45:00Z",
+      "excerpt": "\"Ready to relive your gaming year?\". If you're eager to see the amount of time you've played your Switch 1 & 2 this year, Nintendo has now shared an update.",
+      "also": [],
+      "shelf": [],
+      "game": "Your Switch 'Year In Review' For 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
+      "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T02:05:00Z",
+      "excerpt": "Here's what's included. Konami has announced a new update for Castlevania: Belmont's Curse on the Switch and other platforms.",
+      "also": [],
+      "shelf": [],
+      "game": "Castlevania: Belmont",
+      "trailer": {
+        "id": "Z1EX6koT-AI",
+        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
+      }
+    },
+    {
+      "headline": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T01:15:00Z",
+      "excerpt": "Includes some handy fixes. Following the release of the Switch 2 Edition of Pikmin 4 last month, Nintendo has now released a new game update for the title.",
+      "also": [],
+      "shelf": [],
+      "game": "Pikmin 4",
+      "trailer": {
+        "id": "tqpbMLVa9EI",
+        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
+      }
+    },
+    {
+      "headline": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T00:55:00Z",
+      "excerpt": "Can you predict the remaining six? Alongside the new Robot Masters in Mega Man: Dual Override , eight Robot Masters from past entries in the series will also be making their return.",
+      "also": [],
+      "shelf": [],
+      "game": "Mega Man: Dual Override",
+      "trailer": {
+        "id": "KVAwSrOLGg0",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+      }
+    },
     {
       "headline": "Mega Man: Dual Override English Voice Actors Officially Revealed",
       "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
@@ -58,7 +144,7 @@
       "also": [
         {
           "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-as-narrative-lead-by-new-halo-studio-methodical-games"
+          "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-by-new-halo-studio-methodical-games"
         }
       ],
       "shelf": [],
@@ -104,17 +190,6 @@
       "trailer": null
     },
     {
-      "headline": "GOTY 2027 Is Already Looking Seriously Competitive",
-      "url": "https://www.polygon.com/goty-2027-game-awards-preview/",
-      "outlet": "Polygon",
-      "published": "2026-12-16T20:00:17Z",
-      "excerpt": "The Game Awards 2027 will see serious Game of the Year competition from games like Final Fantasy 7 Revelation and God of War Laufey",
-      "also": [],
-      "shelf": [],
-      "game": "GOTY 2027",
-      "trailer": null
-    },
-    {
       "headline": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
       "url": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
       "outlet": "IGN",
@@ -141,10 +216,10 @@
       ],
       "game": "And 3",
       "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
@@ -216,10 +291,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -237,10 +312,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -351,66 +426,6 @@
         "title": "Mark Hamill as the Old Man from Squadron 42 - Star Citizen Official Trailer",
         "channel": "GameSpot",
         "url": "https://www.youtube.com/watch?v=HY_quiW967g"
-      }
-    },
-    {
-      "headline": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
-      "url": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/",
-      "outlet": "GameSpot",
-      "published": "2026-12-16T16:48:50Z",
-      "excerpt": "After more than a decade, Star Citizen 's single-player mode, Squadron 42, finally has a release date of June 30, 2027 on PC. The long-in-development sci-fi adventure from Cloud Imperium Games has been teased for around 12 years, along with its stacked cast of actors who'll play various authority figures.",
-      "also": [],
-      "shelf": [],
-      "game": "I’ll Believe It When I See It: Star Citizen",
-      "trailer": null
-    },
-    {
-      "headline": "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028",
-      "url": "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window",
-      "outlet": "IGN",
-      "published": "2026-12-16T16:48:15Z",
-      "excerpt": "The long-awaited creature-collecting game from Pearl Abyss finally has a release window. DokeV is coming in 2028, and to celebrate that announcement, we just got a look at fresh gameplay and some new details.",
-      "also": [],
-      "shelf": [],
-      "game": "Coming 2028",
-      "trailer": null
-    },
-    {
-      "headline": "Fortnite Gets Uncanny New Paul Atreides Skin to Celebrate Dune: Part 3",
-      "url": "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3",
-      "outlet": "IGN",
-      "published": "2026-12-16T16:42:15Z",
-      "excerpt": "Fortnite fans are reacting to a new Paul Atreides skin released to coincide with the release of Dune: Part 3.",
-      "also": [],
-      "shelf": [],
-      "game": "Part 3",
-      "trailer": null
-    },
-    {
-      "headline": "Ant-Man Gives Us A Closer Look At Xbox's 'Doombox' Series X Console",
-      "url": "https://www.purexbox.com/news/2026/12/ant-man-gives-us-a-closer-look-at-xboxs-doombox-series-x-console",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-16T16:30:00Z",
-      "excerpt": "Marvel's Avengers: Doomsday is in cinemas today! Xbox has shipped NBA star Anthony 'Ant-Man' Edwards its wacky custom Dr Doom-inspired \"Doombox\" Series X .",
-      "also": [],
-      "shelf": [],
-      "game": "Ant-Man Gives Us A Closer Look At",
-      "trailer": null
-    },
-    {
-      "headline": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
-      "url": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
-      "outlet": "GameSpot",
-      "published": "2026-12-16T16:14:06Z",
-      "excerpt": "There are certain areas in Grand Theft Auto 6 where you can't draw a weapon. Some of those include safe houses, bars, and nightclubs.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     }
   ]
