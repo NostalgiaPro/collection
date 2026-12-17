@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:39:11Z",
+  "generated": "2026-12-17T18:40:10Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -207,7 +207,12 @@
       "also": [],
       "shelf": [],
       "game": "Exile 2",
-      "trailer": null
+      "trailer": {
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+      }
     },
     {
       "headline": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
@@ -294,10 +299,10 @@
       "shelf": [],
       "game": "Expedition 33",
       "trailer": {
-        "id": "2VaLOc1FpSo",
-        "title": "Clair Obscur: Expedition 33 - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=2VaLOc1FpSo"
+        "id": "oecZmlLXqXk",
+        "title": "Clair Obscur: Expedition 33 | Launch Trailer",
+        "channel": "BANDAI NAMCO Europe",
+        "url": "https://www.youtube.com/watch?v=oecZmlLXqXk"
       }
     },
     {
