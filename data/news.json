@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:05:19Z",
+  "generated": "2026-12-17T18:06:29Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -33,17 +33,6 @@
       "also": [],
       "shelf": [],
       "game": "2026's Best Farm Sim",
-      "trailer": null
-    },
-    {
-      "headline": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
-      "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
-      "outlet": "GameSpot",
-      "published": "2026-12-17T17:42:27Z",
-      "excerpt": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that achievement by announcing a second date at Paris's Stade de France due to phenomenal demand.",
-      "also": [],
-      "shelf": [],
-      "game": "Clair Obscur",
       "trailer": null
     },
     {
@@ -202,10 +191,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
       }
     },
     {
@@ -293,10 +282,10 @@
       "shelf": [],
       "game": "Expedition 33",
       "trailer": {
-        "id": "RWZ-xf1dslw",
-        "title": "Clair Obscur: Expedition 33 - Release Date Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=RWZ-xf1dslw"
+        "id": "oecZmlLXqXk",
+        "title": "Clair Obscur: Expedition 33 | Launch Trailer",
+        "channel": "BANDAI NAMCO Europe",
+        "url": "https://www.youtube.com/watch?v=oecZmlLXqXk"
       }
     },
     {
@@ -385,6 +374,22 @@
       "shelf": [],
       "game": "Dinosaur Santa",
       "trailer": null
+    },
+    {
+      "headline": "Stranger Than Heaven Gets Free Xbox Demo Ahead Of January Release",
+      "url": "https://www.purexbox.com/news/2026/12/stranger-than-heaven-gets-free-xbox-demo-ahead-of-january-release",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-17T15:12:00Z",
+      "excerpt": "Available today! SEGA just wrapped up its Stranger Than Heaven Special Show, where they gave us a closer look at the game's story and premiered its music and theme song - and the best bit of the lot is that a free demo is available today on the Xbox Store!",
+      "also": [],
+      "shelf": [],
+      "game": "Stranger Than Heaven",
+      "trailer": {
+        "id": "FWZwa6CC_YA",
+        "title": "STRANGER THAN HEAVEN - Story Trailer Compilation",
+        "channel": "SEGA",
+        "url": "https://www.youtube.com/watch?v=FWZwa6CC_YA"
+      }
     }
   ]
 }
