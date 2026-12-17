@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:02:06Z",
+  "generated": "2026-12-17T11:03:13Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -22,7 +22,12 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": null
+      "trailer": {
+        "id": "QX8ia2uYLtE",
+        "title": "New Tekken Official Teaser Announcement",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
+      }
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -83,10 +88,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "yMqfvXfnTYk",
-        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
+        "id": "Z1EX6koT-AI",
+        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
+        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
       }
     },
     {
@@ -99,10 +104,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "tqpbMLVa9EI",
-        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
+        "id": "RPiT-s4i0rw",
+        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
+        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
       }
     },
     {
@@ -324,10 +329,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BSIytHG3-Xo",
+        "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -345,10 +350,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BSIytHG3-Xo",
+        "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
