@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-17T10:33:25Z",
+  "generated": "2026-12-17T10:34:29Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Tekken’s King gets a Nike sneaker collab with low-poly Air Max 1 trainers",
+      "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
+      "outlet": "VGC",
+      "published": "2026-12-17T10:33:59Z",
+      "excerpt": "The Nike X King collection includes items themed to Tekken 3 and Tekken 8",
+      "also": [],
+      "shelf": [],
+      "game": "Tekken",
+      "trailer": {
+        "id": "QX8ia2uYLtE",
+        "title": "New Tekken Official Teaser Announcement",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
+      }
+    },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
       "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
@@ -61,10 +77,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "Z1EX6koT-AI",
-        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
+        "id": "yMqfvXfnTYk",
+        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
+        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
       }
     },
     {
@@ -172,10 +188,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "JUUXKN7Kh9Y",
-        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
       }
     },
     {
@@ -302,10 +318,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -323,10 +339,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -406,22 +422,6 @@
       "shelf": [],
       "game": "The Best RPGs Of 2026 According To Metacritic",
       "trailer": null
-    },
-    {
-      "headline": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade",
-      "url": "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-16T17:00:00Z",
-      "excerpt": "Mouse Mode and 4K. Atari has dropped a Switch 2 upgrade for RollerCoaster Tycoon 3: Complete Edition .",
-      "also": [],
-      "shelf": [],
-      "game": "RollerCoaster Tycoon 3: Complete Edition",
-      "trailer": {
-        "id": "kEREF49jxTg",
-        "title": "RollerCoaster Tycoon 3 Complete Edition - Announcement Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=kEREF49jxTg"
-      }
     }
   ]
 }
