@@ -1,7 +1,83 @@
 {
-  "generated": "2026-12-17T18:54:54Z",
+  "generated": "2026-12-17T20:38:32Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
+      "outlet": "Push Square",
+      "published": "2026-12-17T20:00:00Z",
+      "excerpt": "\"Think about why publishers keep bringing their major titles\". Sony famously convinced the industry’s biggest publishers to join its PS1 project by treating them like rockstars, a lesson it learned from sister subsidiary Sony Music.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026",
+      "url": "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/",
+      "outlet": "Polygon",
+      "published": "2026-12-17T19:53:38Z",
+      "excerpt": "GOTY contenders alongside indie gaming darlings are all on sale thanks to Steam's new event",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+      "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+      "outlet": "GameSpot",
+      "published": "2026-12-17T19:49:19Z",
+      "excerpt": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
+      "url": "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
+      "outlet": "IGN",
+      "published": "2026-12-17T19:10:53Z",
+      "excerpt": "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. After teasing some of the things it was working on, Grinding Gear Games released its first major patch of the 1.0 release late last night.",
+      "also": [],
+      "shelf": [],
+      "game": "Exile 2",
+      "trailer": {
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+      }
+    },
+    {
+      "headline": "Opinion: Don't Let Silksong DLC Distract You From The Best Metroidvania Of The Year",
+      "url": "https://www.nintendolife.com/features/opinion-dont-let-silksong-dlc-distract-you-from-the-best-metroidvania-of-the-year",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T19:00:00Z",
+      "excerpt": "Well, well, well. Hollow Knight: Silksong - Sea of Sorrow really is excellent, isn't it?",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "\"It'll Make People Afraid Of The Sound Of Knocking\" - Hideo Kojima Says OD Is Entering Polishing Phase",
+      "url": "https://www.purexbox.com/news/2026/12/itll-make-people-afraid-of-the-sound-of-knocking-hideo-kojima-says-od-is-entering-polishing-phase",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-17T19:00:00Z",
+      "excerpt": "Yet he insists scaredy-cats can still play it. There's a fool's chance we're just weeks away from learning more about Hideo Kojima's upcoming horror game, OD KNOCK .",
+      "also": [],
+      "shelf": [],
+      "game": "Hideo Kojima",
+      "trailer": {
+        "id": "Bzo7bQK91ZI",
+        "title": "OD (Overdose) - Reveal Trailer (Hideo Kojima & Jordan Peele) | Game Awards 2023",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Bzo7bQK91ZI"
+      }
+    },
     {
       "headline": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
@@ -85,22 +161,6 @@
       "trailer": null
     },
     {
-      "headline": "These GTA 6 Fans Swear The Game Abuses Lucia More Than Jason",
-      "url": "https://www.polygon.com/gta-6-lucia-theory-explained/",
-      "outlet": "Polygon",
-      "published": "2026-12-17T17:30:18Z",
-      "excerpt": "GTA 6 fans fans coined a new term to explain all those wild accident videos on TikTok and Reddit: Lucia Theory",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
       "headline": "Unsurprisingly, GTA 6 Is Xbox's Best-Selling Game In The USA",
       "url": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa",
       "outlet": "Pure Xbox",
@@ -138,17 +198,6 @@
       }
     },
     {
-      "headline": "Clutch Is an Interesting Blend of Forza Horizon, Need for Speed, and 007 | IGN Preview",
-      "url": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview",
-      "outlet": "IGN",
-      "published": "2026-12-17T17:00:00Z",
-      "excerpt": "Clutch, if you haven’t heard, is the first game from startup studio Maverick Games, started by former Forza Horizon game director Mike Brown.",
-      "also": [],
-      "shelf": [],
-      "game": "Forza Horizon",
-      "trailer": null
-    },
-    {
       "headline": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
       "url": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
       "outlet": "IGN",
@@ -163,6 +212,17 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
+    },
+    {
+      "headline": "Clutch Is an Interesting Blend of Forza Horizon, Need for Speed, and 007 | IGN Preview",
+      "url": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview",
+      "outlet": "IGN",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Clutch, if you haven’t heard, is the first game from startup studio Maverick Games, started by former Forza Horizon game director Mike Brown.",
+      "also": [],
+      "shelf": [],
+      "game": "Forza Horizon",
+      "trailer": null
     },
     {
       "headline": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
@@ -224,10 +284,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "JUUXKN7Kh9Y",
-        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
@@ -240,10 +300,10 @@
       "shelf": [],
       "game": "Red Dead Redemption 2",
       "trailer": {
-        "id": "SXvQ1nK4oxk",
-        "title": "Red Dead Redemption 2 PC Trailer",
+        "id": "g-WKpapqVU8",
+        "title": "Red Dead Redemption 2 PC Launch Trailer",
         "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=SXvQ1nK4oxk"
+        "url": "https://www.youtube.com/watch?v=g-WKpapqVU8"
       }
     },
     {
@@ -315,75 +375,10 @@
       "shelf": [],
       "game": "Expedition 33",
       "trailer": {
-        "id": "2VaLOc1FpSo",
-        "title": "Clair Obscur: Expedition 33 - Launch Trailer | PS5 Games",
+        "id": "RWZ-xf1dslw",
+        "title": "Clair Obscur: Expedition 33 - Release Date Trailer | PS5 Games",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=2VaLOc1FpSo"
-      }
-    },
-    {
-      "headline": "Six Bethesda DLCs Are Now Available On Xbox Game Pass",
-      "url": "https://www.purexbox.com/news/2026/12/six-bethesda-dlcs-are-now-available-on-xbox-game-pass",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-17T16:02:00Z",
-      "excerpt": "Across Ultimate, PC and Premium tiers. You may have already spotted this in our daily releases roundup earlier today, but Microsoft has dropped multiple DLC packs onto Xbox Game Pass.",
-      "also": [],
-      "shelf": [],
-      "game": "Six Bethesda DLCs",
-      "trailer": null
-    },
-    {
-      "headline": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview",
-      "url": "https://www.ign.com/articles/atomic-heart-the-cube-is-a-compelling-solo-friendly-take-on-destiny-ign-preview",
-      "outlet": "IGN",
-      "published": "2026-12-17T16:00:00Z",
-      "excerpt": "Thanks to its compelling retro-sci-fi aesthetic, array of strange characters, and memorable boss fights, Atomic Heart was one of the freshest, most original, and best-looking single-player first-person shooters I’d played in a long time back when it first released in 2023.",
-      "also": [],
-      "shelf": [],
-      "game": "Atomic Heart: The Cube",
-      "trailer": {
-        "id": "YpzZhYxlr84",
-        "title": "Atomic Heart: The Cube - Gameplay Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=YpzZhYxlr84"
-      }
-    },
-    {
-      "headline": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year",
-      "url": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T16:00:00Z",
-      "excerpt": "G-O-T-Why? 'Cos I gotta. Just a reminder that you've still got time to rate any 2026 Switch game and influence our reader-ranked GOTY list coming next week.",
-      "also": [],
-      "shelf": [],
-      "game": "Reminder: There",
-      "trailer": null
-    },
-    {
-      "headline": "\"We Can't Thank You Enough\" - Queen's Domain Speeds Past Yet Another Sales Milestone",
-      "url": "https://www.nintendolife.com/news/2026/12/we-cant-thank-you-enough-queens-domain-speeds-past-yet-another-sales-milestone",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T15:30:00Z",
-      "excerpt": "The Queen's Gambit. Queen's Domain has to be one of the biggest surprises of the year.",
-      "also": [],
-      "shelf": [],
-      "game": "Queen",
-      "trailer": null
-    },
-    {
-      "headline": "Until Dawn 2 Has Gone Gold, Meaning It's Ready for Prime Time on PS5 Next Month",
-      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
-      "outlet": "Push Square",
-      "published": "2026-12-17T15:30:00Z",
-      "excerpt": "Dead True. The next PS5 exclusive from PS Studios is not far away at all.",
-      "also": [],
-      "shelf": [],
-      "game": "Until Dawn 2",
-      "trailer": {
-        "id": "FxiJooWolt4",
-        "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
+        "url": "https://www.youtube.com/watch?v=RWZ-xf1dslw"
       }
     }
   ]
