@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T00:30:47Z",
+  "generated": "2026-12-17T00:31:54Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -74,7 +74,12 @@
       "also": [],
       "shelf": [],
       "game": "Exile 2",
-      "trailer": null
+      "trailer": {
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+      }
     },
     {
       "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
@@ -342,10 +347,10 @@
       "shelf": [],
       "game": "Squadron 42",
       "trailer": {
-        "id": "HY_quiW967g",
-        "title": "Mark Hamill as the Old Man from Squadron 42 - Star Citizen Official Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=HY_quiW967g"
+        "id": "Dw74sprmsBg",
+        "title": "Squadron 42 - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Dw74sprmsBg"
       }
     },
     {
