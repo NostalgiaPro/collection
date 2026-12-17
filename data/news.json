@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:38:05Z",
+  "generated": "2026-12-17T18:39:11Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -122,22 +122,6 @@
       }
     },
     {
-      "headline": "The Game Awards 2026 Officially Set Massive New Viewership Record",
-      "url": "https://www.polygon.com/game-awards-tga-2026-viewers-numbers/",
-      "outlet": "Polygon",
-      "published": "2026-12-17T17:00:18Z",
-      "excerpt": "The Game Awards 2026 racked up more than 205 million global livestreams of the full broadcast. That's an increase of 20% over 2025's show.",
-      "also": [],
-      "shelf": [],
-      "game": "The Game Awards 2026",
-      "trailer": {
-        "id": "kCn3wJLJR_8",
-        "title": "The Witcher 4 - \"World on the Brink\" The Game Awards 2026 Cinematic Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=kCn3wJLJR_8"
-      }
-    },
-    {
       "headline": "GTA 6 Trading Card Preorders Open December 18, With Limited Stock Coming to IGN Store",
       "url": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
       "outlet": "IGN",
@@ -223,12 +207,7 @@
       "also": [],
       "shelf": [],
       "game": "Exile 2",
-      "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
-      }
+      "trailer": null
     },
     {
       "headline": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
@@ -385,6 +364,17 @@
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
       }
+    },
+    {
+      "headline": "Overcooked creators’ next delightful co-op game, Stage Fright, feels like their next surprise hit",
+      "url": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/",
+      "outlet": "VGC",
+      "published": "2026-12-17T15:22:40Z",
+      "excerpt": "10 years after sharing an E3 meeting room, the developers of Overcooked showed me their next big idea",
+      "also": [],
+      "shelf": [],
+      "game": "feels like their next surprise hit",
+      "trailer": null
     }
   ]
 }
