@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:29:16Z",
+  "generated": "2026-12-17T10:30:14Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -61,10 +61,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "yMqfvXfnTYk",
-        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
+        "id": "Z1EX6koT-AI",
+        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
+        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
       }
     },
     {
@@ -225,12 +225,12 @@
           "href": "/game/halo-2-xbox.html"
         }
       ],
-      "game": "And 3",
+      "game": "Halo 2",
       "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+        "id": "hIVpRdJ7I7M",
+        "title": "Halo 2 Xbox Trailer - Halo 2 Teaser",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=hIVpRdJ7I7M"
       }
     },
     {
