@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-17T20:43:41Z",
+  "generated": "2026-12-17T20:44:40Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
+      "url": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
+      "outlet": "GameSpot",
+      "published": "2026-12-17T20:39:09Z",
+      "excerpt": "A movie based on the horror game Outlast was announced in 2024 , with The Hunger Games and Twilight studio Lionsgate making a deal with developer Red Barrels for it. Now, the film has changed hands, with Neon scooping it up, according to Deadline .",
+      "also": [],
+      "shelf": [],
+      "game": "After Resident Evil",
+      "trailer": null
+    },
     {
       "headline": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
       "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
@@ -350,22 +361,6 @@
       "outlet": "GameSpot",
       "published": "2026-12-17T16:19:16Z",
       "excerpt": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6 , but don't expect CD Projekt Red to try to replicate the game's scope and scale completely.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "GTA 6: Secret fishing lure, Candy Fish location",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/",
-      "outlet": "VGC",
-      "published": "2026-12-17T16:14:19Z",
-      "excerpt": "Where to find the Candy Cane Lure and the Candy Fish in Grand Theft Auto 6",
       "also": [],
       "shelf": [],
       "game": "Grand Theft Auto VI",
