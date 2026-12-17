@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T00:41:18Z",
+  "generated": "2026-12-17T00:42:20Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -74,12 +74,7 @@
       "also": [],
       "shelf": [],
       "game": "Exile 2",
-      "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
-      }
+      "trailer": null
     },
     {
       "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
@@ -140,12 +135,7 @@
         }
       ],
       "game": "And 3",
-      "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
-      }
+      "trailer": null
     },
     {
       "headline": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
