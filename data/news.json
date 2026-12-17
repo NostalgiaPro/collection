@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:36:16Z",
+  "generated": "2026-12-17T11:37:20Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -44,12 +44,7 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": {
-        "id": "QX8ia2uYLtE",
-        "title": "New Tekken Official Teaser Announcement",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
-      }
+      "trailer": null
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -83,10 +78,10 @@
       "shelf": [],
       "game": "Vampire Survivors",
       "trailer": {
-        "id": "N-2fBC8HQGg",
-        "title": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors - Official Gameplay Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=N-2fBC8HQGg"
+        "id": "oG4Sx0HlX3o",
+        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
       }
     },
     {
@@ -110,10 +105,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "Z1EX6koT-AI",
-        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
+        "id": "yMqfvXfnTYk",
+        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
+        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
       }
     },
     {
@@ -126,10 +121,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "RPiT-s4i0rw",
-        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
+        "id": "tqpbMLVa9EI",
+        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
+        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
       }
     },
     {
@@ -221,10 +216,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
       }
     },
     {
@@ -263,12 +258,12 @@
           "href": "/game/halo-2-xbox.html"
         }
       ],
-      "game": "And 3",
+      "game": "Halo 2",
       "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "id": "hIVpRdJ7I7M",
+        "title": "Halo 2 Xbox Trailer - Halo 2 Teaser",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=hIVpRdJ7I7M"
       }
     },
     {
