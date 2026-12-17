@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:25:23Z",
+  "generated": "2026-12-17T10:26:34Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -34,10 +34,10 @@
       "shelf": [],
       "game": "Vampire Survivors",
       "trailer": {
-        "id": "oG4Sx0HlX3o",
-        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
+        "id": "udC3I_57Y_4",
+        "title": "Vampire Survivors - Final Update Trailer | Coming February 2027",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=udC3I_57Y_4"
       }
     },
     {
@@ -171,7 +171,12 @@
       "also": [],
       "shelf": [],
       "game": "Exile 2",
-      "trailer": null
+      "trailer": {
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+      }
     },
     {
       "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
@@ -222,10 +227,10 @@
       ],
       "game": "And 3",
       "trailer": {
-        "id": "pmnSKYhV1FI",
-        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
