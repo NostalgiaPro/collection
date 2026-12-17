@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-17T11:04:08Z",
+  "generated": "2026-12-17T11:05:00Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "11 Xbox Games Are Releasing Today, Plus The Final Additions To Xbox Game Pass in 2026 (December 17)",
+      "url": "https://www.purexbox.com/news/2026/12/11-xbox-games-are-releasing-today-plus-the-final-additions-to-xbox-game-pass-in-2026-december-17",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-17T11:01:00Z",
+      "excerpt": "Microsoft also adds Six DLCs to Xbox Game Pass. Welcome back to your daily roundup of all new games releasing on Xbox!",
+      "also": [],
+      "shelf": [],
+      "game": "11 Xbox Games",
+      "trailer": null
+    },
     {
       "headline": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
       "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
@@ -22,12 +33,7 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": {
-        "id": "QX8ia2uYLtE",
-        "title": "New Tekken Official Teaser Announcement",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
-      }
+      "trailer": null
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -120,10 +126,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
+        "id": "KVAwSrOLGg0",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
       }
     },
     {
@@ -156,10 +162,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
+        "id": "KVAwSrOLGg0",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
       }
     },
     {
@@ -199,10 +205,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+        "id": "JUUXKN7Kh9Y",
+        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
       }
     },
     {
@@ -406,17 +412,6 @@
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=BS281osYsQw"
       }
-    },
-    {
-      "headline": "GTA V Is $9.99 Today Only in Best Buy’s 12 Days of Gaming Sale",
-      "url": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
-      "outlet": "IGN",
-      "published": "2026-12-16T17:20:43Z",
-      "excerpt": "Best Buy's 12 Days of Gaming sale features a one-day-only deal on GTA V for $9.99, alongside discounts on Sonic Frontiers and select LEGO Minecraft sets.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
     }
   ]
 }
