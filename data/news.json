@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-17T10:38:31Z",
+  "generated": "2026-12-17T10:39:30Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+      "outlet": "Eurogamer",
+      "published": "2026-12-17T10:38:40Z",
+      "excerpt": "World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the vast majority of players struggled to clear them.",
+      "also": [],
+      "shelf": [],
+      "game": "World of Warcraft: Forever's",
+      "trailer": null
+    },
     {
       "headline": "Tekken’s King gets a Nike sneaker collab with low-poly Air Max 1 trainers",
       "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
@@ -11,12 +22,7 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": {
-        "id": "QX8ia2uYLtE",
-        "title": "New Tekken Official Teaser Announcement",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
-      }
+      "trailer": null
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -50,10 +56,10 @@
       "shelf": [],
       "game": "Vampire Survivors",
       "trailer": {
-        "id": "oG4Sx0HlX3o",
-        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
+        "id": "udC3I_57Y_4",
+        "title": "Vampire Survivors - Final Update Trailer | Coming February 2027",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=udC3I_57Y_4"
       }
     },
     {
@@ -242,12 +248,7 @@
         }
       ],
       "game": "And 3",
-      "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
-      }
+      "trailer": null
     },
     {
       "headline": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
@@ -405,22 +406,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "The Best RPGs Of 2026 According To Metacritic",
-      "url": "https://www.gamespot.com/articles/the-best-rpgs-of-2026-according-to-metacritic/",
-      "outlet": "GameSpot",
-      "published": "2026-12-16T17:00:00Z",
-      "excerpt": "From swords-and-sorcery adventuring to espionage missions defined by Cold War-era paranoia, these were the best-reviewed RPGs of 2026. Last year's best-reviewed RPGs were dominated by remakes and remasters, but 2026 is a little different.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/here-are-the-top-10-xbox-games-of-2026-according-to-metacritic"
-        }
-      ],
-      "shelf": [],
-      "game": "The Best RPGs Of 2026 According To Metacritic",
       "trailer": null
     }
   ]
