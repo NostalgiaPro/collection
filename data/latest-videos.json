@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:06:45Z",
+ "updated": "2026-12-17T10:15:55Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,15 @@
    "published": "2026-12-04T17:00:25Z"
   },
   {
+   "id": "rm2rVvs4gWc",
+   "kind": "short",
+   "title": "Star Fox 64, Backstory on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/rm2rVvs4gWc",
+   "thumb": "https://i.ytimg.com/vi/rm2rVvs4gWc/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/rm2rVvs4gWc/hqdefault.jpg",
+   "published": "2026-12-17T01:00:11Z"
+  },
+  {
    "id": "GIdJiNWQN4g",
    "kind": "short",
    "title": "California Speed, Beach section on a real N64 and CRT",
@@ -103,15 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/GMd7C1pNEWY/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/GMd7C1pNEWY/hqdefault.jpg",
    "published": "2026-12-15T22:00:18Z"
-  },
-  {
-   "id": "lWqj2G7BVuI",
-   "kind": "short",
-   "title": "Yoshi's Story, title screen on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/lWqj2G7BVuI",
-   "thumb": "https://i.ytimg.com/vi/lWqj2G7BVuI/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/lWqj2G7BVuI/hqdefault.jpg",
-   "published": "2026-12-15T19:00:31Z"
   }
  ],
  "tiktok": [
