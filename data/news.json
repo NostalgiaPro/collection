@@ -1,37 +1,66 @@
 {
-  "generated": "2026-12-17T11:58:06Z",
+  "generated": "2026-12-17T17:59:20Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
-      "headline": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
-      "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-      "outlet": "VGC",
-      "published": "2026-12-17T11:50:30Z",
-      "excerpt": "Halo Studios has also seen a regime change",
-      "also": [
-        {
-          "outlet": "Polygon",
-          "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/"
-        },
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-by-new-halo-studio-methodical-games"
-        }
-      ],
+      "headline": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
+      "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+      "outlet": "Push Square",
+      "published": "2026-12-17T18:00:00Z",
+      "excerpt": "\"PS5 is doing very well\". If you believe everything Sony CEO Hiroki Totoki is saying during a new investor interview , then there’s very little chance of the PS6 releasing next year.",
+      "also": [],
       "shelf": [],
-      "game": null,
+      "game": "We Don't Need to Push a Generational Transition': PS6",
       "trailer": null
     },
     {
-      "headline": "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana",
-      "url": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
-      "outlet": "IGN",
-      "published": "2026-12-17T11:19:38Z",
-      "excerpt": "Cheryl Stern, the actor behind Peggy in GTA 6, has shared a clip of herself playing the game. In the clip, she found the side mission involving her and laughed while robbing her character’s mobility scooter.",
+      "headline": "Sega’s Massive Like a Dragon Spinoff Is Officially Playable Now Ahead of 2027 Release",
+      "url": "https://www.polygon.com/stranger-than-heaven-playable-prologue-released/",
+      "outlet": "Polygon",
+      "published": "2026-12-17T17:52:58Z",
+      "excerpt": "Stranger Than Heaven, the latest from Yakuza developer RGG Studios, just got a free prologue on PS5 and Xbox.",
+      "also": [],
+      "shelf": [],
+      "game": "2027 Release",
+      "trailer": null
+    },
+    {
+      "headline": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
+      "url": "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T17:45:00Z",
+      "excerpt": "Tilled to the bone. Nippon Ichi's Village in the Shade has been a hit for the Japanese developers, and the success will continue next year as the spooky farm sim will be getting some DLC.",
+      "also": [],
+      "shelf": [],
+      "game": "2026's Best Farm Sim",
+      "trailer": null
+    },
+    {
+      "headline": "These GTA 6 Fans Swear The Game Abuses Lucia More Than Jason",
+      "url": "https://www.polygon.com/gta-6-lucia-theory-explained/",
+      "outlet": "Polygon",
+      "published": "2026-12-17T17:30:18Z",
+      "excerpt": "GTA 6 fans fans coined a new term to explain all those wild accident videos on TikTok and Reddit: Lucia Theory",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Unsurprisingly, GTA 6 Is Xbox's Best-Selling Game In The USA",
+      "url": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-17T17:30:00Z",
+      "excerpt": "\"The biggest video game launch in US history\". In just a couple of weeks, Grand Theft Auto VI has become the best-selling Xbox game in the US.",
       "also": [
         {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/"
+          "outlet": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa"
         }
       ],
       "shelf": [],
@@ -44,324 +73,153 @@
       }
     },
     {
-      "headline": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
-      "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T11:15:00Z",
-      "excerpt": "A reverse Castlevania? If you haven't heard of ReVamp yet, listen up, because it looks awesome .",
-      "also": [],
-      "shelf": [],
-      "game": "Rule As Dracula On Switch 2",
-      "trailer": null
-    },
-    {
-      "headline": "11 Xbox Games Are Releasing Today, Plus The Final Additions To Xbox Game Pass in 2026 (December 17)",
-      "url": "https://www.purexbox.com/news/2026/12/11-xbox-games-are-releasing-today-plus-the-final-additions-to-xbox-game-pass-in-2026-december-17",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-17T11:01:00Z",
-      "excerpt": "Microsoft also adds Six DLCs to Xbox Game Pass. Welcome back to your daily roundup of all new games releasing on Xbox!",
-      "also": [],
-      "shelf": [],
-      "game": "11 Xbox Games",
-      "trailer": null
-    },
-    {
-      "headline": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
-      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+      "headline": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+      "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
       "outlet": "Eurogamer",
-      "published": "2026-12-17T10:38:40Z",
-      "excerpt": "World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the vast majority of players struggled to clear them.",
+      "published": "2026-12-17T17:27:30Z",
+      "excerpt": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3 , with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter.",
       "also": [],
       "shelf": [],
-      "game": "World of Warcraft: Forever's",
-      "trailer": null
-    },
-    {
-      "headline": "Tekken’s King gets a Nike sneaker collab with low-poly Air Max 1 trainers",
-      "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
-      "outlet": "VGC",
-      "published": "2026-12-17T10:33:59Z",
-      "excerpt": "The Nike X King collection includes items themed to Tekken 3 and Tekken 8",
-      "also": [],
-      "shelf": [],
-      "game": "Tekken",
+      "game": "Injustice 3",
       "trailer": {
-        "id": "QX8ia2uYLtE",
-        "title": "New Tekken Official Teaser Announcement",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
+        "id": "TP9fHN5BtgY",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=TP9fHN5BtgY"
       }
     },
     {
-      "headline": "The Next Two 'Trails' Remakes Have Been Announced",
-      "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T10:15:00Z",
-      "excerpt": "Falcom punch. At its recent shareholder meeting, Falcom president Toshihiro Kondo confirmed that the studio's 'Trails' remake series is being treated to another two entries (thanks, Gematsu ).",
+      "headline": "The Game Awards 2026 Officially Set Massive New Viewership Record",
+      "url": "https://www.polygon.com/game-awards-tga-2026-viewers-numbers/",
+      "outlet": "Polygon",
+      "published": "2026-12-17T17:00:18Z",
+      "excerpt": "The Game Awards 2026 racked up more than 205 million global livestreams of the full broadcast. That's an increase of 20% over 2025's show.",
       "also": [],
       "shelf": [],
-      "game": "The Next Two 'Trails' Remakes",
-      "trailer": null
-    },
-    {
-      "headline": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator",
-      "url": "https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/",
-      "outlet": "VGC",
-      "published": "2026-12-17T10:00:51Z",
-      "excerpt": "Tetsuo Hara returns to Pokémon in the next set, Flowing Fists",
-      "also": [],
-      "shelf": [],
-      "game": "Here’s Pokémon",
-      "trailer": null
-    },
-    {
-      "headline": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
-      "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
-      "outlet": "Eurogamer",
-      "published": "2026-12-17T09:48:30Z",
-      "excerpt": "Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite auto-shooter, and in typical fashion, it has an absurd amount of stuff.",
-      "also": [],
-      "shelf": [],
-      "game": "Vampire Survivors",
+      "game": "The Game Awards 2026",
       "trailer": {
-        "id": "oG4Sx0HlX3o",
-        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
+        "id": "kCn3wJLJR_8",
+        "title": "The Witcher 4 - \"World on the Brink\" The Game Awards 2026 Cinematic Trailer | PS5 Games",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
+        "url": "https://www.youtube.com/watch?v=kCn3wJLJR_8"
       }
     },
     {
-      "headline": "Your Switch 'Year In Review' For 2026 Will Arrive Next Month",
-      "url": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T05:45:00Z",
-      "excerpt": "\"Ready to relive your gaming year?\". If you're eager to see the amount of time you've played your Switch 1 & 2 this year, Nintendo has now shared an update.",
-      "also": [],
-      "shelf": [],
-      "game": "Your Switch 'Year In Review' For 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
-      "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T02:05:00Z",
-      "excerpt": "Here's what's included. Konami has announced a new update for Castlevania: Belmont's Curse on the Switch and other platforms.",
-      "also": [],
-      "shelf": [],
-      "game": "Castlevania: Belmont",
-      "trailer": {
-        "id": "yMqfvXfnTYk",
-        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
-      }
-    },
-    {
-      "headline": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T01:15:00Z",
-      "excerpt": "Includes some handy fixes. Following the release of the Switch 2 Edition of Pikmin 4 last month, Nintendo has now released a new game update for the title.",
-      "also": [],
-      "shelf": [],
-      "game": "Pikmin 4",
-      "trailer": {
-        "id": "RPiT-s4i0rw",
-        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
-      }
-    },
-    {
-      "headline": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
-      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T00:55:00Z",
-      "excerpt": "Can you predict the remaining six? Alongside the new Robot Masters in Mega Man: Dual Override , eight Robot Masters from past entries in the series will also be making their return.",
-      "also": [],
-      "shelf": [],
-      "game": "Mega Man: Dual Override",
-      "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
-      }
-    },
-    {
-      "headline": "Mega Man: Dual Override English Voice Actors Officially Revealed",
-      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": "Meet the cast. Capcom just aired Mega Man's anniversary special and apart from a release date for Mega Man: Dual Override , it's also revealed the English voice cast in the game.",
-      "also": [],
-      "shelf": [],
-      "game": "Mega Man: Dual Override English Voice Actors",
-      "trailer": null
-    },
-    {
-      "headline": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
-      "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
-      "outlet": "Push Square",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": "That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store .",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date"
-        }
-      ],
-      "shelf": [],
-      "game": "Mega Man: Dual Override",
-      "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
-      }
-    },
-    {
-      "headline": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
-      "url": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
+      "headline": "GTA 6 Trading Card Preorders Open December 18, With Limited Stock Coming to IGN Store",
+      "url": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
       "outlet": "IGN",
-      "published": "2026-12-16T23:18:41Z",
-      "excerpt": "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty.",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Preorders for the official GTA 6: Sports Trading Card Collection from Rockstar Games and Panini open soon, with limited boxes available at the IGN Store. Here's all the info you need to know.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Clutch Is an Interesting Blend of Forza Horizon, Need for Speed, and 007 | IGN Preview",
+      "url": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview",
+      "outlet": "IGN",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Clutch, if you haven’t heard, is the first game from startup studio Maverick Games, started by former Forza Horizon game director Mike Brown.",
+      "also": [],
+      "shelf": [],
+      "game": "Forza Horizon",
+      "trailer": null
+    },
+    {
+      "headline": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+      "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
+      "outlet": "Eurogamer",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
-      "url": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
+      "headline": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Improved performance and mouse mode added. Kitfox Games has announced that a free update for Caves of Qud has been released for those in the Americas region, fully optimising the game for Switch 2.",
+      "also": [],
+      "shelf": [],
+      "game": "Surprise Free Upgrade For Switch 2",
+      "trailer": null
+    },
+    {
+      "headline": "Preview: 7 Ways Open World Racer Clutch Is Driving in Its Own Lane on PS5",
+      "url": "https://www.pushsquare.com/previews/7-ways-open-world-racer-clutch-is-driving-in-its-own-lane-on-ps5",
+      "outlet": "Push Square",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Broadening its horizons. Earlier this month, I was invited to play Clutch , an open world racing game from some of the talent formerly known for the Forza Horizon series, and I came away feeling pretty pleased.",
+      "also": [],
+      "shelf": [],
+      "game": "Preview: 7 Ways Open World Racer Clutch",
+      "trailer": null
+    },
+    {
+      "headline": "Metal Gear Solid: Master Collection Vol. 2 Gets 50% Discount in Best Buy's 12 Days of Gaming Sale",
+      "url": "https://www.ign.com/articles/metal-gear-solid-master-collection-vol-2-gets-50-discount-in-best-buys-12-days-of-gaming-sale",
       "outlet": "IGN",
-      "published": "2026-12-16T22:34:19Z",
-      "excerpt": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone. But rather than rest on its laurels, developer Grinding Gear Games already has a huge list of changes it's making to the game.",
+      "published": "2026-12-17T16:47:50Z",
+      "excerpt": "Metal Gear Solid: Master Collection Vol. 2 leads Best Buy's 12 Days of Gaming sale today with a 50% discount across PS5, Switch, and Switch 2.",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Metal Gear Solid: Master Collection Vol. 2 [Day One Edition]",
+          "system": "Xbox Series X/S",
+          "href": "/game/metal-gear-solid-master-collection-vol-2-day-one-edition-xbox-series-x-s.html"
+        }
+      ],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
+      "url": "https://www.ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
+      "outlet": "IGN",
+      "published": "2026-12-17T16:46:01Z",
+      "excerpt": "Path of Exile 2 hasn't even been out a week, but the race to be the \"Herald of the First Edict\" finally ended last night as ResurrectEndlessFlame, piloted by heygyus#0416, became the first level 100 character at the tail end of a 24-hour stream.",
       "also": [],
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "JUUXKN7Kh9Y",
-        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
-      "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
-      "url": "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
+      "headline": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
+      "url": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
       "outlet": "IGN",
-      "published": "2026-12-16T22:28:07Z",
-      "excerpt": "Halo Studios boss Pierre Hintze has exited the company following big changes for the franchise.",
+      "published": "2026-12-17T16:45:45Z",
+      "excerpt": "CD Projekt Red built an entire team just to make The Witcher 4’s side activities as exciting and rewarding as the main quests. It’s all thanks to a certain cowboy.",
       "also": [],
       "shelf": [],
-      "game": null,
-      "trailer": null
+      "game": "Red Dead Redemption 2",
+      "trailer": {
+        "id": "SXvQ1nK4oxk",
+        "title": "Red Dead Redemption 2 PC Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=SXvQ1nK4oxk"
+      }
     },
     {
-      "headline": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
-      "url": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
-      "outlet": "IGN",
-      "published": "2026-12-16T19:40:50Z",
-      "excerpt": "An ex-Bungie creative lead is returning to the Halo franchise under Activision's new studio, Methodical Games.",
-      "also": [],
-      "shelf": [],
-      "game": "Ex-Bungie Creative",
-      "trailer": null
-    },
-    {
-      "headline": "Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves",
-      "url": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
+      "headline": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
+      "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
       "outlet": "GameSpot",
-      "published": "2026-12-16T19:37:25Z",
-      "excerpt": "Following the announcement that Activision had brought on Methodical Games to make the next Halo game , it's now been confirmed that CJ Cowan, a Bungie veteran, has joined the team as its narrative design director. Cowan worked at Bungie for 13 years, joining the team in 2003.",
+      "published": "2026-12-17T16:36:54Z",
+      "excerpt": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase. But livestreaming the game is getting harder, as major platforms like Bilibili and Douyin issued a blanket ban on GTA 6 on December 12.",
       "also": [],
-      "shelf": [
-        {
-          "title": "Halo 2",
-          "system": "Xbox",
-          "href": "/game/halo-2-xbox.html"
-        }
-      ],
-      "game": "Halo 2",
-      "trailer": {
-        "id": "hIVpRdJ7I7M",
-        "title": "Halo 2 Xbox Trailer - Halo 2 Teaser",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=hIVpRdJ7I7M"
-      }
-    },
-    {
-      "headline": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
-      "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
-      "outlet": "Eurogamer",
-      "published": "2026-12-16T18:56:30Z",
-      "excerpt": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its struggling extraction shooter a second wind, letting people through the gates for free seems like the best course of action.",
-      "also": [],
-      "shelf": [],
-      "game": "Marathon",
-      "trailer": {
-        "id": "KF24WS4MMC0",
-        "title": "Marathon - Official Launch Cinematic Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KF24WS4MMC0"
-      }
-    },
-    {
-      "headline": "World of Warcraft Forever's Hardcore Mode Launches February 4",
-      "url": "https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
-      "outlet": "IGN",
-      "published": "2026-12-16T18:45:07Z",
-      "excerpt": "World of Warcraft Classic's Hardcore ruleset has been one of the most popular ways to play the game ever since it came out in 2023, especially among streamers. Now, World of Warcraft Forever will finally get its own Hardcore ruleset on February 4.",
-      "also": [],
-      "shelf": [],
-      "game": "World of Warcraft Forever's Hardcore Mode",
-      "trailer": null
-    },
-    {
-      "headline": "Bungie's Next Step in Saving Marathon Is to Make it Free-to-Play, Kind Of",
-      "url": "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of",
-      "outlet": "Push Square",
-      "published": "2026-12-16T18:30:00Z",
-      "excerpt": "New edition releases in March. Having wrestled back a decent number of players with a free week and new PvE modes , Marathon finds itself in a slightly better spot — but more work has to be done if Bungie wants its shooter to survive long-term.",
-      "also": [],
-      "shelf": [],
-      "game": "Bungie",
-      "trailer": null
-    },
-    {
-      "headline": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
-      "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
-      "outlet": "Eurogamer",
-      "published": "2026-12-16T18:27:00Z",
-      "excerpt": "Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/pragmata-sells-over-3-million-copies"
-        }
-      ],
-      "shelf": [],
-      "game": "continuing Capcom's generational hot streak",
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6 Has Already Been Beaten in Under 24 Hours",
-      "url": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
-      "outlet": "IGN",
-      "published": "2026-12-16T18:10:55Z",
-      "excerpt": "Twitch streamer English_Ben just beat GTA 6 in about 21 hours and 38 minutes, making it the current world record.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder"
-        }
-      ],
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
@@ -372,60 +230,166 @@
       }
     },
     {
-      "headline": "What to Expect from GTA 6 in 2027",
-      "url": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
-      "outlet": "IGN",
-      "published": "2026-12-16T18:00:00Z",
-      "excerpt": "Grand Theft Auto 6 may have already launched on console, but there's still plenty more to come from Rockstar's latest. From \"sideways expansion\", story DLC, a PC version, and Online, here's what to expect from GTA 6 in 2027.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-online-summer-2027"
-        }
-      ],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
-      "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
+      "headline": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)",
+      "url": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
       "outlet": "Nintendo Life",
-      "published": "2026-12-16T18:00:00Z",
-      "excerpt": "Dual functionality. After Nintendo released its official wireless GameCube pad for NSO, it seemed only a matter of time until third parties started to launch their own.",
+      "published": "2026-12-17T16:30:00Z",
+      "excerpt": "Dome Keeper! Dice Gambit!",
       "also": [],
       "shelf": [],
-      "game": "GC Bluetooth Gamepad For Switch 1",
+      "game": "These 20",
       "trailer": null
     },
     {
-      "headline": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
-      "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
-      "outlet": "Eurogamer",
-      "published": "2026-12-16T17:34:30Z",
-      "excerpt": "Star Wars: Knights of the Old Republic Remake made a dramatic return at this year's The Game Awards show, but the long-awaited game's big re-re-reveal didn't quite go as planned.",
-      "also": [
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says/"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/the-star-wars-knights-of-the-old-republic-remake-trailer-allegedly-almost-skipped-the-game-awards-due-to-leak"
-        },
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-expands-story-romance-and-doesnt-cut-content"
-        }
-      ],
+      "headline": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
+      "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
+      "outlet": "GameSpot",
+      "published": "2026-12-17T16:19:16Z",
+      "excerpt": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6 , but don't expect CD Projekt Red to try to replicate the game's scope and scale completely.",
+      "also": [],
       "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic's",
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "GTA 6: Secret fishing lure, Candy Fish location",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/",
+      "outlet": "VGC",
+      "published": "2026-12-17T16:14:19Z",
+      "excerpt": "Where to find the Candy Cane Lure and the Candy Fish in Grand Theft Auto 6",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Expedition 33 Fans Think the Next Clair Obscur Title Was Teased During The Game Awards",
+      "url": "https://www.ign.com/articles/clair-obscur-the-game-awards-sequel-tease",
+      "outlet": "IGN",
+      "published": "2026-12-17T16:06:01Z",
+      "excerpt": "Sandfall Interactive teased one big sendoff, a final concert for music from Clair Obscur: Expedition 33 during The Game Awards. The short trailer used in-game environment assets, and ended with a shot of rose petals falling through the night sky in front of a big bright moon.",
+      "also": [],
+      "shelf": [],
+      "game": "Expedition 33",
+      "trailer": {
+        "id": "RWZ-xf1dslw",
+        "title": "Clair Obscur: Expedition 33 - Release Date Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=RWZ-xf1dslw"
+      }
+    },
+    {
+      "headline": "Six Bethesda DLCs Are Now Available On Xbox Game Pass",
+      "url": "https://www.purexbox.com/news/2026/12/six-bethesda-dlcs-are-now-available-on-xbox-game-pass",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-17T16:02:00Z",
+      "excerpt": "Across Ultimate, PC and Premium tiers. You may have already spotted this in our daily releases roundup earlier today, but Microsoft has dropped multiple DLC packs onto Xbox Game Pass.",
+      "also": [],
+      "shelf": [],
+      "game": "Six Bethesda DLCs",
       "trailer": null
+    },
+    {
+      "headline": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview",
+      "url": "https://www.ign.com/articles/atomic-heart-the-cube-is-a-compelling-solo-friendly-take-on-destiny-ign-preview",
+      "outlet": "IGN",
+      "published": "2026-12-17T16:00:00Z",
+      "excerpt": "Thanks to its compelling retro-sci-fi aesthetic, array of strange characters, and memorable boss fights, Atomic Heart was one of the freshest, most original, and best-looking single-player first-person shooters I’d played in a long time back when it first released in 2023.",
+      "also": [],
+      "shelf": [],
+      "game": "Atomic Heart: The Cube",
+      "trailer": {
+        "id": "YpzZhYxlr84",
+        "title": "Atomic Heart: The Cube - Gameplay Reveal Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=YpzZhYxlr84"
+      }
+    },
+    {
+      "headline": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+      "url": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T16:00:00Z",
+      "excerpt": "G-O-T-Why? 'Cos I gotta. Just a reminder that you've still got time to rate any 2026 Switch game and influence our reader-ranked GOTY list coming next week.",
+      "also": [],
+      "shelf": [],
+      "game": "Reminder: There",
+      "trailer": null
+    },
+    {
+      "headline": "\"We Can't Thank You Enough\" - Queen's Domain Speeds Past Yet Another Sales Milestone",
+      "url": "https://www.nintendolife.com/news/2026/12/we-cant-thank-you-enough-queens-domain-speeds-past-yet-another-sales-milestone",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T15:30:00Z",
+      "excerpt": "The Queen's Gambit. Queen's Domain has to be one of the biggest surprises of the year.",
+      "also": [],
+      "shelf": [],
+      "game": "Queen",
+      "trailer": null
+    },
+    {
+      "headline": "Until Dawn 2 Has Gone Gold, Meaning It's Ready for Prime Time on PS5 Next Month",
+      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
+      "outlet": "Push Square",
+      "published": "2026-12-17T15:30:00Z",
+      "excerpt": "Dead True. The next PS5 exclusive from PS Studios is not far away at all.",
+      "also": [],
+      "shelf": [],
+      "game": "Until Dawn 2",
+      "trailer": {
+        "id": "FxiJooWolt4",
+        "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
+      }
+    },
+    {
+      "headline": "Overcooked creators’ next delightful co-op game, Stage Fright, feels like their next surprise hit",
+      "url": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/",
+      "outlet": "VGC",
+      "published": "2026-12-17T15:22:40Z",
+      "excerpt": "10 years after sharing an E3 meeting room, the developers of Overcooked showed me their next big idea",
+      "also": [],
+      "shelf": [],
+      "game": "feels like their next surprise hit",
+      "trailer": null
+    },
+    {
+      "headline": "Dinosaur Santa Returns In Ark: Survival Ascended For The Holidays",
+      "url": "https://www.gamespot.com/articles/dinosaur-santa-returns-in-ark-survival-ascended-for-the-holidays/",
+      "outlet": "GameSpot",
+      "published": "2026-12-17T15:21:17Z",
+      "excerpt": "The holidays are upon us, and that means dinosaur Santa Claus is returning to the popular game Ark: Survival Ascended, developer Studio Wildcard has announced. RaptorClaus, as the creature is known, comes back to the game starting on December 21 when the annual Winter Wonderland event begins.",
+      "also": [],
+      "shelf": [],
+      "game": "Dinosaur Santa",
+      "trailer": null
+    },
+    {
+      "headline": "Stranger Than Heaven Gets Free Xbox Demo Ahead Of January Release",
+      "url": "https://www.purexbox.com/news/2026/12/stranger-than-heaven-gets-free-xbox-demo-ahead-of-january-release",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-17T15:12:00Z",
+      "excerpt": "Available today! SEGA just wrapped up its Stranger Than Heaven Special Show, where they gave us a closer look at the game's story and premiered its music and theme song - and the best bit of the lot is that a free demo is available today on the Xbox Store!",
+      "also": [],
+      "shelf": [],
+      "game": "Stranger Than Heaven",
+      "trailer": {
+        "id": "FWZwa6CC_YA",
+        "title": "STRANGER THAN HEAVEN - Story Trailer Compilation",
+        "channel": "SEGA",
+        "url": "https://www.youtube.com/watch?v=FWZwa6CC_YA"
+      }
     }
   ]
 }
