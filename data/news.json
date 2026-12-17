@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-17T11:19:30Z",
+  "generated": "2026-12-17T11:20:26Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
+      "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T11:15:00Z",
+      "excerpt": "A reverse Castlevania? If you haven't heard of ReVamp yet, listen up, because it looks awesome .",
+      "also": [],
+      "shelf": [],
+      "game": "Rule As Dracula On Switch 2",
+      "trailer": null
+    },
     {
       "headline": "11 Xbox Games Are Releasing Today, Plus The Final Additions To Xbox Game Pass in 2026 (December 17)",
       "url": "https://www.purexbox.com/news/2026/12/11-xbox-games-are-releasing-today-plus-the-final-additions-to-xbox-game-pass-in-2026-december-17",
@@ -33,7 +44,12 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": null
+      "trailer": {
+        "id": "QX8ia2uYLtE",
+        "title": "New Tekken Official Teaser Announcement",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
+      }
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -94,10 +110,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "I1YYTbciSD8",
-        "title": "Castlevania: Belmont’s Curse - Announcement Trailer | XBOX Games Showcase 2026",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=I1YYTbciSD8"
+        "id": "yMqfvXfnTYk",
+        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
       }
     },
     {
@@ -110,10 +126,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "RPiT-s4i0rw",
-        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
+        "id": "tqpbMLVa9EI",
+        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
+        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
       }
     },
     {
@@ -247,12 +263,12 @@
           "href": "/game/halo-2-xbox.html"
         }
       ],
-      "game": "Halo 2",
+      "game": "And 3",
       "trailer": {
-        "id": "hIVpRdJ7I7M",
-        "title": "Halo 2 Xbox Trailer - Halo 2 Teaser",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=hIVpRdJ7I7M"
+        "id": "RIhLqlL8yV8",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
@@ -401,17 +417,6 @@
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=BS281osYsQw"
       }
-    },
-    {
-      "headline": "GTA V Is $9.99 Today Only in Best Buy’s 12 Days of Gaming Sale",
-      "url": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
-      "outlet": "IGN",
-      "published": "2026-12-16T17:20:43Z",
-      "excerpt": "Best Buy's 12 Days of Gaming sale features a one-day-only deal on GTA V for $9.99, alongside discounts on Sonic Frontiers and select LEGO Minecraft sets.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
     }
   ]
 }
