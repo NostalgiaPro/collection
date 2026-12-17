@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:31:07Z",
+  "generated": "2026-12-17T11:32:08Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -44,12 +44,7 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": {
-        "id": "QX8ia2uYLtE",
-        "title": "New Tekken Official Teaser Announcement",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
-      }
+      "trailer": null
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -126,10 +121,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "RPiT-s4i0rw",
-        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
+        "id": "tqpbMLVa9EI",
+        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
+        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
       }
     },
     {
@@ -142,10 +137,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "KVAwSrOLGg0",
-        "title": "Mega Man: Dual Override - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+        "id": "ns9PeyTg2pk",
+        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     },
     {
@@ -178,10 +173,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "KVAwSrOLGg0",
-        "title": "Mega Man: Dual Override - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+        "id": "ns9PeyTg2pk",
+        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     },
     {
