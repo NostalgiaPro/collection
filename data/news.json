@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:56:20Z",
+  "generated": "2026-12-17T11:57:16Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -85,12 +85,7 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": {
-        "id": "QX8ia2uYLtE",
-        "title": "New Tekken Official Teaser Announcement",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
-      }
+      "trailer": null
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -124,10 +119,10 @@
       "shelf": [],
       "game": "Vampire Survivors",
       "trailer": {
-        "id": "oG4Sx0HlX3o",
-        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
+        "id": "udC3I_57Y_4",
+        "title": "Vampire Survivors - Final Update Trailer | Coming February 2027",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=udC3I_57Y_4"
       }
     },
     {
@@ -167,10 +162,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "RPiT-s4i0rw",
-        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
+        "id": "tqpbMLVa9EI",
+        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
+        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
       }
     },
     {
@@ -246,10 +241,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+        "id": "JUUXKN7Kh9Y",
+        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
       }
     },
     {
