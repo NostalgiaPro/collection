@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:40:50Z",
+  "generated": "2026-12-17T20:41:44Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -25,6 +25,17 @@
       "trailer": null
     },
     {
+      "headline": "Outlast Movie in the Works From NEON, JT Petty to Write Script",
+      "url": "https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script",
+      "outlet": "IGN",
+      "published": "2026-12-17T19:49:55Z",
+      "excerpt": "A live-action Outlast movie is in the works from NEON, and its script is being penned by the game's original writer.",
+      "also": [],
+      "shelf": [],
+      "game": "JT Petty to Write Script",
+      "trailer": null
+    },
+    {
       "headline": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
       "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
       "outlet": "GameSpot",
@@ -45,10 +56,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
@@ -175,10 +186,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -191,10 +202,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "TP9fHN5BtgY",
+        "id": "RIhLqlL8yV8",
         "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=TP9fHN5BtgY"
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
@@ -207,10 +218,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -284,10 +295,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
@@ -300,10 +311,10 @@
       "shelf": [],
       "game": "Red Dead Redemption 2",
       "trailer": {
-        "id": "SXvQ1nK4oxk",
-        "title": "Red Dead Redemption 2 PC Trailer",
+        "id": "g-WKpapqVU8",
+        "title": "Red Dead Redemption 2 PC Launch Trailer",
         "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=SXvQ1nK4oxk"
+        "url": "https://www.youtube.com/watch?v=g-WKpapqVU8"
       }
     },
     {
@@ -316,10 +327,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -343,10 +354,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -359,26 +370,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
-      }
-    },
-    {
-      "headline": "Expedition 33 Fans Think the Next Clair Obscur Title Was Teased During The Game Awards",
-      "url": "https://www.ign.com/articles/clair-obscur-the-game-awards-sequel-tease",
-      "outlet": "IGN",
-      "published": "2026-12-17T16:06:01Z",
-      "excerpt": "Sandfall Interactive teased one big sendoff, a final concert for music from Clair Obscur: Expedition 33 during The Game Awards. The short trailer used in-game environment assets, and ended with a shot of rose petals falling through the night sky in front of a big bright moon.",
-      "also": [],
-      "shelf": [],
-      "game": "Expedition 33",
-      "trailer": {
-        "id": "ARspaarxpog",
-        "title": "Clair Obscur: Expedition 33 | Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=ARspaarxpog"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     }
   ]
