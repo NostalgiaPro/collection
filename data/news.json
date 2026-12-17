@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T00:28:44Z",
+  "generated": "2026-12-17T00:29:47Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -346,12 +346,7 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": {
-        "id": "Dw74sprmsBg",
-        "title": "Squadron 42 - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Dw74sprmsBg"
-      }
+      "trailer": null
     },
     {
       "headline": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
