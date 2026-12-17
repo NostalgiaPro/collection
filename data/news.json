@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:29:58Z",
+  "generated": "2026-12-17T11:31:07Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -44,7 +44,12 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": null
+      "trailer": {
+        "id": "QX8ia2uYLtE",
+        "title": "New Tekken Official Teaser Announcement",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
+      }
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -78,10 +83,10 @@
       "shelf": [],
       "game": "Vampire Survivors",
       "trailer": {
-        "id": "oG4Sx0HlX3o",
-        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
+        "id": "udC3I_57Y_4",
+        "title": "Vampire Survivors - Final Update Trailer | Coming February 2027",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=udC3I_57Y_4"
       }
     },
     {
@@ -258,12 +263,12 @@
           "href": "/game/halo-2-xbox.html"
         }
       ],
-      "game": "And 3",
+      "game": "Halo 2",
       "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "id": "hIVpRdJ7I7M",
+        "title": "Halo 2 Xbox Trailer - Halo 2 Teaser",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=hIVpRdJ7I7M"
       }
     },
     {
