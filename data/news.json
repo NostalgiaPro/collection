@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:18:37Z",
+  "generated": "2026-12-17T10:19:50Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -66,10 +66,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "tqpbMLVa9EI",
-        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
+        "id": "RPiT-s4i0rw",
+        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
+        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
       }
     },
     {
@@ -161,10 +161,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "JUUXKN7Kh9Y",
-        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
       }
     },
     {
@@ -421,12 +421,7 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": {
-        "id": "Dw74sprmsBg",
-        "title": "Squadron 42 - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Dw74sprmsBg"
-      }
+      "trailer": null
     }
   ]
 }
