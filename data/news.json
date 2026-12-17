@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:34:23Z",
+  "generated": "2026-12-17T11:35:17Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -44,12 +44,7 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": {
-        "id": "QX8ia2uYLtE",
-        "title": "New Tekken Official Teaser Announcement",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
-      }
+      "trailer": null
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -340,10 +335,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -361,10 +356,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
