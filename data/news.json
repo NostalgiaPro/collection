@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T00:29:47Z",
+  "generated": "2026-12-17T00:30:47Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -21,10 +21,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
+        "id": "KVAwSrOLGg0",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
       }
     },
     {
@@ -74,12 +74,7 @@
       "also": [],
       "shelf": [],
       "game": "Exile 2",
-      "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
-      }
+      "trailer": null
     },
     {
       "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
@@ -346,7 +341,12 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": null
+      "trailer": {
+        "id": "HY_quiW967g",
+        "title": "Mark Hamill as the Old Man from Squadron 42 - Star Citizen Official Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=HY_quiW967g"
+      }
     },
     {
       "headline": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
