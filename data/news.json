@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-17T11:50:29Z",
+  "generated": "2026-12-17T11:51:24Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
+      "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+      "outlet": "VGC",
+      "published": "2026-12-17T11:50:30Z",
+      "excerpt": "Halo Studios has also seen a regime change",
+      "also": [
+        {
+          "outlet": "Polygon",
+          "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/"
+        },
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-by-new-halo-studio-methodical-games"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
     {
       "headline": "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana",
       "url": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
@@ -99,10 +119,10 @@
       "shelf": [],
       "game": "Vampire Survivors",
       "trailer": {
-        "id": "oG4Sx0HlX3o",
-        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
+        "id": "udC3I_57Y_4",
+        "title": "Vampire Survivors - Final Update Trailer | Coming February 2027",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=udC3I_57Y_4"
       }
     },
     {
@@ -126,10 +146,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "yMqfvXfnTYk",
-        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
+        "id": "Z1EX6koT-AI",
+        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
+        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
       }
     },
     {
@@ -142,10 +162,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "tqpbMLVa9EI",
-        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
+        "id": "RPiT-s4i0rw",
+        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
+        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
       }
     },
     {
@@ -212,22 +232,6 @@
       "trailer": null
     },
     {
-      "headline": "Bungie Veteran Officially Joins New Halo Studio",
-      "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
-      "outlet": "Polygon",
-      "published": "2026-12-16T23:06:21Z",
-      "excerpt": "The next Halo game just got some help from a Bungie veteran who has worked on Halo 2, Halo 3, and Destiny. CJ Cowan joins Methodical Games.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-by-new-halo-studio-methodical-games"
-        }
-      ],
-      "shelf": [],
-      "game": "Bungie Veteran Officially Joins New Halo",
-      "trailer": null
-    },
-    {
       "headline": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
       "url": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
       "outlet": "IGN",
@@ -237,10 +241,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "JUUXKN7Kh9Y",
-        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
+        "id": "DQxe4AupLew",
+        "title": "Path of Exile 2 New Gameplay Trailer | Exilecon 2023",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=DQxe4AupLew"
       }
     },
     {
@@ -279,12 +283,12 @@
           "href": "/game/halo-2-xbox.html"
         }
       ],
-      "game": "And 3",
+      "game": "Halo 2",
       "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "id": "hIVpRdJ7I7M",
+        "title": "Halo 2 Xbox Trailer - Halo 2 Teaser",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=hIVpRdJ7I7M"
       }
     },
     {
