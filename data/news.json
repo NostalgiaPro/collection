@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:24:29Z",
+  "generated": "2026-12-17T10:25:23Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -34,10 +34,10 @@
       "shelf": [],
       "game": "Vampire Survivors",
       "trailer": {
-        "id": "udC3I_57Y_4",
-        "title": "Vampire Survivors - Final Update Trailer | Coming February 2027",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=udC3I_57Y_4"
+        "id": "oG4Sx0HlX3o",
+        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
       }
     },
     {
@@ -61,10 +61,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "Z1EX6koT-AI",
-        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
+        "id": "yMqfvXfnTYk",
+        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
+        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
       }
     },
     {
@@ -171,12 +171,7 @@
       "also": [],
       "shelf": [],
       "game": "Exile 2",
-      "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
-      }
+      "trailer": null
     },
     {
       "headline": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
@@ -225,12 +220,12 @@
           "href": "/game/halo-2-xbox.html"
         }
       ],
-      "game": "Halo 2",
+      "game": "And 3",
       "trailer": {
-        "id": "hIVpRdJ7I7M",
-        "title": "Halo 2 Xbox Trailer - Halo 2 Teaser",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=hIVpRdJ7I7M"
+        "id": "pmnSKYhV1FI",
+        "title": "Injustice 3 - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=pmnSKYhV1FI"
       }
     },
     {
