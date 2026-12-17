@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-17T00:44:28Z",
+  "generated": "2026-12-17T00:45:28Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Mega Man: Dual Override English Voice Actors Officially Revealed",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": "Meet the cast. Capcom just aired Mega Man's anniversary special and apart from a release date for Mega Man: Dual Override , it's also revealed the English voice cast in the game.",
+      "also": [],
+      "shelf": [],
+      "game": "Mega Man: Dual Override English Voice Actors",
+      "trailer": null
+    },
     {
       "headline": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
       "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
@@ -21,22 +32,11 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
+        "id": "KVAwSrOLGg0",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
       }
-    },
-    {
-      "headline": "Mega Man: Dual Override English Voice Actors Officially Revealed",
-      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-16T23:30:00Z",
-      "excerpt": "Meet the cast. Capcom just aired Mega Man's anniversary special and apart from a release date for Mega Man: Dual Override , it's also revealed the English voice cast in the game.",
-      "also": [],
-      "shelf": [],
-      "game": "Mega Man: Dual Override English Voice Actors",
-      "trailer": null
     },
     {
       "headline": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
@@ -346,7 +346,12 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": null
+      "trailer": {
+        "id": "Dw74sprmsBg",
+        "title": "Squadron 42 - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Dw74sprmsBg"
+      }
     },
     {
       "headline": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
