@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:43:01Z",
+  "generated": "2026-12-17T11:44:04Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -65,7 +65,12 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": null
+      "trailer": {
+        "id": "QX8ia2uYLtE",
+        "title": "New Tekken Official Teaser Announcement",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
+      }
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -142,10 +147,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "RPiT-s4i0rw",
-        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
+        "id": "tqpbMLVa9EI",
+        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
+        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
       }
     },
     {
@@ -279,12 +284,12 @@
           "href": "/game/halo-2-xbox.html"
         }
       ],
-      "game": "And 3",
+      "game": "Halo 2",
       "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "id": "hIVpRdJ7I7M",
+        "title": "Halo 2 Xbox Trailer - Halo 2 Teaser",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=hIVpRdJ7I7M"
       }
     },
     {
