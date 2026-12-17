@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-17T18:34:00Z",
+  "generated": "2026-12-17T18:35:00Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T18:30:00Z",
+      "excerpt": "Adjustments, bug fixes, and more. Level-5 has released a new update for Professor Layton and The New World of Steam for PS5 and Steam, with Switch 1 and 2 expected to arrive at a later date thanks to differences in update schedules.",
+      "also": [],
+      "shelf": [],
+      "game": "Here Are The Patch Notes",
+      "trailer": null
+    },
     {
       "headline": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
       "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
@@ -109,10 +120,10 @@
       "shelf": [],
       "game": "The Game Awards 2026",
       "trailer": {
-        "id": "upEs-kMkWqA",
-        "title": "Injustice 3 - Official Reveal Trailer | The Game Awards 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=upEs-kMkWqA"
+        "id": "kCn3wJLJR_8",
+        "title": "The Witcher 4 - \"World on the Brink\" The Game Awards 2026 Cinematic Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=kCn3wJLJR_8"
       }
     },
     {
@@ -293,10 +304,10 @@
       "shelf": [],
       "game": "Expedition 33",
       "trailer": {
-        "id": "RWZ-xf1dslw",
-        "title": "Clair Obscur: Expedition 33 - Release Date Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=RWZ-xf1dslw"
+        "id": "oecZmlLXqXk",
+        "title": "Clair Obscur: Expedition 33 | Launch Trailer",
+        "channel": "BANDAI NAMCO Europe",
+        "url": "https://www.youtube.com/watch?v=oecZmlLXqXk"
       }
     },
     {
@@ -373,17 +384,6 @@
       "also": [],
       "shelf": [],
       "game": "feels like their next surprise hit",
-      "trailer": null
-    },
-    {
-      "headline": "Dinosaur Santa Returns In Ark: Survival Ascended For The Holidays",
-      "url": "https://www.gamespot.com/articles/dinosaur-santa-returns-in-ark-survival-ascended-for-the-holidays/",
-      "outlet": "GameSpot",
-      "published": "2026-12-17T15:21:17Z",
-      "excerpt": "The holidays are upon us, and that means dinosaur Santa Claus is returning to the popular game Ark: Survival Ascended, developer Studio Wildcard has announced. RaptorClaus, as the creature is known, comes back to the game starting on December 21 when the annual Winter Wonderland event begins.",
-      "also": [],
-      "shelf": [],
-      "game": "Dinosaur Santa",
       "trailer": null
     }
   ]
