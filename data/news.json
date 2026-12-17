@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-17T10:19:50Z",
+  "generated": "2026-12-17T10:20:42Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "The Next Two 'Trails' Remakes Have Been Announced",
+      "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T10:15:00Z",
+      "excerpt": "Falcom punch. At its recent shareholder meeting, Falcom president Toshihiro Kondo confirmed that the studio's 'Trails' remake series is being treated to another two entries (thanks, Gematsu ).",
+      "also": [],
+      "shelf": [],
+      "game": "The Next Two 'Trails' Remakes",
+      "trailer": null
+    },
     {
       "headline": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator",
       "url": "https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/",
@@ -50,10 +61,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "Z1EX6koT-AI",
-        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
+        "id": "yMqfvXfnTYk",
+        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
+        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
       }
     },
     {
@@ -214,12 +225,12 @@
           "href": "/game/halo-2-xbox.html"
         }
       ],
-      "game": "And 3",
+      "game": "Halo 2",
       "trailer": {
-        "id": "RIhLqlL8yV8",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "id": "hIVpRdJ7I7M",
+        "title": "Halo 2 Xbox Trailer - Halo 2 Teaser",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=hIVpRdJ7I7M"
       }
     },
     {
@@ -411,17 +422,6 @@
         "channel": "PlayStation",
         "url": "https://www.youtube.com/watch?v=kEREF49jxTg"
       }
-    },
-    {
-      "headline": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
-      "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-      "outlet": "Eurogamer",
-      "published": "2026-12-16T16:56:40Z",
-      "excerpt": "Squadron 42 finally has a release date. This is the star-studded single-player Star Citizen spin-off we've been waiting for, in some form, for more than a decade .",
-      "also": [],
-      "shelf": [],
-      "game": "Squadron 42",
-      "trailer": null
     }
   ]
 }
