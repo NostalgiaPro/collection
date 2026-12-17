@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:25:56Z",
+  "generated": "2026-12-17T18:26:59Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -140,7 +140,12 @@
       "also": [],
       "shelf": [],
       "game": "Forza Horizon",
-      "trailer": null
+      "trailer": {
+        "id": "xYzT3X05O80",
+        "title": "Forza Horizon - Launch Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=xYzT3X05O80"
+      }
     },
     {
       "headline": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
@@ -293,10 +298,10 @@
       "shelf": [],
       "game": "Expedition 33",
       "trailer": {
-        "id": "RWZ-xf1dslw",
-        "title": "Clair Obscur: Expedition 33 - Release Date Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=RWZ-xf1dslw"
+        "id": "oecZmlLXqXk",
+        "title": "Clair Obscur: Expedition 33 | Launch Trailer",
+        "channel": "BANDAI NAMCO Europe",
+        "url": "https://www.youtube.com/watch?v=oecZmlLXqXk"
       }
     },
     {
