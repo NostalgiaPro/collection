@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:17:44Z",
+  "generated": "2026-12-17T11:18:38Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -33,12 +33,7 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": {
-        "id": "QX8ia2uYLtE",
-        "title": "New Tekken Official Teaser Announcement",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
-      }
+      "trailer": null
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -99,10 +94,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "Z1EX6koT-AI",
-        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
+        "id": "yMqfvXfnTYk",
+        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
+        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
       }
     },
     {
@@ -115,10 +110,10 @@
       "shelf": [],
       "game": "Pikmin 4",
       "trailer": {
-        "id": "RPiT-s4i0rw",
-        "title": "Pikmin 4 – Launch Trailer – Nintendo Switch",
+        "id": "tqpbMLVa9EI",
+        "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=RPiT-s4i0rw"
+        "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI"
       }
     },
     {
