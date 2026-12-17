@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:14:44Z",
+  "generated": "2026-12-17T10:15:45Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -50,10 +50,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "Z1EX6koT-AI",
-        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
+        "id": "yMqfvXfnTYk",
+        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
+        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
       }
     },
     {
@@ -291,10 +291,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -312,10 +312,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -421,12 +421,7 @@
       "also": [],
       "shelf": [],
       "game": "Squadron 42",
-      "trailer": {
-        "id": "HY_quiW967g",
-        "title": "Mark Hamill as the Old Man from Squadron 42 - Star Citizen Official Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=HY_quiW967g"
-      }
+      "trailer": null
     }
   ]
 }
