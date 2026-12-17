@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:37:34Z",
+  "generated": "2026-12-17T10:38:31Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -11,7 +11,12 @@
       "also": [],
       "shelf": [],
       "game": "Tekken",
-      "trailer": null
+      "trailer": {
+        "id": "QX8ia2uYLtE",
+        "title": "New Tekken Official Teaser Announcement",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QX8ia2uYLtE"
+      }
     },
     {
       "headline": "The Next Two 'Trails' Remakes Have Been Announced",
@@ -72,10 +77,10 @@
       "shelf": [],
       "game": "Castlevania: Belmont",
       "trailer": {
-        "id": "yMqfvXfnTYk",
-        "title": "Castlevania: Belmont’s Curse - Official Launch Trailer | Galaxies Autumn 2026 Showcase",
+        "id": "Z1EX6koT-AI",
+        "title": "Castlevania: Belmont's Curse - Official Demo Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=yMqfvXfnTYk"
+        "url": "https://www.youtube.com/watch?v=Z1EX6koT-AI"
       }
     },
     {
