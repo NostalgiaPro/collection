@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:35:00Z",
+  "generated": "2026-12-17T18:35:57Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -11,6 +11,17 @@
       "also": [],
       "shelf": [],
       "game": "Here Are The Patch Notes",
+      "trailer": null
+    },
+    {
+      "headline": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI",
+      "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
+      "outlet": "Push Square",
+      "published": "2026-12-17T18:30:00Z",
+      "excerpt": "\"People are drawn to the stories of the artists\". Sony is increasingly positioning itself as an entertainment company, and you’d hope it would understand the importance of human creativity as a result.",
+      "also": [],
+      "shelf": [],
+      "game": "There",
       "trailer": null
     },
     {
@@ -213,10 +224,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+        "id": "JUUXKN7Kh9Y",
+        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
       }
     },
     {
@@ -304,10 +315,10 @@
       "shelf": [],
       "game": "Expedition 33",
       "trailer": {
-        "id": "oecZmlLXqXk",
-        "title": "Clair Obscur: Expedition 33 | Launch Trailer",
-        "channel": "BANDAI NAMCO Europe",
-        "url": "https://www.youtube.com/watch?v=oecZmlLXqXk"
+        "id": "RWZ-xf1dslw",
+        "title": "Clair Obscur: Expedition 33 - Release Date Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=RWZ-xf1dslw"
       }
     },
     {
@@ -374,17 +385,6 @@
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
       }
-    },
-    {
-      "headline": "Overcooked creators’ next delightful co-op game, Stage Fright, feels like their next surprise hit",
-      "url": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/",
-      "outlet": "VGC",
-      "published": "2026-12-17T15:22:40Z",
-      "excerpt": "10 years after sharing an E3 meeting room, the developers of Overcooked showed me their next big idea",
-      "also": [],
-      "shelf": [],
-      "game": "feels like their next surprise hit",
-      "trailer": null
     }
   ]
 }
