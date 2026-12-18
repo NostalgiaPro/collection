@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T13:34:19Z",
+  "generated": "2026-12-18T13:35:22Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -26,6 +26,17 @@
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
       }
+    },
+    {
+      "headline": "Roundup: Here's What The Previews Are Saying About Clutch So Far",
+      "url": "https://www.purexbox.com/news/2026/12/roundup-heres-what-the-previews-are-saying-about-clutch-so-far",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-18T13:30:00Z",
+      "excerpt": "Swerving comparisons to Forza Horizon. The first wave of Clutch previews has crossed the line, and it's sounding pretty good out of the gate.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
     },
     {
       "headline": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
@@ -229,8 +240,13 @@
       "excerpt": "Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves.",
       "also": [],
       "shelf": [],
-      "game": "2026's Best Games",
-      "trailer": null
+      "game": "Ace Combat 8",
+      "trailer": {
+        "id": "tEO21W0CWaA",
+        "title": "ACE COMBAT 8 - Announcement Trailer | PlayStation Spain",
+        "channel": "PlayStation España",
+        "url": "https://www.youtube.com/watch?v=tEO21W0CWaA"
+      }
     },
     {
       "headline": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
@@ -392,17 +408,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
-      "url": "https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december",
-      "outlet": "IGN",
-      "published": "2026-12-17T22:16:22Z",
-      "excerpt": "Roblox's Giftsplosion event runs Dec. 17-31 with free avatar items, gift wrapping and three Unwrapping Days.",
-      "also": [],
-      "shelf": [],
-      "game": "December",
       "trailer": null
     }
   ]
