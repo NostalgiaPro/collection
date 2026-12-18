@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:45:24Z",
+  "generated": "2026-12-18T05:46:35Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -71,12 +71,7 @@
       "also": [],
       "shelf": [],
       "game": "Christmas",
-      "trailer": {
-        "id": "mZILRPjsaew",
-        "title": "A Christmas Story Christmas – Official Trailer",
-        "channel": "Warner Bros.",
-        "url": "https://www.youtube.com/watch?v=mZILRPjsaew"
-      }
+      "trailer": null
     },
     {
       "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
@@ -203,10 +198,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
+        "id": "If7yS8UzScc",
+        "title": "Path of Exile 2 - Official Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
       }
     },
     {
@@ -338,10 +333,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "TP9fHN5BtgY",
+        "id": "RIhLqlL8yV8",
         "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=TP9fHN5BtgY"
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
