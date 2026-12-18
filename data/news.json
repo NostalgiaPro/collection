@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:43:17Z",
+  "generated": "2026-12-18T05:44:23Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -71,12 +71,7 @@
       "also": [],
       "shelf": [],
       "game": "Christmas",
-      "trailer": {
-        "id": "mZILRPjsaew",
-        "title": "A Christmas Story Christmas – Official Trailer",
-        "channel": "Warner Bros.",
-        "url": "https://www.youtube.com/watch?v=mZILRPjsaew"
-      }
+      "trailer": null
     },
     {
       "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
@@ -121,10 +116,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -322,10 +317,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -338,10 +333,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "TP9fHN5BtgY",
+        "id": "RIhLqlL8yV8",
         "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=TP9fHN5BtgY"
+        "channel": "Warner Bros. Games ANZ",
+        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
       }
     },
     {
