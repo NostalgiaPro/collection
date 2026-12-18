@@ -6897,6 +6897,14 @@
       "site_title": "Star Wars: Galactic Racer",
       "ge_title": "Star Wars: Galactic Racer",
       "ge_platform_id": 106
+    },
+    {
+      "uuid": "01a27c61-8673-7413-8b8e-57be62406bea",
+      "item_id": 181983,
+      "site_system": "Nintendo Switch 2",
+      "site_title": "Marvel Cosmic Invasion",
+      "ge_title": "Marvel Cosmic Invasion",
+      "ge_platform_id": 178
     }
   ],
   "uuids": [
@@ -7761,7 +7769,8 @@
     "01a21e92-7584-7310-9708-d4fc62fdc458",
     "01a24efa-547b-7042-91fd-11efd0d4ef94",
     "01a24efa-547f-710e-a2a1-af3277e24dfe",
-    "01a25990-61e3-7674-8e68-6c835e964be3"
+    "01a25990-61e3-7674-8e68-6c835e964be3",
+    "01a27c61-8673-7413-8b8e-57be62406bea"
   ],
   "item_ids": [
     37,
@@ -8618,6 +8627,7 @@
     180345,
     181099,
     181765,
+    181983,
     184186,
     184310,
     185427,
@@ -8666,5 +8676,5 @@
       "kind": "variant"
     }
   ],
-  "updated_at": "2026-12-10T02:13:34Z"
+  "updated_at": "2026-12-16T20:43:18Z"
 }

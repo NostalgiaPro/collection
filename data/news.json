@@ -1,383 +1,359 @@
 {
-  "generated": "2026-12-16T06:13:05Z",
+  "generated": "2026-12-18T01:34:34Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
-      "headline": "Pragmata Has Just Hit Another Sales Milestone",
-      "url": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-16T03:15:00Z",
-      "excerpt": "Three million sales and counting. Capcom has delivered an outstanding lineup of games in 2026, and one of the many highlights was its new IP Pragmata .",
+      "headline": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
+      "outlet": "Push Square",
+      "published": "2026-12-18T01:00:00Z",
+      "excerpt": "A big year ahead. Sony’s released a two-minute hype trailer for what’s already shaping up to be another packed year of PS5 games.",
+      "also": [],
+      "shelf": [],
+      "game": "PS5's Massive 2027",
+      "trailer": null
+    },
+    {
+      "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+      "url": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
+      "outlet": "IGN",
+      "published": "2026-12-17T23:22:50Z",
+      "excerpt": "Masayoshi Yokoyama, the head of Ryu Ga Gotoku studios, says he refuses to “pander” to female fans of the Yakuza games despite them making up nearly 40% of the series’ playerbase.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Stellar Blade Updated To Version 1.0.4, Adds New Graphics Settings, Docked VRR And More",
-      "url": "https://www.nintendolife.com/news/2026/12/stellar-blade-updated-to-version-1-0-4-adds-new-graphics-settings-docked-vrr-and-more",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-16T02:05:00Z",
-      "excerpt": "Looking good, Eve. We might be at the tail end of 2026, but developers aren't slowing down with updates.",
+      "headline": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
+      "url": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
+      "outlet": "IGN",
+      "published": "2026-12-17T22:46:03Z",
+      "excerpt": "Paradox released Silk & Silver, yet another DLC for Crusader Kings 3 last month, and it immediately drew controversy when players found AI-authored events throughout the add-on. Paradox then doubled down, published a blog about AI, and now it turns out that using AI is mandatory for its employees.",
       "also": [],
       "shelf": [],
-      "game": "Stellar Blade Updated To Version 1",
+      "game": "Mandatory' After Crusader Kings 3",
       "trailer": null
     },
     {
-      "headline": "Monster Jam Mania Looks Like Goofy PS5 Fun",
-      "url": "https://www.pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun",
-      "outlet": "Push Square",
-      "published": "2026-12-16T02:00:00Z",
-      "excerpt": "Keep on truckin'. Judging by this announcement trailer, Monster Jam Mania is bringing some real early 2000s arcade racing energy to the PS5.",
+      "headline": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
+      "url": "https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december",
+      "outlet": "IGN",
+      "published": "2026-12-17T22:16:22Z",
+      "excerpt": "Roblox's Giftsplosion event runs Dec. 17-31 with free avatar items, gift wrapping and three Unwrapping Days.",
       "also": [],
       "shelf": [],
-      "game": "Monster Jam Mania",
+      "game": "December",
+      "trailer": null
+    },
+    {
+      "headline": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+      "url": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "outlet": "IGN",
+      "published": "2026-12-17T22:14:34Z",
+      "excerpt": "Rockstar Games is officially teaming up with Sideshow for a mysterious new line of GTA 6 collectibles.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "QWeSB4uojvQ",
-        "title": "Monster Jam Mania - Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=QWeSB4uojvQ"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
-      "headline": "Fire Emblem: Fortune's Weave (Version 1.2.0) Now Live, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-16T01:25:00Z",
-      "excerpt": "Wave 2 and free content added. The Switch 2 exclusive Fire Emblem: Fortune's Weave has today received an new update, bumping it up to Version 1.2.0 .",
-      "also": [],
-      "shelf": [],
-      "game": "Fire Emblem: Fortune",
-      "trailer": {
-        "id": "kmF38S_0vPs",
-        "title": "Fire Emblem: Fortune’s Weave — Launch Trailer — Nintendo Switch 2",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=kmF38S_0vPs"
-      }
-    },
-    {
-      "headline": "Ratchet & Clank PS5 Inexplicably Axes Boob Enlarging Easter Egg",
-      "url": "https://www.pushsquare.com/news/2026/12/ratchet-and-clank-ps5-inexplicably-axes-boob-enlarging-easter-egg",
-      "outlet": "Push Square",
-      "published": "2026-12-16T01:00:00Z",
-      "excerpt": "Boobie trap. Ratchet & Clank’s daft boob enlarging Easter egg has been inexplicably cut from its emulated PS5 re-release.",
-      "also": [],
-      "shelf": [],
-      "game": "Ratchet & Clank PS5 Inexplicably Axes Boob Enlarging Easter Egg",
-      "trailer": null
-    },
-    {
-      "headline": "Warframe Switch 2 Update Adds 40Hz Mode And Docked VRR Support",
-      "url": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-16T00:30:00Z",
-      "excerpt": "Good news, Tenno. The team at Digital Extremes has put a lot of effort into the Switch versions of Warframe and the support continues this week with another significant update.",
-      "also": [],
-      "shelf": [],
-      "game": "Warframe Switch 2",
-      "trailer": null
-    },
-    {
-      "headline": "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories",
-      "url": "https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
-      "outlet": "IGN",
-      "published": "2026-12-16T00:18:16Z",
-      "excerpt": "The New York Game Awards Critics Circle has officially revealed the nominees for the 16th annual New York Game Awards.",
-      "also": [],
-      "shelf": [],
-      "game": "York Game Awards 2027 Nominees",
-      "trailer": null
-    },
-    {
-      "headline": "WoW Forever May Have Helped Tennis Player Taylor Fritz Win a Huge Tournament",
-      "url": "https://www.ign.com/articles/wow-forever-may-have-helped-tennis-player-taylor-fritz-win-a-huge-tournament",
-      "outlet": "IGN",
-      "published": "2026-12-15T21:47:33Z",
-      "excerpt": "World of Warcraft has long had a reputation for being addictive and possibly ruining your potential, but it turns out that playing the game may have actually helped tennis player Taylor Fritz win a tournament.",
-      "also": [],
-      "shelf": [],
-      "game": "WoW Forever",
-      "trailer": null
-    },
-    {
-      "headline": "Guide: Silver Palace Launch Guide: Redemption Codes, Teams, Free Pulls, & Gacha Explained",
-      "url": "https://www.pushsquare.com/guides/silver-palace-guide",
-      "outlet": "Push Square",
-      "published": "2026-12-15T21:30:00Z",
-      "excerpt": "How to get started with Silver Palace. Silver Palace is a new Victorian-themed action RPG for PS5, PC, and mobile.",
-      "also": [],
-      "shelf": [],
-      "game": "Silver Palace Launch Guide: Redemption Codes",
-      "trailer": null
-    },
-    {
-      "headline": "Manni L. Perez’s Game Awards Win Has Fans Going Down the Rabbit Hole of Her Past Roles",
-      "url": "https://www.ign.com/articles/manni-l-perezs-game-awards-win-has-fans-going-down-the-rabbit-hole-of-her-past-roles",
-      "outlet": "IGN",
-      "published": "2026-12-15T21:13:25Z",
-      "excerpt": "Perez is best known for playing Lucia Caminos in GTA 6, but did you know that she’s also performed in major shows like Law and Order: SVU and Jessica Jones?",
-      "also": [],
-      "shelf": [],
-      "game": "Manni L. Perez’s Game Awards Win",
-      "trailer": null
-    },
-    {
-      "headline": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
-      "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+      "headline": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
+      "url": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/",
       "outlet": "Polygon",
-      "published": "2026-12-15T21:03:57Z",
-      "excerpt": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
+      "published": "2026-12-17T21:33:14Z",
+      "excerpt": "For people who like good RPGs, saving money, and spending time with their favorite characters, deals don’t get much better than this.",
       "also": [],
       "shelf": [],
-      "game": "Professor Layton and the New World of Steam Review: A Baffling",
+      "game": "Marvel's Baldur",
       "trailer": null
     },
     {
-      "headline": "GTA 6 Gets A $10 Discount On PS5",
-      "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
+      "headline": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
+      "url": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
       "outlet": "GameSpot",
-      "published": "2026-12-15T20:29:46Z",
-      "excerpt": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5. Amazon's Woot is currently selling the PS5 edition for $70, which is $10 off its normal $80 price point.",
+      "published": "2026-12-17T20:39:09Z",
+      "excerpt": "A movie based on the horror game Outlast was announced in 2024 , with The Hunger Games and Twilight studio Lionsgate making a deal with developer Red Barrels for it. Now, the film has changed hands, with Neon scooping it up, according to Deadline .",
       "also": [],
       "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "An AI Mod Fixed Oblivion Remastered's PC Performance. Why Didn't Bethesda?",
-      "url": "https://www.ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda",
-      "outlet": "IGN",
-      "published": "2026-12-15T20:20:58Z",
-      "excerpt": "Back in October, a fan used Claude to create a performance patch for The Elder Scrolls IV: Oblivion Remastered, after developers Bethesda Game Studios and Virtuos left it without updates. Now the experts over at Digital Foundry have put it to the test, and it works surprisingly well.",
-      "also": [],
-      "shelf": [],
-      "game": "AI Mod Fixed Oblivion Remastered",
+      "game": "After Resident Evil",
       "trailer": null
     },
     {
-      "headline": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts",
-      "url": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/",
+      "headline": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
+      "outlet": "Push Square",
+      "published": "2026-12-17T20:00:00Z",
+      "excerpt": "\"Think about why publishers keep bringing their major titles\". Sony famously convinced the industry’s biggest publishers to join its PS1 project by treating them like rockstars, a lesson it learned from sister subsidiary Sony Music.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026",
+      "url": "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/",
+      "outlet": "Polygon",
+      "published": "2026-12-17T19:53:38Z",
+      "excerpt": "GOTY contenders alongside indie gaming darlings are all on sale thanks to Steam's new event",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Outlast Movie in the Works From NEON, JT Petty to Write Script",
+      "url": "https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script",
+      "outlet": "IGN",
+      "published": "2026-12-17T19:49:55Z",
+      "excerpt": "A live-action Outlast movie is in the works from NEON, and its script is being penned by the game's original writer.",
+      "also": [],
+      "shelf": [],
+      "game": "JT Petty to Write Script",
+      "trailer": null
+    },
+    {
+      "headline": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+      "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
       "outlet": "GameSpot",
-      "published": "2026-12-15T19:49:55Z",
-      "excerpt": "Microsoft will begin the process of spinning off Xbox in 2027, according to a prediction from Rhys Elliott of Alinea Analytics. He said he believes 2027 will be the year that \"Microsoft stops pretending Xbox is a console business and starts treating it as what it already is: a publisher.",
+      "published": "2026-12-17T19:49:19Z",
+      "excerpt": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform.",
       "also": [],
       "shelf": [],
-      "game": "Will Begin Spin-Off Process In 2027",
+      "game": null,
       "trailer": null
     },
     {
-      "headline": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
-      "url": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
+      "headline": "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
+      "url": "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
       "outlet": "IGN",
-      "published": "2026-12-15T19:42:01Z",
-      "excerpt": "Shadows hints that the group could have been one of those bands.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
-      "url": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over",
-      "outlet": "IGN",
-      "published": "2026-12-15T19:10:46Z",
-      "excerpt": "After two years of early access, Path of Exile 2 is fully out, with a completed six-act campaign. And while plenty of players will likely be satisfied after going through the story once, this is the kind of game that people will be coming back to experience seasonally.",
+      "published": "2026-12-17T19:10:53Z",
+      "excerpt": "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. After teasing some of the things it was working on, Grinding Gear Games released its first major patch of the 1.0 release late last night.",
       "also": [],
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "If7yS8UzScc",
-        "title": "Path of Exile 2 - Official Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=If7yS8UzScc"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
-      "headline": "Talking Point: Which Xbox Games Deserved More Love In 2026?",
-      "url": "https://www.purexbox.com/features/talking-point-which-xbox-games-deserved-more-love-in-2026",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-15T19:00:00Z",
-      "excerpt": "Anything you fancy heaping praise upon? As the awards ceremonies wrap up and the year winds down, we wanted to carve out a little bit of time to chat about some of the Xbox games that deserved a tad more love throughout 2026.",
-      "also": [],
-      "shelf": [],
-      "game": "Talking Point: Which Xbox Games Deserved More Love In 2026",
-      "trailer": null
-    },
-    {
-      "headline": "The Making of Halo Gets 'Satirical Comedy' Movie Starring God of War's Ólafur Darri Ólafsson",
-      "url": "https://www.ign.com/articles/the-making-of-halo-gets-satirical-comedy-movie-starring-god-of-wars-lafur-darri-lafsson",
-      "outlet": "IGN",
-      "published": "2026-12-15T18:42:55Z",
-      "excerpt": "Halo is finally getting a feature film — well, sort of. The story of how the beloved sci-fi shooter franchise was created is getting the Hollywood treatment in a ‘satirical comedy’ starring Ólafur Darri Ólafsson of Severance fame.",
-      "also": [],
-      "shelf": [],
-      "game": "The Making of Halo",
-      "trailer": null
-    },
-    {
-      "headline": "Exodus: Here’s What Comes in Each Edition",
-      "url": "https://www.ign.com/articles/exodus-game-where-to-buy",
-      "outlet": "IGN",
-      "published": "2026-12-15T18:22:05Z",
-      "excerpt": "The Mass Effect -like sci-fi role-playing game Exodus, made by a team of former BioWare veterans, has just received a playable demo. It's available on all platforms that Exodus is coming to - PC (Steam, Epic Games Store), PlayStation 5, and Xbox Series S/X.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg"
-        }
-      ],
-      "shelf": [],
-      "game": "Exodus",
-      "trailer": {
-        "id": "jgs0-gmWDL4",
-        "title": "Exodus - Official Gameplay Trailer | The Game Awards 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=jgs0-gmWDL4"
-      }
-    },
-    {
-      "headline": "Stranger Than Heaven’s Combat Unlocks Musical Sounds, and I Can’t Wait To Compose an Absolute Banger Based on My Latest Beatdown",
-      "url": "https://www.ign.com/articles/stranger-than-heavens-combat-unlocks-musical-sounds-and-i-cant-wait-to-compose-an-absolute-banger-based-on-my-latest-beatdown",
-      "outlet": "IGN",
-      "published": "2026-12-15T18:00:00Z",
-      "excerpt": "Stranger Than Heaven's music obsession is more than just stunt casting - I can't wait to compose bangers based on my most furious beatdowns in 2027.",
-      "also": [],
-      "shelf": [],
-      "game": "Stranger Than Heaven",
-      "trailer": {
-        "id": "FWZwa6CC_YA",
-        "title": "STRANGER THAN HEAVEN - Story Trailer Compilation",
-        "channel": "SEGA",
-        "url": "https://www.youtube.com/watch?v=FWZwa6CC_YA"
-      }
-    },
-    {
-      "headline": "Best Buy Has the Legend of Zelda 40th Anniversary Edition Switch 2 Available via Invite",
-      "url": "https://www.ign.com/articles/best-buy-has-the-legend-of-zelda-40th-anniversary-edition-switch-2-available-via-invite",
-      "outlet": "IGN",
-      "published": "2026-12-15T17:58:07Z",
-      "excerpt": "The Legend of Zelda 40th Anniversary Edition Switch 2 is available by invitation at Best Buy. If you're hoping to buy it (for $519.99), be quick to put in your request.",
-      "also": [],
-      "shelf": [],
-      "game": "Zelda 40th Anniversary Edition Switch 2 Available",
-      "trailer": null
-    },
-    {
-      "headline": "World Of Warcraft Is Slowing Down Its Patch Cycles, As Blizzard Delays Major Update",
-      "url": "https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/",
-      "outlet": "GameSpot",
-      "published": "2026-12-15T17:36:15Z",
-      "excerpt": "World of Warcraft: Midnight's next major update, titled Eclipse, will be coming several weeks later than originally expected, with Blizzard stating it's giving the patch \"more time to bake.\" Originally, Blizzard planned for Eclipse to arrive towards the end of January, bringing…",
-      "also": [],
-      "shelf": [],
-      "game": "World Of Warcraft",
-      "trailer": {
-        "id": "Xwr_xeFjrno",
-        "title": "World of Warcraft Cinematic",
-        "channel": "BlizzardDE",
-        "url": "https://www.youtube.com/watch?v=Xwr_xeFjrno"
-      }
-    },
-    {
-      "headline": "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal",
-      "url": "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
-      "outlet": "IGN",
-      "published": "2026-12-15T17:31:35Z",
-      "excerpt": "Creative Assembly has shown the Aeldari in Total War: Warhammer 40,000 for the first time. Here's everythign we saw from Creative Aseembly's livestream.",
-      "also": [],
-      "shelf": [],
-      "game": "Total War: Warhammer 40",
-      "trailer": {
-        "id": "8we-uKZaQqs",
-        "title": "Total War: WARHAMMER 40,000 - Announce Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=8we-uKZaQqs"
-      }
-    },
-    {
-      "headline": "CD Projekt Red Says It's \"Too Early\" To Talk About The Witcher 4 On Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/cd-projekt-red-says-its-too-early-to-talk-about-the-witcher-4-on-switch-2",
+      "headline": "Opinion: Don't Let Silksong DLC Distract You From The Best Metroidvania Of The Year",
+      "url": "https://www.nintendolife.com/features/opinion-dont-let-silksong-dlc-distract-you-from-the-best-metroidvania-of-the-year",
       "outlet": "Nintendo Life",
-      "published": "2026-12-15T17:30:00Z",
-      "excerpt": "But doesn't rule it out. CD Projekt Red has claimed it is \"too early\" to talk about The Witcher 4 on Switch 2, but hasn't completely ruled out the possibility.",
-      "also": [
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/cd-projekt-red-wants-the-witcher-4-to-be-bigger-in-all-the-right-ways/"
-        }
-      ],
+      "published": "2026-12-17T19:00:00Z",
+      "excerpt": "Well, well, well. Hollow Knight: Silksong - Sea of Sorrow really is excellent, isn't it?",
+      "also": [],
       "shelf": [],
-      "game": "CD Projekt Red Says It",
+      "game": null,
       "trailer": null
     },
     {
-      "headline": "GTA 6: Biker Hideout safe code location",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-biker-hideout-safe-code-location/",
-      "outlet": "VGC",
-      "published": "2026-12-15T17:27:33Z",
-      "excerpt": "How to find the Biker Hideout safe code in Grand Theft Auto 6",
+      "headline": "\"It'll Make People Afraid Of The Sound Of Knocking\" - Hideo Kojima Says OD Is Entering Polishing Phase",
+      "url": "https://www.purexbox.com/news/2026/12/itll-make-people-afraid-of-the-sound-of-knocking-hideo-kojima-says-od-is-entering-polishing-phase",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-17T19:00:00Z",
+      "excerpt": "Yet he insists scaredy-cats can still play it. There's a fool's chance we're just weeks away from learning more about Hideo Kojima's upcoming horror game, OD KNOCK .",
       "also": [],
       "shelf": [],
-      "game": "Grand Theft Auto VI",
+      "game": "Hideo Kojima",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "Bzo7bQK91ZI",
+        "title": "OD (Overdose) - Reveal Trailer (Hideo Kojima & Jordan Peele) | Game Awards 2023",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Bzo7bQK91ZI"
       }
     },
     {
-      "headline": "A New Halo Movie Is On The Way, But It’s Not What You Think",
-      "url": "https://www.gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think/",
-      "outlet": "GameSpot",
-      "published": "2026-12-15T17:24:12Z",
-      "excerpt": "A new Halo movie has been announced, but it's not the kind of movie that Peter Jackson tried to make decades ago . Instead, Halo'd, is a satirical comedy about Bungie, the studio that created the Halo franchise.",
+      "headline": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T18:30:00Z",
+      "excerpt": "Adjustments, bug fixes, and more. Level-5 has released a new update for Professor Layton and The New World of Steam for PS5 and Steam, with Switch 1 and 2 expected to arrive at a later date thanks to differences in update schedules.",
       "also": [],
       "shelf": [],
-      "game": "Halo Movie",
+      "game": "Here Are The Patch Notes",
       "trailer": null
     },
     {
-      "headline": "GTA 6: How to whistle in Grand Theft Auto 6",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-how-to-whistle-grand-theft-auto/",
-      "outlet": "VGC",
-      "published": "2026-12-15T17:24:05Z",
-      "excerpt": "Everything you need to know about whistling in Grand Theft Auto 6",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
-        }
-      ],
+      "headline": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI",
+      "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
+      "outlet": "Push Square",
+      "published": "2026-12-17T18:30:00Z",
+      "excerpt": "\"People are drawn to the stories of the artists\". Sony is increasingly positioning itself as an entertainment company, and you’d hope it would understand the importance of human creativity as a result.",
+      "also": [],
       "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
+      "game": "There",
+      "trailer": null
     },
     {
-      "headline": "Vampire Crawlers Update 1.7.1 Out Now, Bringing Cross Save and More Achievements",
-      "url": "https://www.ign.com/articles/vampire-crawlers-update-171-out-now-bringing-cross-save-and-more-achievements",
+      "headline": "The Duskbloods Will Be Fortnite for Goths (and Deep-Sea Divers)",
+      "url": "https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers",
       "outlet": "IGN",
-      "published": "2026-12-15T17:11:39Z",
-      "excerpt": "Vampire Crawlers came out back in April, and while there is a big content update coming sometime early next year, developer Poncle has just released update 1.7.1, bringing some new quality-of-life features to the game.",
+      "published": "2026-12-17T18:00:00Z",
+      "excerpt": "The Duskbloods is FromSoftware's second go at a dedicated PvPvE game, but this time it looks much more full-blooded than Elden Ring Nightreign - will it be 2027's Fortnite for goths?",
       "also": [],
       "shelf": [],
-      "game": "Vampire Crawlers Update 1",
+      "game": "The Duskbloods",
+      "trailer": {
+        "id": "qZuKlmlkROI",
+        "title": "The Duskbloods – Nintendo Switch 2 – The Game Awards 2026 Trailer",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=qZuKlmlkROI"
+      }
+    },
+    {
+      "headline": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
+      "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+      "outlet": "Push Square",
+      "published": "2026-12-17T18:00:00Z",
+      "excerpt": "\"PS5 is doing very well\". If you believe everything Sony CEO Hiroki Totoki is saying during a new investor interview , then there’s very little chance of the PS6 releasing next year.",
+      "also": [],
+      "shelf": [],
+      "game": "We Don't Need to Push a Generational Transition': PS6",
+      "trailer": null
+    },
+    {
+      "headline": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
+      "url": "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T17:45:00Z",
+      "excerpt": "Tilled to the bone. Nippon Ichi's Village in the Shade has been a hit for the Japanese developers, and the success will continue next year as the spooky farm sim will be getting some DLC.",
+      "also": [],
+      "shelf": [],
+      "game": "2026's Best Farm Sim",
+      "trailer": null
+    },
+    {
+      "headline": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
+      "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
+      "outlet": "GameSpot",
+      "published": "2026-12-17T17:42:27Z",
+      "excerpt": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that achievement by announcing a second date at Paris's Stade de France due to phenomenal demand.",
+      "also": [],
+      "shelf": [],
+      "game": "Clair Obscur",
+      "trailer": null
+    },
+    {
+      "headline": "Unsurprisingly, GTA 6 Is Xbox's Best-Selling Game In The USA",
+      "url": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-17T17:30:00Z",
+      "excerpt": "\"The biggest video game launch in US history\". In just a couple of weeks, Grand Theft Auto VI has become the best-selling Xbox game in the US.",
+      "also": [
+        {
+          "outlet": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa"
+        }
+      ],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+      "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+      "outlet": "Eurogamer",
+      "published": "2026-12-17T17:27:30Z",
+      "excerpt": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3 , with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter.",
+      "also": [],
+      "shelf": [],
+      "game": "Injustice 3",
+      "trailer": {
+        "id": "TP9fHN5BtgY",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=TP9fHN5BtgY"
+      }
+    },
+    {
+      "headline": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
+      "url": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
+      "outlet": "IGN",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Preorders for the official GTA 6: Sports Trading Card Collection from Rockstar Games and Panini open soon, with limited boxes available at the IGN Store. Here's all the info you need to know.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Clutch Is an Interesting Blend of Forza Horizon, Need for Speed, and 007 | IGN Preview",
+      "url": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview",
+      "outlet": "IGN",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Clutch, if you haven’t heard, is the first game from startup studio Maverick Games, started by former Forza Horizon game director Mike Brown.",
+      "also": [],
+      "shelf": [],
+      "game": "Forza Horizon",
+      "trailer": null
+    },
+    {
+      "headline": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+      "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
+      "outlet": "Eurogamer",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Improved performance and mouse mode added. Kitfox Games has announced that a free update for Caves of Qud has been released for those in the Americas region, fully optimising the game for Switch 2.",
+      "also": [],
+      "shelf": [],
+      "game": "Surprise Free Upgrade For Switch 2",
+      "trailer": null
+    },
+    {
+      "headline": "Preview: 7 Ways Open World Racer Clutch Is Driving in Its Own Lane on PS5",
+      "url": "https://www.pushsquare.com/previews/7-ways-open-world-racer-clutch-is-driving-in-its-own-lane-on-ps5",
+      "outlet": "Push Square",
+      "published": "2026-12-17T17:00:00Z",
+      "excerpt": "Broadening its horizons. Earlier this month, I was invited to play Clutch , an open world racing game from some of the talent formerly known for the Forza Horizon series, and I came away feeling pretty pleased.",
+      "also": [],
+      "shelf": [],
+      "game": "Preview: 7 Ways Open World Racer Clutch",
+      "trailer": null
+    },
+    {
+      "headline": "Metal Gear Solid: Master Collection Vol. 2 Gets 50% Discount in Best Buy's 12 Days of Gaming Sale",
+      "url": "https://www.ign.com/articles/metal-gear-solid-master-collection-vol-2-gets-50-discount-in-best-buys-12-days-of-gaming-sale",
+      "outlet": "IGN",
+      "published": "2026-12-17T16:47:50Z",
+      "excerpt": "Metal Gear Solid: Master Collection Vol. 2 leads Best Buy's 12 Days of Gaming sale today with a 50% discount across PS5, Switch, and Switch 2.",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Metal Gear Solid: Master Collection Vol. 2 [Day One Edition]",
+          "system": "Xbox Series X/S",
+          "href": "/game/metal-gear-solid-master-collection-vol-2-day-one-edition-xbox-series-x-s.html"
+        }
+      ],
+      "game": null,
       "trailer": null
     }
   ]
