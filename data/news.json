@@ -1,7 +1,67 @@
 {
-  "generated": "2026-12-17T22:25:09Z",
+  "generated": "2026-12-18T01:31:33Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
+      "outlet": "Push Square",
+      "published": "2026-12-18T01:00:00Z",
+      "excerpt": "A big year ahead. Sony’s released a two-minute hype trailer for what’s already shaping up to be another packed year of PS5 games.",
+      "also": [],
+      "shelf": [],
+      "game": "PS5's Massive 2027",
+      "trailer": null
+    },
+    {
+      "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+      "url": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
+      "outlet": "IGN",
+      "published": "2026-12-17T23:22:50Z",
+      "excerpt": "Masayoshi Yokoyama, the head of Ryu Ga Gotoku studios, says he refuses to “pander” to female fans of the Yakuza games despite them making up nearly 40% of the series’ playerbase.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
+      "url": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
+      "outlet": "IGN",
+      "published": "2026-12-17T22:46:03Z",
+      "excerpt": "Paradox released Silk & Silver, yet another DLC for Crusader Kings 3 last month, and it immediately drew controversy when players found AI-authored events throughout the add-on. Paradox then doubled down, published a blog about AI, and now it turns out that using AI is mandatory for its employees.",
+      "also": [],
+      "shelf": [],
+      "game": "Mandatory' After Crusader Kings 3",
+      "trailer": null
+    },
+    {
+      "headline": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
+      "url": "https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december",
+      "outlet": "IGN",
+      "published": "2026-12-17T22:16:22Z",
+      "excerpt": "Roblox's Giftsplosion event runs Dec. 17-31 with free avatar items, gift wrapping and three Unwrapping Days.",
+      "also": [],
+      "shelf": [],
+      "game": "December",
+      "trailer": null
+    },
+    {
+      "headline": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+      "url": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "outlet": "IGN",
+      "published": "2026-12-17T22:14:34Z",
+      "excerpt": "Rockstar Games is officially teaming up with Sideshow for a mysterious new line of GTA 6 collectibles.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
     {
       "headline": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
       "url": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/",
@@ -78,10 +138,10 @@
       "shelf": [],
       "game": "Exile 2",
       "trailer": {
-        "id": "JUUXKN7Kh9Y",
-        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
+        "id": "QpbGfihd0_Q",
+        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
       }
     },
     {
@@ -295,81 +355,6 @@
       ],
       "game": null,
       "trailer": null
-    },
-    {
-      "headline": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
-      "url": "https://www.ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
-      "outlet": "IGN",
-      "published": "2026-12-17T16:46:01Z",
-      "excerpt": "Path of Exile 2 hasn't even been out a week, but the race to be the \"Herald of the First Edict\" finally ended last night as ResurrectEndlessFlame, piloted by heygyus#0416, became the first level 100 character at the tail end of a 24-hour stream.",
-      "also": [],
-      "shelf": [],
-      "game": "Exile 2",
-      "trailer": {
-        "id": "JUUXKN7Kh9Y",
-        "title": "Path of Exile 2 - Console Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=JUUXKN7Kh9Y"
-      }
-    },
-    {
-      "headline": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
-      "url": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
-      "outlet": "IGN",
-      "published": "2026-12-17T16:45:45Z",
-      "excerpt": "CD Projekt Red built an entire team just to make The Witcher 4’s side activities as exciting and rewarding as the main quests. It’s all thanks to a certain cowboy.",
-      "also": [],
-      "shelf": [],
-      "game": "Red Dead Redemption 2",
-      "trailer": {
-        "id": "SXvQ1nK4oxk",
-        "title": "Red Dead Redemption 2 PC Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=SXvQ1nK4oxk"
-      }
-    },
-    {
-      "headline": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
-      "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-      "outlet": "GameSpot",
-      "published": "2026-12-17T16:36:54Z",
-      "excerpt": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase. But livestreaming the game is getting harder, as major platforms like Bilibili and Douyin issued a blanket ban on GTA 6 on December 12.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)",
-      "url": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T16:30:00Z",
-      "excerpt": "Dome Keeper! Dice Gambit!",
-      "also": [],
-      "shelf": [],
-      "game": "These 20",
-      "trailer": null
-    },
-    {
-      "headline": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
-      "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
-      "outlet": "GameSpot",
-      "published": "2026-12-17T16:19:16Z",
-      "excerpt": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6 , but don't expect CD Projekt Red to try to replicate the game's scope and scale completely.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
     }
   ]
 }
