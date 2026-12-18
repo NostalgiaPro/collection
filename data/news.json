@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T13:43:50Z",
+  "generated": "2026-12-18T13:44:47Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -47,17 +47,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-      "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T13:27:06Z",
-      "excerpt": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game.",
-      "also": [],
-      "shelf": [],
-      "game": "Nexus Mods Has A Message For GTA 6",
       "trailer": null
     },
     {
@@ -156,10 +145,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
+        "id": "BSIytHG3-Xo",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
       }
     },
     {
@@ -262,13 +251,8 @@
       "excerpt": "Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves.",
       "also": [],
       "shelf": [],
-      "game": "Ace Combat 8",
-      "trailer": {
-        "id": "tEO21W0CWaA",
-        "title": "ACE COMBAT 8 - Announcement Trailer | PlayStation Spain",
-        "channel": "PlayStation España",
-        "url": "https://www.youtube.com/watch?v=tEO21W0CWaA"
-      }
+      "game": "2026's Best Games",
+      "trailer": null
     },
     {
       "headline": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
@@ -318,10 +302,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
+        "id": "BSIytHG3-Xo",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
       }
     },
     {
@@ -339,10 +323,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "RIhLqlL8yV8",
+        "id": "TP9fHN5BtgY",
         "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=TP9fHN5BtgY"
       }
     },
     {
@@ -404,6 +388,22 @@
       "shelf": [],
       "game": "PS5's Massive 2027",
       "trailer": null
+    },
+    {
+      "headline": "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
+      "url": "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers",
+      "outlet": "IGN",
+      "published": "2026-12-18T00:45:00Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "Christmas",
+      "trailer": {
+        "id": "mZILRPjsaew",
+        "title": "A Christmas Story Christmas – Official Trailer",
+        "channel": "Warner Bros.",
+        "url": "https://www.youtube.com/watch?v=mZILRPjsaew"
+      }
     }
   ]
 }
