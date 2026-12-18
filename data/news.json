@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-18T13:45:49Z",
+  "generated": "2026-12-18T13:46:39Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "The best game soundtracks of 2026, chosen by game composers",
+      "url": "https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/",
+      "outlet": "VGC",
+      "published": "2026-12-18T13:46:09Z",
+      "excerpt": "100 game composers including Masayoshi Soken, Lena Raine, and Ryo Watanabe share their game music highlights from 2026",
+      "also": [],
+      "shelf": [],
+      "game": "chosen by game composers",
+      "trailer": null
+    },
+    {
+      "headline": "Sony Boss Officially Confirms the PS6 Is Not a Priority",
+      "url": "https://www.polygon.com/sony-playstation-6-not-priority-ceo/",
+      "outlet": "Polygon",
+      "published": "2026-12-18T13:45:21Z",
+      "excerpt": "While analyzing the future of PlayStation consoles, Sony CEO Hiroki Totoki reveals why Sony continues to focus on the PS5.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
     {
       "headline": "Resident Evil Producer Is Bringing Another Great Horror Game to the Big Screen",
       "url": "https://www.polygon.com/outlast-film-adaptation-rights-neon-roy-lee/",
@@ -50,6 +72,17 @@
       "trailer": null
     },
     {
+      "headline": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
+      "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T13:27:06Z",
+      "excerpt": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game.",
+      "also": [],
+      "shelf": [],
+      "game": "Nexus Mods Has A Message For GTA 6",
+      "trailer": null
+    },
+    {
       "headline": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
       "outlet": "Nintendo Life",
@@ -64,10 +97,10 @@
       "shelf": [],
       "game": "Rayman Legends Retold",
       "trailer": {
-        "id": "BMMjk0lLbKs",
-        "title": "Rayman Legends Retold - Launch Trailer",
-        "channel": "Ubisoft",
-        "url": "https://www.youtube.com/watch?v=BMMjk0lLbKs"
+        "id": "EYS6GF-AcdU",
+        "title": "Rayman Legends Retold - Trailer de Aclamação | Ubisoft Brasil",
+        "channel": "Ubisoft Brasil",
+        "url": "https://www.youtube.com/watch?v=EYS6GF-AcdU"
       }
     },
     {
@@ -366,44 +399,6 @@
       "shelf": [],
       "game": "Dual Override Switch 2",
       "trailer": null
-    },
-    {
-      "headline": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
-      "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T01:30:00Z",
-      "excerpt": "\"Of course, the roster is a question for Nintendo\". If we get another Smash Bros. anytime soon, one third-party character request you'll likely hear people calling for is the limbless hero Rayman .",
-      "also": [],
-      "shelf": [],
-      "game": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
-      "trailer": null
-    },
-    {
-      "headline": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
-      "outlet": "Push Square",
-      "published": "2026-12-18T01:00:00Z",
-      "excerpt": "A big year ahead. Sony’s released a two-minute hype trailer for what’s already shaping up to be another packed year of PS5 games.",
-      "also": [],
-      "shelf": [],
-      "game": "PS5's Massive 2027",
-      "trailer": null
-    },
-    {
-      "headline": "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
-      "url": "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers",
-      "outlet": "IGN",
-      "published": "2026-12-18T00:45:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "Christmas",
-      "trailer": {
-        "id": "mZILRPjsaew",
-        "title": "A Christmas Story Christmas – Official Trailer",
-        "channel": "Warner Bros.",
-        "url": "https://www.youtube.com/watch?v=mZILRPjsaew"
-      }
     }
   ]
 }
