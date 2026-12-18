@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-18T13:35:22Z",
+  "generated": "2026-12-18T13:36:25Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Resident Evil Producer Is Bringing Another Great Horror Game to the Big Screen",
+      "url": "https://www.polygon.com/outlast-film-adaptation-rights-neon-roy-lee/",
+      "outlet": "Polygon",
+      "published": "2026-12-18T13:36:08Z",
+      "excerpt": "Film distributor Neon just secured the rights to Red Barrels’ most terrifying video game, 'Outlast.'",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
     {
       "headline": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content",
       "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
@@ -39,6 +50,17 @@
       "trailer": null
     },
     {
+      "headline": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
+      "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T13:27:06Z",
+      "excerpt": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game.",
+      "also": [],
+      "shelf": [],
+      "game": "Nexus Mods Has A Message For GTA 6",
+      "trailer": null
+    },
+    {
       "headline": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
       "outlet": "Nintendo Life",
@@ -53,10 +75,10 @@
       "shelf": [],
       "game": "Rayman Legends Retold",
       "trailer": {
-        "id": "BMMjk0lLbKs",
-        "title": "Rayman Legends Retold - Launch Trailer",
-        "channel": "Ubisoft",
-        "url": "https://www.youtube.com/watch?v=BMMjk0lLbKs"
+        "id": "EYS6GF-AcdU",
+        "title": "Rayman Legends Retold - Trailer de Aclamação | Ubisoft Brasil",
+        "channel": "Ubisoft Brasil",
+        "url": "https://www.youtube.com/watch?v=EYS6GF-AcdU"
       }
     },
     {
@@ -150,10 +172,10 @@
       "shelf": [],
       "game": "Jumanji: Open World",
       "trailer": {
-        "id": "jjjIVIHjjC8",
-        "title": "Jumanji: Open World - Final Trailer | PlayStation",
+        "id": "X6WHeELjKoM",
+        "title": "Jumanji: Open World - Official Trailer",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
+        "url": "https://www.youtube.com/watch?v=X6WHeELjKoM"
       }
     },
     {
@@ -182,10 +204,10 @@
       "shelf": [],
       "game": "Onimusha: Way Of The Sword",
       "trailer": {
-        "id": "pfMJY5qOVPg",
-        "title": "Onimusha: Way of the Sword - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pfMJY5qOVPg"
+        "id": "Gbmd6YFm5oU",
+        "title": "Onimusha: Way of the Sword - Launch Trailer",
+        "channel": "Capcom USA",
+        "url": "https://www.youtube.com/watch?v=Gbmd6YFm5oU"
       }
     },
     {
@@ -240,13 +262,8 @@
       "excerpt": "Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves.",
       "also": [],
       "shelf": [],
-      "game": "Ace Combat 8",
-      "trailer": {
-        "id": "tEO21W0CWaA",
-        "title": "ACE COMBAT 8 - Announcement Trailer | PlayStation Spain",
-        "channel": "PlayStation España",
-        "url": "https://www.youtube.com/watch?v=tEO21W0CWaA"
-      }
+      "game": "2026's Best Games",
+      "trailer": null
     },
     {
       "headline": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
@@ -381,33 +398,6 @@
       "also": [],
       "shelf": [],
       "game": "PS5's Massive 2027",
-      "trailer": null
-    },
-    {
-      "headline": "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
-      "url": "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers",
-      "outlet": "IGN",
-      "published": "2026-12-18T00:45:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "Christmas",
-      "trailer": {
-        "id": "mZILRPjsaew",
-        "title": "A Christmas Story Christmas – Official Trailer",
-        "channel": "Warner Bros.",
-        "url": "https://www.youtube.com/watch?v=mZILRPjsaew"
-      }
-    },
-    {
-      "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
-      "url": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
-      "outlet": "IGN",
-      "published": "2026-12-17T23:22:50Z",
-      "excerpt": "Masayoshi Yokoyama, the head of Ryu Ga Gotoku studios, says he refuses to “pander” to female fans of the Yakuza games despite them making up nearly 40% of the series’ playerbase.",
-      "also": [],
-      "shelf": [],
-      "game": null,
       "trailer": null
     }
   ]
