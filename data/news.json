@@ -1,7 +1,56 @@
 {
-  "generated": "2026-12-18T01:34:34Z",
+  "generated": "2026-12-18T05:42:14Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-18T04:25:00Z",
+      "excerpt": "\"Chisel away at these songs\". Nintendo Music has added a lot of albums in 2026, but it's not done just yet.",
+      "also": [],
+      "shelf": [],
+      "game": "Here's Every Song Included",
+      "trailer": null
+    },
+    {
+      "headline": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month",
+      "url": "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-18T03:05:00Z",
+      "excerpt": "New Battle Arena features, The Wrangler's Cauldron & more. Earlier this month, Square Enix rolled out its monster battler, Dragon Quest Monsters: The Withered World .",
+      "also": [],
+      "shelf": [],
+      "game": "Dragon Quest Monsters: The Withered World",
+      "trailer": {
+        "id": "m0hT9j_tJO8",
+        "title": "DRAGON QUEST Monsters: The Withered World – Launch Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=m0hT9j_tJO8"
+      }
+    },
+    {
+      "headline": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-18T02:00:00Z",
+      "excerpt": "\"Earlier key art was used as a placeholder\". Yesterday, Capcom's website confirmed Mega Man: Dual Override would be a Game-Key Card release for the Switch 2.",
+      "also": [],
+      "shelf": [],
+      "game": "Dual Override Switch 2",
+      "trailer": null
+    },
+    {
+      "headline": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
+      "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-18T01:30:00Z",
+      "excerpt": "\"Of course, the roster is a question for Nintendo\". If we get another Smash Bros. anytime soon, one third-party character request you'll likely hear people calling for is the limbless hero Rayman .",
+      "also": [],
+      "shelf": [],
+      "game": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
+      "trailer": null
+    },
     {
       "headline": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
       "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
@@ -12,6 +61,22 @@
       "shelf": [],
       "game": "PS5's Massive 2027",
       "trailer": null
+    },
+    {
+      "headline": "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
+      "url": "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers",
+      "outlet": "IGN",
+      "published": "2026-12-18T00:45:00Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "Christmas",
+      "trailer": {
+        "id": "mZILRPjsaew",
+        "title": "A Christmas Story Christmas – Official Trailer",
+        "channel": "Warner Bros.",
+        "url": "https://www.youtube.com/watch?v=mZILRPjsaew"
+      }
     },
     {
       "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
@@ -165,10 +230,10 @@
       "shelf": [],
       "game": "Hideo Kojima",
       "trailer": {
-        "id": "Bzo7bQK91ZI",
-        "title": "OD (Overdose) - Reveal Trailer (Hideo Kojima & Jordan Peele) | Game Awards 2023",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Bzo7bQK91ZI"
+        "id": "R2uW-9BKzuU",
+        "title": "OD Official Teaser Trailer (Hideo Kojima's New Game) | The Game Awards 2023",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=R2uW-9BKzuU"
       }
     },
     {
@@ -280,22 +345,6 @@
       }
     },
     {
-      "headline": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
-      "url": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
-      "outlet": "IGN",
-      "published": "2026-12-17T17:00:00Z",
-      "excerpt": "Preorders for the official GTA 6: Sports Trading Card Collection from Rockstar Games and Panini open soon, with limited boxes available at the IGN Store. Here's all the info you need to know.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
       "headline": "Clutch Is an Interesting Blend of Forza Horizon, Need for Speed, and 007 | IGN Preview",
       "url": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview",
       "outlet": "IGN",
@@ -304,56 +353,6 @@
       "also": [],
       "shelf": [],
       "game": "Forza Horizon",
-      "trailer": null
-    },
-    {
-      "headline": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
-      "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
-      "outlet": "Eurogamer",
-      "published": "2026-12-17T17:00:00Z",
-      "excerpt": "Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-17T17:00:00Z",
-      "excerpt": "Improved performance and mouse mode added. Kitfox Games has announced that a free update for Caves of Qud has been released for those in the Americas region, fully optimising the game for Switch 2.",
-      "also": [],
-      "shelf": [],
-      "game": "Surprise Free Upgrade For Switch 2",
-      "trailer": null
-    },
-    {
-      "headline": "Preview: 7 Ways Open World Racer Clutch Is Driving in Its Own Lane on PS5",
-      "url": "https://www.pushsquare.com/previews/7-ways-open-world-racer-clutch-is-driving-in-its-own-lane-on-ps5",
-      "outlet": "Push Square",
-      "published": "2026-12-17T17:00:00Z",
-      "excerpt": "Broadening its horizons. Earlier this month, I was invited to play Clutch , an open world racing game from some of the talent formerly known for the Forza Horizon series, and I came away feeling pretty pleased.",
-      "also": [],
-      "shelf": [],
-      "game": "Preview: 7 Ways Open World Racer Clutch",
-      "trailer": null
-    },
-    {
-      "headline": "Metal Gear Solid: Master Collection Vol. 2 Gets 50% Discount in Best Buy's 12 Days of Gaming Sale",
-      "url": "https://www.ign.com/articles/metal-gear-solid-master-collection-vol-2-gets-50-discount-in-best-buys-12-days-of-gaming-sale",
-      "outlet": "IGN",
-      "published": "2026-12-17T16:47:50Z",
-      "excerpt": "Metal Gear Solid: Master Collection Vol. 2 leads Best Buy's 12 Days of Gaming sale today with a 50% discount across PS5, Switch, and Switch 2.",
-      "also": [],
-      "shelf": [
-        {
-          "title": "Metal Gear Solid: Master Collection Vol. 2 [Day One Edition]",
-          "system": "Xbox Series X/S",
-          "href": "/game/metal-gear-solid-master-collection-vol-2-day-one-edition-xbox-series-x-s.html"
-        }
-      ],
-      "game": null,
       "trailer": null
     }
   ]
