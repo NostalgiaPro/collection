@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:53:06Z",
+  "generated": "2026-12-18T05:54:09Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -71,7 +71,12 @@
       "also": [],
       "shelf": [],
       "game": "Christmas",
-      "trailer": null
+      "trailer": {
+        "id": "CI-YWRK0VPo",
+        "title": "8-BIT CHRISTMAS – Official Trailer",
+        "channel": "Warner Bros.",
+        "url": "https://www.youtube.com/watch?v=CI-YWRK0VPo"
+      }
     },
     {
       "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
@@ -333,10 +338,10 @@
       "shelf": [],
       "game": "Injustice 3",
       "trailer": {
-        "id": "RIhLqlL8yV8",
+        "id": "TP9fHN5BtgY",
         "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "Warner Bros. Games ANZ",
-        "url": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=TP9fHN5BtgY"
       }
     },
     {
