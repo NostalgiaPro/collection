@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T13:19:38Z",
+  "generated": "2026-12-18T13:20:52Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -82,10 +82,10 @@
       "shelf": [],
       "game": "Grand Theft Auto 6",
       "trailer": {
-        "id": "Qqzj-j4qk0E",
-        "title": "Grand Theft Auto VI - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=Qqzj-j4qk0E"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -204,8 +204,13 @@
       "excerpt": "Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves.",
       "also": [],
       "shelf": [],
-      "game": "2026's Best Games",
-      "trailer": null
+      "game": "Ace Combat 8",
+      "trailer": {
+        "id": "tEO21W0CWaA",
+        "title": "ACE COMBAT 8 - Announcement Trailer | PlayStation Spain",
+        "channel": "PlayStation España",
+        "url": "https://www.youtube.com/watch?v=tEO21W0CWaA"
+      }
     },
     {
       "headline": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
@@ -351,12 +356,7 @@
       "also": [],
       "shelf": [],
       "game": "Christmas",
-      "trailer": {
-        "id": "CI-YWRK0VPo",
-        "title": "8-BIT CHRISTMAS – Official Trailer",
-        "channel": "Warner Bros.",
-        "url": "https://www.youtube.com/watch?v=CI-YWRK0VPo"
-      }
+      "trailer": null
     },
     {
       "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
