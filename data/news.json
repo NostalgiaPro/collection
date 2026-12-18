@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T13:37:28Z",
+  "generated": "2026-12-18T13:38:30Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -47,6 +47,17 @@
       "also": [],
       "shelf": [],
       "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
+      "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T13:27:06Z",
+      "excerpt": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game.",
+      "also": [],
+      "shelf": [],
+      "game": "Nexus Mods Has A Message For GTA 6",
       "trailer": null
     },
     {
@@ -129,10 +140,10 @@
       "shelf": [],
       "game": "Grand Theft Auto 6",
       "trailer": {
-        "id": "Qqzj-j4qk0E",
-        "title": "Grand Theft Auto VI - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=Qqzj-j4qk0E"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -161,10 +172,10 @@
       "shelf": [],
       "game": "Jumanji: Open World",
       "trailer": {
-        "id": "X6WHeELjKoM",
-        "title": "Jumanji: Open World - Official Trailer",
+        "id": "jjjIVIHjjC8",
+        "title": "Jumanji: Open World - Final Trailer | PlayStation",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=X6WHeELjKoM"
+        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
       }
     },
     {
@@ -193,10 +204,10 @@
       "shelf": [],
       "game": "Onimusha: Way Of The Sword",
       "trailer": {
-        "id": "pfMJY5qOVPg",
-        "title": "Onimusha: Way of the Sword - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pfMJY5qOVPg"
+        "id": "Gbmd6YFm5oU",
+        "title": "Onimusha: Way of the Sword - Launch Trailer",
+        "channel": "Capcom USA",
+        "url": "https://www.youtube.com/watch?v=Gbmd6YFm5oU"
       }
     },
     {
@@ -392,17 +403,6 @@
       "also": [],
       "shelf": [],
       "game": "PS5's Massive 2027",
-      "trailer": null
-    },
-    {
-      "headline": "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
-      "url": "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers",
-      "outlet": "IGN",
-      "published": "2026-12-18T00:45:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "Christmas",
       "trailer": null
     }
   ]
