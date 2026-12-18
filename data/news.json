@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T13:46:39Z",
+  "generated": "2026-12-18T13:47:39Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -72,17 +72,6 @@
       "trailer": null
     },
     {
-      "headline": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-      "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T13:27:06Z",
-      "excerpt": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game.",
-      "also": [],
-      "shelf": [],
-      "game": "Nexus Mods Has A Message For GTA 6",
-      "trailer": null
-    },
-    {
       "headline": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
       "outlet": "Nintendo Life",
@@ -97,10 +86,10 @@
       "shelf": [],
       "game": "Rayman Legends Retold",
       "trailer": {
-        "id": "EYS6GF-AcdU",
-        "title": "Rayman Legends Retold - Trailer de Aclamação | Ubisoft Brasil",
-        "channel": "Ubisoft Brasil",
-        "url": "https://www.youtube.com/watch?v=EYS6GF-AcdU"
+        "id": "BMMjk0lLbKs",
+        "title": "Rayman Legends Retold - Launch Trailer",
+        "channel": "Ubisoft",
+        "url": "https://www.youtube.com/watch?v=BMMjk0lLbKs"
       }
     },
     {
@@ -398,6 +387,17 @@
       "also": [],
       "shelf": [],
       "game": "Dual Override Switch 2",
+      "trailer": null
+    },
+    {
+      "headline": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
+      "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-18T01:30:00Z",
+      "excerpt": "\"Of course, the roster is a question for Nintendo\". If we get another Smash Bros. anytime soon, one third-party character request you'll likely hear people calling for is the limbless hero Rayman .",
+      "also": [],
+      "shelf": [],
+      "game": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
       "trailer": null
     }
   ]
