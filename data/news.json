@@ -1,7 +1,113 @@
 {
-  "generated": "2026-12-18T17:52:14Z",
+  "generated": "2026-12-18T19:54:49Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
+      "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T19:07:55Z",
+      "excerpt": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears. In a statement , the studio said it is currently prototyping multiple games in different genres, and they are \"much smaller than anything\" the studio has made before.",
+      "also": [],
+      "shelf": [],
+      "game": "And They Won’t Be Live-Service",
+      "trailer": null
+    },
+    {
+      "headline": "200+ Xbox Games Are Reduced By 90-95% In The Xbox Countdown Sale 2026",
+      "url": "https://www.purexbox.com/news/2026/12/200plus-xbox-games-are-reduced-by-90-95percent-in-the-xbox-countdown-sale-2026",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-18T19:00:00Z",
+      "excerpt": "MASSIVE discounts for great games! Looking for some cheap Xbox games as we round off December 2026?",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
+      "url": "https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/",
+      "outlet": "Polygon",
+      "published": "2026-12-18T18:52:05Z",
+      "excerpt": "Poncle has just surprise-dropped a free game on Steam, and fans only have a couple of days to claim it.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free"
+        },
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
+      "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
+      "outlet": "Push Square",
+      "published": "2026-12-18T18:45:00Z",
+      "excerpt": "A tough 24 hours. Stranger Than Heaven’s PS5 demo, released earlier this week alongside Snoop Dogg and Ado’s anticipated song , has received an extremely mixed reception.",
+      "also": [],
+      "shelf": [],
+      "game": "Stranger Than Heaven",
+      "trailer": null
+    },
+    {
+      "headline": "Podcast: Our year in highlights plus, is 2028 too soon for PS6?",
+      "url": "https://www.videogameschronicle.com/blog/podcast/podcast-our-year-in-highlights-plus-is-2028-too-soon-for-ps6/",
+      "outlet": "VGC",
+      "published": "2026-12-18T18:18:34Z",
+      "excerpt": "Plus: What we thought of this month's big movie releases",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Without Kratos, God of War Laufey Is a Bold, Exciting Opportunity to Expand His Universe",
+      "url": "https://www.ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
+      "outlet": "IGN",
+      "published": "2026-12-18T18:00:00Z",
+      "excerpt": "The God of War universe is now bigger than just Greek and Norse mythology, and Laufey's journey in 2027 is a great opportunity to explore just how far beyond Kratos's story it can expand.",
+      "also": [],
+      "shelf": [],
+      "game": "Exciting Opportunity to Expand His Universe",
+      "trailer": null
+    },
+    {
+      "headline": "Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up'",
+      "url": "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
+      "outlet": "IGN",
+      "published": "2026-12-18T17:57:36Z",
+      "excerpt": "Epic Games has pulled Palworld from its store and canceled a Fortnite collaboration after it \"messed something up.\"",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "outlet": "Eurogamer",
+      "published": "2026-12-18T17:55:10Z",
+      "excerpt": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles.",
+      "also": [
+        {
+          "outlet": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success"
+        },
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/"
+        }
+      ],
+      "shelf": [],
+      "game": "PlayStation",
+      "trailer": null
+    },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
@@ -108,10 +214,6 @@
       "excerpt": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak.",
       "also": [
         {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/007-first-light-sequel-announced-and-in-development"
-        },
-        {
           "outlet": "VGC",
           "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
         }
@@ -121,12 +223,20 @@
       "trailer": null
     },
     {
-      "headline": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
-      "url": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T16:18:46Z",
-      "excerpt": "The newly announced 007 First Light sequel from IO Interactive and Amazon MGM Studios is not connected to the upcoming James Bond movie starring Robert Pattinson .",
+      "headline": "007 First Light Sequel Announced And It's Already In Development",
+      "url": "https://www.purexbox.com/news/2026/12/007-first-light-sequel-announced-and-its-already-in-development",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-18T16:31:00Z",
+      "excerpt": "Would it be called 007 Second Light? IO Interactive and Amazon MGM Studios have officially confirmed development of a 007 First Light sequel.",
       "also": [
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/"
+        },
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
+        },
         {
           "outlet": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive"
@@ -137,7 +247,7 @@
         }
       ],
       "shelf": [],
-      "game": null,
+      "game": "007 First Light Sequel Announced And It",
       "trailer": null
     },
     {
@@ -280,17 +390,6 @@
       "trailer": null
     },
     {
-      "headline": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
-      "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
-      "outlet": "Eurogamer",
-      "published": "2026-12-18T15:03:10Z",
-      "excerpt": "007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
       "headline": "Sony's Live Action Zelda Movie to Get First Trailer Before Xmas",
       "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
       "outlet": "Push Square",
@@ -299,104 +398,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6: Gallivanter Baller ST-D vehicle location",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
-      "outlet": "VGC",
-      "published": "2026-12-18T14:55:53Z",
-      "excerpt": "The best place to find the Gallivanter Baller ST-D in Grand Theft Auto 6",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
-      "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T14:54:50Z",
-      "excerpt": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Poll: What Are Your Most Anticipated Xbox Games Of 2027?",
-      "url": "https://www.purexbox.com/features/poll-what-are-your-most-anticipated-xbox-games-of-2027",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-18T14:41:00Z",
-      "excerpt": "REMINDER - Last chance to get your votes counted! It's mad to think we're already nearing the end of 2026, and what a topsy-turvy year full of both good and bad news Xbox's 25th anniversary has been full of.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
-      "outlet": "VGC",
-      "published": "2026-12-18T14:29:45Z",
-      "excerpt": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "007 First Light Sequel Officially Announced — “The Best Is Yet To Come,” Amazon Says",
-      "url": "https://www.gamespot.com/articles/007-first-light-sequel-officially-confirmed/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T14:14:23Z",
-      "excerpt": "IO Interactive has officially announced that a sequel to 007 First Light is on the way. However, it doesn’t have a title yet, and we don’t know what updates and improvements to expect.",
-      "also": [],
-      "shelf": [],
-      "game": "007 First Light Sequel",
-      "trailer": null
-    },
-    {
-      "headline": "007: First Light Sequel in the Works, Will Build on Original Story of First Game",
-      "url": "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
-      "outlet": "IGN",
-      "published": "2026-12-18T14:00:00Z",
-      "excerpt": "IO Interactive’s 007: First Light has officially been greenlit for a sequel that will build upon the original story of the first game.",
-      "also": [],
-      "shelf": [],
-      "game": "Will Build on Original Story of First Game",
-      "trailer": null
-    },
-    {
-      "headline": "IO Interactive CEO Says ‘Zero AI’ Was Used in 007: First Light",
-      "url": "https://www.ign.com/articles/io-interactive-ceo-says-zero-ai-was-used-in-007-first-light",
-      "outlet": "IGN",
-      "published": "2026-12-18T14:00:00Z",
-      "excerpt": "Hakan Abrak, CEO of IO Interactive, told us that 007: First Light was made without any AI whatsoever, though its potential for speeding up workflows is a source of constant conversation internally.",
-      "also": [],
-      "shelf": [
-        {
-          "title": "007 First Light",
-          "system": "Xbox Series X/S",
-          "href": "/game/007-first-light-xbox-series-x-s.html"
-        }
-      ],
-      "game": "IO Interactive CEO",
       "trailer": null
     }
   ]
