@@ -1,58 +1,206 @@
 {
-  "generated": "2026-12-18T13:47:39Z",
+  "generated": "2026-12-18T17:52:14Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
-      "headline": "The best game soundtracks of 2026, chosen by game composers",
-      "url": "https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/",
-      "outlet": "VGC",
-      "published": "2026-12-18T13:46:09Z",
-      "excerpt": "100 game composers including Masayoshi Soken, Lena Raine, and Ryo Watanabe share their game music highlights from 2026",
+      "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-18T17:45:00Z",
+      "excerpt": "Steady climbing. Aggro Crab and Landfall's delightful co-op climber, Peak , has just been updated on Switch 2, and it includes a welcome feature for smoother gameplay.",
       "also": [],
       "shelf": [],
-      "game": "chosen by game composers",
+      "game": "Peak Welcomes Smoother Switch 2 Gameplay In",
       "trailer": null
     },
     {
-      "headline": "Sony Boss Officially Confirms the PS6 Is Not a Priority",
-      "url": "https://www.polygon.com/sony-playstation-6-not-priority-ceo/",
+      "headline": "Everything We Know About the PS6, Sony’s Next-Gen Console",
+      "url": "https://www.polygon.com/ps6-playstation-6-release-date-price/",
       "outlet": "Polygon",
-      "published": "2026-12-18T13:45:21Z",
-      "excerpt": "While analyzing the future of PlayStation consoles, Sony CEO Hiroki Totoki reveals why Sony continues to focus on the PS5.",
+      "published": "2026-12-18T17:22:43Z",
+      "excerpt": "A rundown of everything announced, reported, leaked, and rumored about PlayStation 6, including release date, price, and specs",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Resident Evil Producer Is Bringing Another Great Horror Game to the Big Screen",
-      "url": "https://www.polygon.com/outlast-film-adaptation-rights-neon-roy-lee/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T13:36:08Z",
-      "excerpt": "Film distributor Neon just secured the rights to Red Barrels’ most terrifying video game, 'Outlast.'",
+      "headline": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+      "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T17:11:37Z",
+      "excerpt": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City.",
       "also": [],
       "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "The Best Co-Op Games Of 2026 According To Metacritic",
+      "url": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T17:00:30Z",
+      "excerpt": "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Looking back at the year in co-op games, several trends have emerged.",
+      "also": [],
+      "shelf": [],
+      "game": "The Best Co-Op Games Of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Sonic the Hedgehog was the secret ingredient behind 2026’s wildest arcade game",
+      "url": "https://www.polygon.com/denshattack-concept-art/",
+      "outlet": "Polygon",
+      "published": "2026-12-18T17:00:18Z",
+      "excerpt": "Denshattack 2 isn't around the corner, but its art is a reminder to the creators while they'll work on it forever.",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Sonic the Hedgehog",
+          "system": "Sega Genesis",
+          "href": "/game/sonic-the-hedgehog-sega-genesis.html"
+        }
+      ],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content",
-      "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
-      "outlet": "Push Square",
-      "published": "2026-12-18T13:30:00Z",
-      "excerpt": "As it focuses on more natural exploration. It seems CD Projekt Red is placing a considerable focus on The Witcher 4's optional content and also how you discover those quests and activities, according to new quotes from development leads at the studio.",
+      "headline": "GTA 6 Exploit Lets Players Register Tanks, Boats, and More",
+      "url": "https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/",
+      "outlet": "Polygon",
+      "published": "2026-12-18T16:58:50Z",
+      "excerpt": "GTA 6 players have found an exploit that lets you register almost any vehicle, including tanks and boats.",
       "also": [
         {
           "outlet": "IGN",
-          "url": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content"
-        },
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series"
+          "url": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit"
         }
       ],
       "shelf": [],
-      "game": "Witcher 4",
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+      "outlet": "Eurogamer",
+      "published": "2026-12-18T16:52:20Z",
+      "excerpt": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted use in a recent DLC release.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
+      "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T16:40:02Z",
+      "excerpt": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/007-first-light-sequel-announced-and-in-development"
+        },
+        {
+          "outlet": "VGC",
+          "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
+        }
+      ],
+      "shelf": [],
+      "game": "But Stresses Importance Of “Humanity” In Making Games",
+      "trailer": null
+    },
+    {
+      "headline": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
+      "url": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T16:18:46Z",
+      "excerpt": "The newly announced 007 First Light sequel from IO Interactive and Amazon MGM Studios is not connected to the upcoming James Bond movie starring Robert Pattinson .",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive"
+        },
+        {
+          "outlet": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+      "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+      "outlet": "Eurogamer",
+      "published": "2026-12-18T16:09:50Z",
+      "excerpt": "If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at.",
+      "also": [],
+      "shelf": [],
+      "game": "Ace Combat 8",
+      "trailer": null
+    },
+    {
+      "headline": "Doom Devs Tight-Lipped About Next Project, But Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
+      "url": "https://www.ign.com/articles/doom-devs-tight-lipped-about-next-project-but-say-theres-a-ton-of-stuff-we-could-still-do-in-doom-absolutely",
+      "outlet": "IGN",
+      "published": "2026-12-18T16:00:00Z",
+      "excerpt": "I had the chance to talk to id Software studio head Marty Stratton and Doom game director Hugo Martin recently to see where their minds are at following such a successful run over the past decade.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
+      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+      "outlet": "Eurogamer",
+      "published": "2026-12-18T15:56:50Z",
+      "excerpt": "Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET.",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
+        },
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/"
+        },
+        {
+          "outlet": "VGC",
+          "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/"
+        }
+      ],
+      "shelf": [
+        {
+          "title": "Legend of Zelda",
+          "system": "NES",
+          "href": "/game/legend-of-zelda-nes.html"
+        }
+      ],
+      "game": "We're finally",
+      "trailer": null
+    },
+    {
+      "headline": "Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
+      "url": "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
+      "outlet": "IGN",
+      "published": "2026-12-18T15:51:35Z",
+      "excerpt": "The concept of Witcher schools has been expanded on with each new game in CD Projekt Red’s RPG series. Book author Andrzej Sapkowski went on record to say he doesn’t recognize schools as canonical to his novels, but The Witcher 4 will build on the idea regardless.",
+      "also": [],
+      "shelf": [],
+      "game": "The Witcher 4",
       "trailer": {
         "id": "-98iY1V__Dk",
         "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
@@ -61,265 +209,104 @@
       }
     },
     {
-      "headline": "Roundup: Here's What The Previews Are Saying About Clutch So Far",
-      "url": "https://www.purexbox.com/news/2026/12/roundup-heres-what-the-previews-are-saying-about-clutch-so-far",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-18T13:30:00Z",
-      "excerpt": "Swerving comparisons to Forza Horizon. The first wave of Clutch previews has crossed the line, and it's sounding pretty good out of the gate.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T13:00:00Z",
-      "excerpt": "All hands on deck. It hasn't even been two weeks, but Rayman Legends Retold is already getting a second patch.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/stage-tour-gets-its-first-update-since-release-here-are-the-patch-notes"
-        }
-      ],
-      "shelf": [],
-      "game": "Rayman Legends Retold",
-      "trailer": {
-        "id": "BMMjk0lLbKs",
-        "title": "Rayman Legends Retold - Launch Trailer",
-        "channel": "Ubisoft",
-        "url": "https://www.youtube.com/watch?v=BMMjk0lLbKs"
-      }
-    },
-    {
-      "headline": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer",
-      "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
-      "outlet": "VGC",
-      "published": "2026-12-18T12:59:34Z",
-      "excerpt": "Titles from Bethesda, Bandai Namco, Xbox, Sega and PlayStation have been added",
-      "also": [],
-      "shelf": [
-        {
-          "title": "Star Wars: Galactic Racer",
-          "system": "Xbox Series X/S",
-          "href": "/game/star-wars-galactic-racer-xbox-series-x-s.html"
-        }
-      ],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Retro Fighters Unveils S4 Pro Controller Inc. TMR Sticks And Ultra Low-Latency Connection",
-      "url": "https://www.purexbox.com/news/2026/12/retro-fighters-unveils-s4-pro-controller-inc-tmr-sticks-and-ultra-low-latency-connection",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-18T12:30:00Z",
-      "excerpt": "Pre-orders are live now. The pad-pushing peeps at Retro Fighters have opened the gates on their latest wired Xbox controller.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Crusader Kings Studio Reportedly Makes AI Use Mandatory for Employees",
-      "url": "https://www.polygon.com/paradox-interactive-ai-use-mandatory/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T12:06:11Z",
-      "excerpt": "According to an insider report, Paradox Interactive no longer accepts opting out of AI for its employees.",
+      "headline": "James Bond And Lara Croft In The Same Game? Never Say Never, IO Says",
+      "url": "https://www.gamespot.com/articles/james-bond-and-lara-croft-in-the-same-game-never-say-never-io-says/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T15:33:28Z",
+      "excerpt": "Amazon plays a major role in developing the Tomb Raider and James Bond IPs, and if the stars ever aligned, those pop-culture icons could cross paths. In a new interview, IO Interactive CEO Hakan Abrak ( 007 First Light ) said Amazon could pave the way for Bond to meet Croft.",
       "also": [
         {
           "outlet": "IGN",
-          "url": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy"
+          "url": "https://www.ign.com/articles/it-could-be-cool-io-interactive-ceo-isnt-ruling-out-a-crossover-between-lara-croft-and-james-bond"
         }
       ],
       "shelf": [],
-      "game": "Employees",
+      "game": null,
       "trailer": null
     },
     {
-      "headline": "Grand Theft Auto 6 complete walkthrough hub",
-      "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-      "outlet": "VGC",
-      "published": "2026-12-18T11:42:06Z",
-      "excerpt": "How to get started with GTA 6, secret mission walkthroughs, easter eggs, vehicle locations, and much more",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage"
-        }
-      ],
-      "shelf": [],
-      "game": "Grand Theft Auto 6",
-      "trailer": {
-        "id": "Qqzj-j4qk0E",
-        "title": "Grand Theft Auto VI - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=Qqzj-j4qk0E"
-      }
-    },
-    {
-      "headline": "GTA 6 Fastest Cars: Truffade Thrax vehicle location",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
-      "outlet": "VGC",
-      "published": "2026-12-18T11:40:09Z",
-      "excerpt": "How to find and register one of the fastest cars in Grand Theft Auto 6, the Truffade Thrax",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Jumanji: Open World Officially Drops Final Trailer Before Its Big Cinema Debut",
-      "url": "https://www.polygon.com/jumanji-open-world-final-trailer-release-cinema/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T11:32:26Z",
-      "excerpt": "After a seven-year wait, Jumanji: Open World is finally coming to theaters.",
-      "also": [],
-      "shelf": [],
-      "game": "Jumanji: Open World",
-      "trailer": {
-        "id": "jjjIVIHjjC8",
-        "title": "Jumanji: Open World - Final Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
-      }
-    },
-    {
-      "headline": "Atlus Confirms Persona 3 Reload Has Now Surpassed 4 Million Units Sold",
-      "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T11:30:00Z",
-      "excerpt": "Another win for the series. Atlus has announced that Persona 3 Reload has now surpassed 4 million units sold since its launch on 2nd February 2024 (23rd October 2025 on Switch 2).",
-      "also": [],
-      "shelf": [],
-      "game": "Reload",
-      "trailer": {
-        "id": "DZQpn1irTkY",
-        "title": "Fornite - Doomsday x Fortnite Reload Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=DZQpn1irTkY"
-      }
-    },
-    {
-      "headline": "Onimusha: Way Of The Sword Director Is Already Thinking About What Comes Next",
-      "url": "https://www.gamespot.com/articles/onimusha-way-of-the-sword-director-is-already-thinking-about-what-comes-next/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T11:17:58Z",
-      "excerpt": "2026 was a fab year for action games, with Onimusha: Way of the Sword being a big highlight.",
-      "also": [],
-      "shelf": [],
-      "game": "Onimusha: Way Of The Sword",
-      "trailer": {
-        "id": "pfMJY5qOVPg",
-        "title": "Onimusha: Way of the Sword - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pfMJY5qOVPg"
-      }
-    },
-    {
-      "headline": "Seven Xbox Games Are Releasing Today, Including A Ye Olde Supermarket Simulator (December 18)",
-      "url": "https://www.purexbox.com/news/2026/12/seven-xbox-games-are-releasing-today-including-a-ye-olde-supermarket-simulator-december-18",
+      "headline": "Talking Point: How Much Time Have You Spent Gaming On Xbox Consoles This Year?",
+      "url": "https://www.purexbox.com/news/2026/12/talking-point-how-much-time-have-you-spent-gaming-on-xbox-consoles-this-year",
       "outlet": "Pure Xbox",
-      "published": "2026-12-18T11:01:00Z",
-      "excerpt": "We're scraping the cauldron now. A fair morrow unto thee, Pure Xbox'ians.",
+      "published": "2026-12-18T15:33:00Z",
+      "excerpt": "Compared to other platforms? We've been spoiled for choice in where we play our games, especially on Xbox.",
       "also": [],
       "shelf": [],
-      "game": "Including A Ye Olde Supermarket Simulator (December 18)",
+      "game": "Talking Point: How Much Time",
       "trailer": null
     },
     {
-      "headline": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
-      "url": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T10:44:06Z",
-      "excerpt": "Just a few hours before the Palworld x Fortnite collab was supposed to drop, the game was removed from the Epic Games Store, seemingly out of nowhere.",
-      "also": [],
-      "shelf": [],
-      "game": "Fortnite Collab",
-      "trailer": null
-    },
-    {
-      "headline": "The Batman Star and Director Officially Team Up Again for Cult 1980s Sci-Fi Horror Remake",
-      "url": "https://www.polygon.com/robert-pattinson-matt-reeves-the-hidden-remake-sci-fi-horror/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T10:36:25Z",
-      "excerpt": "Robert Pattinson and Matt Reeves are set to remake the 80s cult classic 'The Hidden'.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Dispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update",
-      "url": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T10:15:00Z",
-      "excerpt": "You Can See Everything (soon). Well, here's something that we weren't expecting!",
-      "also": [],
-      "shelf": [],
-      "game": "Going Fully Uncensored On Switch 1",
-      "trailer": null
-    },
-    {
-      "headline": "Ace Combat 8 PS5 Demo Lets You Sample One of 2026's Best Games for Free",
-      "url": "https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free",
+      "headline": "Calling All Beat 'Em Up Fans! Toxic Crusaders Looks Like a Fun Time on PS5",
+      "url": "https://www.pushsquare.com/news/2026/12/calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun-time-on-ps5",
       "outlet": "Push Square",
-      "published": "2026-12-18T10:15:00Z",
-      "excerpt": "Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves.",
+      "published": "2026-12-18T15:30:00Z",
+      "excerpt": "Finally coming on 1st April. Fans of classic 90s beat-’em-ups won’t feel like an April Fool if they pick up Toxic Crusaders for the PS5 or PS4 on 1st April.",
       "also": [],
       "shelf": [],
-      "game": "2026's Best Games",
+      "game": "Calling All",
       "trailer": null
     },
     {
-      "headline": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
-      "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
-      "outlet": "VGC",
-      "published": "2026-12-18T09:55:17Z",
-      "excerpt": "\"We’d like to take players’ feedback into account as we consider what to do\"",
+      "headline": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-18T15:15:00Z",
+      "excerpt": "It's been a busy one. 2026 has been an incredibly busy year for video games across the industry and, now in its second year, it feels like the Switch 2 has hit its stride.",
+      "also": [],
+      "shelf": [],
+      "game": "With 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Call of Duty: Modern Warfare 4 Is $30 Off for Final Day of Best Buy's Gaming Sale",
+      "url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-is-30-off-for-final-day-of-best-buys-gaming-sale",
+      "outlet": "IGN",
+      "published": "2026-12-18T15:07:52Z",
+      "excerpt": "Call of Duty: Modern Warfare 4 leads Best Buy's final day of its 12 Days of Gaming sale with a $30 discount, bringing it down to $40, but that's not all. Save big on The Last of Us Part I, Call of Duty: Black Ops 7, and more as well.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "SiN Reloaded Updated To Version 1.3, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/sin-reloaded-updated-to-version-1-3-here-are-the-full-patch-notes",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T09:30:00Z",
-      "excerpt": "Sinful bugs fixed. Nightdive Studios has released a new patch for SiN Reloaded on all platforms, bringing the game up to version 1.3 and introducing a wealth of fixes.",
+      "headline": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'",
+      "url": "https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is",
+      "outlet": "IGN",
+      "published": "2026-12-18T15:05:00Z",
+      "excerpt": "Ken Levine has been working on his next game, the \"narrative Lego\" first-person shooter/RPG Judas, for a long time now. It was officially announced in 2022, and I got to play it and interview him in early 2024.",
       "also": [],
       "shelf": [],
-      "game": "SiN Reloaded Updated To Version 1",
+      "game": "Judas Director Ken Levine on AI in Game Development: 'It",
       "trailer": null
     },
     {
-      "headline": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
-      "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+      "headline": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+      "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
       "outlet": "Eurogamer",
-      "published": "2026-12-18T09:17:10Z",
-      "excerpt": "The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam.",
+      "published": "2026-12-18T15:03:10Z",
+      "excerpt": "007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios.",
       "also": [],
       "shelf": [],
-      "game": "Guild Wars 3",
-      "trailer": {
-        "id": "yIfC1KoDZ6s",
-        "title": "Guild Wars 3 - Announce Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=yIfC1KoDZ6s"
-      }
+      "game": null,
+      "trailer": null
     },
     {
-      "headline": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
-      "url": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
-      "outlet": "IGN",
-      "published": "2026-12-18T09:17:05Z",
-      "excerpt": "GTA 6 accidentally gives players a brief window to register any vehicle they want, even a tank.",
+      "headline": "Sony's Live Action Zelda Movie to Get First Trailer Before Xmas",
+      "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
+      "outlet": "Push Square",
+      "published": "2026-12-18T15:00:00Z",
+      "excerpt": "There will be Tears (of the Kingdom). Sony’s live action The Legend of Zelda movie will get its first full trailer before Christmas, as Nintendo has scheduled a livestream for 22nd December.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6: Gallivanter Baller ST-D vehicle location",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
+      "outlet": "VGC",
+      "published": "2026-12-18T14:55:53Z",
+      "excerpt": "The best place to find the Gallivanter Baller ST-D in Grand Theft Auto 6",
       "also": [],
       "shelf": [],
       "game": "Grand Theft Auto VI",
@@ -331,73 +318,85 @@
       }
     },
     {
-      "headline": "Injustice 3 \"First Broadcast\" Teased For January 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T06:00:00Z",
-      "excerpt": "The resistance needs you! The next entry in NetherRealm's DC Comic book fighter series got announced at The Game Awards last week, locking in a release for Switch 2 and other platforms on 27th April 2027 .",
-      "also": [
+      "headline": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
+      "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T14:54:50Z",
+      "excerpt": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Poll: What Are Your Most Anticipated Xbox Games Of 2027?",
+      "url": "https://www.purexbox.com/features/poll-what-are-your-most-anticipated-xbox-games-of-2027",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-18T14:41:00Z",
+      "excerpt": "REMINDER - Last chance to get your votes counted! It's mad to think we're already nearing the end of 2026, and what a topsy-turvy year full of both good and bad news Xbox's 25th anniversary has been full of.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
+      "outlet": "VGC",
+      "published": "2026-12-18T14:29:45Z",
+      "excerpt": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "007 First Light Sequel Officially Announced — “The Best Is Yet To Come,” Amazon Says",
+      "url": "https://www.gamespot.com/articles/007-first-light-sequel-officially-confirmed/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T14:14:23Z",
+      "excerpt": "IO Interactive has officially announced that a sequel to 007 First Light is on the way. However, it doesn’t have a title yet, and we don’t know what updates and improvements to expect.",
+      "also": [],
+      "shelf": [],
+      "game": "007 First Light Sequel",
+      "trailer": null
+    },
+    {
+      "headline": "007: First Light Sequel in the Works, Will Build on Original Story of First Game",
+      "url": "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
+      "outlet": "IGN",
+      "published": "2026-12-18T14:00:00Z",
+      "excerpt": "IO Interactive’s 007: First Light has officially been greenlit for a sequel that will build upon the original story of the first game.",
+      "also": [],
+      "shelf": [],
+      "game": "Will Build on Original Story of First Game",
+      "trailer": null
+    },
+    {
+      "headline": "IO Interactive CEO Says ‘Zero AI’ Was Used in 007: First Light",
+      "url": "https://www.ign.com/articles/io-interactive-ceo-says-zero-ai-was-used-in-007-first-light",
+      "outlet": "IGN",
+      "published": "2026-12-18T14:00:00Z",
+      "excerpt": "Hakan Abrak, CEO of IO Interactive, told us that 007: First Light was made without any AI whatsoever, though its potential for speeding up workflows is a source of constant conversation internally.",
+      "also": [],
+      "shelf": [
         {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026"
+          "title": "007 First Light",
+          "system": "Xbox Series X/S",
+          "href": "/game/007-first-light-xbox-series-x-s.html"
         }
       ],
-      "shelf": [],
-      "game": "Injustice 3",
-      "trailer": {
-        "id": "TP9fHN5BtgY",
-        "title": "Injustice 3 | Official Reveal Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=TP9fHN5BtgY"
-      }
-    },
-    {
-      "headline": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T04:25:00Z",
-      "excerpt": "\"Chisel away at these songs\". Nintendo Music has added a lot of albums in 2026, but it's not done just yet.",
-      "also": [],
-      "shelf": [],
-      "game": "Here's Every Song Included",
-      "trailer": null
-    },
-    {
-      "headline": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month",
-      "url": "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T03:05:00Z",
-      "excerpt": "New Battle Arena features, The Wrangler's Cauldron & more. Earlier this month, Square Enix rolled out its monster battler, Dragon Quest Monsters: The Withered World .",
-      "also": [],
-      "shelf": [],
-      "game": "Dragon Quest Monsters: The Withered World",
-      "trailer": {
-        "id": "m0hT9j_tJO8",
-        "title": "DRAGON QUEST Monsters: The Withered World – Launch Trailer – Nintendo Switch 2",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=m0hT9j_tJO8"
-      }
-    },
-    {
-      "headline": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
-      "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T02:00:00Z",
-      "excerpt": "\"Earlier key art was used as a placeholder\". Yesterday, Capcom's website confirmed Mega Man: Dual Override would be a Game-Key Card release for the Switch 2.",
-      "also": [],
-      "shelf": [],
-      "game": "Dual Override Switch 2",
-      "trailer": null
-    },
-    {
-      "headline": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
-      "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T01:30:00Z",
-      "excerpt": "\"Of course, the roster is a question for Nintendo\". If we get another Smash Bros. anytime soon, one third-party character request you'll likely hear people calling for is the limbless hero Rayman .",
-      "also": [],
-      "shelf": [],
-      "game": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
+      "game": "IO Interactive CEO",
       "trailer": null
     }
   ]
