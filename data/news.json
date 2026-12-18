@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T13:36:25Z",
+  "generated": "2026-12-18T13:37:28Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -50,17 +50,6 @@
       "trailer": null
     },
     {
-      "headline": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-      "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T13:27:06Z",
-      "excerpt": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game.",
-      "also": [],
-      "shelf": [],
-      "game": "Nexus Mods Has A Message For GTA 6",
-      "trailer": null
-    },
-    {
       "headline": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
       "outlet": "Nintendo Life",
@@ -75,10 +64,10 @@
       "shelf": [],
       "game": "Rayman Legends Retold",
       "trailer": {
-        "id": "EYS6GF-AcdU",
-        "title": "Rayman Legends Retold - Trailer de Aclamação | Ubisoft Brasil",
-        "channel": "Ubisoft Brasil",
-        "url": "https://www.youtube.com/watch?v=EYS6GF-AcdU"
+        "id": "BMMjk0lLbKs",
+        "title": "Rayman Legends Retold - Launch Trailer",
+        "channel": "Ubisoft",
+        "url": "https://www.youtube.com/watch?v=BMMjk0lLbKs"
       }
     },
     {
@@ -204,10 +193,10 @@
       "shelf": [],
       "game": "Onimusha: Way Of The Sword",
       "trailer": {
-        "id": "Gbmd6YFm5oU",
-        "title": "Onimusha: Way of the Sword - Launch Trailer",
-        "channel": "Capcom USA",
-        "url": "https://www.youtube.com/watch?v=Gbmd6YFm5oU"
+        "id": "pfMJY5qOVPg",
+        "title": "Onimusha: Way of the Sword - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=pfMJY5qOVPg"
       }
     },
     {
@@ -262,8 +251,13 @@
       "excerpt": "Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves.",
       "also": [],
       "shelf": [],
-      "game": "2026's Best Games",
-      "trailer": null
+      "game": "Ace Combat 8",
+      "trailer": {
+        "id": "tEO21W0CWaA",
+        "title": "ACE COMBAT 8 - Announcement Trailer | PlayStation Spain",
+        "channel": "PlayStation España",
+        "url": "https://www.youtube.com/watch?v=tEO21W0CWaA"
+      }
     },
     {
       "headline": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
@@ -398,6 +392,17 @@
       "also": [],
       "shelf": [],
       "game": "PS5's Massive 2027",
+      "trailer": null
+    },
+    {
+      "headline": "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
+      "url": "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers",
+      "outlet": "IGN",
+      "published": "2026-12-18T00:45:00Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "Christmas",
       "trailer": null
     }
   ]
