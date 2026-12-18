@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-18T13:29:30Z",
+  "generated": "2026-12-18T13:30:54Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content",
+      "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
+      "outlet": "Push Square",
+      "published": "2026-12-18T13:30:00Z",
+      "excerpt": "As it focuses on more natural exploration. It seems CD Projekt Red is placing a considerable focus on The Witcher 4's optional content and also how you discover those quests and activities, according to new quotes from development leads at the studio.",
+      "also": [
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content"
+        },
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series"
+        }
+      ],
+      "shelf": [],
+      "game": "Witcher 4",
+      "trailer": {
+        "id": "-98iY1V__Dk",
+        "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
+      }
+    },
     {
       "headline": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
@@ -82,10 +107,10 @@
       "shelf": [],
       "game": "Grand Theft Auto 6",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "Qqzj-j4qk0E",
+        "title": "Grand Theft Auto VI - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=Qqzj-j4qk0E"
       }
     },
     {
@@ -351,12 +376,7 @@
       "also": [],
       "shelf": [],
       "game": "Christmas",
-      "trailer": {
-        "id": "mZILRPjsaew",
-        "title": "A Christmas Story Christmas – Official Trailer",
-        "channel": "Warner Bros.",
-        "url": "https://www.youtube.com/watch?v=mZILRPjsaew"
-      }
+      "trailer": null
     },
     {
       "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
@@ -379,22 +399,6 @@
       "shelf": [],
       "game": "December",
       "trailer": null
-    },
-    {
-      "headline": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
-      "url": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
-      "outlet": "IGN",
-      "published": "2026-12-17T22:14:34Z",
-      "excerpt": "Rockstar Games is officially teaming up with Sideshow for a mysterious new line of GTA 6 collectibles.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
     }
   ]
 }
