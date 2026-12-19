@@ -1,7 +1,92 @@
 {
-  "generated": "2026-12-18T19:56:04Z",
+  "generated": "2026-12-19T00:47:08Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Talking Point: What Are You Playing This Weekend? - Issue 663",
+      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
+      "outlet": "Push Square",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": "Like the white winged dove. It’s the last WAYP before Xmas, so let’s make this a very special issue.",
+      "also": [],
+      "shelf": [],
+      "game": "Talking Point",
+      "trailer": null
+    },
+    {
+      "headline": "How to Play the Grand Theft Auto Games in Order",
+      "url": "https://www.ign.com/articles/gta-games-in-order",
+      "outlet": "IGN",
+      "published": "2026-12-18T21:19:00Z",
+      "excerpt": "How to navigate every GTA timeline.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
+      "url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+      "outlet": "IGN",
+      "published": "2026-12-18T21:17:48Z",
+      "excerpt": "Right after Vampire Survivors developer Poncle just celebrated the game's 5-year anniversary, it has suddenly released Vampire Party on Steam, and it's free as long as you grab it before December 20.",
+      "also": [
+        {
+          "outlet": "Polygon",
+          "url": "https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/"
+        },
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free"
+        }
+      ],
+      "shelf": [],
+      "game": "Vampire Survivors Developer Poncle Suddenly",
+      "trailer": null
+    },
+    {
+      "headline": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24)",
+      "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
+      "outlet": "Polygon",
+      "published": "2026-12-18T21:03:02Z",
+      "excerpt": "Check out the free games you can try out this week across all digital platforms.",
+      "also": [],
+      "shelf": [],
+      "game": "and Xbox Right Now (Dec. 18-24)",
+      "trailer": null
+    },
+    {
+      "headline": "Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
+      "url": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
+      "outlet": "IGN",
+      "published": "2026-12-18T20:13:26Z",
+      "excerpt": "Simu Liu says that Angelina Jolie was the first person to sit down with him at a Marvel dinner after he was revealed as Shang-Chi — and the topic of their introductory conversation centered on League of Legends, of all things.",
+      "also": [],
+      "shelf": [],
+      "game": "Legends",
+      "trailer": {
+        "id": "12-nyZLqvxo",
+        "title": "Legends - Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=12-nyZLqvxo"
+      }
+    },
+    {
+      "headline": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "outlet": "Eurogamer",
+      "published": "2026-12-18T20:01:20Z",
+      "excerpt": "Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about using AI for anything creative.",
+      "also": [],
+      "shelf": [],
+      "game": "BioShock co-creator Ken Levine reckons AI",
+      "trailer": null
+    },
     {
       "headline": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
       "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
@@ -25,26 +110,6 @@
       "trailer": null
     },
     {
-      "headline": "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
-      "url": "https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T18:52:05Z",
-      "excerpt": "Poncle has just surprise-dropped a free game on Steam, and fans only have a couple of days to claim it.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free"
-        },
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
       "headline": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
       "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
       "outlet": "Push Square",
@@ -61,15 +126,20 @@
       }
     },
     {
-      "headline": "Podcast: Our year in highlights plus, is 2028 too soon for PS6?",
-      "url": "https://www.videogameschronicle.com/blog/podcast/podcast-our-year-in-highlights-plus-is-2028-too-soon-for-ps6/",
-      "outlet": "VGC",
-      "published": "2026-12-18T18:18:34Z",
-      "excerpt": "Plus: What we thought of this month's big movie releases",
+      "headline": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
+      "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
+      "outlet": "GameSpot",
+      "published": "2026-12-18T18:03:44Z",
+      "excerpt": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through December 20.",
       "also": [],
       "shelf": [],
-      "game": null,
-      "trailer": null
+      "game": "Vampire Survivors",
+      "trailer": {
+        "id": "oG4Sx0HlX3o",
+        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
+      }
     },
     {
       "headline": "Without Kratos, God of War Laufey Is a Bold, Exciting Opportunity to Expand His Universe",
@@ -111,12 +181,7 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "jjjIVIHjjC8",
-        "title": "Jumanji: Open World - Final Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
-      }
+      "trailer": null
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
@@ -150,10 +215,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -183,27 +248,6 @@
       ],
       "game": null,
       "trailer": null
-    },
-    {
-      "headline": "GTA 6 Exploit Lets Players Register Tanks, Boats, and More",
-      "url": "https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T16:58:50Z",
-      "excerpt": "GTA 6 players have found an exploit that lets you register almost any vehicle, including tanks and boats.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit"
-        }
-      ],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
     },
     {
       "headline": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
@@ -269,15 +313,10 @@
       "also": [],
       "shelf": [],
       "game": "Ace Combat 8",
-      "trailer": {
-        "id": "tEO21W0CWaA",
-        "title": "ACE COMBAT 8 - Announcement Trailer | PlayStation Spain",
-        "channel": "PlayStation España",
-        "url": "https://www.youtube.com/watch?v=tEO21W0CWaA"
-      }
+      "trailer": null
     },
     {
-      "headline": "Doom Devs Tight-Lipped About Next Project, But Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
+      "headline": "Doom Devs Tight-Lipped About Next Project, but Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
       "url": "https://www.ign.com/articles/doom-devs-tight-lipped-about-next-project-but-say-theres-a-ton-of-stuff-we-could-still-do-in-doom-absolutely",
       "outlet": "IGN",
       "published": "2026-12-18T16:00:00Z",
@@ -327,10 +366,10 @@
       "shelf": [],
       "game": "The Witcher 4",
       "trailer": {
-        "id": "vRGB_gsDIdY",
-        "title": "The Witcher 4 - Cinematic Trailer 'The World on the Edge' in SPANISH | PlayStation Spain",
-        "channel": "PlayStation España",
-        "url": "https://www.youtube.com/watch?v=vRGB_gsDIdY"
+        "id": "-98iY1V__Dk",
+        "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
       }
     },
     {
@@ -369,50 +408,6 @@
       "also": [],
       "shelf": [],
       "game": "Calling All",
-      "trailer": null
-    },
-    {
-      "headline": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T15:15:00Z",
-      "excerpt": "It's been a busy one. 2026 has been an incredibly busy year for video games across the industry and, now in its second year, it feels like the Switch 2 has hit its stride.",
-      "also": [],
-      "shelf": [],
-      "game": "With 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Call of Duty: Modern Warfare 4 Is $30 Off for Final Day of Best Buy's Gaming Sale",
-      "url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-is-30-off-for-final-day-of-best-buys-gaming-sale",
-      "outlet": "IGN",
-      "published": "2026-12-18T15:07:52Z",
-      "excerpt": "Call of Duty: Modern Warfare 4 leads Best Buy's final day of its 12 Days of Gaming sale with a $30 discount, bringing it down to $40, but that's not all. Save big on The Last of Us Part I, Call of Duty: Black Ops 7, and more as well.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'",
-      "url": "https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is",
-      "outlet": "IGN",
-      "published": "2026-12-18T15:05:00Z",
-      "excerpt": "Ken Levine has been working on his next game, the \"narrative Lego\" first-person shooter/RPG Judas, for a long time now. It was officially announced in 2022, and I got to play it and interview him in early 2024.",
-      "also": [],
-      "shelf": [],
-      "game": "Judas Director Ken Levine on AI in Game Development: 'It",
-      "trailer": null
-    },
-    {
-      "headline": "Sony's Live Action Zelda Movie to Get First Trailer Before Xmas",
-      "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
-      "outlet": "Push Square",
-      "published": "2026-12-18T15:00:00Z",
-      "excerpt": "There will be Tears (of the Kingdom). Sony’s live action The Legend of Zelda movie will get its first full trailer before Christmas, as Nintendo has scheduled a livestream for 22nd December.",
-      "also": [],
-      "shelf": [],
-      "game": null,
       "trailer": null
     }
   ]
