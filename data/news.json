@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T01:05:58Z",
+  "generated": "2026-12-19T01:07:04Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -192,7 +192,12 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": null
+      "trailer": {
+        "id": "jjjIVIHjjC8",
+        "title": "Jumanji: Open World - Final Trailer | PlayStation",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
+      }
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
