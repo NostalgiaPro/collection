@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:49:53Z",
+  "generated": "2026-12-19T09:50:50Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -156,12 +156,12 @@
       "excerpt": "Simu Liu says that Angelina Jolie was the first person to sit down with him at a Marvel dinner after he was revealed as Shang-Chi — and the topic of their introductory conversation centered on League of Legends, of all things.",
       "also": [],
       "shelf": [],
-      "game": "Legends",
+      "game": "Simu Liu",
       "trailer": {
-        "id": "12-nyZLqvxo",
-        "title": "Legends - Trailer",
+        "id": "fXeRgJ9Q_nk",
+        "title": "Simulant - Exclusive Official Trailer (2023) Simu Liu, Sam Worthington, Robbie Amell",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=12-nyZLqvxo"
+        "url": "https://www.youtube.com/watch?v=fXeRgJ9Q_nk"
       }
     },
     {
@@ -207,10 +207,10 @@
       "shelf": [],
       "game": "Stranger Than Heaven",
       "trailer": {
-        "id": "FWZwa6CC_YA",
-        "title": "STRANGER THAN HEAVEN - Story Trailer Compilation",
-        "channel": "SEGA",
-        "url": "https://www.youtube.com/watch?v=FWZwa6CC_YA"
+        "id": "J5S7BiAR0Y4",
+        "title": "Stranger Than Heaven - Story Trailer | Summer Game Fest 2025",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=J5S7BiAR0Y4"
       }
     },
     {
@@ -269,12 +269,7 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "kAUZ1H2_fn8",
-        "title": "The Playroom VR | Gameplay trailer | PlayStation VR",
-        "channel": "PlayStation Europe",
-        "url": "https://www.youtube.com/watch?v=kAUZ1H2_fn8"
-      }
+      "trailer": null
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
@@ -297,10 +292,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
+        "id": "BSIytHG3-Xo",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
       }
     },
     {
