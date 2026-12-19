@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:34:27Z",
+  "generated": "2026-12-19T09:35:27Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -156,12 +156,12 @@
       "excerpt": "Simu Liu says that Angelina Jolie was the first person to sit down with him at a Marvel dinner after he was revealed as Shang-Chi — and the topic of their introductory conversation centered on League of Legends, of all things.",
       "also": [],
       "shelf": [],
-      "game": "Simu Liu",
+      "game": "Legends",
       "trailer": {
-        "id": "ivIqbkQJctU",
-        "title": "Bright: Samurai Soul - Official Trailer (2021) Simu Liu, Fred Mancuso",
+        "id": "12-nyZLqvxo",
+        "title": "Legends - Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=ivIqbkQJctU"
+        "url": "https://www.youtube.com/watch?v=12-nyZLqvxo"
       }
     },
     {
@@ -206,7 +206,12 @@
       "also": [],
       "shelf": [],
       "game": "Stranger Than Heaven",
-      "trailer": null
+      "trailer": {
+        "id": "J5S7BiAR0Y4",
+        "title": "Stranger Than Heaven - Story Trailer | Summer Game Fest 2025",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=J5S7BiAR0Y4"
+      }
     },
     {
       "headline": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
@@ -264,7 +269,12 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": null
+      "trailer": {
+        "id": "jjjIVIHjjC8",
+        "title": "Jumanji: Open World - Final Trailer | PlayStation",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
+      }
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
