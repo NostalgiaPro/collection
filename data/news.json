@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:43:40Z",
+  "generated": "2026-12-19T09:44:36Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -34,10 +34,10 @@
       "shelf": [],
       "game": "Modern Warfare 4",
       "trailer": {
-        "id": "WxgD4znGaKE",
-        "title": "Call of Duty: Modern Warfare 4 - Official Free Trial Trailer",
+        "id": "ACCEWVw8h3g",
+        "title": "Call of Duty: Modern Warfare 4 - Official PC Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=WxgD4znGaKE"
+        "url": "https://www.youtube.com/watch?v=ACCEWVw8h3g"
       }
     },
     {
@@ -158,10 +158,10 @@
       "shelf": [],
       "game": "Legends",
       "trailer": {
-        "id": "P3SSwmGAoi0",
-        "title": "GRID Legends - Official Reveal Trailer | PS5, PS4",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=P3SSwmGAoi0"
+        "id": "12-nyZLqvxo",
+        "title": "Legends - Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=12-nyZLqvxo"
       }
     },
     {
@@ -269,7 +269,12 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": null
+      "trailer": {
+        "id": "EeIM7goVfSA",
+        "title": "Injustice 3 - Official Announcement Trailer | PlayStation Spain",
+        "channel": "PlayStation España",
+        "url": "https://www.youtube.com/watch?v=EeIM7goVfSA"
+      }
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
