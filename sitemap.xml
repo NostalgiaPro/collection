@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/reviews.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -973,6 +973,14 @@
       <image:title>Gears of War: E-Day</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-72-donkey-kong-bananza.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/72-donkey-kong-bananza.webp</image:loc>
+      <image:title>Donkey Kong Bananza</image:title>
+    </image:image>
+  </url>
   <!-- /review pages -->
   <url>
     <loc>https://thenostalgiapro.com/best/</loc>
@@ -1085,7 +1093,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/nintendo-switch-2.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/nintendo-switch.html</loc>
@@ -1157,7 +1165,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/games/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <!-- end game pages -->
 </urlset>
