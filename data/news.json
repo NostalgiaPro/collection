@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-19T00:59:22Z",
+  "generated": "2026-12-19T01:00:23Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
+      "url": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/",
+      "outlet": "Polygon",
+      "published": "2026-12-19T01:00:17Z",
+      "excerpt": "A cozy Christmas train simulator by Dovetail Games is free to claim before Jan. 4, 2027, the same day the Steam Winter Sale ends.",
+      "also": [],
+      "shelf": [],
+      "game": "Free Before 2027",
+      "trailer": null
+    },
     {
       "headline": "Talking Point: What Are You Playing This Weekend? - Issue 663",
       "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
@@ -70,10 +81,10 @@
       "shelf": [],
       "game": "Simu Liu",
       "trailer": {
-        "id": "ivIqbkQJctU",
-        "title": "Bright: Samurai Soul - Official Trailer (2021) Simu Liu, Fred Mancuso",
+        "id": "nPjz6LoiQQo",
+        "title": "Shang-Chi and the Legend of the Ten Rings - Official Teaser Trailer (2021) Simu Liu, Awkwafina",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=ivIqbkQJctU"
+        "url": "https://www.youtube.com/watch?v=nPjz6LoiQQo"
       }
     },
     {
@@ -181,7 +192,12 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": null
+      "trailer": {
+        "id": "jjjIVIHjjC8",
+        "title": "Jumanji: Open World - Final Trailer | PlayStation",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
+      }
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
@@ -230,23 +246,6 @@
       "also": [],
       "shelf": [],
       "game": "The Best Co-Op Games Of 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Sonic the Hedgehog was the secret ingredient behind 2026’s wildest arcade game",
-      "url": "https://www.polygon.com/denshattack-concept-art/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T17:00:18Z",
-      "excerpt": "Denshattack 2 isn't around the corner, but its art is a reminder to the creators while they'll work on it forever.",
-      "also": [],
-      "shelf": [
-        {
-          "title": "Sonic the Hedgehog",
-          "system": "Sega Genesis",
-          "href": "/game/sonic-the-hedgehog-sega-genesis.html"
-        }
-      ],
-      "game": null,
       "trailer": null
     },
     {
