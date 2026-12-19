@@ -1,7 +1,88 @@
 {
-  "generated": "2026-12-19T01:10:16Z",
+  "generated": "2026-12-19T09:30:07Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+      "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-19T05:45:00Z",
+      "excerpt": "Inspired by titles like Crash Bash and Poy Poy. Poncle, the developer behind the hit title Vampire Survivors (and the more recent release Vampire Crawlers ) has this week surprised fans with the release of the four-player \"couch party\" title, Vampire Party .",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
+      "url": "https://www.polygon.com/forgotten-ps-vita-games/",
+      "outlet": "Polygon",
+      "published": "2026-12-19T04:00:17Z",
+      "excerpt": "These portable classics are as underrated as the system",
+      "also": [],
+      "shelf": [],
+      "game": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
+      "trailer": null
+    },
+    {
+      "headline": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-19T02:55:00Z",
+      "excerpt": "Try campaign, multiplayer and DMZ. If you haven't already tried out Call of Duty: Modern Warfare 4 on the Switch 2, Activision has now launched a free trial period from now until 21st December 2026 .",
+      "also": [],
+      "shelf": [],
+      "game": "Modern Warfare 4",
+      "trailer": {
+        "id": "WxgD4znGaKE",
+        "title": "Call of Duty: Modern Warfare 4 - Official Free Trial Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=WxgD4znGaKE"
+      }
+    },
+    {
+      "headline": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+      "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "outlet": "IGN",
+      "published": "2026-12-19T02:25:34Z",
+      "excerpt": "Xbox and Skydance are working together to make a Halo movie and Warcraft TV show.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Professor Layton and the New World of Steam Review",
+      "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
+      "outlet": "IGN",
+      "published": "2026-12-19T01:15:26Z",
+      "excerpt": "A brain teasing revival that's enjoyable, but doesn’t quite live up to its legacy.",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes"
+        }
+      ],
+      "shelf": [],
+      "game": "Professor Layton and the New World of",
+      "trailer": {
+        "id": "mSVlO801eEc",
+        "title": "Professor Layton and the New World of Steam – Reveal trailer (Nintendo Switch)",
+        "channel": "Nintendo UK",
+        "url": "https://www.youtube.com/watch?v=mSVlO801eEc"
+      }
+    },
+    {
+      "headline": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-19T01:05:00Z",
+      "excerpt": "Celebrating 40 years of adventure. The legendary JRPG series Final Fantasy is celebrating its 40th anniversary this week, and to celebrate this, Japanese clothing maker Uniqlo has revealed a new themed collection.",
+      "also": [],
+      "shelf": [],
+      "game": "Final Fantasy 40th Anniversary Uniqlo Range",
+      "trailer": null
+    },
     {
       "headline": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
       "url": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/",
@@ -47,10 +128,6 @@
       "published": "2026-12-18T21:17:48Z",
       "excerpt": "Right after Vampire Survivors developer Poncle just celebrated the game's 5-year anniversary, it has suddenly released Vampire Party on Steam, and it's free as long as you grab it before December 20.",
       "also": [
-        {
-          "outlet": "Polygon",
-          "url": "https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/"
-        },
         {
           "outlet": "Eurogamer",
           "url": "https://www.eurogamer.net/vampire-survivors-party-game-free"
@@ -130,10 +207,10 @@
       "shelf": [],
       "game": "Stranger Than Heaven",
       "trailer": {
-        "id": "FWZwa6CC_YA",
-        "title": "STRANGER THAN HEAVEN - Story Trailer Compilation",
-        "channel": "SEGA",
-        "url": "https://www.youtube.com/watch?v=FWZwa6CC_YA"
+        "id": "mVQcC5_rvEA",
+        "title": "Stranger Than Heaven - Gameplay Trailer | Xbox Partner Preview Showcase 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=mVQcC5_rvEA"
       }
     },
     {
@@ -296,12 +373,7 @@
       "also": [],
       "shelf": [],
       "game": "Ace Combat 8",
-      "trailer": {
-        "id": "tEO21W0CWaA",
-        "title": "ACE COMBAT 8 - Announcement Trailer | PlayStation Spain",
-        "channel": "PlayStation España",
-        "url": "https://www.youtube.com/watch?v=tEO21W0CWaA"
-      }
+      "trailer": null
     },
     {
       "headline": "Doom Devs Tight-Lipped About Next Project, but Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
@@ -312,101 +384,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-      "outlet": "Eurogamer",
-      "published": "2026-12-18T15:56:50Z",
-      "excerpt": "Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET.",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
-        },
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/"
-        },
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/"
-        }
-      ],
-      "shelf": [
-        {
-          "title": "Legend of Zelda",
-          "system": "NES",
-          "href": "/game/legend-of-zelda-nes.html"
-        }
-      ],
-      "game": "We're finally",
-      "trailer": null
-    },
-    {
-      "headline": "Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
-      "url": "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
-      "outlet": "IGN",
-      "published": "2026-12-18T15:51:35Z",
-      "excerpt": "The concept of Witcher schools has been expanded on with each new game in CD Projekt Red’s RPG series. Book author Andrzej Sapkowski went on record to say he doesn’t recognize schools as canonical to his novels, but The Witcher 4 will build on the idea regardless.",
-      "also": [],
-      "shelf": [],
-      "game": "The Witcher 4",
-      "trailer": {
-        "id": "-98iY1V__Dk",
-        "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
-      }
-    },
-    {
-      "headline": "James Bond And Lara Croft In The Same Game? Never Say Never, IO Says",
-      "url": "https://www.gamespot.com/articles/james-bond-and-lara-croft-in-the-same-game-never-say-never-io-says/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T15:33:28Z",
-      "excerpt": "Amazon plays a major role in developing the Tomb Raider and James Bond IPs, and if the stars ever aligned, those pop-culture icons could cross paths. In a new interview, IO Interactive CEO Hakan Abrak ( 007 First Light ) said Amazon could pave the way for Bond to meet Croft.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/it-could-be-cool-io-interactive-ceo-isnt-ruling-out-a-crossover-between-lara-croft-and-james-bond"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Talking Point: How Much Time Have You Spent Gaming On Xbox Consoles This Year?",
-      "url": "https://www.purexbox.com/news/2026/12/talking-point-how-much-time-have-you-spent-gaming-on-xbox-consoles-this-year",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-18T15:33:00Z",
-      "excerpt": "Compared to other platforms? We've been spoiled for choice in where we play our games, especially on Xbox.",
-      "also": [],
-      "shelf": [],
-      "game": "Talking Point: How Much Time",
-      "trailer": null
-    },
-    {
-      "headline": "Calling All Beat 'Em Up Fans! Toxic Crusaders Looks Like a Fun Time on PS5",
-      "url": "https://www.pushsquare.com/news/2026/12/calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun-time-on-ps5",
-      "outlet": "Push Square",
-      "published": "2026-12-18T15:30:00Z",
-      "excerpt": "Finally coming on 1st April. Fans of classic 90s beat-’em-ups won’t feel like an April Fool if they pick up Toxic Crusaders for the PS5 or PS4 on 1st April.",
-      "also": [],
-      "shelf": [],
-      "game": "Calling All",
-      "trailer": null
-    },
-    {
-      "headline": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T15:15:00Z",
-      "excerpt": "It's been a busy one. 2026 has been an incredibly busy year for video games across the industry and, now in its second year, it feels like the Switch 2 has hit its stride.",
-      "also": [],
-      "shelf": [],
-      "game": "With 2026",
       "trailer": null
     }
   ]
