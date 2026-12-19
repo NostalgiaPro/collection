@@ -1,7 +1,56 @@
 {
-  "generated": "2026-12-19T17:13:55Z",
+  "generated": "2026-12-19T19:53:26Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Megabonk Creator Finally Reveals Their Secret Identity",
+      "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+      "outlet": "Polygon",
+      "published": "2026-12-19T19:41:29Z",
+      "excerpt": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
+      "also": [
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+        }
+      ],
+      "shelf": [],
+      "game": "Megabonk Creator Finally",
+      "trailer": null
+    },
+    {
+      "headline": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
+      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+      "outlet": "Push Square",
+      "published": "2026-12-19T18:30:00Z",
+      "excerpt": "Accusations of user info being leaked or sold. We’ve known all year that PlayStation has a huge problem with social engineering , but I think this issue gets bleaker as more information comes to light.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
+      "url": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
+      "outlet": "IGN",
+      "published": "2026-12-19T18:00:00Z",
+      "excerpt": "Resident Evil Veronica has the chance to turn one of the series' most flawed games into the stone-cold classic it deserves to be.",
+      "also": [],
+      "shelf": [],
+      "game": "Resident Evil Veronica Is Capcom",
+      "trailer": null
+    },
+    {
+      "headline": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
+      "outlet": "Push Square",
+      "published": "2026-12-19T18:00:00Z",
+      "excerpt": "No Kratos? No problem.",
+      "also": [],
+      "shelf": [],
+      "game": "PS5's Most Pre-Ordered 2027 Games",
+      "trailer": null
+    },
     {
       "headline": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
       "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
@@ -184,17 +233,6 @@
       "trailer": null
     },
     {
-      "headline": "The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch",
-      "url": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T13:00:17Z",
-      "excerpt": "If you miss characters from the Star Wars sequel trilogy, like Rey, Kylo, and others, 'Legacy of Skywalker' is just the treat you’re looking for.",
-      "also": [],
-      "shelf": [],
-      "game": "but There’s a Catch",
-      "trailer": null
-    },
-    {
       "headline": "These Nine Games Are Coming To Xbox Next Week (December 21-25)",
       "url": "https://www.purexbox.com/news/2026/12/these-nine-games-are-coming-to-xbox-next-week-december-21-25",
       "outlet": "Pure Xbox",
@@ -352,44 +390,6 @@
       "shelf": [],
       "game": "BioShock co-creator Ken Levine reckons AI",
       "trailer": null
-    },
-    {
-      "headline": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
-      "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T19:07:55Z",
-      "excerpt": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears. In a statement , the studio said it is currently prototyping multiple games in different genres, and they are \"much smaller than anything\" the studio has made before.",
-      "also": [],
-      "shelf": [],
-      "game": "And They Won’t Be Live-Service",
-      "trailer": null
-    },
-    {
-      "headline": "200+ Xbox Games Are Reduced By 90-95% In The Xbox Countdown Sale 2026",
-      "url": "https://www.purexbox.com/news/2026/12/200plus-xbox-games-are-reduced-by-90-95percent-in-the-xbox-countdown-sale-2026",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-18T19:00:00Z",
-      "excerpt": "MASSIVE discounts for great games! Looking for some cheap Xbox games as we round off December 2026?",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
-      "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
-      "outlet": "Push Square",
-      "published": "2026-12-18T18:45:00Z",
-      "excerpt": "A tough 24 hours. Stranger Than Heaven’s PS5 demo, released earlier this week alongside Snoop Dogg and Ado’s anticipated song , has received an extremely mixed reception.",
-      "also": [],
-      "shelf": [],
-      "game": "Stranger Than Heaven",
-      "trailer": {
-        "id": "FWZwa6CC_YA",
-        "title": "STRANGER THAN HEAVEN - Story Trailer Compilation",
-        "channel": "SEGA",
-        "url": "https://www.youtube.com/watch?v=FWZwa6CC_YA"
-      }
     }
   ]
 }
