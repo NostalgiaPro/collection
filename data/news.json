@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:36:41Z",
+  "generated": "2026-12-19T09:37:43Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -206,12 +206,7 @@
       "also": [],
       "shelf": [],
       "game": "Stranger Than Heaven",
-      "trailer": {
-        "id": "FWZwa6CC_YA",
-        "title": "STRANGER THAN HEAVEN - Story Trailer Compilation",
-        "channel": "SEGA",
-        "url": "https://www.youtube.com/watch?v=FWZwa6CC_YA"
-      }
+      "trailer": null
     },
     {
       "headline": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
@@ -269,7 +264,12 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": null
+      "trailer": {
+        "id": "jjjIVIHjjC8",
+        "title": "Jumanji: Open World - Final Trailer | PlayStation",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
+      }
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
@@ -292,10 +292,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
