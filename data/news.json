@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:49:28Z",
+  "generated": "2026-12-19T00:50:20Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -68,12 +68,12 @@
       "excerpt": "Simu Liu says that Angelina Jolie was the first person to sit down with him at a Marvel dinner after he was revealed as Shang-Chi — and the topic of their introductory conversation centered on League of Legends, of all things.",
       "also": [],
       "shelf": [],
-      "game": "Simu Liu",
+      "game": "Legends",
       "trailer": {
-        "id": "ivIqbkQJctU",
-        "title": "Bright: Samurai Soul - Official Trailer (2021) Simu Liu, Fred Mancuso",
+        "id": "12-nyZLqvxo",
+        "title": "Legends - Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=ivIqbkQJctU"
+        "url": "https://www.youtube.com/watch?v=12-nyZLqvxo"
       }
     },
     {
@@ -181,12 +181,7 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "jjjIVIHjjC8",
-        "title": "Jumanji: Open World - Final Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
-      }
+      "trailer": null
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
