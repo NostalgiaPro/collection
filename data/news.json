@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T01:02:43Z",
+  "generated": "2026-12-19T01:03:44Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -192,12 +192,7 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "jjjIVIHjjC8",
-        "title": "Jumanji: Open World - Final Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
-      }
+      "trailer": null
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
@@ -208,17 +203,6 @@
       "also": [],
       "shelf": [],
       "game": "Peak Welcomes Smoother Switch 2 Gameplay In",
-      "trailer": null
-    },
-    {
-      "headline": "Everything We Know About the PS6, Sony’s Next-Gen Console",
-      "url": "https://www.polygon.com/ps6-playstation-6-release-date-price/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T17:22:43Z",
-      "excerpt": "A rundown of everything announced, reported, leaked, and rumored about PlayStation 6, including release date, price, and specs",
-      "also": [],
-      "shelf": [],
-      "game": null,
       "trailer": null
     },
     {
@@ -412,6 +396,17 @@
       "also": [],
       "shelf": [],
       "game": "Calling All",
+      "trailer": null
+    },
+    {
+      "headline": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-18T15:15:00Z",
+      "excerpt": "It's been a busy one. 2026 has been an incredibly busy year for video games across the industry and, now in its second year, it feels like the Switch 2 has hit its stride.",
+      "also": [],
+      "shelf": [],
+      "game": "With 2026",
       "trailer": null
     }
   ]
