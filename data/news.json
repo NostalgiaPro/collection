@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-19T19:53:26Z",
+  "generated": "2026-12-19T21:33:25Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
+      "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
+      "outlet": "Push Square",
+      "published": "2026-12-19T21:00:00Z",
+      "excerpt": "You won't Adam & Eve it. A prominent Pro Evolution Soccer kit creator is taking a break from football shirts to re-texture a modded version of Team Soho’s The Getaway – and it looks great.",
+      "also": [],
+      "shelf": [],
+      "game": "This Modded Version of PS2's The Getaway",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat",
+      "url": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
+      "outlet": "Push Square",
+      "published": "2026-12-19T20:00:00Z",
+      "excerpt": "Thor winner. Platinum Trophy #41: God of War Ragnarok Date Earned: 21st November 2022 Read the full article on pushsquare.com",
+      "also": [],
+      "shelf": [],
+      "game": "Going Platinum: God of War Ragnarok",
+      "trailer": null
+    },
     {
       "headline": "Megabonk Creator Finally Reveals Their Secret Identity",
       "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
@@ -362,33 +384,6 @@
       ],
       "shelf": [],
       "game": "Vampire Survivors Developer Poncle Suddenly",
-      "trailer": null
-    },
-    {
-      "headline": "Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
-      "url": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
-      "outlet": "IGN",
-      "published": "2026-12-18T20:13:26Z",
-      "excerpt": "Simu Liu says that Angelina Jolie was the first person to sit down with him at a Marvel dinner after he was revealed as Shang-Chi — and the topic of their introductory conversation centered on League of Legends, of all things.",
-      "also": [],
-      "shelf": [],
-      "game": "Legends",
-      "trailer": {
-        "id": "12-nyZLqvxo",
-        "title": "Legends - Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=12-nyZLqvxo"
-      }
-    },
-    {
-      "headline": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
-      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-      "outlet": "Eurogamer",
-      "published": "2026-12-18T20:01:20Z",
-      "excerpt": "Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about using AI for anything creative.",
-      "also": [],
-      "shelf": [],
-      "game": "BioShock co-creator Ken Levine reckons AI",
       "trailer": null
     }
   ]
