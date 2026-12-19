@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:30:07Z",
+  "generated": "2026-12-19T09:31:20Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -206,12 +206,7 @@
       "also": [],
       "shelf": [],
       "game": "Stranger Than Heaven",
-      "trailer": {
-        "id": "mVQcC5_rvEA",
-        "title": "Stranger Than Heaven - Gameplay Trailer | Xbox Partner Preview Showcase 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=mVQcC5_rvEA"
-      }
+      "trailer": null
     },
     {
       "headline": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
