@@ -1,7 +1,261 @@
 {
-  "generated": "2026-12-19T09:51:47Z",
+  "generated": "2026-12-19T17:13:55Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "outlet": "Eurogamer",
+      "published": "2026-12-19T16:31:10Z",
+      "excerpt": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards .",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
+      "url": "https://www.polygon.com/indie-release-date-gta-6-murals/",
+      "outlet": "Polygon",
+      "published": "2026-12-19T16:00:17Z",
+      "excerpt": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
+      "also": [],
+      "shelf": [],
+      "game": "Picking a Game Release Date",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
+      "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-19T16:00:00Z",
+      "excerpt": "He showed me a thing or three. If you’ve played Xenoblade Chronicles 2 , you probably remember its most famous scene.",
+      "also": [],
+      "shelf": [],
+      "game": "To Rex From Xenoblade Chronicles 2",
+      "trailer": null
+    },
+    {
+      "headline": "Poll: It's Time To Vote For The Pure Xbox Game Of The Year!",
+      "url": "https://www.purexbox.com/features/poll-its-time-to-vote-for-the-pure-xbox-game-of-the-year",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-19T16:00:00Z",
+      "excerpt": "Get 'em in! It's that time of year again!",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+      "outlet": "Eurogamer",
+      "published": "2026-12-19T15:20:50Z",
+      "excerpt": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December.",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2"
+        }
+      ],
+      "shelf": [],
+      "game": "Call of Duty: Modern Warfare 4",
+      "trailer": {
+        "id": "A1rhKIdDTto",
+        "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation Asia",
+        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
+      }
+    },
+    {
+      "headline": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
+      "url": "https://www.ign.com/articles/best-deals-for-december-19-2026",
+      "outlet": "IGN",
+      "published": "2026-12-19T15:17:14Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "trailer": {
+        "id": "T4Eh0M-Sh_g",
+        "title": "The Legend of Zelda: Ocarina of Time – Launch Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=T4Eh0M-Sh_g"
+      }
+    },
+    {
+      "headline": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
+      "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
+      "outlet": "Polygon",
+      "published": "2026-12-19T15:13:19Z",
+      "excerpt": "The Culling Game Part 2 will air in Oct.",
+      "also": [],
+      "shelf": [],
+      "game": "Jujutsu Kaisen Season 4",
+      "trailer": null
+    },
+    {
+      "headline": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
+      "url": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+      "outlet": "IGN",
+      "published": "2026-12-19T15:05:00Z",
+      "excerpt": "BioShock creator Ken Levine has been working on his next project, the \"narrative Lego\" first-person shooter and BioShock spiritual successor Judas, for a while now.",
+      "also": [],
+      "shelf": [],
+      "game": "BioShock Creator Ken Levine Not Involved With Remake: \"You",
+      "trailer": null
+    },
+    {
+      "headline": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
+      "url": "https://www.polygon.com/crimson-desert-sequel-future/",
+      "outlet": "Polygon",
+      "published": "2026-12-19T15:00:17Z",
+      "excerpt": "While Pearl Abyss isn't ready to announce Crimson Desert 2, expect more updates in 2027 and potential spinoffs",
+      "also": [],
+      "shelf": [],
+      "game": "Crimson Desert Franchise",
+      "trailer": null
+    },
+    {
+      "headline": "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance",
+      "url": "https://www.polygon.com/halo-movie-warcraft-show/",
+      "outlet": "Polygon",
+      "published": "2026-12-19T14:39:15Z",
+      "excerpt": "Xbox forays into TV and film with new adaptations of two of its biggest franchises",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox"
+        },
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
+        },
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
+      "url": "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
+      "outlet": "IGN",
+      "published": "2026-12-19T14:30:00Z",
+      "excerpt": "Stepping into a numbered sequel for what is widely considered the best game in that style is a tall order, but I got to sit down and watch Until Dawn 2’s cast play through a section of the game live at an event after The Game Awards, and based on that, it seems like new series…",
+      "also": [],
+      "shelf": [],
+      "game": "Until Dawn 2",
+      "trailer": {
+        "id": "FxiJooWolt4",
+        "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
+      }
+    },
+    {
+      "headline": "Guide: Xbox Game Pass In 2027: The Full List Of Everything Announced So Far",
+      "url": "https://www.purexbox.com/guides/xbox-game-pass-in-2027-the-full-list-of-everything-announced-so-far",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-19T14:30:00Z",
+      "excerpt": "The complete list of all games. Xbox Game Pass is already starting to fill up for 2027, and if you're looking for a list of everything coming to Game Pass in 2027 , you've come to the right place!",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-19T14:00:00Z",
+      "excerpt": "Update 1.1.1 arrives next month. RuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wanted it to be at launch , it has slowly updated this version.",
+      "also": [],
+      "shelf": [],
+      "game": "RuneScape: Dragonwilds Switch 2 Performance",
+      "trailer": null
+    },
+    {
+      "headline": "The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch",
+      "url": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/",
+      "outlet": "Polygon",
+      "published": "2026-12-19T13:00:17Z",
+      "excerpt": "If you miss characters from the Star Wars sequel trilogy, like Rey, Kylo, and others, 'Legacy of Skywalker' is just the treat you’re looking for.",
+      "also": [],
+      "shelf": [],
+      "game": "but There’s a Catch",
+      "trailer": null
+    },
+    {
+      "headline": "These Nine Games Are Coming To Xbox Next Week (December 21-25)",
+      "url": "https://www.purexbox.com/news/2026/12/these-nine-games-are-coming-to-xbox-next-week-december-21-25",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-19T13:00:00Z",
+      "excerpt": "Titles bold enough to release during the Christmas period. Welcome to your Xbox games roundup for December 21-25 !",
+      "also": [
+        {
+          "outlet": "Push Square",
+          "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december"
+        }
+      ],
+      "shelf": [],
+      "game": "December 21",
+      "trailer": null
+    },
+    {
+      "headline": "An Outlast movie is once again in the works",
+      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+      "outlet": "Eurogamer",
+      "published": "2026-12-19T12:05:00Z",
+      "excerpt": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script.",
+      "also": [],
+      "shelf": [],
+      "game": "Outlast movie",
+      "trailer": null
+    },
+    {
+      "headline": "Talking Point: What Are You Playing This Weekend? (December 19-20)",
+      "url": "https://www.purexbox.com/features/talking-point-what-are-you-playing-this-weekend-december-19-20",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-19T12:00:00Z",
+      "excerpt": "Catching up on your backlog? Welcome to the weekend!",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
+        },
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december"
+        },
+        {
+          "outlet": "Push Square",
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663"
+        }
+      ],
+      "shelf": [],
+      "game": "Talking Point",
+      "trailer": null
+    },
+    {
+      "headline": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "outlet": "Eurogamer",
+      "published": "2026-12-19T11:33:50Z",
+      "excerpt": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
     {
       "headline": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
       "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
@@ -14,55 +268,12 @@
       "trailer": null
     },
     {
-      "headline": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
-      "url": "https://www.polygon.com/forgotten-ps-vita-games/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T04:00:17Z",
-      "excerpt": "These portable classics are as underrated as the system",
-      "also": [],
-      "shelf": [],
-      "game": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
-      "trailer": null
-    },
-    {
-      "headline": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-19T02:55:00Z",
-      "excerpt": "Try campaign, multiplayer and DMZ. If you haven't already tried out Call of Duty: Modern Warfare 4 on the Switch 2, Activision has now launched a free trial period from now until 21st December 2026 .",
-      "also": [],
-      "shelf": [],
-      "game": "Modern Warfare 4",
-      "trailer": {
-        "id": "WxgD4znGaKE",
-        "title": "Call of Duty: Modern Warfare 4 - Official Free Trial Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=WxgD4znGaKE"
-      }
-    },
-    {
-      "headline": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
-      "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-      "outlet": "IGN",
-      "published": "2026-12-19T02:25:34Z",
-      "excerpt": "Xbox and Skydance are working together to make a Halo movie and Warcraft TV show.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
       "headline": "Professor Layton and the New World of Steam Review",
       "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
       "outlet": "IGN",
       "published": "2026-12-19T01:15:26Z",
       "excerpt": "A brain teasing revival that's enjoyable, but doesn’t quite live up to its legacy.",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes"
-        }
-      ],
+      "also": [],
       "shelf": [],
       "game": "Professor Layton and the New World of",
       "trailer": {
@@ -77,32 +288,10 @@
       "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
       "outlet": "Nintendo Life",
       "published": "2026-12-19T01:05:00Z",
-      "excerpt": "Celebrating 40 years of adventure. The legendary JRPG series Final Fantasy is celebrating its 40th anniversary this week, and to celebrate this, Japanese clothing maker Uniqlo has revealed a new themed collection.",
+      "excerpt": "Celebrating 40 years of adventure. The legendary JRPG series Final Fantasy is celebrating its 40th anniversary next year in 2027, and to celebrate this, Japanese clothing maker Uniqlo has revealed a new themed collection.",
       "also": [],
       "shelf": [],
       "game": "Final Fantasy 40th Anniversary Uniqlo Range",
-      "trailer": null
-    },
-    {
-      "headline": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
-      "url": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T01:00:17Z",
-      "excerpt": "A cozy Christmas train simulator by Dovetail Games is free to claim before Jan. 4, 2027, the same day the Steam Winter Sale ends.",
-      "also": [],
-      "shelf": [],
-      "game": "Free Before 2027",
-      "trailer": null
-    },
-    {
-      "headline": "Talking Point: What Are You Playing This Weekend? - Issue 663",
-      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
-      "outlet": "Push Square",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": "Like the white winged dove. It’s the last WAYP before Xmas, so let’s make this a very special issue.",
-      "also": [],
-      "shelf": [],
-      "game": "Talking Point",
       "trailer": null
     },
     {
@@ -135,17 +324,6 @@
       ],
       "shelf": [],
       "game": "Vampire Survivors Developer Poncle Suddenly",
-      "trailer": null
-    },
-    {
-      "headline": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24)",
-      "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
-      "outlet": "Polygon",
-      "published": "2026-12-18T21:03:02Z",
-      "excerpt": "Check out the free games you can try out this week across all digital platforms.",
-      "also": [],
-      "shelf": [],
-      "game": "and Xbox Right Now (Dec. 18-24)",
       "trailer": null
     },
     {
@@ -212,179 +390,6 @@
         "channel": "SEGA",
         "url": "https://www.youtube.com/watch?v=FWZwa6CC_YA"
       }
-    },
-    {
-      "headline": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
-      "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T18:03:44Z",
-      "excerpt": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through December 20.",
-      "also": [],
-      "shelf": [],
-      "game": "Vampire Survivors",
-      "trailer": {
-        "id": "oG4Sx0HlX3o",
-        "title": "Vampire Survivors - Launch Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=oG4Sx0HlX3o"
-      }
-    },
-    {
-      "headline": "Without Kratos, God of War Laufey Is a Bold, Exciting Opportunity to Expand His Universe",
-      "url": "https://www.ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
-      "outlet": "IGN",
-      "published": "2026-12-18T18:00:00Z",
-      "excerpt": "The God of War universe is now bigger than just Greek and Norse mythology, and Laufey's journey in 2027 is a great opportunity to explore just how far beyond Kratos's story it can expand.",
-      "also": [],
-      "shelf": [],
-      "game": "Exciting Opportunity to Expand His Universe",
-      "trailer": null
-    },
-    {
-      "headline": "Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up'",
-      "url": "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
-      "outlet": "IGN",
-      "published": "2026-12-18T17:57:36Z",
-      "excerpt": "Epic Games has pulled Palworld from its store and canceled a Fortnite collaboration after it \"messed something up.\"",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-      "outlet": "Eurogamer",
-      "published": "2026-12-18T17:55:10Z",
-      "excerpt": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles.",
-      "also": [
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success"
-        },
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/"
-        }
-      ],
-      "shelf": [],
-      "game": "PlayStation",
-      "trailer": null
-    },
-    {
-      "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-18T17:45:00Z",
-      "excerpt": "Steady climbing. Aggro Crab and Landfall's delightful co-op climber, Peak , has just been updated on Switch 2, and it includes a welcome feature for smoother gameplay.",
-      "also": [],
-      "shelf": [],
-      "game": "Peak Welcomes Smoother Switch 2 Gameplay In",
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-      "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T17:11:37Z",
-      "excerpt": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "The Best Co-Op Games Of 2026 According To Metacritic",
-      "url": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T17:00:30Z",
-      "excerpt": "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Looking back at the year in co-op games, several trends have emerged.",
-      "also": [],
-      "shelf": [],
-      "game": "The Best Co-Op Games Of 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
-      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
-      "outlet": "Eurogamer",
-      "published": "2026-12-18T16:52:20Z",
-      "excerpt": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted use in a recent DLC release.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
-      "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
-      "outlet": "GameSpot",
-      "published": "2026-12-18T16:40:02Z",
-      "excerpt": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak.",
-      "also": [
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
-        }
-      ],
-      "shelf": [],
-      "game": "But Stresses Importance Of “Humanity” In Making Games",
-      "trailer": null
-    },
-    {
-      "headline": "007 First Light Sequel Announced And It's Already In Development",
-      "url": "https://www.purexbox.com/news/2026/12/007-first-light-sequel-announced-and-its-already-in-development",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-18T16:31:00Z",
-      "excerpt": "Would it be called 007 Second Light? IO Interactive and Amazon MGM Studios have officially confirmed development of a 007 First Light sequel.",
-      "also": [
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/"
-        },
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
-        },
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive"
-        },
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now"
-        }
-      ],
-      "shelf": [],
-      "game": "007 First Light Sequel Announced And It",
-      "trailer": null
-    },
-    {
-      "headline": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
-      "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-      "outlet": "Eurogamer",
-      "published": "2026-12-18T16:09:50Z",
-      "excerpt": "If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at.",
-      "also": [],
-      "shelf": [],
-      "game": "Ace Combat 8",
-      "trailer": null
-    },
-    {
-      "headline": "Doom Devs Tight-Lipped About Next Project, but Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
-      "url": "https://www.ign.com/articles/doom-devs-tight-lipped-about-next-project-but-say-theres-a-ton-of-stuff-we-could-still-do-in-doom-absolutely",
-      "outlet": "IGN",
-      "published": "2026-12-18T16:00:00Z",
-      "excerpt": "I had the chance to talk to id Software studio head Marty Stratton and Doom game director Hugo Martin recently to see where their minds are at following such a successful run over the past decade.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
     }
   ]
 }
