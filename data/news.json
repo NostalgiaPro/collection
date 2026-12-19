@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:54:37Z",
+  "generated": "2026-12-19T00:56:09Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -181,12 +181,7 @@
       ],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "jjjIVIHjjC8",
-        "title": "Jumanji: Open World - Final Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=jjjIVIHjjC8"
-      }
+      "trailer": null
     },
     {
       "headline": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
@@ -318,7 +313,12 @@
       "also": [],
       "shelf": [],
       "game": "Ace Combat 8",
-      "trailer": null
+      "trailer": {
+        "id": "tEO21W0CWaA",
+        "title": "ACE COMBAT 8 - Announcement Trailer | PlayStation Spain",
+        "channel": "PlayStation España",
+        "url": "https://www.youtube.com/watch?v=tEO21W0CWaA"
+      }
     },
     {
       "headline": "Doom Devs Tight-Lipped About Next Project, but Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
