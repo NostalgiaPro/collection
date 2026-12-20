@@ -1,13 +1,35 @@
 {
-  "generated": "2026-12-20T01:08:12Z",
+  "generated": "2026-12-20T05:27:14Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+      "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+      "outlet": "Polygon",
+      "published": "2026-12-20T02:15:16Z",
+      "excerpt": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
+      "also": [],
+      "shelf": [],
+      "game": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+      "trailer": null
+    },
+    {
+      "headline": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
+      "url": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
+      "outlet": "IGN",
+      "published": "2026-12-20T01:12:36Z",
+      "excerpt": "As expected, Riot’s League of Legends TCG, Riftbound, will see changes in card design using lessons from its first year. Unit Power cost-to-strength ratio and Legend balancing are just two examples of subjects the Riftbound team tends to address.",
+      "also": [],
+      "shelf": [],
+      "game": "and There's a Current Card Example",
+      "trailer": null
+    },
     {
       "headline": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
       "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
       "outlet": "Push Square",
       "published": "2026-12-20T01:00:00Z",
-      "excerpt": "Laufey's Collector's Box and FlexStrike among them. Sony says it will launch an “enhanced shopping experience” on PS Direct in 2027, but several pre-orders have supposedly been cancelled in the process.",
+      "excerpt": "Laufey's Collector's Box and FlexStrike among them. Sony says it will launch an “enhanced shopping experience” on PS Direct in 2027, but several pre-orders have seemingly been cancelled in the process.",
       "also": [],
       "shelf": [],
       "game": null,
@@ -181,10 +203,10 @@
       "shelf": [],
       "game": "Call of Duty: Modern Warfare 4",
       "trailer": {
-        "id": "A1rhKIdDTto",
+        "id": "OZ8H9Z5hP6w",
         "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation Asia",
-        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=OZ8H9Z5hP6w"
       }
     },
     {
@@ -204,17 +226,6 @@
       }
     },
     {
-      "headline": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
-      "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T15:13:19Z",
-      "excerpt": "The Culling Game Part 2 will air in Oct.",
-      "also": [],
-      "shelf": [],
-      "game": "Jujutsu Kaisen Season 4",
-      "trailer": null
-    },
-    {
       "headline": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
       "url": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
       "outlet": "IGN",
@@ -223,17 +234,6 @@
       "also": [],
       "shelf": [],
       "game": "BioShock Creator Ken Levine Not Involved With Remake: \"You",
-      "trailer": null
-    },
-    {
-      "headline": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
-      "url": "https://www.polygon.com/crimson-desert-sequel-future/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T15:00:17Z",
-      "excerpt": "While Pearl Abyss isn't ready to announce Crimson Desert 2, expect more updates in 2027 and potential spinoffs",
-      "also": [],
-      "shelf": [],
-      "game": "Crimson Desert Franchise",
       "trailer": null
     },
     {
