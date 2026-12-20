@@ -138,14 +138,14 @@ python3 tools/build_reviews.py && python3 tools/build_game_pages.py
 ```
 
 Builds `reviews.html` from `tools/data/reviews.json`: every numbered review
-with the full post text (word for word), the score, the date
-(America/Phoenix), the photo from the post (600px .webp in `images/reviews/`),
-a link to its own page at `/reviews/no-N-slug.html`, a "Read on X" link when
-the post is on X, and links to the game pages. Newest first, with sorting by
-number, rating or title and a console filter. It also rewrites `REVIEWED` in
-`index.html`, `REVIEWS` in `lists.html`, and the review-page block in
-`sitemap.xml`. Game pages read the same JSON, so re-run `build_game_pages.py`
-after it.
+as a card with the title, score, date (America/Phoenix) and a short 1–2
+sentence excerpt, linking to its own page at `/reviews/no-N-slug.html`.
+The full post text, photo, "Read on X" link and game-page links live on
+that review page, not on the index. Newest first, with sorting by
+number, rating or title, a console filter, and a title search. It also
+rewrites `REVIEWED` in `index.html`, `REVIEWS` in `lists.html`, and the
+review-page block in `sitemap.xml`. Game pages read the same JSON, so
+re-run `build_game_pages.py` after it.
 
 `sync_substack_reviews.py` fetches new "Honest and Unpopular Reviews No. N"
 posts from the Substack RSS feed (the archive API only if the feed cannot
@@ -468,3 +468,14 @@ always newest first, so it needs no updating. Shorts count as uploads too.
   Set it to true to bring back the Play badge, the rate card and the
   "Get the Android app" links. `APP_STORE_URL` is the live App Store
   listing beside it. Leave that empty to show "coming soon" instead.
+
+## `arcade_seo.py`: crawlable notes on the arcade and `/play/`
+
+```
+python3 tools/arcade_seo.py
+```
+
+Writes a visible game-info block, a real `<h1>`, and `VideoGame` JSON-LD
+onto each `/arcade/<game>/` page and `/play/`. Also gives `/arcade/` a
+proper `<h1>` plus `CollectionPage` / `ItemList` JSON-LD. The game canvas
+and controls stay as they are. Safe to re-run.

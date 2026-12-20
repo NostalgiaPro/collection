@@ -33,6 +33,39 @@
 /* GoatCounter page view, same counter as /play/ (code "nostalgiapro"): one small image request, no cookies, no third-party script. */
 (function(){try{if(!/^https?:$/.test(location.protocol))return;var i=new Image();i.referrerPolicy="no-referrer";i.src="https://nostalgiapro.goatcounter.com/count?p="+encodeURIComponent(location.pathname)+"&t="+encodeURIComponent(document.title)+"&r="+encodeURIComponent(document.referrer||"")+"&rnd="+Math.random().toString(36).slice(2);}catch(e){}})();
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Paintball Blitz",
+  "headline": "Paintball Blitz — Free 3D Browser Paintball Game",
+  "description": "Paintball Blitz is a free paintball game in the browser. The orange squad has your flag. Work up the field from cover to cover, tag them with paint, grab your flag and run it back to your base before the clock runs out. There are four arenas, each one tougher than the last. On a keyboard, WASD moves, the mouse or left and right aims, click or Space fires, Shift ducks, and Q reloads. On a phone, the stick sits on the left, you drag to aim, and FIRE sits on the right. The arenas are drawn in real 3D, with cover, lanes and a flag that only counts if you bring it home. Your best score stays on this device. No ads, no login. There is no online play: the other squad is on this screen. Flea Fortress Flyby and Creature Feature KO are nearby if you want another action game after the flag is back.",
+  "url": "https://thenostalgiapro.com/arcade/paintball-blitz/",
+  "genre": "Paintball",
+  "gamePlatform": "Web browser",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "playMode": "SinglePlayer",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Organization",
+    "name": "The Nostalgia Pro",
+    "url": "https://thenostalgiapro.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Nostalgia Pro",
+    "url": "https://thenostalgiapro.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/OnlineOnly"
+  },
+  "image": "https://thenostalgiapro.com/arcade/paintball-blitz/og.jpg"
+}
+</script>
 </head>
 <body>
 <noscript><p style="padding:24px;font-family:monospace;color:#eceae2;background:#101219">Paintball Blitz needs JavaScript turned on. <a href="../" style="color:#3ff0ff">Back to the arcade</a></p></noscript>
@@ -44,5 +77,12 @@
 <script src="../shared/hiscores.js"></script>
 <!-- game.js is an ES module: it imports the self-hosted three.js from ../shared/three.module.min.js -->
 <script type="module" src="game.js"></script>
+<!-- np-gameinfo -->
+<article class="np-gameinfo">
+  <h1>Paintball Blitz — Free 3D Browser Paintball Game</h1>
+  <p>Paintball Blitz is a free paintball game in the browser. The orange squad has your flag. Work up the field from cover to cover, tag them with paint, grab your flag and run it back to your base before the clock runs out. There are four arenas, each one tougher than the last. On a keyboard, WASD moves, the mouse or left and right aims, click or Space fires, Shift ducks, and Q reloads. On a phone, the stick sits on the left, you drag to aim, and FIRE sits on the right. The arenas are drawn in real 3D, with cover, lanes and a flag that only counts if you bring it home. Your best score stays on this device. No ads, no login. There is no online play: the other squad is on this screen. Flea Fortress Flyby and Creature Feature KO are nearby if you want another action game after the flag is back.</p>
+  <p class="np-gameinfo-nav">Play more free games in the <a href="/arcade/">Nostalgia Pro Arcade</a>. Related games: <a href="/arcade/flea-fortress-flyby/">Flea Fortress Flyby</a> <a href="/arcade/creature-feature-ko/">Creature Feature KO</a> <a href="/arcade/table-rink-rumble/">Table Rink Rumble</a>.</p>
+</article>
+<!-- /np-gameinfo -->
 </body>
 </html>

@@ -1172,6 +1172,14 @@ def assert_sitemap(games):
         sys.exit(f"{len(game_locs)} game pages still in sitemap.xml, e.g. {game_locs[:5]}")
     if cfg.SITE_URL + "/games/" not in locs:
         sys.exit("/games/ missing from sitemap.xml")
+    thin = []
+    for u in locs:
+        path = u.replace(cfg.SITE_URL, "", 1)
+        if path in ("/shelf.html", "/stats.html", "/anniversaries.html",
+                    "/tonight.html", "/streaks.html") or path.startswith("/card/"):
+            thin.append(u)
+    if thin:
+        sys.exit("thin utility URL in sitemap.xml:\n" + "\n".join(thin[:20]))
     if not games:
         sys.exit("sitemap check ran with no shelf games")
 

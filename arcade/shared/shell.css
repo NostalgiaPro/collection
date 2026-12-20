@@ -12,10 +12,10 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html, body { height: 100%; margin: 0; }
+html, body { min-height: 100%; margin: 0; }
 body.np-game {
   background: var(--bg); color: var(--text); font-family: var(--ui);
-  overflow: hidden; overscroll-behavior: none;
+  overflow-x: hidden; overflow-y: auto; overscroll-behavior: none;
   -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 }
 .np-app {
@@ -175,3 +175,17 @@ body.np-game {
   .np-newbest strong, .np-pulse { animation: none; }
   .np-flash.on, .np-flash.off { transition: none; transform: translate(-50%, -50%); }
 }
+
+/* Crawlable game notes under the canvas. Visible HTML, never hidden. */
+.np-gameinfo {
+  max-width: 720px; margin: 0 auto; padding: 28px 18px 56px;
+  color: var(--text); font: 400 15px/1.55 var(--ui);
+}
+.np-gameinfo h1 {
+  margin: 0 0 14px; font: 400 16px/1.45 var(--display); color: var(--accent);
+  letter-spacing: .02em;
+}
+.np-gameinfo p { margin: 0 0 12px; }
+.np-gameinfo a { color: var(--gold); }
+.np-gameinfo .np-gameinfo-nav { margin-top: 8px; color: var(--dim); font-size: 13px; }
+.np-gameinfo .np-gameinfo-nav a { margin-right: 10px; }

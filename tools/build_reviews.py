@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Build reviews.html: my Honest and Unpopular Reviews from X, each with the
-full post text, the photo I posted with it and a "Read on X" link.
+"""Build reviews.html: an index of Honest and Unpopular Reviews. Each card
+shows the title, score, date and a short excerpt, and links to that review's
+own page. The full post text lives on /reviews/no-XX-*.html, not here.
 
     python3 tools/build_reviews.py
 
@@ -23,13 +24,11 @@ use in step: REVIEWED in index.html and REVIEWS in lists.html. Game pages
 read reviews.json through sitedata.load_reviews(), so re-run
 build_game_pages.py after adding a review."""
 import json, os, re, sys
-from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sitedata as sd
 from pagekit import wordmark, head, nav, FOOT_JS, BODY_JS
 from build_overrated import add_to_sitemap
-from postmatch import Matcher
 
 esc = sd.esc
 SRC = os.path.join(sd.DATA, "reviews.json")
@@ -52,10 +51,9 @@ CSS = """  .scores{display:flex;flex-wrap:wrap;margin:24px 0 0;border:2px solid 
   ol.reviews>li{border-bottom:1px solid var(--line);border-left:4px solid var(--c,var(--line));background:var(--bg2)}
   ol.reviews>li:first-child{border-top:1px solid var(--line)}
   ol.reviews>li[hidden]{display:none}
-  .rv>summary{display:flex;align-items:center;gap:14px;padding:12px 12px;cursor:pointer;list-style:none}
-  .rv>summary::-webkit-details-marker{display:none}
-  .rv>summary:hover{background:var(--panel)}
-  .rv>summary:focus-visible{outline:2px solid var(--c);outline-offset:-2px}
+  a.rv{display:flex;align-items:center;gap:14px;padding:12px 12px 6px;text-decoration:none;color:inherit}
+  a.rv:hover{background:var(--panel)}
+  a.rv:focus-visible{outline:2px solid var(--c);outline-offset:-2px}
   .num{flex:none;width:44px;font-family:"Righteous",sans-serif;font-size:12px;color:var(--dim)}
   .who{flex:1;min-width:0}
   .who b{display:block;font-weight:600;font-size:16px;line-height:1.3}
@@ -64,42 +62,30 @@ CSS = """  .scores{display:flex;flex-wrap:wrap;margin:24px 0 0;border:2px solid 
   .rating{flex:none;font-family:"Righteous",sans-serif;font-size:13px;white-space:nowrap}
   .r5{color:#3fbf6a}.r4{color:#c9c34a}.r3{color:#e0913a}.r2{color:#e0663a}.r1{color:var(--hot)}
   .rnone{color:var(--dim);font-size:10px;font-family:"Righteous",sans-serif}
-  .arrow{flex:none;width:10px;height:10px;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 4px 0 0;transition:transform .15s}
-  .rv[open] .arrow{transform:rotate(225deg);margin-top:4px}
-  .body{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:22px;padding:4px 18px 18px 70px}
-  .body blockquote{margin:0;white-space:pre-line;font-size:15.5px;line-height:1.6;overflow-wrap:anywhere}
-  .body figure{margin:0}
-  .body figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#0a0c11}
-  .rmeta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-  .rmeta a{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
-    border:1px solid var(--line);border-radius:2px;padding:5px 9px}
-  .rmeta a:hover,.rmeta a:focus-visible{border-color:var(--hot);color:var(--hot);outline:none}
-  .rmeta a.onx{border-color:var(--text);color:var(--text)}
-  .rmeta a.onx:hover{border-color:var(--hot);color:var(--hot)}
-  .rmeta .offx{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);padding:5px 9px 5px 0}
+  .excerpt{margin:0;padding:0 18px 14px 70px;color:var(--dim);font-size:14.5px;line-height:1.5}
+  .excerpt a{color:var(--text);text-decoration:none}
+  .excerpt a:hover,.excerpt a:focus-visible{color:var(--hot);outline:none}
   .empty{color:var(--dim);padding:26px 0}
+  .find{margin:18px 0 0}
+  .find input{width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--line);border-radius:2px;
+    background:var(--bg2);color:var(--text);font-family:"Titillium Web",sans-serif;font-size:15px}
+  .find input:focus-visible{outline:2px solid var(--hot);outline-offset:1px}
   body.y1996 ol.reviews>li{background:#000;border:2px ridge #808080;border-left:6px solid var(--c,#808080);margin:0 0 6px}
-  body.y1996 .rv>summary:hover{background:#000040}
+  body.y1996 a.rv:hover{background:#000040}
   body.y1996 .num{font-family:"Courier New",monospace;font-size:14px;color:#ffff00}
   body.y1996 .who b{font-family:"Times New Roman",Times,serif;color:#00ffff;text-decoration:underline;font-weight:700}
   body.y1996 .who span{font-family:"Courier New",monospace;font-size:12px}
   body.y1996 .rating{font-family:"Courier New",monospace;font-size:16px;font-weight:700}
-  body.y1996 .arrow{display:none}
-  body.y1996 .rv>summary::after{content:"[+]";font-family:"Courier New",monospace;color:#c0c0c0}
-  body.y1996 .rv[open]>summary::after{content:"[-]"}
-  body.y1996 .body blockquote{font-family:"Times New Roman",Times,serif;color:#fff;font-size:16px}
-  body.y1996 .body figure img{border:2px inset #808080;border-radius:0}
-  body.y1996 .rmeta a{font-family:"Times New Roman",Times,serif;font-size:14px;letter-spacing:0;color:#00ffff;border:none;padding:0 6px 0 0;text-decoration:underline}
-  body.y1996 .rmeta a:visited{color:#ee82ee}
-  body.y1996 .rmeta .offx{font-family:"Times New Roman",Times,serif;font-size:14px;letter-spacing:0;color:#c0c0c0;padding:0 6px 0 0}
+  body.y1996 .excerpt{font-family:"Times New Roman",Times,serif;color:#c0c0c0;font-size:16px}
+  body.y1996 .excerpt a{color:#00ffff;text-decoration:underline}
   body.y1996 .tools p{font-family:"Courier New",monospace;color:#c0c0c0}
+  body.y1996 .find input{font-family:"Courier New",monospace;background:#000;color:#fff;border:2px inset #808080}
   @media (max-width:640px){
-    .rv>summary{gap:10px;padding:11px 10px}
+    a.rv{gap:10px;padding:11px 10px 4px}
     .num{width:34px;font-size:10px}
     .who b{font-size:15px}
     .rating{font-size:11px}
-    .body{grid-template-columns:1fr;padding:2px 14px 16px 14px;gap:14px}
-    .body figure{order:-1;max-width:220px}
+    .excerpt{padding:0 14px 14px 14px}
   }
   /* "Shop the merch" strip at the bottom of the page body. */
   .shopstrip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 18px;
@@ -113,11 +99,12 @@ CSS = """  .scores{display:flex;flex-wrap:wrap;margin:24px 0 0;border:2px solid 
 """
 
 JS = """<script>
-/* Sort, filter by console, and open the review a link points at. */
+/* Sort, filter by console, search titles, and jump to the review a link points at. */
 (function(){
   var list = document.getElementById("list"), items = [].slice.call(list.children);
-  var sys = "all", sort = "new";
+  var sys = "all", sort = "new", q = "";
   var empty = document.getElementById("empty");
+  var find = document.getElementById("find");
   function draw(){
     var rows = items.slice();
     var k = function(li, a){ return li.dataset[a]; };
@@ -129,6 +116,7 @@ JS = """<script>
     var shown = 0;
     rows.forEach(function(li){
       var on = sys === "all" || li.dataset.sys.split("|").indexOf(sys) > -1;
+      if (on && q) on = (li.dataset.k + " " + li.dataset.n).indexOf(q) > -1;
       li.hidden = !on; if (on) shown++;
       list.appendChild(li);
     });
@@ -144,18 +132,17 @@ JS = """<script>
   }
   chips("sysChips", "sys", function(v){ sys = v; });
   chips("sortChips", "sort", function(v){ sort = v; });
-  var all = document.getElementById("openall");
-  all.addEventListener("click", function(){
-    var open = all.getAttribute("aria-pressed") !== "true";
-    all.setAttribute("aria-pressed", open);
-    all.textContent = open ? "Close all" : "Open all";
-    items.forEach(function(li){ li.querySelector("details").open = open; });
+  if (find) find.addEventListener("input", function(){
+    q = find.value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    draw();
   });
   function hash(){
     var m = location.hash.match(/^#r-(\\d+)$/); if (!m) return;
     var li = document.getElementById("r-" + m[1]); if (!li) return;
-    if (li.hidden) { document.querySelector('#sysChips [data-sys="all"]').click(); }
-    li.querySelector("details").open = true;
+    if (li.hidden) {
+      document.querySelector('#sysChips [data-sys="all"]').click();
+      if (find) { find.value = ""; q = ""; draw(); }
+    }
     li.scrollIntoView();
   }
   addEventListener("hashchange", hash);
@@ -184,64 +171,40 @@ def nice_date(d):
     return f"{MONTHS[int(m) - 1]} {int(dd)}, {y}"
 
 
-def list_counts(revs, games):
-    """review number -> how many posted lists it turns up on (lists.html)."""
-    from build_game_pages import list_mentions
-    mentions = list_mentions(sd.load_lists(), Matcher(games))
-    out = {}
-    for r in revs:
-        names = set()
-        for s in r["shelf"]:
-            names |= {t for t, _, _ in mentions.get(s["slug"], [])}
-        if r["kind"] == "console":   # a console on a list of consoles
-            for L in sd.load_lists():
-                if any(p and p[0] and sd.nkey(p[0]) == sd.nkey(r["title"]) for p in L["picks"]):
-                    names.add(L["title"])
-        if names:
-            out[r["n"]] = len(names)
-    return out
+def review_excerpt(text, max_sents=2):
+    """One or two sentences from the review body, skipping the post header."""
+    lines = []
+    for ln in text.splitlines():
+        ln = ln.strip()
+        if not ln or ln.lower().startswith("honest and unpopular reviews"):
+            continue
+        lines.append(ln)
+    if lines and "." not in lines[0] and "!" not in lines[0] and "?" not in lines[0] and len(lines[0]) < 90:
+        lines = lines[1:]
+    blob = " ".join(lines)
+    sents = _split_sentences(blob)
+    if not sents:
+        return blob[:180].rsplit(" ", 1)[0]
+    return " ".join(sents[:max_sents])
 
 
-def item(r, colors, onlists):
+def item(r, colors):
     sysl = " / ".join(r["systems"])
     color = colors.get(r["systems"][0], "#7b8294")
     v = r["score"]
     rating = (f'<span class="rating {band(v)}">{fmt_score(v)}/5</span>' if v is not None
               else '<span class="rating rnone">no score</span>')
-    url = r.get("url")
-    links = [f'<a href="{esc(sd.review_page_path(r["n"], r["title"]))}">Review page</a>']
-    if url:
-        links.append(f'<a class="onx" href="{esc(url)}" target="_blank" rel="noopener">Read on X &#x2197;</a>')
-    sub = r.get("substack_url")
-    if sub:
-        links.append(f'<a href="{esc(sub)}" target="_blank" rel="noopener">Read on Substack &#x2197;</a>')
-    if not url and not sub:
-        links.append('<span class="offx">Not on X</span>')
-    many = len(r["shelf"]) > 1
-    for s in r["shelf"]:
-        label = f'Game page: {s["title"]} ({s["system"]})' if many else "Game page"
-        links.append(f'<a href="/game/{esc(s["slug"])}.html">{esc(label)}</a>')
-    if r["kind"] == "console":
-        links.append(f'<a href="/console/{sd.sys_id(r["systems"][0])}.html">{esc(r["systems"][0])} on the shelf</a>')
-    if onlists.get(r["n"]):
-        c = onlists[r["n"]]
-        links.append(f'<a href="/lists.html#game={esc(quote(r["shelf"][0]["title"] if r["shelf"] else r["title"]))}">On {c} list{"s" if c > 1 else ""}</a>')
-    pic = ""
-    if r.get("image"):
-        im = r["image"]
-        pic = (f'<figure><img loading="lazy" src="/{esc(im["src"])}" width="{im["w"]}" height="{im["h"]}" '
-               f'alt="{esc(r["title"])}, the photo from the post"></figure>')
+    href = sd.review_page_path(r["n"], r["title"])
+    excerpt = review_excerpt(r["text"])
     when = r["date"] + (f'T{r["time"]}' if r.get("time") else "")
-    cite = f' cite="{esc(url)}"' if url else ""
     return (f'<li id="r-{r["n"]}" data-n="{r["n"]}" data-t="{when}" data-v="{"" if v is None else v}" '
             f'data-k="{esc(sd.nkey(r["title"]))}" data-sys="{esc("|".join(r["systems"]))}" style="--c:{color}">\n'
-            f'<details class="rv"><summary>'
+            f'<a class="rv" href="{esc(href)}">'
             f'<span class="num">{r["n"]}</span>'
             f'<span class="who"><b>{esc(r["title"])}</b><span>{esc(sysl)} &middot; <time datetime="{r["date"]}">{nice_date(r["date"])}</time></span></span>'
-            f'{rating}<i class="arrow" aria-hidden="true"></i></summary>\n'
-            f'<div class="body"><blockquote{cite}>{esc(r["text"])}</blockquote>{pic}\n'
-            f'<p class="rmeta">{"".join(links)}</p></div>\n'
-            f'</details></li>\n')
+            f'{rating}</a>\n'
+            f'<p class="excerpt">{esc(excerpt)} <a href="{esc(href)}">Read the full review</a></p>\n'
+            f'</li>\n')
 
 
 PAGE_CSS = """  .dek{color:var(--dim);font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;margin:12px 0 0}
@@ -665,9 +628,8 @@ def sync_lists(revs):
 
 def build():
     revs = sorted(load(), key=lambda r: r["n"])
-    systems, games = sd.load_shelf()
+    systems, _games = sd.load_shelf()
     colors = {s["name"]: s["color"] for s in systems}
-    onlists = list_counts(revs, games)
     tally = {}
     for r in revs:
         for s in r["systems"]:
@@ -678,13 +640,13 @@ def build():
     fives = sum(1 for v in scored if v == 5)
     nums = [r["n"] for r in revs]
     gaps = [n for n in range(1, max(nums) + 1) if n not in nums]
-    desc = (f"My Honest and Unpopular Reviews, all {len(revs)} of them: the full review, "
-            f"the score out of five, and a link to the post.")
+    desc = (f"My Honest and Unpopular Reviews, all {len(revs)} of them: the score out of five, "
+            f"a short excerpt, and a link to the full review.")
     h = [head("The Nostalgia Pro | Honest and Unpopular Reviews", desc, "/reviews.html", None, "940px", CSS)]
     h.append('<body>\n' + BODY_JS + '<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
     h.append("  <h1>Honest and Unpopular Reviews</h1>\n")
-    h.append("  <p class=\"standfirst\">Every game I've reviewed, newest first. Open one to read the whole review, "
-             "or go to the post. Filter by console, or sort by number, rating or title.</p>\n")
+    h.append("  <p class=\"standfirst\">Every game I've reviewed, newest first. Each card opens the full review. "
+             "Filter by console, search by title, or sort by number, rating or title.</p>\n")
     h.append(nav("/reviews.html"))
     h.append('  <div class="scores">\n'
              f'    <div class="score"><b>{len(revs)}</b><span>reviews</span></div>\n'
@@ -700,13 +662,14 @@ def build():
     for k, label, on in [("new", "Newest", True), ("num", "By number", False), ("high", "Highest rated", False),
                          ("low", "Lowest rated", False), ("az", "Title A\u2013Z", False)]:
         h.append(f'  <button class="chip" data-sort="{k}" aria-pressed="{"true" if on else "false"}">{label}</button>\n')
-    h.append('</div>\n\n<div class="tools"><p>Tap a review to read it</p>'
-             '<button class="chip" id="openall" type="button" aria-pressed="false">Open all</button></div>\n')
+    h.append('</div>\n\n<p class="find"><label class="barlabel" for="find">Search</label>'
+             '<input id="find" type="search" placeholder="Search by title" autocomplete="off" spellcheck="false"></p>\n'
+             '<div class="tools"><p>Open a review to read the whole thing</p></div>\n')
     h.append('<ol class="reviews" id="list">\n')
     for r in sorted(revs, key=lambda r: (r["date"], r.get("time") or ""), reverse=True):
-        h.append(item(r, colors, onlists))
+        h.append(item(r, colors))
     h.append('</ol>\n<p class="empty" id="empty" hidden>Nothing reviewed on that one yet.</p>\n\n')
-    h.append('<p class="note">Each review is copied word for word from my post. Scores are out of five.</p>\n\n')
+    h.append('<p class="note">Each card opens the full review, copied word for word from my post. Scores are out of five.</p>\n\n')
     h.append(shop_strip())
     h.append('</div>\n')
     h.append(JS)
