@@ -395,16 +395,23 @@ def list_intro(c, groups, owned, missing):
     return f"{own} {order}{extra}"
 
 
-def list_desc(c, groups, owned):
-    if len(groups) == 1:
-        e, items = groups[0]
-        desc = (f'My top {len(items)} {c["menu"]} games, in the order I posted on {nice_date(e["date"])}. '
-                f'I own {owned} {c["own"]} games.')
-    else:
-        desc = (f'My top 20 {c["menu"]} games, in the order I posted them. '
-                f'I own {owned} {c["own"]} games.')
+def list_desc(c, groups, owned, entries=None):
+    top = [e["name"] for e in (entries or [])[:3]]
+    top_txt = ""
+    if len(top) == 3:
+        top_txt = f" Ranked from {owned} {c['own']} games I own, led by {top[0]}, {top[1]}, and {top[2]}."
+    elif top:
+        top_txt = f" Ranked from {owned} {c['own']} games I own, starting with {top[0]}."
+    count = sum(len(its) for _, its in groups)
+    base = f'My top {count} {c["menu"]} games, ranked from my personal collection.'
+    desc = (base + top_txt).strip()
     if len(desc) > 160:
-        sys.exit(f"meta description too long ({len(desc)}): {desc}")
+        if len(top) >= 2:
+            desc = f'My top {count} {c["menu"]} games from {owned} I own, led by {top[0]} and {top[1]}.'
+        if len(desc) > 160 and top:
+            desc = f'My top {count} {c["menu"]} games from {owned} I own, with {top[0]} at #1.'
+        if len(desc) > 160:
+            desc = f'My top {count} {c["menu"]} games, ranked from the {owned} {c["own"]} games I own.'
     return desc
 
 
@@ -412,7 +419,7 @@ def build_list_page(c, groups, entries, owned, color):
     items = [e for _, its in groups for e in its]
     missing = [e["name"] for e in entries if not e["on_shelf"]]
     title = f'{c["h1"]}: My Top Picks From My Collection | The Nostalgia Pro'
-    desc = list_desc(c, groups, owned)
+    desc = list_desc(c, groups, owned, entries)
     card = next((e["photo"][0] for e in entries if e["photo"]), None)
     html = head(title, desc, f'/best/{c["slug"]}.html', card, "980px", CSS + NAV_CSS + FOOT_CSS,
                 image_alt=entries[0]["name"] if entries else None)
@@ -424,14 +431,28 @@ def build_list_page(c, groups, entries, owned, color):
         if e["photo"]:
             el["image"] = cfg.SITE_URL + e["photo"][0]
         elements.append(el)
+    page_url = cfg.SITE_URL + f'/best/{c["slug"]}.html'
     data = {
         "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": c["h1"],
-        "description": desc,
-        "numberOfItems": len(entries),
-        "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "itemListElement": elements,
+        "@graph": [
+            {
+                "@type": "ItemList",
+                "name": c["h1"],
+                "description": desc,
+                "url": page_url,
+                "numberOfItems": len(entries),
+                "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                "itemListElement": elements,
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg.SITE_URL + "/"},
+                    {"@type": "ListItem", "position": 2, "name": "Best Games", "item": cfg.SITE_URL + "/best/"},
+                    {"@type": "ListItem", "position": 3, "name": c["h1"], "item": page_url},
+                ],
+            },
+        ],
     }
     html = finish_head(html, data)
     intro = list_intro(c, groups, owned, missing)
@@ -483,12 +504,24 @@ def build_hub(pages, total_owned):
             f'Number 1 is {esc(info["top"])}.</p></div></a></li>\n')
     data = {
         "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": "Best Games by Console",
-        "description": desc,
-        "numberOfItems": len(pages),
-        "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "itemListElement": elements,
+        "@graph": [
+            {
+                "@type": "ItemList",
+                "name": "Best Games by Console",
+                "description": desc,
+                "url": cfg.SITE_URL + "/best/",
+                "numberOfItems": len(pages),
+                "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                "itemListElement": elements,
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg.SITE_URL + "/"},
+                    {"@type": "ListItem", "position": 2, "name": "Best Games by Console", "item": cfg.SITE_URL + "/best/"},
+                ],
+            },
+        ],
     }
     html = finish_head(html, data)
     intro = (f"I own {total_owned} games across these consoles. "

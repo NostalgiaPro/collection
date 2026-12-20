@@ -286,8 +286,26 @@ def html_title(r):
     return page_heading(r) + " | The Nostalgia Pro"
 
 
-def meta_desc(text):
-    """The first sentence of the review itself, for the meta description."""
+_ABBREV = re.compile(r"\b(?:No|Bros|St|Mr|Mrs|Ms|Dr|Jr|Sr|vs|Vol|Pt|Ch|Fig|Inc|Ltd|Co)\.$", re.I)
+
+
+def _split_sentences(blob):
+    """Split text into sentences without breaking on abbreviations like No. or Bros."""
+    parts = re.split(r"(?<=[.!?])\s+", blob.strip())
+    out = []
+    for p in parts:
+        p = p.strip()
+        if not p:
+            continue
+        if out and _ABBREV.search(out[-1]):
+            out[-1] = out[-1] + " " + p
+        else:
+            out.append(p)
+    return out
+
+
+def meta_desc(text, max_len=155):
+    """Opening sentences of the review itself for the meta description, up to max_len."""
     lines = []
     for ln in text.splitlines():
         ln = ln.strip()
@@ -297,23 +315,38 @@ def meta_desc(text):
     if lines and "." not in lines[0] and len(lines[0]) < 90:
         lines = lines[1:]
     blob = " ".join(lines)
-    m = re.match(r".+?[.!](?:\s|$)", blob)
-    sent = (m.group(0) if m else blob).strip()
-    if len(sent) > 180:
-        sent = sent[:177].rsplit(" ", 1)[0]
-    return sent
+    sents = _split_sentences(blob)
+    if not sents:
+        return ""
+    out = ""
+    for s in sents:
+        cand = (out + " " + s).strip() if out else s
+        if len(cand) <= max_len:
+            out = cand
+            if len(out) >= max(max_len - 35, 60):
+                break
+        else:
+            if not out:
+                out = cand[:max(max_len - 1, 1)].rsplit(" ", 1)[0].rstrip(",;:-") + "\u2026"
+            elif len(out) < max(max_len - 50, 45) and max_len - len(out) >= 30:
+                rem = max_len - len(out) - 2
+                frag = s[:rem].rsplit(" ", 1)[0].rstrip(",;:-")
+                if len(frag) >= 20:
+                    out = out + " " + frag + "\u2026"
+            break
+    return out
 
 
 def review_meta_desc(r):
-    """"<Game> (<console>) review, 4.5/5." then the review's own first sentence, under ~160 characters."""
+    """"<Game> (<console>) review, 4.5/5." then opening review text, cleanly under 160 characters."""
     plat = " / ".join(r["systems"])
     score = fmt_score(r["score"])
     lead = f"{r['title']}" + (f" ({plat})" if plat else "") + " review"
     lead += f", {score}/5." if score is not None else "."
-    sent = meta_desc(r["text"])
-    room = 160 - len(lead) - 1
-    if len(sent) > room:
-        sent = sent[:max(room - 1, 0)].rsplit(" ", 1)[0].rstrip(",;:-") + "\u2026"
+    room = 158 - len(lead) - 1
+    if room < 20:
+        return lead
+    sent = meta_desc(r["text"], max_len=room)
     return (lead + " " + sent).strip()
 
 
@@ -337,12 +370,13 @@ def review_jsonld(r):
     if image:
         item["image"] = image
     rev = {
-        "@context": "https://schema.org",
         "@type": "Review",
         "url": url,
+        "mainEntityOfPage": url,
         "name": page_heading(r),
         "datePublished": r["date"],
-        "author": {"@type": "Organization", "name": "The Nostalgia Pro"},
+        "author": {"@type": "Person", "name": "RC"},
+        "publisher": {"@type": "Organization", "name": "The Nostalgia Pro", "url": sd.cfg.SITE_URL + "/"},
         "itemReviewed": item,
         "reviewBody": r["text"],
     }
@@ -351,8 +385,18 @@ def review_jsonld(r):
                                "bestRating": 5, "worstRating": 1}
     if image:
         rev["image"] = image
-    raw = json.dumps(rev, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    crumbs = {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": sd.cfg.SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Reviews", "item": sd.cfg.SITE_URL + "/reviews.html"},
+            {"@type": "ListItem", "position": 3, "name": page_heading(r), "item": url},
+        ],
+    }
+    graph = {"@context": "https://schema.org", "@graph": [rev, crumbs]}
+    raw = json.dumps(graph, ensure_ascii=False, indent=2).replace("<", "\u003c")
     return f'<script type="application/ld+json">\n{raw}\n</script>\n'
+
 
 
 def shop_strip():
@@ -363,7 +407,19 @@ def shop_strip():
             '</aside>\n')
 
 
-def review_page(r):
+_BEST_BY_SYSTEM = {
+    "NES": ("nes-games", "Best NES Games"),
+    "SNES": ("snes-games", "Best SNES Games"),
+    "Sega Genesis": ("sega-genesis-games", "Best Sega Genesis Games"),
+    "Nintendo 64": ("n64-games", "Best N64 Games"),
+    "PlayStation 1": ("ps1-games", "Best PS1 Games"),
+    "GameCube": ("gamecube-games", "Best GameCube Games"),
+    "Xbox": ("original-xbox-games", "Best Original Xbox Games"),
+    "Xbox 360": ("xbox-360-games", "Best Xbox 360 Games"),
+}
+
+
+def review_page(r, prev_r=None, next_r=None):
     path = sd.review_page_path(r["n"], r["title"])
     image = None
     if r.get("image"):
@@ -394,8 +450,20 @@ def review_page(r):
         links.append(f'<a href="{esc(r["substack_url"])}" target="_blank" rel="noopener">Read on Substack</a>')
     for s in r["shelf"]:
         links.append(f'<a href="/game/{esc(s["slug"])}.html">{esc(s["title"])} on the shelf</a>')
-    if r["kind"] == "console" and r["systems"]:
-        links.append(f'<a href="/console/{sd.sys_id(r["systems"][0])}.html">{esc(r["systems"][0])} on the shelf</a>')
+    if r["systems"]:
+        sys_name = r["systems"][0]
+        cid = sd.sys_id(sys_name)
+        if os.path.exists(os.path.join(sd.ROOT, "console", cid + ".html")):
+            links.append(f'<a href="/console/{cid}.html">{esc(sys_name)} collection</a>')
+        if sys_name in _BEST_BY_SYSTEM:
+            bslug, blabel = _BEST_BY_SYSTEM[sys_name]
+            links.append(f'<a href="/best/{bslug}.html">{esc(blabel)}</a>')
+    if prev_r:
+        ppath = sd.review_page_path(prev_r["n"], prev_r["title"])
+        links.append(f'<a href="{esc(ppath)}">&larr; No. {prev_r["n"]}: {esc(prev_r["title"])}</a>')
+    if next_r:
+        npath = sd.review_page_path(next_r["n"], next_r["title"])
+        links.append(f'<a href="{esc(npath)}">No. {next_r["n"]}: {esc(next_r["title"])} &rarr;</a>')
     h.append('<p class="links">' + "".join(links) + "</p>\n")
     h.append(shop_strip())
     h.append('\n</div>\n')
@@ -407,11 +475,14 @@ def write_review_pages(revs):
     d = os.path.join(sd.ROOT, "reviews")
     os.makedirs(d, exist_ok=True)
     keep = set()
-    for r in revs:
+    ordered = sorted(revs, key=lambda x: x["n"])
+    for idx, r in enumerate(ordered):
+        prev_r = ordered[idx - 1] if idx > 0 else None
+        next_r = ordered[idx + 1] if idx + 1 < len(ordered) else None
         name = os.path.basename(sd.review_page_path(r["n"], r["title"]))
         keep.add(name)
         with open(os.path.join(d, name), "w", encoding="utf-8") as f:
-            f.write(review_page(r))
+            f.write(review_page(r, prev_r=prev_r, next_r=next_r))
     for fn in os.listdir(d):
         if fn.startswith("no-") and fn.endswith(".html") and fn not in keep:
             os.remove(os.path.join(d, fn))
