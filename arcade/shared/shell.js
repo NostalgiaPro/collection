@@ -176,7 +176,7 @@
     app.innerHTML =
       '<header class="np-bar">' +
         '<a class="np-back" href="' + HUB_URL + '"><span aria-hidden="true">&lt;</span> Arcade</a>' +
-        '<h1 class="np-title">' + esc(G.title) + '</h1>' +
+        '<p class="np-title">' + esc(G.title) + '</p>' +
         '<button class="np-icon" id="np-mute" type="button"></button>' +
         '<button class="np-icon" id="np-pause" type="button" aria-label="Pause">' + ICONS.pause + '</button>' +
       '</header>' +
@@ -229,6 +229,8 @@
         '</section>' +
       '</main>';
     document.body.appendChild(app);
+    var info = document.querySelector(".np-gameinfo");
+    if (info) document.body.appendChild(info);
 
     stage = document.getElementById("np-stage");
     canvas = document.getElementById("np-canvas");

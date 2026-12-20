@@ -1141,3 +1141,9 @@ html:has(body.has-ns) { scroll-padding-bottom: calc(var(--nsh, 84px) + 16px); }
 /* scroll fix: full-screen overlays scroll when their box is taller than the window, and the box centers with auto margins so its top is never cut off */
 .crt-overlay, .loading-ov, .tvad-ov, .callov, .unsp, .reveal-ov { overflow-y: auto; }
 .crt-overlay > .tv, .loading-ov > .ld-box, .tvad-ov > .tvad, .callov > .callbox, .unsp > .unsp-in, .reveal-ov > .rv-card { margin-top: auto; margin-bottom: auto; flex-shrink: 0; }
+/* Crawlable notes under the demo. Visible HTML, never hidden. */
+.np-gameinfo{max-width:720px;margin:0 auto;padding:22px 16px 48px;color:var(--cream);font:15px/1.55 "Courier New",Courier,ui-monospace,monospace}
+.np-gameinfo h1{color:var(--gold);font-size:22px;line-height:1.3;margin:0 0 12px;text-shadow:2px 2px 0 var(--ink)}
+.np-gameinfo p{margin:0 0 12px}
+.np-gameinfo a{color:var(--cyan)}
+.np-gameinfo-nav a{margin-right:10px}
