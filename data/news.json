@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T19:27:59Z",
+  "generated": "2026-12-20T19:58:44Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -284,7 +284,12 @@
       "also": [],
       "shelf": [],
       "game": "Megabonk",
-      "trailer": null
+      "trailer": {
+        "id": "juotSExrKYM",
+        "title": "Megabonk - Official Launch Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=juotSExrKYM"
+      }
     },
     {
       "headline": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
