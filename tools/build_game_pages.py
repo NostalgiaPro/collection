@@ -495,21 +495,8 @@ def structured_data(g, path, photo, desc, video, quotes, score, review_rec):
     if isinstance(g.get("players"), int):
         game["numberOfPlayers"] = {"@type": "QuantitativeValue", "maxValue": g["players"]}
     graph = [game]
-    if video:
-        vo = {"@type": "VideoObject", "@id": url + "#video", "name": video["title"],
-              "description": video["description"], "thumbnailUrl": video["thumb"],
-              "embedUrl": video["embed"], "contentUrl": video["watch"], "url": video["watch"]}
-        if video.get("upload"):
-            vo["uploadDate"] = video["upload"]
-        if video.get("start") is not None:
-            clip = {"@type": "Clip", "name": g["title"], "startOffset": video["start"]}
-            end = CLIP_ENDS.get((video["id"], video["start"]))
-            if end is not None:
-                clip["endOffset"] = end
-            clip["url"] = video["watch"]
-            vo["hasPart"] = clip
-        game["subjectOf"] = {"@id": url + "#video"}
-        graph.append(vo)
+    # Game pages are intentionally noindexed and use a click-to-play facade (not a
+    # video watch page), so omit VideoObject JSON-LD to avoid GSC video-indexing errors.
     if score:
         rev = {"@type": "Review", "author": {"@type": "Person", "name": "RC"},
                "publisher": {"@type": "Organization", "name": "The Nostalgia Pro"},

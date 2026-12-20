@@ -25,7 +25,7 @@ shelves (Famicom, Switch 2, Game & Watch, Master System, Atari 7800+,
 Intellivision, Arcade1Up) so those games are not left without a console
 page. Safe to re-run; re-run build_game_pages.py afterwards to refresh
 sitemap.xml."""
-import os, re, sys
+import json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sitedata as sd
@@ -136,9 +136,31 @@ def build_page(sysinfo, games, thread, matcher):
     pick = sorted((g for g in games if sd.photo_for(g["slug"])),
                   key=lambda g: (min((r[1] for r in g.get("ranks") or [] if isinstance(r[1], int)), default=999), g["title"]))
     card = pick[0] if pick else None
+    page_url = f"{cfg.SITE_URL}/console/{sid}.html"
+    con_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "name": f"{name} Game Collection ({games_txt})",
+                "url": page_url,
+                "description": desc,
+                "isPartOf": {"@type": "WebSite", "name": "The Nostalgia Pro", "url": cfg.SITE_URL + "/"},
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg.SITE_URL + "/"},
+                    {"@type": "ListItem", "position": 2, "name": "Consoles", "item": cfg.SITE_URL + "/consoles.html"},
+                    {"@type": "ListItem", "position": 3, "name": name, "item": page_url},
+                ],
+            },
+        ],
+    }
+    ld_tag = '<script type="application/ld+json">\n' + json.dumps(con_ld, ensure_ascii=False, indent=2).replace("<", "\\u003c") + '\n</script>\n'
     h.append(head(f"{name} Game Collection ({games_txt}) | The Nostalgia Pro", desc, f"/console/{sid}.html", sd.photo_for(card["slug"]) if card else None,
                   "980px", CSS + NAV_CSS + FOOT_CSS,
-                  image_alt=f"{card['title']}, one of my {name} games" if card else None))
+                  image_alt=f"{card['title']}, one of my {name} games" if card else None).replace("</head>\n", ld_tag + "</head>\n", 1))
     h.append(f'<body style="--c:{color}">\n' + BODY_JS + f'<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
     h.append(nav("/consoles.html", collapse=True))
     h.append(f'  <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>\n')
