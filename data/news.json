@@ -1,7 +1,56 @@
 {
-  "generated": "2026-12-19T21:34:48Z",
+  "generated": "2026-12-20T01:05:27Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+      "outlet": "Push Square",
+      "published": "2026-12-20T01:00:00Z",
+      "excerpt": "Laufey's Collector's Box and FlexStrike among them. Sony says it will launch an “enhanced shopping experience” on PS Direct in 2027, but several pre-orders have supposedly been cancelled in the process.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+      "url": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
+      "outlet": "IGN",
+      "published": "2026-12-19T23:29:22Z",
+      "excerpt": "Ryu Ga Gotoku studio head Masayoshi Yokoyama has issued a public response after saying he \"wouldn't mind\" if women left the Yakuza community, and it doesn't seem to be going over well with fans.",
+      "also": [],
+      "shelf": [],
+      "game": "Yakuza Studio Head",
+      "trailer": null
+    },
+    {
+      "headline": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+      "url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+      "outlet": "Polygon",
+      "published": "2026-12-19T23:10:16Z",
+      "excerpt": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
+      "also": [],
+      "shelf": [],
+      "game": "Phantom Blade Zero",
+      "trailer": {
+        "id": "cr5y9l0Wje8",
+        "title": "Phantom Blade Zero - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=cr5y9l0Wje8"
+      }
+    },
+    {
+      "headline": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
+      "url": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
+      "outlet": "IGN",
+      "published": "2026-12-19T21:00:00Z",
+      "excerpt": "While Matsuno sees it as entertainment, the setting of Lost Order allows him to explore different political topics and class struggle through its characters.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
     {
       "headline": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
       "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
@@ -188,30 +237,6 @@
       "trailer": null
     },
     {
-      "headline": "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance",
-      "url": "https://www.polygon.com/halo-movie-warcraft-show/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T14:39:15Z",
-      "excerpt": "Xbox forays into TV and film with new adaptations of two of its biggest franchises",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox"
-        },
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
       "headline": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
       "url": "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
       "outlet": "IGN",
@@ -252,6 +277,26 @@
       "also": [],
       "shelf": [],
       "game": "RuneScape: Dragonwilds Switch 2 Performance",
+      "trailer": null
+    },
+    {
+      "headline": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "outlet": "Eurogamer",
+      "published": "2026-12-19T13:02:40Z",
+      "excerpt": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance.",
+      "also": [
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
+        },
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
+        }
+      ],
+      "shelf": [],
+      "game": null,
       "trailer": null
     },
     {
@@ -325,65 +370,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Professor Layton and the New World of Steam Review",
-      "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
-      "outlet": "IGN",
-      "published": "2026-12-19T01:15:26Z",
-      "excerpt": "A brain teasing revival that's enjoyable, but doesn’t quite live up to its legacy.",
-      "also": [],
-      "shelf": [],
-      "game": "Professor Layton and the New World of",
-      "trailer": {
-        "id": "mSVlO801eEc",
-        "title": "Professor Layton and the New World of Steam – Reveal trailer (Nintendo Switch)",
-        "channel": "Nintendo UK",
-        "url": "https://www.youtube.com/watch?v=mSVlO801eEc"
-      }
-    },
-    {
-      "headline": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-19T01:05:00Z",
-      "excerpt": "Celebrating 40 years of adventure. The legendary JRPG series Final Fantasy is celebrating its 40th anniversary next year in 2027, and to celebrate this, Japanese clothing maker Uniqlo has revealed a new themed collection.",
-      "also": [],
-      "shelf": [],
-      "game": "Final Fantasy 40th Anniversary Uniqlo Range",
-      "trailer": null
-    },
-    {
-      "headline": "How to Play the Grand Theft Auto Games in Order",
-      "url": "https://www.ign.com/articles/gta-games-in-order",
-      "outlet": "IGN",
-      "published": "2026-12-18T21:19:00Z",
-      "excerpt": "How to navigate every GTA timeline.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
-      "url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-      "outlet": "IGN",
-      "published": "2026-12-18T21:17:48Z",
-      "excerpt": "Right after Vampire Survivors developer Poncle just celebrated the game's 5-year anniversary, it has suddenly released Vampire Party on Steam, and it's free as long as you grab it before December 20.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free"
-        }
-      ],
-      "shelf": [],
-      "game": "Vampire Survivors Developer Poncle Suddenly",
       "trailer": null
     }
   ]
