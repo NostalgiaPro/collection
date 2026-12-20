@@ -1,7 +1,94 @@
 {
-  "generated": "2026-12-20T05:27:14Z",
+  "generated": "2026-12-20T12:43:42Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+      "outlet": "Eurogamer",
+      "published": "2026-12-20T12:31:00Z",
+      "excerpt": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch.",
+      "also": [],
+      "shelf": [],
+      "game": "Two-person indie hit Queen's Domain",
+      "trailer": null
+    },
+    {
+      "headline": "When EVERYTHING about your game is a secret",
+      "url": "https://www.polygon.com/video/when-everything-about-your-game-is-a-secret/",
+      "outlet": "Polygon",
+      "published": "2026-12-20T12:08:17Z",
+      "excerpt": "Ben Starr and Alix Regan share a moment from when they realized they were playing a character in the Knights of the Old Republic remake.",
+      "also": [],
+      "shelf": [],
+      "game": "EVERYTHING about your game",
+      "trailer": null
+    },
+    {
+      "headline": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "outlet": "Eurogamer",
+      "published": "2026-12-20T11:57:30Z",
+      "excerpt": "RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, while reaffirming that the series will keep targeting \"grown men\".",
+      "also": [],
+      "shelf": [],
+      "game": "Like a Dragon",
+      "trailer": {
+        "id": "4w092H6K0XM",
+        "title": "Yakuza: Like a Dragon - PlayStation 5 Launch Trailer | PS5, PS4",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=4w092H6K0XM"
+      }
+    },
+    {
+      "headline": "Poll: Which Mega Man 5 Box Art Is The Best?",
+      "url": "https://www.nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-20T10:00:00Z",
+      "excerpt": "5 alive. Hello chums, and welcome back to another edition of Box Art Brawl !",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "﻿Pokémon Champions﻿ Producer Outlines Plans For Future Game Updates",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-20T09:05:00Z",
+      "excerpt": "Version 1.3.0 launched earlier this month. The free-to-play competitive battle game Pokémon Champions got a major update earlier this month.",
+      "also": [],
+      "shelf": [],
+      "game": "﻿Pokémon Champions﻿ Producer Outlines",
+      "trailer": null
+    },
+    {
+      "headline": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-20T08:00:00Z",
+      "excerpt": "Releasing next March. Last week, Nintendo and FromSoftware unveiled a \"limited edition\" Switch 2 console, which will release alongside The Duskbloods on 18th March 2027 .",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-20T06:55:00Z",
+      "excerpt": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .",
+      "also": [],
+      "shelf": [],
+      "game": "Avatar Legends: The Fighting Game Bolsters Roster With",
+      "trailer": null
+    },
     {
       "headline": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
       "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
@@ -47,22 +134,6 @@
       "trailer": null
     },
     {
-      "headline": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
-      "url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T23:10:16Z",
-      "excerpt": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
-      "also": [],
-      "shelf": [],
-      "game": "Phantom Blade Zero",
-      "trailer": {
-        "id": "3Zdsp43LHP4",
-        "title": "Phantom Blade Zero | Official Launch Trailer",
-        "channel": "Epic Games",
-        "url": "https://www.youtube.com/watch?v=3Zdsp43LHP4"
-      }
-    },
-    {
       "headline": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
       "url": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
       "outlet": "IGN",
@@ -96,20 +167,20 @@
       "trailer": null
     },
     {
-      "headline": "Megabonk Creator Finally Reveals Their Secret Identity",
-      "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T19:41:29Z",
-      "excerpt": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
-        }
-      ],
+      "headline": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+      "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "outlet": "IGN",
+      "published": "2026-12-19T19:28:19Z",
+      "excerpt": "The secret identity of the developer behind viral indie game Megabonk has been revealed to be none other than YouTuber DaniDev.",
+      "also": [],
       "shelf": [],
-      "game": "Megabonk Creator Finally",
-      "trailer": null
+      "game": "Megabonk",
+      "trailer": {
+        "id": "juotSExrKYM",
+        "title": "Megabonk - Official Launch Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=juotSExrKYM"
+      }
     },
     {
       "headline": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
@@ -156,17 +227,6 @@
       "trailer": null
     },
     {
-      "headline": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
-      "url": "https://www.polygon.com/indie-release-date-gta-6-murals/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T16:00:17Z",
-      "excerpt": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
-      "also": [],
-      "shelf": [],
-      "game": "Picking a Game Release Date",
-      "trailer": null
-    },
-    {
       "headline": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
       "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
       "outlet": "Nintendo Life",
@@ -203,10 +263,10 @@
       "shelf": [],
       "game": "Call of Duty: Modern Warfare 4",
       "trailer": {
-        "id": "OZ8H9Z5hP6w",
+        "id": "A1rhKIdDTto",
         "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=OZ8H9Z5hP6w"
+        "channel": "PlayStation Asia",
+        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
       }
     },
     {
@@ -295,79 +355,6 @@
           "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
         }
       ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "These Nine Games Are Coming To Xbox Next Week (December 21-25)",
-      "url": "https://www.purexbox.com/news/2026/12/these-nine-games-are-coming-to-xbox-next-week-december-21-25",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-19T13:00:00Z",
-      "excerpt": "Titles bold enough to release during the Christmas period. Welcome to your Xbox games roundup for December 21-25 !",
-      "also": [
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december"
-        }
-      ],
-      "shelf": [],
-      "game": "December 21",
-      "trailer": null
-    },
-    {
-      "headline": "An Outlast movie is once again in the works",
-      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-      "outlet": "Eurogamer",
-      "published": "2026-12-19T12:05:00Z",
-      "excerpt": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script.",
-      "also": [],
-      "shelf": [],
-      "game": "Outlast movie",
-      "trailer": null
-    },
-    {
-      "headline": "Talking Point: What Are You Playing This Weekend? (December 19-20)",
-      "url": "https://www.purexbox.com/features/talking-point-what-are-you-playing-this-weekend-december-19-20",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-19T12:00:00Z",
-      "excerpt": "Catching up on your backlog? Welcome to the weekend!",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
-        },
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december"
-        },
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663"
-        }
-      ],
-      "shelf": [],
-      "game": "Talking Point",
-      "trailer": null
-    },
-    {
-      "headline": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-      "outlet": "Eurogamer",
-      "published": "2026-12-19T11:33:50Z",
-      "excerpt": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
-      "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-19T05:45:00Z",
-      "excerpt": "Inspired by titles like Crash Bash and Poy Poy. Poncle, the developer behind the hit title Vampire Survivors (and the more recent release Vampire Crawlers ) has this week surprised fans with the release of the four-player \"couch party\" title, Vampire Party .",
-      "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
