@@ -554,6 +554,97 @@ def sync_index(revs):
         open(p, "w", encoding="utf-8").write(src2)
 
 
+HOME_LR_START = "<!-- latest-reviews -->"
+HOME_LR_END = "<!-- /latest-reviews -->"
+HOME_LR_ANCHOR = "    <!-- TODAY / ON THIS DAY."
+
+HOME_LR_CSS = """<style>
+  .hp-lr{margin:34px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+  .hp-lr .hp-sign{margin:0 0 12px}
+  .hp-lr-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .hp-lr-list li{border-bottom:1px solid var(--line)}
+  .hp-lr-list a{display:flex;align-items:center;gap:12px;padding:10px 4px;color:var(--text);text-decoration:none;min-width:0}
+  .hp-lr-list a:hover .hp-lr-t,.hp-lr-list a:focus-visible .hp-lr-t{color:var(--hot)}
+  .hp-lr-list a:focus-visible{outline:2px solid var(--hot);outline-offset:-2px}
+  .hp-lr-n{flex:none;width:30px;font-family:"Righteous",sans-serif;font-size:12px;color:var(--dim)}
+  .hp-lr-who{flex:1 1 auto;min-width:0}
+  .hp-lr-t{display:block;font-weight:600;font-size:16px;line-height:1.3}
+  .hp-lr-s{display:block;margin-top:2px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim)}
+  .hp-lr-sc{flex:none;font-family:"Righteous",sans-serif;font-size:14px;color:var(--hot)}
+  .hp-lr-more{display:inline-block;margin:12px 0 0;font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;color:var(--dim);text-decoration:none}
+  .hp-lr-more:hover,.hp-lr-more:focus-visible{color:var(--hot)}
+  .hp-lr-best{display:flex;flex-wrap:wrap;gap:8px}
+  .hp-lr-best a{display:inline-flex;align-items:center;text-decoration:none;border:2px solid var(--line);color:var(--dim);
+    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;padding:9px 14px;border-radius:2px}
+  .hp-lr-best a:hover,.hp-lr-best a:focus-visible{border-color:var(--hot);color:var(--hot);outline:none}
+  .hp-lr-best a.hp-lr-all{border-color:var(--hot);color:var(--text)}
+  @media (min-width:801px){.hp-lr{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:40px;align-items:start}}
+</style>"""
+
+# Console order matches tools/build_best.py CONSOLES.
+HOME_BEST = [
+    ("nes-games", "Best NES Games"),
+    ("snes-games", "Best SNES Games"),
+    ("sega-genesis-games", "Best Sega Genesis Games"),
+    ("n64-games", "Best N64 Games"),
+    ("ps1-games", "Best PS1 Games"),
+    ("gamecube-games", "Best GameCube Games"),
+    ("original-xbox-games", "Best Original Xbox Games"),
+    ("xbox-360-games", "Best Xbox 360 Games"),
+]
+
+
+def home_strip(revs):
+    """Homepage strip: the 5 newest reviews (by number) and links to every Best Games page."""
+    newest = sorted(revs, key=lambda r: r["n"], reverse=True)[:5]
+    h = [f"    {HOME_LR_START}\n", '    <section class="hp-lr" aria-label="Latest reviews and best games">\n',
+         HOME_LR_CSS + "\n",
+         '      <div class="hp-lr-col">\n',
+         '        <div class="hp-sign"><h2 class="ht-sh" id="hpLatestReviewsH">Latest Reviews</h2></div>\n',
+         '        <ol class="hp-lr-list" aria-labelledby="hpLatestReviewsH">\n']
+    for r in newest:
+        path = sd.review_page_path(r["n"], r["title"])
+        plat = " / ".join(r["systems"])
+        score = fmt_score(r["score"])
+        sc = f'<span class="hp-lr-sc">{score}/5</span>' if score is not None else ""
+        h.append(f'          <li><a href="{esc(path)}"><span class="hp-lr-n">{r["n"]}</span>'
+                 f'<span class="hp-lr-who"><span class="hp-lr-t">{esc(r["title"])}</span>'
+                 f'<span class="hp-lr-s">{esc(plat)}</span></span>{sc}</a></li>\n')
+    h.append('        </ol>\n')
+    h.append('        <a class="hp-lr-more" href="/reviews.html">All reviews &rarr;</a>\n')
+    h.append('      </div>\n')
+    h.append('      <div class="hp-lr-col">\n')
+    h.append('        <div class="hp-sign"><h2 class="ht-sh" id="hpBestGamesH">Best Games by Console</h2></div>\n')
+    h.append('        <div class="hp-lr-best" aria-labelledby="hpBestGamesH">\n')
+    h.append('          <a class="hp-lr-all" href="/best/">All best games</a>\n')
+    for slug, label in HOME_BEST:
+        h.append(f'          <a href="/best/{slug}.html">{esc(label)}</a>\n')
+    h.append('        </div>\n      </div>\n    </section>\n')
+    h.append(f"    {HOME_LR_END}\n")
+    return "".join(h)
+
+
+def sync_home_strip(revs):
+    """Replace the marked Latest Reviews / Best Games strip in index.html (insert it if missing)."""
+    p = os.path.join(sd.ROOT, "index.html")
+    src = open(p, encoding="utf-8").read()
+    block = home_strip(revs)
+    if HOME_LR_START in src:
+        if src.count(HOME_LR_START) != 1 or src.count(HOME_LR_END) != 1:
+            raise SystemExit("index.html latest-reviews markers must appear once each")
+        i = src.index(HOME_LR_START)
+        i = src.rfind("\n", 0, i) + 1
+        j = src.index(HOME_LR_END) + len(HOME_LR_END)
+        j = src.index("\n", j) + 1
+        new = src[:i] + block + src[j:]
+    else:
+        if HOME_LR_ANCHOR not in src:
+            raise SystemExit("index.html is missing the anchor for the latest-reviews strip")
+        new = src.replace(HOME_LR_ANCHOR, block + "\n" + HOME_LR_ANCHOR, 1)
+    if new != src:
+        open(p, "w", encoding="utf-8").write(new)
+
+
 def sync_lists(revs):
     """REVIEWS in lists.html: [number, title, score], for the score badges on lists."""
     rows = [f'[{r["n"]},{json.dumps(r["title"], ensure_ascii=False)},{fmt_score(r["score"]) or "null"}]' for r in revs]
@@ -625,6 +716,7 @@ def build():
     write_review_pages(revs)
     sync_review_sitemap(revs)
     sync_index(revs)
+    sync_home_strip(revs)
     sync_lists(revs)
     add_to_sitemap("/reviews.html")
     print(f"reviews.html: {len(revs)} reviews (Nos. {min(nums)}-{max(nums)}"
