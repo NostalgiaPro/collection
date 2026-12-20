@@ -981,6 +981,14 @@
       <image:title>Donkey Kong Bananza</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-73-star-fox.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/73-star-fox.webp</image:loc>
+      <image:title>Star Fox</image:title>
+    </image:image>
+  </url>
   <!-- /review pages -->
   <url>
     <loc>https://thenostalgiapro.com/best/</loc>
