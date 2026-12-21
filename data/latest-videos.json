@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:14:18Z",
+ "updated": "2026-12-21T23:05:59Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,15 @@
    "published": "2026-12-04T21:00:34Z"
   },
   {
+   "id": "jOFMkJZ5vyg",
+   "kind": "short",
+   "title": "Super Mario Bros. 2 on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/jOFMkJZ5vyg",
+   "thumb": "https://i.ytimg.com/vi/jOFMkJZ5vyg/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/jOFMkJZ5vyg/hqdefault.jpg",
+   "published": "2026-12-21T22:00:25Z"
+  },
+  {
    "id": "0qWTEQEXWkg",
    "kind": "short",
    "title": "Super Mario Bros. 3 – Super Mario All-Stars (SNES)",
@@ -103,15 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/h1xsVFjPvMk/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/h1xsVFjPvMk/hqdefault.jpg",
    "published": "2026-12-20T19:00:16Z"
-  },
-  {
-   "id": "w9NE2GzfjWk",
-   "kind": "short",
-   "title": "Mike Tyson's Punch-Out!!, the first fight on a real NES and CRT",
-   "url": "https://www.youtube.com/shorts/w9NE2GzfjWk",
-   "thumb": "https://i.ytimg.com/vi/w9NE2GzfjWk/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/w9NE2GzfjWk/hqdefault.jpg",
-   "published": "2026-12-20T16:00:08Z"
   }
  ],
  "tiktok": [
