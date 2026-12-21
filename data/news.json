@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-21T21:13:15Z",
+  "generated": "2026-12-21T23:06:26Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "What We Know about Every Witcher and Cyberpunk Game in Active Development",
+      "url": "https://www.polygon.com/witcher-cyberpunk-cd-projekt-red-games-all-updates-release-dates/",
+      "outlet": "Polygon",
+      "published": "2026-12-21T22:00:19Z",
+      "excerpt": "CD Projekt Red has multiple Witcher games in the works, as well as a Cyberpunk 2077 sequel. Here's everything we know about them.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
     {
       "headline": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
       "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
@@ -230,23 +241,6 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
-    },
-    {
-      "headline": "'The Pitt' Season 3's Official Trailer Addresses The Show's Biggest Cliffhanger",
-      "url": "https://www.polygon.com/the-pitt-season-3-trailer-when-does-it-come-out-noah-wyle-cast-hbo/",
-      "outlet": "Polygon",
-      "published": "2026-12-21T17:43:24Z",
-      "excerpt": "Robby faces some old and new challenges in The Pitt S3 according to a new, nail-biting HBO trailer",
-      "also": [],
-      "shelf": [
-        {
-          "title": "Cliffhanger",
-          "system": "SNES",
-          "href": "/game/cliffhanger-snes.html"
-        }
-      ],
-      "game": "Pitt' Season 3's",
-      "trailer": null
     },
     {
       "headline": "Wolverine PS5 Adds a Shirtless Logan for Thirsty Players",
