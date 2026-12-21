@@ -1,23 +1,7 @@
 {
-  "generated": "2026-12-21T10:58:28Z",
+  "generated": "2026-12-21T10:59:43Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
-    {
-      "headline": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86",
-      "url": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
-      "outlet": "GameSpot",
-      "published": "2026-12-21T10:36:38Z",
-      "excerpt": "Actor Lance Henriksen, the face and voice behind several iconic pop culture characters, has died at age 86. News of Henriksen's passing was shared through his official Facebook page .",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/aliens-terminator-and-mass-effect-star-lance-henriksen-dies-aged-86"
-        }
-      ],
-      "shelf": [],
-      "game": "Dies At 86",
-      "trailer": null
-    },
     {
       "headline": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
       "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
@@ -218,6 +202,23 @@
       "also": [],
       "shelf": [],
       "game": "DemiKids: Light Version",
+      "trailer": null
+    },
+    {
+      "headline": "Aliens, Terminator, and Mass Effect Star Lance Henriksen Dies Aged 86",
+      "url": "https://www.ign.com/articles/aliens-terminator-and-mass-effect-star-lance-henriksen-dies-aged-86",
+      "outlet": "IGN",
+      "published": "2026-12-21T10:04:24Z",
+      "excerpt": "Lance Henriksen, star of a number of huge sci-fi franchises such as Alien and Terminator, has died aged 86.",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Terminator",
+          "system": "Sega Genesis",
+          "href": "/game/terminator-sega-genesis.html"
+        }
+      ],
+      "game": "Star Lance Henriksen Dies Aged 86",
       "trailer": null
     },
     {
