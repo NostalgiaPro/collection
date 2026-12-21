@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-21T00:33:57Z",
+  "generated": "2026-12-21T00:35:12Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal",
+      "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-21T00:30:00Z",
+      "excerpt": "\"The Legend Will Never Die\". This year is coming to an end, but many companies are busy preparing for some rather big anniversaries.",
+      "also": [],
+      "shelf": [],
+      "game": "Soulcalibur",
+      "trailer": null
+    },
     {
       "headline": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
       "url": "https://www.polygon.com/short-story-games-real-life-schedules/",
@@ -51,10 +62,10 @@
       "shelf": [],
       "game": "Xbox Game Pass",
       "trailer": {
-        "id": "RuBlbVNgXmU",
-        "title": "GoldenEye 007 - Official Xbox Game Pass Release Date Reveal Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=RuBlbVNgXmU"
+        "id": "JSfuFlhsxZY",
+        "title": "Hollow Knight: Silksong - Xbox Game Pass Reveal Trailer - Xbox & Bethesda Games Showcase 2022",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=JSfuFlhsxZY"
       }
     },
     {
@@ -329,17 +340,6 @@
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=juotSExrKYM"
       }
-    },
-    {
-      "headline": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
-      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
-      "outlet": "Push Square",
-      "published": "2026-12-19T18:30:00Z",
-      "excerpt": "Accusations of user info being leaked or sold. We’ve known all year that PlayStation has a huge problem with social engineering , but I think this issue gets bleaker as more information comes to light.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
     }
   ]
 }
