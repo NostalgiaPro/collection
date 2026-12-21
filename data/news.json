@@ -1,7 +1,46 @@
 {
-  "generated": "2026-12-20T19:58:44Z",
+  "generated": "2026-12-21T00:33:57Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
+      "url": "https://www.polygon.com/short-story-games-real-life-schedules/",
+      "outlet": "Polygon",
+      "published": "2026-12-20T22:00:17Z",
+      "excerpt": "From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required",
+      "also": [],
+      "shelf": [],
+      "game": "People With Real-Life Schedules",
+      "trailer": null
+    },
+    {
+      "headline": "The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
+      "url": "https://www.ign.com/articles/best-deals-for-december-20-2026",
+      "outlet": "IGN",
+      "published": "2026-12-20T22:00:11Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Control Resonant",
+          "system": "Xbox Series X/S",
+          "href": "/game/control-resonant-xbox-series-x-s.html"
+        }
+      ],
+      "game": "Metroid Prime 4",
+      "trailer": null
+    },
+    {
+      "headline": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+      "outlet": "Polygon",
+      "published": "2026-12-20T21:03:51Z",
+      "excerpt": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
     {
       "headline": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
       "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
@@ -297,39 +336,6 @@
       "outlet": "Push Square",
       "published": "2026-12-19T18:30:00Z",
       "excerpt": "Accusations of user info being leaked or sold. We’ve known all year that PlayStation has a huge problem with social engineering , but I think this issue gets bleaker as more information comes to light.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
-      "url": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
-      "outlet": "IGN",
-      "published": "2026-12-19T18:00:00Z",
-      "excerpt": "Resident Evil Veronica has the chance to turn one of the series' most flawed games into the stone-cold classic it deserves to be.",
-      "also": [],
-      "shelf": [],
-      "game": "Resident Evil Veronica Is Capcom",
-      "trailer": null
-    },
-    {
-      "headline": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
-      "outlet": "Push Square",
-      "published": "2026-12-19T18:00:00Z",
-      "excerpt": "No Kratos? No problem.",
-      "also": [],
-      "shelf": [],
-      "game": "PS5's Most Pre-Ordered 2027 Games",
-      "trailer": null
-    },
-    {
-      "headline": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-      "outlet": "Eurogamer",
-      "published": "2026-12-19T16:31:10Z",
-      "excerpt": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards .",
       "also": [],
       "shelf": [],
       "game": null,
