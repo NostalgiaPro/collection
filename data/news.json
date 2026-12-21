@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-21T11:00:47Z",
+  "generated": "2026-12-21T11:01:52Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "The 50 Best Video Games of 2026",
+      "url": "https://www.polygon.com/best-games-2026/",
+      "outlet": "Polygon",
+      "published": "2026-12-21T11:01:17Z",
+      "excerpt": "Despite the Grand Theft Auto 6 of it all, 2026 was a pivotal year for new games, where creativity stood out more than ever.",
+      "also": [],
+      "shelf": [],
+      "game": "The 50 Best Video Games of 2026",
+      "trailer": null
+    },
     {
       "headline": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86",
       "url": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
@@ -323,17 +334,6 @@
       "also": [],
       "shelf": [],
       "game": "SoulCalibur",
-      "trailer": null
-    },
-    {
-      "headline": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
-      "url": "https://www.polygon.com/short-story-games-real-life-schedules/",
-      "outlet": "Polygon",
-      "published": "2026-12-20T22:00:17Z",
-      "excerpt": "From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required",
-      "also": [],
-      "shelf": [],
-      "game": "People With Real-Life Schedules",
       "trailer": null
     }
   ]
