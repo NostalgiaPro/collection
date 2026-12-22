@@ -6905,6 +6905,22 @@
       "site_title": "Marvel Cosmic Invasion",
       "ge_title": "Marvel Cosmic Invasion",
       "ge_platform_id": 178
+    },
+    {
+      "uuid": "01a29c03-fa18-751c-a95d-442882907aaa",
+      "item_id": 126,
+      "site_system": "SNES",
+      "site_title": "Donkey Kong Country",
+      "ge_title": "Donkey Kong Country",
+      "ge_platform_id": 6
+    },
+    {
+      "uuid": "01a29c04-3f85-7313-8169-c83cbd3a59a3",
+      "item_id": 116049,
+      "site_system": "Sega Genesis",
+      "site_title": "NHL '94",
+      "ge_title": "NHL '94",
+      "ge_platform_id": 18
     }
   ],
   "uuids": [
@@ -7770,7 +7786,9 @@
     "01a24efa-547b-7042-91fd-11efd0d4ef94",
     "01a24efa-547f-710e-a2a1-af3277e24dfe",
     "01a25990-61e3-7674-8e68-6c835e964be3",
-    "01a27c61-8673-7413-8b8e-57be62406bea"
+    "01a27c61-8673-7413-8b8e-57be62406bea",
+    "01a29c03-fa18-751c-a95d-442882907aaa",
+    "01a29c04-3f85-7313-8169-c83cbd3a59a3"
   ],
   "item_ids": [
     37,
@@ -7785,6 +7803,7 @@
     110,
     114,
     117,
+    126,
     130,
     131,
     151,
@@ -8590,6 +8609,7 @@
     113925,
     116010,
     116044,
+    116049,
     118592,
     123704,
     123705,
@@ -8676,5 +8696,5 @@
       "kind": "variant"
     }
   ],
-  "updated_at": "2026-12-16T20:43:18Z"
+  "updated_at": "2026-12-22T18:40:00Z"
 }
