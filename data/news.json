@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:36:59Z",
+  "generated": "2026-12-22T10:38:01Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -61,10 +61,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BSIytHG3-Xo",
+        "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -109,10 +109,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BSIytHG3-Xo",
+        "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -136,10 +136,10 @@
       "shelf": [],
       "game": "Avatar Legends: The Fighting Game",
       "trailer": {
-        "id": "5qlEuCfb8Qk",
-        "title": "Avatar Legends: The Fighting Game - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=5qlEuCfb8Qk"
+        "id": "ZGayuopOv6Q",
+        "title": "Tagah Character Trailer | Avatar Legends: The Fighting Game",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=ZGayuopOv6Q"
       }
     },
     {
@@ -223,10 +223,10 @@
       "shelf": [],
       "game": "Warcraft Forever",
       "trailer": {
-        "id": "ErZ0ERmwewY",
-        "title": "World of Warcraft: Forever - Official Game Overview Trailer",
+        "id": "h54n2ghBhFM",
+        "title": "World of Warcraft: Forever - Official Gameplay Trailer | BlizzCon 2026",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=ErZ0ERmwewY"
+        "url": "https://www.youtube.com/watch?v=h54n2ghBhFM"
       }
     },
     {
@@ -354,10 +354,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BSIytHG3-Xo",
+        "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -370,10 +370,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BSIytHG3-Xo",
+        "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=BSIytHG3-Xo"
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     }
   ]
