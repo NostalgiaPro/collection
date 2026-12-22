@@ -1,7 +1,61 @@
 {
-  "generated": "2026-12-21T23:06:26Z",
+  "generated": "2026-12-22T02:47:36Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-22T02:00:00Z",
+      "excerpt": "\"Stylish outfits are now being added\". If you like Cup Noodles and also happen to be a fan of Capcom's new game Pragmata , this latest collab might be of interest.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-22T01:30:00Z",
+      "excerpt": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .",
+      "also": [],
+      "shelf": [],
+      "game": "Avatar Legends: The Fighting Game",
+      "trailer": {
+        "id": "ZGayuopOv6Q",
+        "title": "Tagah Character Trailer | Avatar Legends: The Fighting Game",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=ZGayuopOv6Q"
+      }
+    },
+    {
+      "headline": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
+      "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-22T00:55:00Z",
+      "excerpt": "Switch 1 & 2 players can now adventure together. Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG Divinity: Original Sin 2 - Definitive Edition .",
+      "also": [],
+      "shelf": [],
+      "game": "Original Sin 2",
+      "trailer": {
+        "id": "_OduHbAUw0U",
+        "title": "Divinity: Original Sin 2 - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=_OduHbAUw0U"
+      }
+    },
+    {
+      "headline": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
+      "url": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
+      "outlet": "IGN",
+      "published": "2026-12-21T23:11:07Z",
+      "excerpt": "Avengers: Doomsday's plot and Super Smash Bros. Brawl's Subspace Emissary story mode apparently have a few things in common, with fans taking to the internet to point out more than a few striking similarities.",
+      "also": [],
+      "shelf": [],
+      "game": "Fans Say",
+      "trailer": null
+    },
     {
       "headline": "What We Know about Every Witcher and Cyberpunk Game in Active Development",
       "url": "https://www.polygon.com/witcher-cyberpunk-cd-projekt-red-games-all-updates-release-dates/",
@@ -178,17 +232,6 @@
       "trailer": null
     },
     {
-      "headline": "Doom Developer Officially Reveals It Almost Took Over an Iconic Franchise",
-      "url": "https://www.polygon.com/doom-id-software-perfect-dark-reboot/",
-      "outlet": "Polygon",
-      "published": "2026-12-21T18:25:16Z",
-      "excerpt": "Perfect Dark reboot was explored at Doom developer id Software, though it didn’t get far",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
       "headline": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
       "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
       "outlet": "Eurogamer",
@@ -311,39 +354,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Wuthering Waves 4.0 Let Me Fly a Mechsuit, Explore the Bottom of the Sea, and Roll Lots and Lots of Dice | IGN Preview",
-      "url": "https://www.ign.com/articles/wuthering-waves-40-let-me-fly-a-mechsuit-explore-the-bottom-of-the-sea-and-roll-lots-and-lots-of-dice-ign-preview",
-      "outlet": "IGN",
-      "published": "2026-12-21T15:30:00Z",
-      "excerpt": "Wuthering Waves’s newest update comes with the Strider Mechsuit. If you’ve ever played Anthem (RIP), it’s kind of like that.",
-      "also": [],
-      "shelf": [],
-      "game": "Wuthering Waves 4.0",
-      "trailer": null
-    },
-    {
-      "headline": "8BitDo Teases Premium Controller With Interchangeable ABXY Layout",
-      "url": "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-21T15:30:00Z",
-      "excerpt": "Full reveal coming in January. Accessory maker 8BitDo has teased a new premium controller with an interchangeable ABXY layout, with a full reveal coming in January.",
-      "also": [],
-      "shelf": [],
-      "game": "8BitDo",
-      "trailer": null
-    },
-    {
-      "headline": "Analyst Predicts Xbox Exclusivity Will Be Shaped By Two Upcoming PS5 Releases",
-      "url": "https://www.purexbox.com/news/2026/12/analyst-predicts-xbox-exclusivity-will-be-shaped-by-two-upcoming-ps5-releases",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-21T15:30:00Z",
-      "excerpt": "They're both in the top 5 pre-orders on PlayStation for next year. We've seen all sorts of changes in strategy when it comes to Xbox in 2026, and one of them is the re-introduction of first-party Xbox console exclusives, with Gears of War: E-Day getting the treatment earlier in the year.",
-      "also": [],
-      "shelf": [],
-      "game": "Analyst Predicts Xbox Exclusivity",
       "trailer": null
     }
   ]
