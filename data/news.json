@@ -1,7 +1,120 @@
 {
-  "generated": "2026-12-22T02:47:36Z",
+  "generated": "2026-12-22T10:36:03Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "3 New PS Plus Extra Games Available Now in Final Update of 2026",
+      "url": "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-22T10:30:00Z",
+      "excerpt": "Merry Christmas. The final three PS Plus Extra games of 2026 are available to download now – assuming you’re in the UK, USA, or Japan.",
+      "also": [],
+      "shelf": [],
+      "game": "3 New PS Plus Extra Games Available Now in Final",
+      "trailer": null
+    },
+    {
+      "headline": "Missed Any Nintendo Life Video Reviews This Year? We Got You",
+      "url": "https://www.nintendolife.com/news/2026/12/missed-any-nintendo-life-video-reviews-this-year-we-got-you",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-22T10:15:00Z",
+      "excerpt": "Catch up right here. We've reviewed a lot of games this year.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world",
+      "url": "https://www.eurogamer.net/marathon-best-of-2026",
+      "outlet": "Eurogamer",
+      "published": "2026-12-22T10:00:00Z",
+      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, an unexpected alliance of sorts makes Connor reconsider Marathon's brutal world.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Push Square's Annual Game of the Year Bonanza Begins Now",
+      "url": "https://www.pushsquare.com/news/2026/12/push-squares-annual-game-of-the-year-bonanza-begins-now",
+      "outlet": "Push Square",
+      "published": "2026-12-22T10:00:00Z",
+      "excerpt": "The fun never stops. Exciting news, folks – our smorgasbord of annual Game of the Year content begins today!",
+      "also": [],
+      "shelf": [],
+      "game": "Push Square",
+      "trailer": null
+    },
+    {
+      "headline": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+      "outlet": "Eurogamer",
+      "published": "2026-12-22T09:55:40Z",
+      "excerpt": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game.",
+      "also": [
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/"
+        }
+      ],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Bioware’s Best Fantasy RPG Is Officially Under $10 on Steam",
+      "url": "https://www.polygon.com/dragon-age-origins-ultimate-edition-steam-sale/",
+      "outlet": "Polygon",
+      "published": "2026-12-22T09:00:17Z",
+      "excerpt": "Return to Ferelden for the price of a health poultice.",
+      "also": [],
+      "shelf": [],
+      "game": "Bioware",
+      "trailer": null
+    },
+    {
+      "headline": "Metacritic Reveals \"The Worst Video Games Of 2026\"",
+      "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-22T06:30:00Z",
+      "excerpt": "Did you play any of these games? It's that time of year when everyone announces their favourite games, and as usual, the review aggregate website Metacritic is back at it with another \"worst games\" list.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/metacritic-reveals-the-10-worst-rated-video-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "The Worst Video Games Of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-22T03:30:00Z",
+      "excerpt": "Here are the best-selling games of November in the US. November was a huge month in video game history ( and also on the Switch 2 ), and we've now got a look at the US chart data.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
+        }
+      ],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
     {
       "headline": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
       "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
@@ -14,8 +127,8 @@
       "trailer": null
     },
     {
-      "headline": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
-      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
+      "headline": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
       "outlet": "Nintendo Life",
       "published": "2026-12-22T01:30:00Z",
       "excerpt": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .",
@@ -188,17 +301,6 @@
       "trailer": null
     },
     {
-      "headline": "Guide: All PS Plus Games Available Now",
-      "url": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
-      "outlet": "Push Square",
-      "published": "2026-12-21T19:00:00Z",
-      "excerpt": "Every PS Plus game, updated in one place. We’re tracking every PS Plus game available now, so you always know exactly what’s included in your tier of Sony’s subscription service.",
-      "also": [],
-      "shelf": [],
-      "game": "Guide: All PS Plus Games Available",
-      "trailer": null
-    },
-    {
       "headline": "The First-Ever Nitrate Games Indie Showcase to Debut in March 2027",
       "url": "https://www.ign.com/articles/the-first-ever-nitrate-games-indie-showcase-to-debut-in-march-2027",
       "outlet": "IGN",
@@ -215,17 +317,6 @@
       "outlet": "GameSpot",
       "published": "2026-12-21T18:57:56Z",
       "excerpt": "One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyon, the team best known for the Dishonored series.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Nintendo’s Holiday Sale Is Now Live and Full of Must-Play Hits",
-      "url": "https://www.polygon.com/nintendo-switch-eshop-holiday-sale-2026/",
-      "outlet": "Polygon",
-      "published": "2026-12-21T18:49:14Z",
-      "excerpt": "Nintendo's Play the Hits holiday sale is now live on the Switch and Switch 2 eShop and includes hundreds of great deals on digital games.",
       "also": [],
       "shelf": [],
       "game": null,
@@ -284,77 +375,6 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
-    },
-    {
-      "headline": "Wolverine PS5 Adds a Shirtless Logan for Thirsty Players",
-      "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players",
-      "outlet": "Push Square",
-      "published": "2026-12-21T17:30:00Z",
-      "excerpt": "If you prefer your short kings topless, then Marvel’s Wolverine has the perfect PS5 update for you. Following on from this month’s major update – which added a series of new combat trials, gauntlets, and balance improvements – dev Insomniac Games has unlocked two new variants of his iconic Yellow Suit.",
-      "also": [],
-      "shelf": [],
-      "game": "Thirsty Players",
-      "trailer": null
-    },
-    {
-      "headline": "Metacritic Reveals The 10 Worst-Rated Video Games Of 2026",
-      "url": "https://www.purexbox.com/news/2026/12/metacritic-reveals-the-10-worst-rated-video-games-of-2026",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-21T17:00:00Z",
-      "excerpt": "It's been a tough year for these games. It's that time of year where we're constantly celebrating the best games to release over the past 12 months, but unfortunately there comes a time to look at the worst games as well, and that's what Metacritic has been doing today.",
-      "also": [],
-      "shelf": [],
-      "game": "Worst-Rated Video Games Of 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
-      "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
-      "outlet": "GameSpot",
-      "published": "2026-12-21T16:32:17Z",
-      "excerpt": "The Witcher 4 features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG? Game director Sebastian Kalemba told Bloomberg that no, she won't, though he didn't elaborate as to why.",
-      "also": [],
-      "shelf": [],
-      "game": "Won’t Sing In The Witcher 4",
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
-      "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
-      "outlet": "GameSpot",
-      "published": "2026-12-21T16:09:46Z",
-      "excerpt": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
-      "url": "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
-      "outlet": "IGN",
-      "published": "2026-12-21T16:00:00Z",
-      "excerpt": "Doom developer and legendary first-person shooter studio id Software has now shipped three fan-loved and critically acclaimed Doom games over the past decade, from Doom in 2016 to Doom Eternal in 2020 to Doom: The Dark Ages in 2025.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development",
-      "url": "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/",
-      "outlet": "GameSpot",
-      "published": "2026-12-21T15:41:19Z",
-      "excerpt": "Game developer Ken Levine has shared his thoughts on the hot-button issue of artificial intelligence in game development. In an interview, Levine said he is using AI for mundane, data-driven tasks like identifying and solving bugs or to analyze story scripts to help make games more efficiently.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
     }
   ]
 }
