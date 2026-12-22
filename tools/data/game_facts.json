@@ -12111,6 +12111,30 @@
       "co_op": "",
       "region": "United States of America",
       "region_abbr": "USA"
+    },
+    "nhl-94-sega-genesis": {
+      "title": "NHL '94",
+      "system": "Sega Genesis",
+      "nkey": "nhl 94",
+      "publisher": "EA Sports",
+      "developer": "High Score Productions",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
+    },
+    "donkey-kong-country-snes": {
+      "title": "Donkey Kong Country",
+      "system": "SNES",
+      "nkey": "donkey kong country",
+      "publisher": "Nintendo",
+      "developer": "Rare",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
     }
   }
 }
