@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T19:32:06Z",
+  "generated": "2026-12-22T19:33:04Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -17,10 +17,10 @@
       "shelf": [],
       "game": "The Legend of Zelda: Breath of the Wild",
       "trailer": {
-        "id": "1rPxiXXxftE",
-        "title": "The Legend of Zelda: Breath of the Wild - Official Game Trailer - Nintendo E3 2016",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=1rPxiXXxftE"
+        "id": "ZbgRxwDxzWE",
+        "title": "The Legend of Zelda: Breath of the Wild - Nintendo Switch Trailer",
+        "channel": "NintendoAU",
+        "url": "https://www.youtube.com/watch?v=ZbgRxwDxzWE"
       }
     },
     {
@@ -241,12 +241,7 @@
       ],
       "shelf": [],
       "game": "Legend of Zelda movie",
-      "trailer": {
-        "id": "FnahrPO4Mnk",
-        "title": "The Legend of Zelda Movie - Official Trailer (2027)",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=FnahrPO4Mnk"
-      }
+      "trailer": null
     },
     {
       "headline": "Ken Levine: The Big Interview to Close Out 2026 and Look Ahead to Judas in 2027",
@@ -269,10 +264,10 @@
       "shelf": [],
       "game": "Marathon",
       "trailer": {
-        "id": "T7dTRXodXV0",
+        "id": "ZRp7NQbxz3Y",
         "title": "Marathon - Symbiosis Cinematic Trailer | PS5 & PC Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=T7dTRXodXV0"
+        "channel": "PlayStation Canada",
+        "url": "https://www.youtube.com/watch?v=ZRp7NQbxz3Y"
       }
     },
     {
