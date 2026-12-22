@@ -8,6 +8,39 @@
   ],
   "items": [
     {
+      "type": "site",
+      "title": "NHL '94",
+      "text": "On the Sega Genesis shelf.",
+      "url": "/game/nhl-94-sega-genesis.html",
+      "image": "/images/nhl-94-sega-genesis.webp",
+      "date": "2026-12-21"
+    },
+    {
+      "type": "site",
+      "title": "Donkey Kong Country",
+      "text": "On the SNES shelf.",
+      "url": "/game/donkey-kong-country-snes.html",
+      "image": "/images/donkey-kong-country-snes.webp",
+      "date": "2026-12-21"
+    },
+    {
+      "type": "site",
+      "category": "music",
+      "title": "Do Something. Alternative (Taco Bell)",
+      "text": "On the music shelf. Cassette.",
+      "url": "/music.html",
+      "image": "/images/do-something-alternative-taco-bell-cassette.webp",
+      "date": "2026-12-21"
+    },
+    {
+      "type": "site",
+      "title": "Crossfire",
+      "text": "On the board games shelf.",
+      "url": "/boardgames.html",
+      "image": "/images/crossfire-board-games.webp",
+      "date": "2026-12-21"
+    },
+    {
       "type": "x",
       "title": "Christmas is just right around the corner. Here's A Charlie Brown Christmas. Enjoy,",
       "text": "Christmas is just right around the corner. Here's A Charlie Brown Christmas. Enjoy, everyone! Merry Christmas!",
@@ -1163,7 +1196,7 @@
     {
       "type": "x",
       "title": "2 more Switch games added",
-      "text": "2 more Switch games have been added to the collection. Picked up Kirby Air Riders and the Super Mario Galaxy 1 and 2 bundle. 7 new games acquired in the last 3 days, bringing my total physical owned game count to 865.",
+      "text": "2 more Switch games have been added to the collection. Picked up Kirby Air Riders and the Super Mario Galaxy 1 and 2 bundle. 7 new games acquired in the last 3 days, bringing my total physical owned game count to 867.",
       "url": "https://x.com/NostalgiaPro/status/2125705594363650156",
       "image": "",
       "date": "2026-11-25"
