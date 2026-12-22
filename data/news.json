@@ -1,248 +1,52 @@
 {
-  "generated": "2026-12-22T10:38:01Z",
+  "generated": "2026-12-22T19:32:06Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
-      "headline": "3 New PS Plus Extra Games Available Now in Final Update of 2026",
-      "url": "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026",
-      "outlet": "Push Square",
-      "published": "2026-12-22T10:30:00Z",
-      "excerpt": "Merry Christmas. The final three PS Plus Extra games of 2026 are available to download now – assuming you’re in the UK, USA, or Japan.",
-      "also": [],
-      "shelf": [],
-      "game": "3 New PS Plus Extra Games Available Now in Final",
-      "trailer": null
-    },
-    {
-      "headline": "Missed Any Nintendo Life Video Reviews This Year? We Got You",
-      "url": "https://www.nintendolife.com/news/2026/12/missed-any-nintendo-life-video-reviews-this-year-we-got-you",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-22T10:15:00Z",
-      "excerpt": "Catch up right here. We've reviewed a lot of games this year.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world",
-      "url": "https://www.eurogamer.net/marathon-best-of-2026",
-      "outlet": "Eurogamer",
-      "published": "2026-12-22T10:00:00Z",
-      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, an unexpected alliance of sorts makes Connor reconsider Marathon's brutal world.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Push Square's Annual Game of the Year Bonanza Begins Now",
-      "url": "https://www.pushsquare.com/news/2026/12/push-squares-annual-game-of-the-year-bonanza-begins-now",
-      "outlet": "Push Square",
-      "published": "2026-12-22T10:00:00Z",
-      "excerpt": "The fun never stops. Exciting news, folks – our smorgasbord of annual Game of the Year content begins today!",
-      "also": [],
-      "shelf": [],
-      "game": "Push Square",
-      "trailer": null
-    },
-    {
-      "headline": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
-      "outlet": "Eurogamer",
-      "published": "2026-12-22T09:55:40Z",
-      "excerpt": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game.",
+      "headline": "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread",
+      "url": "https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/",
+      "outlet": "Polygon",
+      "published": "2026-12-22T19:16:46Z",
+      "excerpt": "Nintendo might tie the Blood Moon directly into Ganondorf's origin story for The Legend of Zelda movie",
       "also": [
         {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/"
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
         }
       ],
       "shelf": [],
-      "game": "Grand Theft Auto VI",
+      "game": "The Legend of Zelda: Breath of the Wild",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "1rPxiXXxftE",
+        "title": "The Legend of Zelda: Breath of the Wild - Official Game Trailer - Nintendo E3 2016",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=1rPxiXXxftE"
       }
     },
     {
-      "headline": "Bioware’s Best Fantasy RPG Is Officially Under $10 on Steam",
-      "url": "https://www.polygon.com/dragon-age-origins-ultimate-edition-steam-sale/",
-      "outlet": "Polygon",
-      "published": "2026-12-22T09:00:17Z",
-      "excerpt": "Return to Ferelden for the price of a health poultice.",
+      "headline": "Solo Dev Speaks Out After Streamer xQc Cloned Their Game With AI During Livestream",
+      "url": "https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
+      "outlet": "IGN",
+      "published": "2026-12-22T18:45:03Z",
+      "excerpt": "A 25-year-old solo developer has issued a statement after xQc used AI to clone their game during a livestream.",
       "also": [],
       "shelf": [],
-      "game": "Bioware",
+      "game": null,
       "trailer": null
     },
     {
-      "headline": "Metacritic Reveals \"The Worst Video Games Of 2026\"",
-      "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
+      "headline": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
+      "url": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
       "outlet": "Nintendo Life",
-      "published": "2026-12-22T06:30:00Z",
-      "excerpt": "Did you play any of these games? It's that time of year when everyone announces their favourite games, and as usual, the review aggregate website Metacritic is back at it with another \"worst games\" list.",
+      "published": "2026-12-22T18:45:00Z",
+      "excerpt": "About time this little game got some recognition. Japanese publication Famitsu has revealed its Game of the Year, as decided by a total of 186 industry developers, producers, and voice actors (thanks, Kotaku ).",
       "also": [
         {
           "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/metacritic-reveals-the-10-worst-rated-video-games-of-2026"
+          "url": "https://www.purexbox.com/features/poll-its-time-to-vote-for-the-pure-xbox-game-of-the-year"
         }
       ],
       "shelf": [],
-      "game": "The Worst Video Games Of 2026",
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
-      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-22T03:30:00Z",
-      "excerpt": "Here are the best-selling games of November in the US. November was a huge month in video game history ( and also on the Switch 2 ), and we've now got a look at the US chart data.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
-        }
-      ],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
-      "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-22T02:00:00Z",
-      "excerpt": "\"Stylish outfits are now being added\". If you like Cup Noodles and also happen to be a fan of Capcom's new game Pragmata , this latest collab might be of interest.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
-      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-22T01:30:00Z",
-      "excerpt": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .",
-      "also": [],
-      "shelf": [],
-      "game": "Avatar Legends: The Fighting Game",
-      "trailer": {
-        "id": "ZGayuopOv6Q",
-        "title": "Tagah Character Trailer | Avatar Legends: The Fighting Game",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=ZGayuopOv6Q"
-      }
-    },
-    {
-      "headline": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
-      "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-22T00:55:00Z",
-      "excerpt": "Switch 1 & 2 players can now adventure together. Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG Divinity: Original Sin 2 - Definitive Edition .",
-      "also": [],
-      "shelf": [],
-      "game": "Original Sin 2",
-      "trailer": {
-        "id": "_OduHbAUw0U",
-        "title": "Divinity: Original Sin 2 - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=_OduHbAUw0U"
-      }
-    },
-    {
-      "headline": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
-      "url": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
-      "outlet": "IGN",
-      "published": "2026-12-21T23:11:07Z",
-      "excerpt": "Avengers: Doomsday's plot and Super Smash Bros. Brawl's Subspace Emissary story mode apparently have a few things in common, with fans taking to the internet to point out more than a few striking similarities.",
-      "also": [],
-      "shelf": [],
-      "game": "Fans Say",
-      "trailer": null
-    },
-    {
-      "headline": "What We Know about Every Witcher and Cyberpunk Game in Active Development",
-      "url": "https://www.polygon.com/witcher-cyberpunk-cd-projekt-red-games-all-updates-release-dates/",
-      "outlet": "Polygon",
-      "published": "2026-12-21T22:00:19Z",
-      "excerpt": "CD Projekt Red has multiple Witcher games in the works, as well as a Cyberpunk 2077 sequel. Here's everything we know about them.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-      "outlet": "Eurogamer",
-      "published": "2026-12-21T20:04:30Z",
-      "excerpt": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now offered a little bit of insight.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
-      "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
-      "outlet": "GameSpot",
-      "published": "2026-12-21T19:52:50Z",
-      "excerpt": "A BioShock remake was announced at The Game Awards , and one of the questions people had was if the franchise's creator, Ken Levine, is involved. He told IGN that he's not, though he was asked for his input.",
-      "also": [],
-      "shelf": [],
-      "game": "But He’s Not Very Involved",
-      "trailer": null
-    },
-    {
-      "headline": "'Pokémon Legends Z-A' Just Hit Its Lowest Price Ever On Nintendo Switch",
-      "url": "https://www.polygon.com/pokemon-legends-za-target-price-sale-rpg-switch/",
-      "outlet": "Polygon",
-      "published": "2026-12-21T19:48:47Z",
-      "excerpt": "The action-oriented RPG can tide fans over until Pokémon Winds and Waves on Switch 2",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "No, the WoW Token Isn't Coming to World of Warcraft Forever – Not Yet, at Least",
-      "url": "https://www.ign.com/articles/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least",
-      "outlet": "IGN",
-      "published": "2026-12-21T19:44:27Z",
-      "excerpt": "When Blizzard first announced WoW Forever at Blizzcon 2026, it quickly reassured players that the WoW token wouldn't be coming to the game. But over the weekend, data miners found references to the microtransaction in the game's code, leading some fans to assume Blizzard was going to launch it imminently.",
-      "also": [],
-      "shelf": [],
-      "game": "Warcraft Forever",
-      "trailer": {
-        "id": "h54n2ghBhFM",
-        "title": "World of Warcraft: Forever - Official Gameplay Trailer | BlizzCon 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=h54n2ghBhFM"
-      }
-    },
-    {
-      "headline": "Save $15 Off The Legend of Zelda: Ocarina of Time for Switch 2 With Delivery Before Christmas",
-      "url": "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-december-2026",
-      "outlet": "IGN",
-      "published": "2026-12-21T19:30:00Z",
-      "excerpt": "Lowest price of the year (beats Black Friday).",
-      "also": [],
-      "shelf": [
-        {
-          "title": "Legend of Zelda: Ocarina of Time",
-          "system": "Nintendo Switch 2",
-          "href": "/game/legend-of-zelda-ocarina-of-time-nintendo-switch-2.html"
-        }
-      ],
       "game": "The Legend of Zelda: Ocarina of Time",
       "trailer": {
         "id": "T4Eh0M-Sh_g",
@@ -252,129 +56,338 @@
       }
     },
     {
-      "headline": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
-      "url": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
-      "outlet": "GameSpot",
-      "published": "2026-12-21T19:18:01Z",
-      "excerpt": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry.",
+      "headline": "Finally, an Update on Kairosoft's KochiKame Game for PS5",
+      "url": "https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5",
+      "outlet": "Push Square",
+      "published": "2026-12-22T18:45:00Z",
+      "excerpt": "Ryo-san's billion-yen beat. Kairosoft has been one of the most prolific pixel art devs in modern times, and it’s gradually been expanding its output to licensed properties, like Doraemon Dorayaki Shop Story and One Piece: Grand Gourmet .",
       "also": [],
       "shelf": [],
-      "game": "Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
+      "game": "Update on Kairosoft's KochiKame Game",
       "trailer": null
     },
     {
-      "headline": "Save 50% Off Hyrule Warriors: Age of Imprisonment Exclusively for Nintendo Switch 2",
-      "url": "https://www.ign.com/articles/hyrule-warriors-age-of-imprisonment-switch-2-game-december-2026",
-      "outlet": "IGN",
-      "published": "2026-12-21T19:05:00Z",
-      "excerpt": "Choose in-store pickup to get it by Christmas.",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2"
-        }
-      ],
-      "shelf": [],
-      "game": "Off Hyrule Warriors: Age of Imprisonment Exclusively for Nintendo Switch 2",
-      "trailer": null
-    },
-    {
-      "headline": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
-      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
-      "outlet": "Eurogamer",
-      "published": "2026-12-21T19:00:20Z",
-      "excerpt": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.",
-      "also": [],
-      "shelf": [],
-      "game": "Following Destiny 2",
-      "trailer": null
-    },
-    {
-      "headline": "Power Through Silksong's Sea of Sorrow DLC With IGN's Interactive Map",
-      "url": "https://www.ign.com/articles/silksong-sea-of-sorrow-interactive-map",
-      "outlet": "IGN",
-      "published": "2026-12-21T19:00:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "Power Through Silksong",
-      "trailer": null
-    },
-    {
-      "headline": "The First-Ever Nitrate Games Indie Showcase to Debut in March 2027",
-      "url": "https://www.ign.com/articles/the-first-ever-nitrate-games-indie-showcase-to-debut-in-march-2027",
-      "outlet": "IGN",
-      "published": "2026-12-21T18:58:51Z",
-      "excerpt": "IGN is proud to be the presenting sponsor of the first-ever Nitrate Games Indie Showcase, which will debut on opening night of the GDC Festival of Gaming on March 1, 2027.",
-      "also": [],
-      "shelf": [],
-      "game": "March 2027",
-      "trailer": null
-    },
-    {
-      "headline": "Microsoft Getting Rid Of Dishonored Studio Didn’t Surprise BioShock Creator",
-      "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-      "outlet": "GameSpot",
-      "published": "2026-12-21T18:57:56Z",
-      "excerpt": "One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyon, the team best known for the Dishonored series.",
+      "headline": "Wuthering Waves' Biggest Ever Update, with Iron Man Gameplay, Is Out on PS5 Now",
+      "url": "https://www.pushsquare.com/news/2026/12/wuthering-waves-biggest-ever-update-with-iron-man-gameplay-is-out-on-ps5-now",
+      "outlet": "Push Square",
+      "published": "2026-12-22T18:30:00Z",
+      "excerpt": "Chapter of the Year is underway. Wuthering Waves’ biggest ever update, the sequel-sized ‘Embers of the Everbright’, is available to download and play on the PS5 right now.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
-      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+      "headline": "On the Heels of GTA 6, Fable Picked the Perfect Moment To Return",
+      "url": "https://www.ign.com/articles/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-return",
+      "outlet": "IGN",
+      "published": "2026-12-22T18:00:00Z",
+      "excerpt": "GTA 6 has made us rethink what open world games can be. 2027's Fable, with its ambitious approach to simulating an entire world of NPCs with likes and dislikes, will arrive at exactly the right time.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Xbox CTO Explains What Caused The December 22nd Server Outage",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-22T17:48:00Z",
+      "excerpt": "\"We’re taking a hard look at how we can prevent this\". Xbox servers are now officially back up and running again after a multi-hour outage earlier today, and true to form, Xbox CTO Scott Van Vliet has already taken to social media to provide a proper explanation of what happened.",
+      "also": [],
+      "shelf": [],
+      "game": "Xbox CTO",
+      "trailer": null
+    },
+    {
+      "headline": "Poll: What Were The Best Xbox Game Pass Additions In 2026?",
+      "url": "https://www.purexbox.com/features/poll-what-were-the-best-xbox-game-pass-additions-in-2026",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-22T17:15:00Z",
+      "excerpt": "It's been another busy year for XGP! It's been another busy year for Xbox Game Pass in 2026!",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Feature: 25 Details You Might Have Missed In The Zelda Movie Trailer",
+      "url": "https://www.nintendolife.com/features/25-details-you-might-have-missed-in-the-zelda-movie-trailer",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-22T16:40:00Z",
+      "excerpt": "It's dangerous to watch alone. Well folks, Nintendo has given us our first look at The Legend of Zelda movie, and it's all...very much as we'd expect, honestly!",
+      "also": [],
+      "shelf": [],
+      "game": "Feature: 25 Details You",
+      "trailer": null
+    },
+    {
+      "headline": "The 'Zelda' Movie Officially Makes A Major Change To The Series' Villain",
+      "url": "https://www.polygon.com/the-legend-of-zelda-movie-ganondorf-origin-uli-lakutefu/",
+      "outlet": "Polygon",
+      "published": "2026-12-22T16:36:38Z",
+      "excerpt": "Uli Latukefu’s Ganondorf is not the villain Zelda fans know from the games, and that might be a good thing for Nintendo’s movie",
+      "also": [],
+      "shelf": [],
+      "game": "The 'Zelda' Movie",
+      "trailer": {
+        "id": "FnahrPO4Mnk",
+        "title": "The Legend of Zelda Movie - Official Trailer (2027)",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=FnahrPO4Mnk"
+      }
+    },
+    {
+      "headline": "Game of the Year: #10 - Onimusha: Way of the Sword Revives a Classic Series in Utterly Sublime Style",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-10-onimusha-way-of-the-sword-revives-a-classic-series-in-utterly-sublime-style",
+      "outlet": "Push Square",
+      "published": "2026-12-22T16:00:00Z",
+      "excerpt": "Many had thought Capcom's once beloved series had been completely abandoned, but Onimusha: Way of the Sword brought it back with one hell of a bang. There's no question that this is a different kind of Onimusha — a much more modern interpretation of the property.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "'There Was Some Exploration' - DOOM Studio Head Responds To Perfect Dark Rumours",
+      "url": "https://www.purexbox.com/news/2026/12/there-was-some-exploration-doom-studio-head-responds-to-perfect-dark-rumours",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-22T15:30:00Z",
+      "excerpt": "It's apparently the kind of thing they do all the time.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
+        }
+      ],
+      "shelf": [],
+      "game": "DOOM Studio Head",
+      "trailer": null
+    },
+    {
+      "headline": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?",
+      "url": "https://www.nintendolife.com/features/talking-point-what-did-you-think-of-the-first-zelda-movie-trailer",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-22T15:20:00Z",
+      "excerpt": "Will you be parting with your rupees? The first trailer for The Legend of Zelda movie has dropped, and of course everyone has opinions.",
+      "also": [
+        {
+          "outlet": "VGC",
+          "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
+        }
+      ],
+      "shelf": [],
+      "game": "Talking Point",
+      "trailer": null
+    },
+    {
+      "headline": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle Is Dragon Quest for Your Phone – Even with the Gacha",
+      "url": "https://www.ign.com/articles/dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle-is-dragon-quest-for-your-phone-even-with-the-gacha",
+      "outlet": "IGN",
+      "published": "2026-12-22T15:00:00Z",
+      "excerpt": "Dragon Quest RPG The Cursed Tree and the Chosen Isle is shaping up to be a charming little RPG you can play on your phone, and something that feels very much like Dragon Quest despite the device you’re playing it on.",
+      "also": [],
+      "shelf": [],
+      "game": "Dragon Quest RPG: The Cursed Tree",
+      "trailer": {
+        "id": "QkA6TWFDjkE",
+        "title": "DRAGON QUEST RPG The Cursed Tree and the Chosen Isle | Announcement Trailer",
+        "channel": "Square Enix",
+        "url": "https://www.youtube.com/watch?v=QkA6TWFDjkE"
+      }
+    },
+    {
+      "headline": "‘It Was Never a Plan to Update The Binding of Isaac,’ but 15 Years Later It Continues to Be One of Gaming’s Biggest, Most Important Roguelikes",
+      "url": "https://www.ign.com/articles/it-was-never-a-plan-to-update-the-binding-of-isaac-but-15-years-later-it-continues-to-be-one-of-gamings-biggest-most-important-roguelikes",
+      "outlet": "IGN",
+      "published": "2026-12-22T15:00:00Z",
+      "excerpt": "Edmund McMillen never planned to update The Binding of Isaac, but after 15 years, a full remake, and numerous expansions, it's one of gaming's biggest, most important roguelikes.",
+      "also": [],
+      "shelf": [],
+      "game": "Most Important Roguelikes",
+      "trailer": null
+    },
+    {
+      "headline": "Guide: New PS5 Games Release Dates in 2027",
+      "url": "https://www.pushsquare.com/guides/ps5-release-dates",
+      "outlet": "Push Square",
+      "published": "2026-12-22T15:00:00Z",
+      "excerpt": "The biggest upcoming games. What new PS5 games are coming out in 2027?",
+      "also": [],
+      "shelf": [],
+      "game": "Guide: New PS5 Games Release Dates in 2027",
+      "trailer": null
+    },
+    {
+      "headline": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
+      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
       "outlet": "Eurogamer",
-      "published": "2026-12-21T18:10:20Z",
-      "excerpt": "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been.",
-      "also": [],
+      "published": "2026-12-22T14:37:40Z",
+      "excerpt": "Good news Zelda fans! A proper trailer for The Legend of Zelda film has been shown during today's Nintendo Direct, alongside more cast reveals and a touching tribute for late actor Sam Neill, who stars in the film, by Nintendo legend Shigeru Miyamoto .",
+      "also": [
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/"
+        },
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/watch-the-legend-of-zelda-movie-direct-live"
+        }
+      ],
       "shelf": [],
-      "game": "two months after developer BioWare's demise",
-      "trailer": null
-    },
-    {
-      "headline": "I Hope The Witcher 3: Songs of the Past Lets Us Say Goodbye to Geralt, and Saves Ciri For The Witcher 4",
-      "url": "https://www.ign.com/articles/i-hope-the-witcher-3-songs-of-the-past-lets-us-say-goodbye-to-geralt-and-saves-ciri-for-the-witcher-4",
-      "outlet": "IGN",
-      "published": "2026-12-21T18:00:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "I Hope The Witcher 3",
-      "trailer": null
-    },
-    {
-      "headline": "Most GTA 6 Players Are Taking Their Time, With Just 11% of Fans Beating the Story",
-      "url": "https://www.ign.com/articles/gta-6-main-story-completion-rate-low",
-      "outlet": "IGN",
-      "published": "2026-12-21T17:55:10Z",
-      "excerpt": "GTA 6 players are taking it nice and slowly, with almost 90% of players yet to beat the main story.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
+      "game": "Legend of Zelda movie",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "FnahrPO4Mnk",
+        "title": "The Legend of Zelda Movie - Official Trailer (2027)",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=FnahrPO4Mnk"
       }
     },
     {
-      "headline": "GTA 6: Where to Find Those Gray Sweatpants for Jason",
-      "url": "https://www.ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason",
+      "headline": "Ken Levine: The Big Interview to Close Out 2026 and Look Ahead to Judas in 2027",
+      "url": "https://www.ign.com/articles/ken-levine-the-big-interview-to-close-out-2026-and-look-ahead-to-judas-in-2027",
       "outlet": "IGN",
-      "published": "2026-12-21T17:52:16Z",
-      "excerpt": "Here's where to buy Jason Duvall's gray sweatpants in GTA 6: head to Endzone in Ocean Beach and purchase them from the mannequin at the front of the store.",
+      "published": "2026-12-22T14:30:00Z",
+      "excerpt": "Last week, following a long-awaited update on Judas in the form of a new trailer that gave us a release year – 2027 – I spoke to its creator, game director, and legendary game designer Ken Levine for an hour about a wide range of topics.",
       "also": [],
       "shelf": [],
-      "game": "Grand Theft Auto VI",
+      "game": "Ken Levine: The Big Interview to Close Out 2026",
+      "trailer": null
+    },
+    {
+      "headline": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
+      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+      "outlet": "Eurogamer",
+      "published": "2026-12-22T14:26:50Z",
+      "excerpt": "Marathon recently entered into a new era, and Bungie appears to have made the right call.",
+      "also": [],
+      "shelf": [],
+      "game": "Marathon",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "T7dTRXodXV0",
+        "title": "Marathon - Symbiosis Cinematic Trailer | PS5 & PC Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=T7dTRXodXV0"
       }
+    },
+    {
+      "headline": "Sony's Zelda Movie Revealed in First Full Trailer, Cast Photos Released",
+      "url": "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released",
+      "outlet": "Push Square",
+      "published": "2026-12-22T14:15:00Z",
+      "excerpt": "Oh, Goron then. Sony has revealed the first trailer for its live action The Legend of Zelda movie, and it might actually be good.",
+      "also": [],
+      "shelf": [],
+      "game": "Cast Photos Released",
+      "trailer": null
+    },
+    {
+      "headline": "Guide: If Your Xbox Games Don't Work Offline, There's A Way To Change That In The Future",
+      "url": "https://www.purexbox.com/guides/if-your-xbox-games-dont-work-offline-theres-a-way-to-change-that-in-the-future",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-22T14:00:00Z",
+      "excerpt": "Part of the \"Home Xbox\" feature. If you do a bit of planning for the next time this happens though, you can give yourself the best possible chance of still being able to play your single-player and local multiplayer games offline while the Xbox servers are struggling.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Sony to Sell Iconic Sony City Building in Tokyo",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-to-sell-iconic-sony-city-building-in-tokyo",
+      "outlet": "Push Square",
+      "published": "2026-12-22T13:30:00Z",
+      "excerpt": "We built this city. Sony will sell its iconic Sony City building in Tokyo’s Minato City to an undisclosed bidder for ¥270 billion (~$1.7 billion).",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Like Mass Effect, Everyone Is Playing Exodus Like a Good Guy",
+      "url": "https://www.ign.com/articles/exodus-demo-player-stats-good-options",
+      "outlet": "IGN",
+      "published": "2026-12-22T12:56:56Z",
+      "excerpt": "Exodus has two \"oaths\" you can follow, but players are gravitating towards the more moral one in huge numbers.",
+      "also": [],
+      "shelf": [],
+      "game": "Everyone Is Playing Exodus Like a Good Guy",
+      "trailer": null
+    },
+    {
+      "headline": "Way of the Sword devs want more regular Onimusha releases",
+      "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+      "outlet": "VGC",
+      "published": "2026-12-22T12:44:52Z",
+      "excerpt": "Capcom leads share vague ideas for what the next Onimusha game could look like",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk"
+        }
+      ],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Pragmata's Diana Becomes a Cup Noodle in PS5's Best Free DLC of 2026",
+      "url": "https://www.pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-22T12:30:00Z",
+      "excerpt": "Something to noodle around with. Stop the count, 2026’s best free DLC has arrived before Christmas!",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit"
+        }
+      ],
+      "shelf": [],
+      "game": "Pragmata",
+      "trailer": {
+        "id": "JqbQk_Tgk6k",
+        "title": "PRAGMATA – Launch Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=JqbQk_Tgk6k"
+      }
+    },
+    {
+      "headline": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+      "outlet": "Eurogamer",
+      "published": "2026-12-22T12:25:40Z",
+      "excerpt": "BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Mass Effect 5 footage appears online, showing planned features",
+      "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+      "outlet": "VGC",
+      "published": "2026-12-22T12:07:26Z",
+      "excerpt": "Former BioWare animator showcases new combat features planned for cancelled Mass Effect Universe",
+      "also": [],
+      "shelf": [],
+      "game": "Mass Effect 5",
+      "trailer": null
+    },
+    {
+      "headline": "Modders Behind Popular Crusader Kings 3 Overhauls Protest Paradox AI Push",
+      "url": "https://www.ign.com/articles/crusader-kings-3-overhaul-devs-no-ai",
+      "outlet": "IGN",
+      "published": "2026-12-22T12:03:08Z",
+      "excerpt": "Modders behind the Game of Thrones, Elder Scrolls, and Dragon Age overhauls for Crusader Kings 3 totally reject AI after Paradox's latest controversy.",
+      "also": [],
+      "shelf": [],
+      "game": "Modders Behind Popular Crusader Kings 3",
+      "trailer": null
     }
   ]
 }
