@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:37:51Z",
+ "updated": "2026-12-23T19:13:36Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,24 @@
    "published": "2026-12-11T17:30:36Z"
   },
   {
+   "id": "YrAK2oelZ0w",
+   "kind": "short",
+   "title": "Animaniacs, my boxed SNES copy",
+   "url": "https://www.youtube.com/shorts/YrAK2oelZ0w",
+   "thumb": "https://i.ytimg.com/vi/YrAK2oelZ0w/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/YrAK2oelZ0w/hqdefault.jpg",
+   "published": "2026-12-23T19:00:20Z"
+  },
+  {
+   "id": "Hgjp6wOcwKM",
+   "kind": "short",
+   "title": "Star Fox 64 on a real N64 and CRT",
+   "url": "https://www.youtube.com/shorts/Hgjp6wOcwKM",
+   "thumb": "https://i.ytimg.com/vi/Hgjp6wOcwKM/maxresdefault.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/Hgjp6wOcwKM/hqdefault.jpg",
+   "published": "2026-12-23T16:00:09Z"
+  },
+  {
    "id": "vumMshQduLc",
    "kind": "short",
    "title": "Quake 64, the main menu into the Slipgate level on a real N64 and CRT",
@@ -94,24 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/4UWTC5-6yL8/maxresdefault.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/4UWTC5-6yL8/hqdefault.jpg",
    "published": "2026-12-22T16:00:02Z"
-  },
-  {
-   "id": "M-PoMMlzl2o",
-   "kind": "short",
-   "title": "NBA Jam 99, the arena camera sweep at the tip-off on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/M-PoMMlzl2o",
-   "thumb": "https://i.ytimg.com/vi/M-PoMMlzl2o/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/M-PoMMlzl2o/hqdefault.jpg",
-   "published": "2026-12-22T01:00:36Z"
-  },
-  {
-   "id": "jOFMkJZ5vyg",
-   "kind": "short",
-   "title": "Super Mario Bros. 2 on a real SNES and CRT",
-   "url": "https://www.youtube.com/shorts/jOFMkJZ5vyg",
-   "thumb": "https://i.ytimg.com/vi/jOFMkJZ5vyg/maxresdefault.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/jOFMkJZ5vyg/hqdefault.jpg",
-   "published": "2026-12-21T22:00:25Z"
   }
  ],
  "tiktok": [
@@ -119,48 +119,48 @@
    "id": "7719294203284442381",
    "title": "Racing through the red canyon in Star Wars Galactic Racer on Xbox Series X.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7719294203284442381",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oE8DA1NAHCCQPQAfqEMSkWgoQgfHw4reOXMEZV~tplv-tiktokx-origin.image?dr=9636&x-expires=1798192800&x-signature=6b4l%2B1UMb2REZyn%2Bx3tbV1Mu4qI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798192800,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oE8DA1NAHCCQPQAfqEMSkWgoQgfHw4reOXMEZV~tplv-tiktokx-origin.image?dr=9636&x-expires=1798225200&x-signature=YLTrrupjOIGKzJQaADuF7CdXTe0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798225200,
    "published": "2026-12-14T22:43:57Z"
   },
   {
    "id": "7717397101637897485",
    "title": "Army Men: Sarge's Heroes 2 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717397101637897485",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oA9VkGEICQelUZS9C2OEssgIDfAJFDBmABbrbI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798192800&x-signature=C3fkAZEUSDwhZY5BNROr%2B58zdRE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798192800,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oA9VkGEICQelUZS9C2OEssgIDfAJFDBmABbrbI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798225200&x-signature=gTs8B6h57TtwytRzKI%2B%2BamBu8WY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798225200,
    "published": "2026-12-09T20:02:14Z"
   },
   {
    "id": "7717396333165956365",
    "title": "California Speed on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717396333165956365",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQgvPyAw1ZBIl4U3xVM1riz9aByxsiIaAmIBS~tplv-tiktokx-origin.image?dr=9636&x-expires=1798192800&x-signature=MBgqcedg%2BBj9b%2B5sTaNXWImLXxM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798192800,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQgvPyAw1ZBIl4U3xVM1riz9aByxsiIaAmIBS~tplv-tiktokx-origin.image?dr=9636&x-expires=1798225200&x-signature=PCrHmZMnVy41RCX1NF5HBgL8X7I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798225200,
    "published": "2026-12-09T19:59:15Z"
   },
   {
    "id": "7717138668510514445",
    "title": "Mortal Kombat II on my SNES and a CRT. Acclaim, 1994.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717138668510514445",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIPAISSVyCmMj8DDDigFeGM2IfyJrtEBEBhxYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798192800&x-signature=qtrCt6si3QWAl%2B42kg1TTCWgXwA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798192800,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIPAISSVyCmMj8DDDigFeGM2IfyJrtEBEBhxYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798225200&x-signature=vhkabnaTNSGa5f%2FgmCWI3LZj7LQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798225200,
    "published": "2026-12-09T03:19:23Z"
   },
   {
    "id": "7717138230264466701",
    "title": "Teenage Mutant Ninja Turtles: Tournament Fighters on my SNES and a CRT. Konami, 1993.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717138230264466701",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMiLIpJfGGzIIgBKLyj1WBiQq0ABkgwBA46HYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798192800&x-signature=wn2pHRrjY4KRyCS3EHvJ6tZ0ZqY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798192800,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMiLIpJfGGzIIgBKLyj1WBiQq0ABkgwBA46HYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798225200&x-signature=aQm4azR%2F6L8f6Etmbg0N2bUQsZk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798225200,
    "published": "2026-12-09T03:17:41Z"
   },
   {
    "id": "7717137844615122190",
    "title": "Street Fighter II Turbo: Hyper Fighting on my SNES and a CRT. Capcom, 1993.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717137844615122190",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/os0YIQVQGUdexFynAIeAAjCefLpnrsOJYQsW3Y~tplv-tiktokx-origin.image?dr=9636&x-expires=1798192800&x-signature=Kj7%2B9ysoDn6wbamG6PpzfWcTtzs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798192800,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/os0YIQVQGUdexFynAIeAAjCefLpnrsOJYQsW3Y~tplv-tiktokx-origin.image?dr=9636&x-expires=1798225200&x-signature=n36mi5MJxT0ec%2B7lIfQFoXG6vI8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798225200,
    "published": "2026-12-09T03:16:11Z"
   }
  ]
