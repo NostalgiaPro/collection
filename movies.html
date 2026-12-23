@@ -263,6 +263,14 @@ document.getElementById("results").addEventListener("click", e => {
 document.getElementById("q").addEventListener("input", e => {
   query = fold(e.target.value.trim()); render();
 });
+/* Homepage and other pages can open a title with ?q=Unforgiven. */
+(function(){
+  const q = new URLSearchParams(location.search).get("q");
+  if (!q) return;
+  const box = document.getElementById("q");
+  box.value = q;
+  query = fold(q.trim());
+})();
 const lb = document.getElementById("lightbox");
 document.addEventListener("click", e => {
   const shot = e.target.closest(".shot");
