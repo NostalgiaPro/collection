@@ -1,7 +1,116 @@
 {
-  "generated": "2026-12-23T01:33:06Z",
+  "generated": "2026-12-23T10:36:53Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Unsurprisingly, PlatinumGames Halts Development On Project G.G.",
+      "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-23T10:30:00Z",
+      "excerpt": "Project G.G. A No-No.",
+      "also": [],
+      "shelf": [],
+      "game": "PlatinumGames Halts Development On Project G.G.",
+      "trailer": null
+    },
+    {
+      "headline": "Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’",
+      "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
+      "outlet": "VGC",
+      "published": "2026-12-23T10:16:00Z",
+      "excerpt": "Platinum's CEO says the company has shifted gears from ‘making games we wanted to make’",
+      "also": [],
+      "shelf": [],
+      "game": "confirms Project GG ‘on hold’",
+      "trailer": null
+    },
+    {
+      "headline": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure",
+      "url": "https://www.eurogamer.net/village-in-the-shade-best-of-2026",
+      "outlet": "Eurogamer",
+      "published": "2026-12-23T10:00:00Z",
+      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Lottie is rudely awakened in the dead of night but delighted by where it all leads.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
+      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+      "outlet": "Eurogamer",
+      "published": "2026-12-23T09:57:10Z",
+      "excerpt": "Project G.G, the superhero game being developed by PlatinumGames, which was originally announced back in 2020 but has been missing in action ever since , has been placed into suspended development. While not cancelled outright, PlatinumGames has moved onto making other projects.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
+      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+      "outlet": "Eurogamer",
+      "published": "2026-12-23T09:37:00Z",
+      "excerpt": "Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer.",
+      "also": [],
+      "shelf": [],
+      "game": "Star Wars: Knights of the Old Republic",
+      "trailer": {
+        "id": "DQkzaW_jhP0",
+        "title": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0"
+      }
+    },
+    {
+      "headline": "Story Of Seasons: Grand Bazaar Sales Surpass 1 Million",
+      "url": "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-23T09:30:00Z",
+      "excerpt": "Includes physical shipments and digital sales. Publisher Marvelous has announced that Story of Seasons: Grand Bazaar has surpassed 1 million units shipped worldwide.",
+      "also": [],
+      "shelf": [],
+      "game": "Story Of Seasons: Grand Bazaar Sales Surpass 1 Million",
+      "trailer": null
+    },
+    {
+      "headline": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-23T05:30:00Z",
+      "excerpt": "\"The sleeping blades have woken!\". Team Cherry might have only just released the Sea of Sorrow DLC for Hollow Knight: Silksong , but it's not done just yet.",
+      "also": [],
+      "shelf": [],
+      "game": "Hollow Knight: Silksong",
+      "trailer": {
+        "id": "6XGeJwsUP9c",
+        "title": "Hollow Knight: Silksong - Release Trailer",
+        "channel": "Team Cherry",
+        "url": "https://www.youtube.com/watch?v=6XGeJwsUP9c"
+      }
+    },
+    {
+      "headline": "Sonic Racing: CrossWorlds X Evangelion Year Two DLC Launches Next Month",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-23T03:45:00Z",
+      "excerpt": "\"Drift through Tokyo-III\". Sonic Racing: CrossWorlds is already looking ahead to the new year with the announcement it will be releasing the \" Evangelion Pack \" on 12th January 2027 .",
+      "also": [],
+      "shelf": [],
+      "game": "Sonic Racing: CrossWorlds X Evangelion Year Two",
+      "trailer": null
+    },
+    {
+      "headline": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-23T02:05:00Z",
+      "excerpt": "Multiple issues have been resolved. Nintendo Switch Sports Resort splashed onto the Switch 2 in October, and as ahead of the holiday celebrations, Nintendo has released a new game update.",
+      "also": [],
+      "shelf": [],
+      "game": "Version 1",
+      "trailer": null
+    },
     {
       "headline": "Sony Sends Security Tips to All PS5 Players Amid Ongoing Social Engineering Scandal",
       "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal",
@@ -11,6 +120,28 @@
       "also": [],
       "shelf": [],
       "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Pokémon Pokopia Updated To Version 3.0.1, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-23T01:25:00Z",
+      "excerpt": "It follows a major update earlier this month. Just weeks after the major game update for Pokémon Pokopia , a new patch has now been released for the Switch 2 exclusive, bumping the title up to Version 3.0.1 .",
+      "also": [],
+      "shelf": [],
+      "game": "Pokémon Pokopia Updated To Version 3",
+      "trailer": null
+    },
+    {
+      "headline": "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies — and Luckily, One of Them Is Already Being Made",
+      "url": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
+      "outlet": "IGN",
+      "published": "2026-12-23T01:06:53Z",
+      "excerpt": "With so many video games getting the Hollywood treatment lately, Inde Navarrette was asked about the games she’d most like to help bring to the big screen — and she named Outlast and The Wolf Among Us as her top choices.",
+      "also": [],
+      "shelf": [],
+      "game": "One of Them Is Already Being Made",
       "trailer": null
     },
     {
@@ -182,27 +313,6 @@
       "trailer": null
     },
     {
-      "headline": "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread",
-      "url": "https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/",
-      "outlet": "Polygon",
-      "published": "2026-12-22T19:16:46Z",
-      "excerpt": "Nintendo might tie the Blood Moon directly into Ganondorf's origin story for The Legend of Zelda movie",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
-        }
-      ],
-      "shelf": [],
-      "game": "The Legend of Zelda: Breath of the Wild",
-      "trailer": {
-        "id": "1rPxiXXxftE",
-        "title": "The Legend of Zelda: Breath of the Wild - Official Game Trailer - Nintendo E3 2016",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=1rPxiXXxftE"
-      }
-    },
-    {
       "headline": "Solo Dev Speaks Out After Streamer xQc Cloned Their Game With AI During Livestream",
       "url": "https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
       "outlet": "IGN",
@@ -243,136 +353,6 @@
       "also": [],
       "shelf": [],
       "game": "Update on Kairosoft's KochiKame Game",
-      "trailer": null
-    },
-    {
-      "headline": "Wuthering Waves' Biggest Ever Update, with Iron Man Gameplay, Is Out on PS5 Now",
-      "url": "https://www.pushsquare.com/news/2026/12/wuthering-waves-biggest-ever-update-with-iron-man-gameplay-is-out-on-ps5-now",
-      "outlet": "Push Square",
-      "published": "2026-12-22T18:30:00Z",
-      "excerpt": "Chapter of the Year is underway. Wuthering Waves’ biggest ever update, the sequel-sized ‘Embers of the Everbright’, is available to download and play on the PS5 right now.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "On the Heels of GTA 6, Fable Picked the Perfect Moment To Return",
-      "url": "https://www.ign.com/articles/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-return",
-      "outlet": "IGN",
-      "published": "2026-12-22T18:00:00Z",
-      "excerpt": "GTA 6 has made us rethink what open world games can be. 2027's Fable, with its ambitious approach to simulating an entire world of NPCs with likes and dislikes, will arrive at exactly the right time.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Xbox CTO Explains What Caused The December 22nd Server Outage",
-      "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-22T17:48:00Z",
-      "excerpt": "\"We’re taking a hard look at how we can prevent this\". Xbox servers are now officially back up and running again after a multi-hour outage earlier today, and true to form, Xbox CTO Scott Van Vliet has already taken to social media to provide a proper explanation of what happened.",
-      "also": [],
-      "shelf": [],
-      "game": "Xbox CTO",
-      "trailer": null
-    },
-    {
-      "headline": "Poll: What Were The Best Xbox Game Pass Additions In 2026?",
-      "url": "https://www.purexbox.com/features/poll-what-were-the-best-xbox-game-pass-additions-in-2026",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-22T17:15:00Z",
-      "excerpt": "It's been another busy year for XGP! It's been another busy year for Xbox Game Pass in 2026!",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Feature: 25 Details You Might Have Missed In The Zelda Movie Trailer",
-      "url": "https://www.nintendolife.com/features/25-details-you-might-have-missed-in-the-zelda-movie-trailer",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-22T16:40:00Z",
-      "excerpt": "It's dangerous to watch alone. Well folks, Nintendo has given us our first look at The Legend of Zelda movie, and it's all...very much as we'd expect, honestly!",
-      "also": [],
-      "shelf": [],
-      "game": "Feature: 25 Details You",
-      "trailer": null
-    },
-    {
-      "headline": "Game of the Year: #10 - Onimusha: Way of the Sword Revives a Classic Series in Utterly Sublime Style",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-10-onimusha-way-of-the-sword-revives-a-classic-series-in-utterly-sublime-style",
-      "outlet": "Push Square",
-      "published": "2026-12-22T16:00:00Z",
-      "excerpt": "Many had thought Capcom's once beloved series had been completely abandoned, but Onimusha: Way of the Sword brought it back with one hell of a bang. There's no question that this is a different kind of Onimusha — a much more modern interpretation of the property.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "'There Was Some Exploration' - DOOM Studio Head Responds To Perfect Dark Rumours",
-      "url": "https://www.purexbox.com/news/2026/12/there-was-some-exploration-doom-studio-head-responds-to-perfect-dark-rumours",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-22T15:30:00Z",
-      "excerpt": "It's apparently the kind of thing they do all the time.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
-        }
-      ],
-      "shelf": [],
-      "game": "DOOM Studio Head",
-      "trailer": null
-    },
-    {
-      "headline": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?",
-      "url": "https://www.nintendolife.com/features/talking-point-what-did-you-think-of-the-first-zelda-movie-trailer",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-22T15:20:00Z",
-      "excerpt": "Will you be parting with your rupees? The first trailer for The Legend of Zelda movie has dropped, and of course everyone has opinions.",
-      "also": [
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
-        }
-      ],
-      "shelf": [],
-      "game": "Talking Point",
-      "trailer": null
-    },
-    {
-      "headline": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle Is Dragon Quest for Your Phone – Even with the Gacha",
-      "url": "https://www.ign.com/articles/dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle-is-dragon-quest-for-your-phone-even-with-the-gacha",
-      "outlet": "IGN",
-      "published": "2026-12-22T15:00:00Z",
-      "excerpt": "Dragon Quest RPG The Cursed Tree and the Chosen Isle is shaping up to be a charming little RPG you can play on your phone, and something that feels very much like Dragon Quest despite the device you’re playing it on.",
-      "also": [],
-      "shelf": [],
-      "game": "Dragon Quest RPG: The Cursed Tree",
-      "trailer": {
-        "id": "QkA6TWFDjkE",
-        "title": "DRAGON QUEST RPG The Cursed Tree and the Chosen Isle | Announcement Trailer",
-        "channel": "Square Enix",
-        "url": "https://www.youtube.com/watch?v=QkA6TWFDjkE"
-      }
-    },
-    {
-      "headline": "‘It Was Never a Plan to Update The Binding of Isaac,’ but 15 Years Later It Continues to Be One of Gaming’s Biggest, Most Important Roguelikes",
-      "url": "https://www.ign.com/articles/it-was-never-a-plan-to-update-the-binding-of-isaac-but-15-years-later-it-continues-to-be-one-of-gamings-biggest-most-important-roguelikes",
-      "outlet": "IGN",
-      "published": "2026-12-22T15:00:00Z",
-      "excerpt": "Edmund McMillen never planned to update The Binding of Isaac, but after 15 years, a full remake, and numerous expansions, it's one of gaming's biggest, most important roguelikes.",
-      "also": [],
-      "shelf": [],
-      "game": "Most Important Roguelikes",
       "trailer": null
     }
   ]
