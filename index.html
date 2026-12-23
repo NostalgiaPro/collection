@@ -286,6 +286,46 @@ a.ht-soc:visited{color:var(--text)}
   .o1 .standfirst{color:color-mix(in srgb,var(--text) 68%,var(--dim))}
 }
 
+/* --- In memoriam: a quiet note under the hero. Tokens only, so seasonal
+       themes and Time Machine eras can restyle it with the rest of the page. --- */
+.hp-memoriam{
+  margin:28px auto 0;max-width:46em;padding:22px 20px 20px;
+  text-align:center;background:var(--bg2);
+  border:1px solid var(--line);border-radius:var(--hp-r,8px);
+}
+.hp-memoriam-k{
+  margin:0;font-family:"Righteous",sans-serif;font-size:11px;line-height:1.3;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--dim);
+}
+.hp-memoriam-name{
+  margin:10px 0 0;font-family:"Righteous",sans-serif;font-weight:400;
+  font-size:clamp(26px,4.4vw,36px);line-height:1.15;letter-spacing:.02em;color:var(--text);
+}
+.hp-memoriam-dates{
+  margin:8px 0 0;font-family:"Titillium Web",sans-serif;font-size:15px;
+  letter-spacing:.04em;color:var(--dim);
+}
+.hp-memoriam-rule{
+  display:block;width:48px;height:1px;margin:16px auto 0;background:var(--line);border:0;
+}
+.hp-memoriam-text{
+  margin:16px 0 0;font-size:16px;line-height:1.5;color:var(--text);text-wrap:pretty;
+}
+.hp-memoriam-shelf{
+  margin:12px 0 0;font-size:14.5px;line-height:1.45;color:var(--dim);
+}
+.hp-memoriam-shelf a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.hp-memoriam-shelf a:hover,.hp-memoriam-shelf a:focus-visible{color:var(--hot)}
+.hp-memoriam-shelf a:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+@media (min-width:561px){
+  .hp-memoriam{margin-top:34px;padding:28px 32px 26px}
+  .hp-memoriam-text{font-size:17px}
+}
+@media (max-width:420px){
+  .hp-memoriam{margin-top:22px;padding:18px 14px 16px}
+  .hp-memoriam-text{font-size:15.5px}
+}
+
 /* --- The counter: search, verdict, scoreboard. Full width of the column, same edges as the game card. --- */
 .hp-counter{max-width:none;width:100%;min-width:0;margin:56px auto 0}
 .searchbar,.o1 .searchbar{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;row-gap:24px;max-width:none;margin:0}
@@ -1532,6 +1572,16 @@ body.y1996 .hp-news-updates{background:#fff;border:2px inset #fff;border-radius:
 body.y1996 .hp-news-updates li:first-child{box-shadow:none}
 body.y1996 .hp-news-label{color:#000080;font-family:"Times New Roman",Times,serif;font-size:14px;font-weight:700}
 body.y1996 .hp-news-date{color:#000;font-family:"Times New Roman",Times,serif;font-size:13px;letter-spacing:0}
+body.npskin .hp-memoriam{border-radius:var(--e-radius,4px);box-shadow:var(--e-panel-shadow,none)}
+body.npskin .hp-memoriam-k,body.npskin .hp-memoriam-dates{font-family:var(--e-label,inherit)}
+body.npskin .hp-memoriam-name{font-family:var(--e-head,inherit);font-weight:700;letter-spacing:0}
+body.era-1984 .hp-memoriam{background:#000;border:3px double var(--text)}
+body.y1996 .hp-memoriam{background:#c0c0c0;color:#000;border:2px outset #fff;border-radius:0;box-shadow:none}
+body.y1996 .hp-memoriam-k,body.y1996 .hp-memoriam-dates,body.y1996 .hp-memoriam-text,body.y1996 .hp-memoriam-shelf{color:#000;font-family:"Times New Roman",Times,serif;letter-spacing:0;text-transform:none}
+body.y1996 .hp-memoriam-k{font-weight:700;color:#000080}
+body.y1996 .hp-memoriam-name{font-family:"Times New Roman",Times,serif;font-size:28px;font-weight:700;color:#000080;letter-spacing:0}
+body.y1996 .hp-memoriam-rule{background:#808080}
+body.y1996 .hp-memoriam-shelf a{color:#0000ee}
 @media (prefers-reduced-motion:reduce){
   .hp-news-cta{transition:none}
   .hp-news-cta:active{transform:none}
@@ -1639,6 +1689,26 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 <script src="/site-chrome.js" defer></script>
 <link rel="stylesheet" href="/shop-layout.css">
 <style>
+/* Shop look: keep the memorial quieter than the cream-and-red signs. merch.css
+   paints every h2 as uppercase Graduate; the name stays in mixed case. */
+body:not(.npskin):not(.y1996) .hp-memoriam{
+  background:#12131a;border:1px solid #3d342c;border-radius:0;box-shadow:none;
+}
+body:not(.npskin):not(.y1996) .hp-memoriam-k{
+  font-family:"Titillium Web",sans-serif;font-weight:600;letter-spacing:.18em;color:#cbb89a;
+}
+body:not(.npskin):not(.y1996) .hp-memoriam-name{
+  font-family:"Righteous","Titillium Web",sans-serif;text-transform:none;
+  letter-spacing:.02em;color:#F6E1C6;
+}
+body:not(.npskin):not(.y1996) .hp-memoriam-dates{color:#cbb89a}
+body:not(.npskin):not(.y1996) .hp-memoriam-rule{background:#3d342c}
+body:not(.npskin):not(.y1996) .hp-memoriam-text{color:#F6E1C6}
+body:not(.npskin):not(.y1996) .hp-memoriam-shelf{color:#cbb89a}
+body:not(.npskin):not(.y1996) .hp-memoriam-shelf a{color:#F6E1C6}
+body:not(.npskin):not(.y1996) .hp-memoriam-shelf a:hover,
+body:not(.npskin):not(.y1996) .hp-memoriam-shelf a:focus-visible{color:#F6E1C6;text-decoration-color:#A81622}
+
 /* Directory groups are menus. merch.css paints every .shelflink as a cream box,
    which left these lists open on top of the console grid. Keep them closed
    until hover (desktop) or a tap on the label (phone). */
@@ -1822,6 +1892,15 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     <div id="verdict" role="status" aria-live="polite"></div>
     </div>
   </section>
+
+    <section class="hp-memoriam" aria-labelledby="hpMemoriamH">
+      <p class="hp-memoriam-k">In memoriam</p>
+      <h2 class="hp-memoriam-name" id="hpMemoriamH">Clint Eastwood</h2>
+      <p class="hp-memoriam-dates"><time datetime="1930-05-31">May 31, 1930</time> – <time datetime="2026-12-22">December 22, 2026</time></p>
+      <hr class="hp-memoriam-rule">
+      <p class="hp-memoriam-text">He died on December 22, 2026, at age 96, at his ranch in Carmel, California. Across seven decades as an actor and director, his films included <cite>The Good, the Bad and the Ugly</cite>, <cite>Dirty Harry</cite>, <cite>Unforgiven</cite>, and <cite>Million Dollar Baby</cite>.</p>
+      <p class="hp-memoriam-shelf">On my movie shelf: <a href="/movies.html?q=Unforgiven">Unforgiven</a> (VHS), <a href="/movies.html?q=Gran%20Torino">Gran Torino</a> (DVD), and <a href="/movies.html?q=In%20the%20Line%20of%20Fire">In the Line of Fire</a> (DVD, double feature with Air Force One).</p>
+    </section>
 
     <!-- latest headlines: written by tools/build_news.py -->
     <section class="hp-news" id="hpHeadlines" aria-labelledby="hpNewsH">
