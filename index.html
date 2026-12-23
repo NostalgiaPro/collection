@@ -289,7 +289,7 @@ a.ht-soc:visited{color:var(--text)}
 /* --- In memoriam: a quiet note under the hero. Tokens only, so seasonal
        themes and Time Machine eras can restyle it with the rest of the page. --- */
 .hp-memoriam{
-  margin:28px auto 0;max-width:46em;padding:22px 20px 20px;
+  margin:28px auto 0;max-width:52em;padding:22px 20px 20px;
   text-align:center;background:var(--bg2);
   border:1px solid var(--line);border-radius:var(--hp-r,8px);
 }
@@ -308,22 +308,47 @@ a.ht-soc:visited{color:var(--text)}
 .hp-memoriam-rule{
   display:block;width:48px;height:1px;margin:16px auto 0;background:var(--line);border:0;
 }
+.hp-memoriam-body{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:16px;
+  margin:16px 0 0;align-items:center;
+}
+.hp-memoriam-game{margin:0 auto;width:min(156px,44vw)}
+.hp-memoriam-game > a{display:block;color:inherit;text-decoration:none}
+.hp-memoriam-game img{
+  display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;
+  background:#0a0c11;border:1px solid var(--line);
+}
+.hp-memoriam-game a:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+.hp-memoriam-game figcaption{
+  margin:8px 0 0;font-size:13px;line-height:1.35;color:var(--dim);
+}
+.hp-memoriam-game figcaption a{display:inline;color:var(--text);text-decoration:underline;text-underline-offset:3px}
+.hp-memoriam-copy{min-width:0}
 .hp-memoriam-text{
-  margin:16px 0 0;font-size:16px;line-height:1.5;color:var(--text);text-wrap:pretty;
+  margin:0;font-size:16px;line-height:1.5;color:var(--text);text-wrap:pretty;
 }
 .hp-memoriam-shelf{
   margin:12px 0 0;font-size:14.5px;line-height:1.45;color:var(--dim);
 }
-.hp-memoriam-shelf a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.hp-memoriam-shelf a:hover,.hp-memoriam-shelf a:focus-visible{color:var(--hot)}
+.hp-memoriam-shelf a,.hp-memoriam-game figcaption a:hover,.hp-memoriam-game figcaption a:focus-visible{
+  color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;
+}
+.hp-memoriam-shelf a:hover,.hp-memoriam-shelf a:focus-visible,
+.hp-memoriam-game figcaption a:hover,.hp-memoriam-game figcaption a:focus-visible{color:var(--hot)}
 .hp-memoriam-shelf a:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 @media (min-width:561px){
   .hp-memoriam{margin-top:34px;padding:28px 32px 26px}
   .hp-memoriam-text{font-size:17px}
 }
+@media (min-width:700px){
+  .hp-memoriam-body{grid-template-columns:156px minmax(0,1fr);gap:26px;text-align:left}
+  .hp-memoriam-game{width:156px;margin:0}
+  .hp-memoriam-game figcaption{white-space:nowrap}
+}
 @media (max-width:420px){
   .hp-memoriam{margin-top:22px;padding:18px 14px 16px}
   .hp-memoriam-text{font-size:15.5px}
+  .hp-memoriam-game{width:min(148px,52vw)}
 }
 
 /* --- The counter: search, verdict, scoreboard. Full width of the column, same edges as the game card. --- */
@@ -1577,11 +1602,14 @@ body.npskin .hp-memoriam-k,body.npskin .hp-memoriam-dates{font-family:var(--e-la
 body.npskin .hp-memoriam-name{font-family:var(--e-head,inherit);font-weight:700;letter-spacing:0}
 body.era-1984 .hp-memoriam{background:#000;border:3px double var(--text)}
 body.y1996 .hp-memoriam{background:#c0c0c0;color:#000;border:2px outset #fff;border-radius:0;box-shadow:none}
-body.y1996 .hp-memoriam-k,body.y1996 .hp-memoriam-dates,body.y1996 .hp-memoriam-text,body.y1996 .hp-memoriam-shelf{color:#000;font-family:"Times New Roman",Times,serif;letter-spacing:0;text-transform:none}
+body.y1996 .hp-memoriam-k,body.y1996 .hp-memoriam-dates,body.y1996 .hp-memoriam-text,body.y1996 .hp-memoriam-shelf,body.y1996 .hp-memoriam-game figcaption{color:#000;font-family:"Times New Roman",Times,serif;letter-spacing:0;text-transform:none}
 body.y1996 .hp-memoriam-k{font-weight:700;color:#000080}
 body.y1996 .hp-memoriam-name{font-family:"Times New Roman",Times,serif;font-size:28px;font-weight:700;color:#000080;letter-spacing:0}
 body.y1996 .hp-memoriam-rule{background:#808080}
-body.y1996 .hp-memoriam-shelf a{color:#0000ee}
+body.y1996 .hp-memoriam-shelf a,body.y1996 .hp-memoriam-game figcaption a{color:#0000ee}
+body.y1996 .hp-memoriam-game img{border:2px inset #fff;background:#000}
+body.era-1984 .hp-memoriam-game img{border:2px solid var(--text);background:#000}
+body.npskin .hp-memoriam-game figcaption,body.npskin .hp-memoriam-shelf{font-family:var(--e-font,inherit)}
 @media (prefers-reduced-motion:reduce){
   .hp-news-cta{transition:none}
   .hp-news-cta:active{transform:none}
@@ -1704,10 +1732,15 @@ body:not(.npskin):not(.y1996) .hp-memoriam-name{
 body:not(.npskin):not(.y1996) .hp-memoriam-dates{color:#cbb89a}
 body:not(.npskin):not(.y1996) .hp-memoriam-rule{background:#3d342c}
 body:not(.npskin):not(.y1996) .hp-memoriam-text{color:#F6E1C6}
-body:not(.npskin):not(.y1996) .hp-memoriam-shelf{color:#cbb89a}
-body:not(.npskin):not(.y1996) .hp-memoriam-shelf a{color:#F6E1C6}
+body:not(.npskin):not(.y1996) .hp-memoriam-shelf,
+body:not(.npskin):not(.y1996) .hp-memoriam-game figcaption{color:#cbb89a}
+body:not(.npskin):not(.y1996) .hp-memoriam-shelf a,
+body:not(.npskin):not(.y1996) .hp-memoriam-game figcaption a{color:#F6E1C6}
 body:not(.npskin):not(.y1996) .hp-memoriam-shelf a:hover,
-body:not(.npskin):not(.y1996) .hp-memoriam-shelf a:focus-visible{color:#F6E1C6;text-decoration-color:#A81622}
+body:not(.npskin):not(.y1996) .hp-memoriam-shelf a:focus-visible,
+body:not(.npskin):not(.y1996) .hp-memoriam-game figcaption a:hover,
+body:not(.npskin):not(.y1996) .hp-memoriam-game figcaption a:focus-visible{color:#F6E1C6;text-decoration-color:#A81622}
+body:not(.npskin):not(.y1996) .hp-memoriam-game img{border:1px solid #3d342c;background:#12131a}
 
 /* Directory groups are menus. merch.css paints every .shelflink as a cream box,
    which left these lists open on top of the console grid. Keep them closed
@@ -1898,8 +1931,19 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
       <h2 class="hp-memoriam-name" id="hpMemoriamH">Clint Eastwood</h2>
       <p class="hp-memoriam-dates"><time datetime="1930-05-31">May 31, 1930</time> – <time datetime="2026-12-22">December 22, 2026</time></p>
       <hr class="hp-memoriam-rule">
-      <p class="hp-memoriam-text">He died on December 22, 2026, at age 96, at his ranch in Carmel, California. Across seven decades as an actor and director, his films included <cite>The Good, the Bad and the Ugly</cite>, <cite>Dirty Harry</cite>, <cite>Unforgiven</cite>, and <cite>Million Dollar Baby</cite>.</p>
-      <p class="hp-memoriam-shelf">On my movie shelf: <a href="/movies.html?q=Unforgiven">Unforgiven</a> (VHS), <a href="/movies.html?q=Gran%20Torino">Gran Torino</a> (DVD), and <a href="/movies.html?q=In%20the%20Line%20of%20Fire">In the Line of Fire</a> (DVD, double feature with Air Force One).</p>
+      <div class="hp-memoriam-body">
+        <figure class="hp-memoriam-game">
+          <a href="/game/dirty-harry-nes.html">
+            <img src="/images/dirty-harry-nes.webp" width="753" height="1000" alt="Dirty Harry, my complete-in-box NES copy">
+          </a>
+          <figcaption><a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES)</figcaption>
+        </figure>
+        <div class="hp-memoriam-copy">
+          <p class="hp-memoriam-text">He died on December 22, 2026, at age 96, at his ranch in Carmel, California. Across seven decades as an actor and director, his films included <cite>The Good, the Bad and the Ugly</cite>, <cite>Dirty Harry</cite>, <cite>Unforgiven</cite>, and <cite>Million Dollar Baby</cite>.</p>
+          <p class="hp-memoriam-shelf">On my game shelf: <a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES), complete in box.</p>
+          <p class="hp-memoriam-shelf">On my movie shelf: <a href="/movies.html?q=Unforgiven">Unforgiven</a> (VHS), <a href="/movies.html?q=Gran%20Torino">Gran Torino</a> (DVD), and <a href="/movies.html?q=In%20the%20Line%20of%20Fire">In the Line of Fire</a> (DVD, double feature with Air Force One).</p>
+        </div>
+      </div>
     </section>
 
     <!-- latest headlines: written by tools/build_news.py -->
