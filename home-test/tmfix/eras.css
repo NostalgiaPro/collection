@@ -88,8 +88,7 @@ body.npskin .vtitle,body.npskin .shelfhead h2,body.npskin .ytlbl,body.npskin .np
 body.npskin .score b,body.npskin .title,body.npskin .pick h3{font-family:var(--e-head)}
 body.npskin .score span,body.npskin .o1-lbl,body.npskin .npmerch-k,body.npskin .ptile .pkick,
 body.npskin .cond,body.npskin .sysflag,body.npskin .todaybar .lbl,body.npskin .todaybar .item em,
-body.npskin .ythead a,body.npskin .ytnote,body.npskin .npsub-txt b,body.npskin .introline a,
-body.npskin .npmerch-items .pr,body.npskin .shelfhead p,body.npskin nav a em,body.npskin .barlabel,
+body.npskin .ythead a,body.npskin .ytnote,body.npskin .npsub-txt b,body.npskin .npmerch-items .pr,body.npskin .shelfhead p,body.npskin nav a em,body.npskin .barlabel,
 body.npskin .sec,body.npskin .crumb,body.npskin .pick .meta,body.npskin .xpost .meta,
 body.npskin .tile .im,body.npskin .ptile .pvs,body.npskin .ptile .pmeter,body.npskin .npstrip .k{
   font-family:var(--e-label);letter-spacing:.02em;
