@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T19:12:34Z",
+  "generated": "2026-12-23T19:13:39Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -220,22 +220,6 @@
       "trailer": null
     },
     {
-      "headline": "Obsession’s Breakout Star Officially Names Her Dream Video Game Adaptations",
-      "url": "https://www.polygon.com/obsession-mcu-x-men-inde-navarrete-outlast-wolf-among-us-film/",
-      "outlet": "Polygon",
-      "published": "2026-12-23T15:55:22Z",
-      "excerpt": "Obsession and MCU X-Men star Inde Navarette names Outlast and Wolf Among Us as dream video game adaptations",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made"
-        }
-      ],
-      "shelf": [],
-      "game": "Obsession",
-      "trailer": null
-    },
-    {
       "headline": "Guide: All PS5, PS4 Games with Mouse & Keyboard Controls",
       "url": "https://www.pushsquare.com/guides/ps5-games-with-mouse-and-keyboard-controls",
       "outlet": "Push Square",
@@ -385,6 +369,17 @@
       "also": [],
       "shelf": [],
       "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Level-5's Inazuma Eleven Remake Has Been Delayed",
+      "url": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-23T12:30:00Z",
+      "excerpt": "Not making its 2026 window? What a surprise!",
+      "also": [],
+      "shelf": [],
+      "game": "Level-5",
       "trailer": null
     }
   ]
