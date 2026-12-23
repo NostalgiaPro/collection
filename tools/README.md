@@ -332,13 +332,11 @@ page), straight from the `RAW` block in `index.html` via `sitedata.py`.
 `shelf-games.json` also has `rv`: the review number on `reviews.html`
 (`/reviews.html#r-N`) for games I've reviewed, else null.
 
-## Shelf vs. Mine, Which Came First? and the intro: where things live
+## Shelf vs. Mine and Which Came First?: where things live
 
 * `match.html`: Shelf vs. Mine. Ticks are saved in localStorage
   (`np-match-v1`); the share card is drawn on a canvas in the browser.
-* `index.html`: the CRT power-on intro (first visit only, flag
-  `np-intro-seen`; skipped for reduced motion and crawlers; "Replay intro" in
-  the footer) and the two tiles under the stats bar.
+* `index.html`: the two tiles under the stats bar.
 * `first.html`: Which Came First? (see below).
 * Both games are in the nav (`NAV` in `pagekit.py`, so generated pages
   keep them), `sitemap.xml` and the `sw.js` offline list.
