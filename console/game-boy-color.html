@@ -60,7 +60,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 22px 90px}
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}
   .wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}
@@ -181,6 +181,8 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/css/console-hub.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 </head>
 <body style="--c:#3fb8b0">
 <script src="/eras.js"></script>
@@ -188,29 +190,31 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
-  <h1>Game Boy Color</h1>
-  <p class="standfirst">15 games on the shelf. <a href="/#game-boy-color" style="color:inherit">See them all on the shelf</a>.</p>
+  
+  <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
+<div class="hub-banner"><div></div><div><h1>Game Boy Color</h1><p class="standfirst">15 games on the shelf · launched 1998 · 1990s hardware.</p><div class="hub-stats"><span><b>15</b> owned</span><span><b>0</b> complete</span><span><b>15</b> loose</span><span><b>0</b> sealed</span><span><b>1998</b> era / year</span></div></div></div>
 </header>
 
-<p class="sec">ON THE SHELF, A TO Z &middot; 15 GAMES</p>
-<div class="shelfgrid">
-<a class="tile" href="/game/blue-s-clues-blue-s-alphabet-book-game-boy-color.html"><div class="im" style="background-image:url('/images/blue-s-clues-blue-s-alphabet-book-game-boy-color.webp')"></div><span>Blue's Clues: Blue's Alphabet Book</span></a>
-<a class="tile" href="/game/caesars-palace-ii-game-boy-color.html"><div class="im" style="background-image:url('/images/caesars-palace-ii-game-boy-color.webp')"></div><span>Caesars Palace II</span></a>
-<a class="tile" href="/game/croc-game-boy-color.html"><div class="im" style="background-image:url('/images/croc-game-boy-color.webp')"></div><span>Croc</span></a>
-<a class="tile" href="/game/dinosaur-game-boy-color.html"><div class="im" style="background-image:url('/images/dinosaur-game-boy-color.webp')"></div><span>Dinosaur</span></a>
-<a class="tile" href="/game/dogz-game-boy-color.html"><div class="im" style="background-image:url('/images/dogz-game-boy-color.webp')"></div><span>Dogz</span></a>
-<a class="tile" href="/game/e-t-the-extra-terrestrial-escape-from-planet-earth-game-boy-color.html"><div class="im" style="background-image:url('/images/e-t-the-extra-terrestrial-escape-from-planet-earth-game-boy-color.webp')"></div><span>E.T. The Extra-Terrestrial: Escape from Planet Earth</span></a>
-<a class="tile" href="/game/frogger-2-swampy-s-revenge-game-boy-color.html"><div class="im" style="background-image:url('/images/frogger-2-swampy-s-revenge-game-boy-color.webp')"></div><span>Frogger 2: Swampy's Revenge</span></a>
-<a class="tile" href="/game/grinch-game-boy-color.html"><div class="im" style="background-image:url('/images/grinch-game-boy-color.webp')"></div><span>Grinch</span></a>
-<a class="tile" href="/game/legend-of-zelda-oracle-of-seasons-game-boy-color.html"><div class="im" style="background-image:url('/images/legend-of-zelda-oracle-of-seasons-game-boy-color.webp')"></div><span>Legend of Zelda: Oracle of Seasons</span></a>
-<a class="tile" href="/game/looney-tunes-game-boy-color.html"><div class="im" style="background-image:url('/images/looney-tunes-game-boy-color.webp')"></div><span>Looney Tunes</span></a>
-<a class="tile" href="/game/mr-nutz-game-boy-color.html"><div class="im" style="background-image:url('/images/mr-nutz-game-boy-color.webp')"></div><span>Mr. Nutz</span></a>
-<a class="tile" href="/game/ms-pac-man-special-color-edition-game-boy-color.html"><div class="im" style="background-image:url('/images/ms-pac-man-special-color-edition-game-boy-color.webp')"></div><span>Ms. Pac-Man: Special Color Edition</span></a>
-<a class="tile" href="/game/q-bert-game-boy-color.html"><div class="im" style="background-image:url('/images/q-bert-game-boy-color.webp')"></div><span>Q*bert</span></a>
-<a class="tile" href="/game/quest-for-camelot-game-boy-color.html"><div class="im" style="background-image:url('/images/quest-for-camelot-game-boy-color.webp')"></div><span>Quest for Camelot</span></a>
-<a class="tile" href="/game/shrek-fairy-tale-freakdown-game-boy-color.html"><div class="im" style="background-image:url('/images/shrek-fairy-tale-freakdown-game-boy-color.webp')"></div><span>Shrek: Fairy Tale Freakdown</span></a>
+<section class="hub-shelf"><h2>Shelf · 15 games</h2>
+<div class="hub-tools" id="hubPills"><button type="button" data-mode="all" aria-pressed="true">All</button><button type="button" data-mode="complete" aria-pressed="false">Complete</button><button type="button" data-mode="loose" aria-pressed="false">Loose</button><button type="button" data-mode="sealed" aria-pressed="false">Sealed</button><button type="button" data-mode="reviewed" aria-pressed="false">Reviewed</button><button type="button" data-mode="ranked" aria-pressed="false">Ranked</button><select id="hubSort" aria-label="Sort shelf"><option value="title">Sort by title</option><option value="year">Sort by year</option></select><input id="hubFilter" type="search" placeholder="Filter titles" aria-label="Filter titles"></div>
+<div class="hub-grid shelfgrid" id="hubGrid">
+<a class="tile" href="/game/blue-s-clues-blue-s-alphabet-book-game-boy-color.html" data-cond="loose" data-year="2001" data-reviewed="0" data-ranked="0" data-title="Blue's Clues: Blue's Alphabet Book"><div class="im" style="background-image:url('/images/blue-s-clues-blue-s-alphabet-book-game-boy-color.webp')"></div><span>Blue's Clues: Blue's Alphabet Book</span></a>
+<a class="tile" href="/game/caesars-palace-ii-game-boy-color.html" data-cond="loose" data-year="2000" data-reviewed="0" data-ranked="0" data-title="Caesars Palace II"><div class="im" style="background-image:url('/images/caesars-palace-ii-game-boy-color.webp')"></div><span>Caesars Palace II</span></a>
+<a class="tile" href="/game/croc-game-boy-color.html" data-cond="loose" data-year="2000" data-reviewed="0" data-ranked="0" data-title="Croc"><div class="im" style="background-image:url('/images/croc-game-boy-color.webp')"></div><span>Croc</span></a>
+<a class="tile" href="/game/dinosaur-game-boy-color.html" data-cond="loose" data-year="2000" data-reviewed="0" data-ranked="0" data-title="Dinosaur"><div class="im" style="background-image:url('/images/dinosaur-game-boy-color.webp')"></div><span>Dinosaur</span></a>
+<a class="tile" href="/game/dogz-game-boy-color.html" data-cond="loose" data-year="1999" data-reviewed="0" data-ranked="0" data-title="Dogz"><div class="im" style="background-image:url('/images/dogz-game-boy-color.webp')"></div><span>Dogz</span></a>
+<a class="tile" href="/game/e-t-the-extra-terrestrial-escape-from-planet-earth-game-boy-color.html" data-cond="loose" data-year="2001" data-reviewed="0" data-ranked="0" data-title="E.T. The Extra-Terrestrial: Escape from Planet Earth"><div class="im" style="background-image:url('/images/e-t-the-extra-terrestrial-escape-from-planet-earth-game-boy-color.webp')"></div><span>E.T. The Extra-Terrestrial: Escape from Planet Earth</span></a>
+<a class="tile" href="/game/frogger-2-swampy-s-revenge-game-boy-color.html" data-cond="loose" data-year="2000" data-reviewed="0" data-ranked="0" data-title="Frogger 2: Swampy's Revenge"><div class="im" style="background-image:url('/images/frogger-2-swampy-s-revenge-game-boy-color.webp')"></div><span>Frogger 2: Swampy's Revenge</span></a>
+<a class="tile" href="/game/grinch-game-boy-color.html" data-cond="loose" data-year="2000" data-reviewed="0" data-ranked="0" data-title="Grinch"><div class="im" style="background-image:url('/images/grinch-game-boy-color.webp')"></div><span>Grinch</span></a>
+<a class="tile" href="/game/legend-of-zelda-oracle-of-seasons-game-boy-color.html" data-cond="loose" data-year="2001" data-reviewed="0" data-ranked="1" data-title="Legend of Zelda: Oracle of Seasons"><div class="im" style="background-image:url('/images/legend-of-zelda-oracle-of-seasons-game-boy-color.webp')"></div><span>Legend of Zelda: Oracle of Seasons</span></a>
+<a class="tile" href="/game/looney-tunes-game-boy-color.html" data-cond="loose" data-year="1999" data-reviewed="0" data-ranked="0" data-title="Looney Tunes"><div class="im" style="background-image:url('/images/looney-tunes-game-boy-color.webp')"></div><span>Looney Tunes</span></a>
+<a class="tile" href="/game/mr-nutz-game-boy-color.html" data-cond="loose" data-year="1999" data-reviewed="0" data-ranked="0" data-title="Mr. Nutz"><div class="im" style="background-image:url('/images/mr-nutz-game-boy-color.webp')"></div><span>Mr. Nutz</span></a>
+<a class="tile" href="/game/ms-pac-man-special-color-edition-game-boy-color.html" data-cond="loose" data-year="1999" data-reviewed="0" data-ranked="0" data-title="Ms. Pac-Man: Special Color Edition"><div class="im" style="background-image:url('/images/ms-pac-man-special-color-edition-game-boy-color.webp')"></div><span>Ms. Pac-Man: Special Color Edition</span></a>
+<a class="tile" href="/game/q-bert-game-boy-color.html" data-cond="loose" data-year="2000" data-reviewed="0" data-ranked="0" data-title="Q*bert"><div class="im" style="background-image:url('/images/q-bert-game-boy-color.webp')"></div><span>Q*bert</span></a>
+<a class="tile" href="/game/quest-for-camelot-game-boy-color.html" data-cond="loose" data-year="1998" data-reviewed="0" data-ranked="0" data-title="Quest for Camelot"><div class="im" style="background-image:url('/images/quest-for-camelot-game-boy-color.webp')"></div><span>Quest for Camelot</span></a>
+<a class="tile" href="/game/shrek-fairy-tale-freakdown-game-boy-color.html" data-cond="loose" data-year="2001" data-reviewed="0" data-ranked="0" data-title="Shrek: Fairy Tale Freakdown"><div class="im" style="background-image:url('/images/shrek-fairy-tale-freakdown-game-boy-color.webp')"></div><span>Shrek: Fairy Tale Freakdown</span></a>
 </div>
+</section>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>
@@ -223,6 +227,8 @@
 </footer>
 
 </div>
+<script src="/js/console-hub.js"></script>
+<script src="/js/challenge-card.js"></script>
 <script>
 /* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)

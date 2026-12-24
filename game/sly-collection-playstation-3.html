@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/sly-collection-playstation-3.html#game","name":"Sly Collection","url":"https://thenostalgiapro.com/game/sly-collection-playstation-3.html","gamePlatform":"PlayStation 3","description":"Sly Collection for the PlayStation 3, released in 2010 by Sony, developed by Sucker Punch Productions. Complete in box. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/sly-collection-playstation-3.webp","genre":"Compilation","publisher":{"@type":"Organization","name":"Sony"},"author":{"@type":"Organization","name":"Sucker Punch Productions"},"datePublished":"2010-11-09","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"PlayStation 3","item":"https://thenostalgiapro.com/console/playstation-3.html"},{"@type":"ListItem","position":3,"name":"Sly Collection","item":"https://thenostalgiapro.com/game/sly-collection-playstation-3.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/playstation-3.html">PlayStation 3</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/playstation-3.html">PlayStation 3</a></p>
 </header>
 
-<div class="game" style="--c:#c9a94a;--ink:#0b0d12">
-  <div><img class="photo" src="/images/sly-collection-playstation-3.webp" width="753" height="1000" alt="Sly Collection, my complete-in-box PlayStation 3 copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/playstation-3.html">PlayStation 3</a>
-    <h1>Sly Collection (PlayStation 3)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#c9a94a;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/playstation-3.html">PlayStation 3</a>
+    <span class="gm-badge">2010</span>
+    <span class="gm-badge">Complete in box</span>
+  </div>
+  <h1>Sly Collection</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/sly-collection-playstation-3.webp" width="753" height="1000" alt="Sly Collection, my complete-in-box PlayStation 3 copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Compilation</span></li>
       <li><b>RELEASED</b><span>November 9, 2010</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/playstation-3.html" style="color:inherit">PlayStation 3 hub</a></span></li>
       <li><b>PUBLISHER</b><span>Sony</span></li>
       <li><b>DEVELOPER</b><span>Sucker Punch Productions</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Sly%20Collection%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/mag-playstation-3.html"><img src="/images/mag-playstation-3.webp" alt="" loading="lazy"><span>MAG</span></a>
+    <a href="/game/tron-evolution-playstation-3.html"><img src="/images/tron-evolution-playstation-3.webp" alt="" loading="lazy"><span>TRON: Evolution</span></a>
+    <a href="/game/killzone-trilogy-playstation-3.html"><img src="/images/killzone-trilogy-playstation-3.webp" alt="" loading="lazy"><span>Killzone Trilogy</span></a>
+    <a href="/game/metal-gear-solid-the-legacy-collection-playstation-3.html"><img src="/images/metal-gear-solid-the-legacy-collection-playstation-3.webp" alt="" loading="lazy"><span>Metal Gear Solid: The Legacy Collection</span></a>
+    <a href="/game/007-blood-stone-playstation-3.html"><img src="/images/007-blood-stone-playstation-3.webp" alt="" loading="lazy"><span>007: Blood Stone</span></a>
+    <a href="/game/assassin-s-creed-brotherhood-playstation-3.html"><img src="/images/assassin-s-creed-brotherhood-playstation-3.webp" alt="" loading="lazy"><span>Assassin's Creed: Brotherhood</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE PLAYSTATION 3 GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

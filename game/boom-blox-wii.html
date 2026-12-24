@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/boom-blox-wii.html#game","name":"Boom Blox","url":"https://thenostalgiapro.com/game/boom-blox-wii.html","gamePlatform":"Wii","description":"Boom Blox for the Wii, released in 2008 by Electronic Arts, developed by Electronic Arts. Complete in box. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/boom-blox-wii.webp","genre":"Puzzle","publisher":{"@type":"Organization","name":"Electronic Arts"},"author":{"@type":"Organization","name":"Electronic Arts"},"datePublished":"2008-05-06","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Wii","item":"https://thenostalgiapro.com/console/wii.html"},{"@type":"ListItem","position":3,"name":"Boom Blox","item":"https://thenostalgiapro.com/game/boom-blox-wii.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/wii.html">Wii</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/wii.html">Wii</a></p>
 </header>
 
-<div class="game" style="--c:#7fd4f5;--ink:#0b0d12">
-  <div><img class="photo" src="/images/boom-blox-wii.webp" width="753" height="1000" alt="Boom Blox, my complete-in-box Wii copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/wii.html">Wii</a>
-    <h1>Boom Blox (Wii)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#7fd4f5;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/wii.html">Wii</a>
+    <span class="gm-badge">2008</span>
+    <span class="gm-badge">Complete in box</span>
+  </div>
+  <h1>Boom Blox</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/boom-blox-wii.webp" width="753" height="1000" alt="Boom Blox, my complete-in-box Wii copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Puzzle</span></li>
       <li><b>RELEASED</b><span>May 6, 2008</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/wii.html" style="color:inherit">Wii hub</a></span></li>
       <li><b>PUBLISHER</b><span>Electronic Arts</span></li>
       <li><b>DEVELOPER</b><span>Electronic Arts</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Boom%20Blox%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/pirates-of-the-caribbean-at-world-s-end-wii.html"><img src="/images/pirates-of-the-caribbean-at-world-s-end-wii.webp" alt="" loading="lazy"><span>Pirates of the Caribbean: At World's End</span></a>
+    <a href="/game/de-blob-wii.html"><img src="/images/de-blob-wii.webp" alt="" loading="lazy"><span>de Blob</span></a>
+    <a href="/game/science-papa-wii.html"><img src="/images/science-papa-wii.webp" alt="" loading="lazy"><span>Science papa</span></a>
+    <a href="/game/mlb-superstars-wii.html"><img src="/images/mlb-superstars-wii.webp" alt="" loading="lazy"><span>MLB Superstars</span></a>
+    <a href="/game/price-is-right-wii.html"><img src="/images/price-is-right-wii.webp" alt="" loading="lazy"><span>Price Is Right</span></a>
+    <a href="/game/star-wars-the-clone-wars-lightsaber-duels-wii.html"><img src="/images/star-wars-the-clone-wars-lightsaber-duels-wii.webp" alt="" loading="lazy"><span>Star Wars The Clone Wars: Lightsaber Duels</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE WII GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

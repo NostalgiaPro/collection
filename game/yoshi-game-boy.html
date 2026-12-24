@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/yoshi-game-boy.html#game","name":"Yoshi","url":"https://thenostalgiapro.com/game/yoshi-game-boy.html","gamePlatform":"Game Boy","description":"Yoshi for the Game Boy, released in 1992 by Nintendo of America, Inc., developed by Game Freak. Loose. No ending. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/yoshi-game-boy.webp","genre":"Puzzle","publisher":{"@type":"Organization","name":"Nintendo of America, Inc."},"author":{"@type":"Organization","name":"Game Freak"},"datePublished":"1992-07-10","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":2}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Game Boy","item":"https://thenostalgiapro.com/console/game-boy.html"},{"@type":"ListItem","position":3,"name":"Yoshi","item":"https://thenostalgiapro.com/game/yoshi-game-boy.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/game-boy.html">Game Boy</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/game-boy.html">Game Boy</a></p>
 </header>
 
-<div class="game" style="--c:#9bbc0f;--ink:#0b0d12">
-  <div><img class="photo" src="/images/yoshi-game-boy.webp" width="753" height="1000" alt="Yoshi, my loose Game Boy cartridge" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/game-boy.html">Game Boy</a>
-    <h1>Yoshi (Game Boy)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#9bbc0f;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/game-boy.html">Game Boy</a>
+    <span class="gm-badge">1992</span>
+    <span class="gm-badge">Loose</span>
+  </div>
+  <h1>Yoshi</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/yoshi-game-boy.webp" width="753" height="1000" alt="Yoshi, my loose Game Boy cartridge" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span>No ending</span></li>
       <li><b>GENRE</b><span>Puzzle</span></li>
       <li><b>RELEASED</b><span>July 10, 1992</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/game-boy.html" style="color:inherit">Game Boy hub</a></span></li>
       <li><b>PUBLISHER</b><span>Nintendo of America, Inc.</span></li>
       <li><b>DEVELOPER</b><span>Game Freak</span></li>
       <li><b>PLAYERS</b><span>2</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Yoshi%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/wave-race-game-boy.html"><img src="/images/wave-race-game-boy.webp" alt="" loading="lazy"><span>Wave Race</span></a>
+    <a href="/game/casino-funpak-game-boy.html"><img src="/images/casino-funpak-game-boy.webp" alt="" loading="lazy"><span>Casino FunPak</span></a>
+    <a href="/game/boggle-plus-game-boy.html"><img src="/images/boggle-plus-game-boy.webp" alt="" loading="lazy"><span>Boggle Plus</span></a>
+    <a href="/game/yoshi-s-cookie-game-boy.html"><img src="/images/yoshi-s-cookie-game-boy.webp" alt="" loading="lazy"><span>Yoshi's Cookie</span></a>
+    <a href="/game/tetris-game-boy.html"><img src="/images/tetris-game-boy.webp" alt="" loading="lazy"><span>Tetris</span></a>
+    <a href="/game/little-mermaid-game-boy.html"><img src="/images/little-mermaid-game-boy.webp" alt="" loading="lazy"><span>Little Mermaid</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE GAME BOY GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

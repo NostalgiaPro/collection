@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/wizards-warriors-nes.html#game","name":"Wizards & Warriors","url":"https://thenostalgiapro.com/game/wizards-warriors-nes.html","gamePlatform":"NES","description":"Wizards & Warriors for the NES, released in 1987 by Acclaim Entertainment, Inc., developed by Rare, Ltd. Complete in box. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/wizards-warriors-nes.webp","genre":"Platformer","publisher":{"@type":"Organization","name":"Acclaim Entertainment, Inc."},"author":{"@type":"Organization","name":"Rare, Ltd."},"datePublished":"1987-12","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/console/nes.html"},{"@type":"ListItem","position":3,"name":"Wizards & Warriors","item":"https://thenostalgiapro.com/game/wizards-warriors-nes.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,38 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
 </header>
 
-<div class="game" style="--c:#d3d0c8;--ink:#0b0d12">
-  <div><img class="photo" src="/images/wizards-warriors-nes.webp" width="753" height="1000" alt="Wizards &amp; Warriors, my complete-in-box NES copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/nes.html">NES</a>
-    <h1>Wizards &amp; Warriors (NES)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#d3d0c8;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/nes.html">NES</a>
+    <span class="gm-badge">1987</span>
+    <span class="gm-badge">Complete in box</span>
+  </div>
+  <h1>Wizards &amp; Warriors</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/wizards-warriors-nes.webp" width="753" height="1000" alt="Wizards &amp; Warriors, my complete-in-box NES copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Platformer</span></li>
       <li><b>RELEASED</b><span>December 1987</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/nes.html" style="color:inherit">NES hub</a></span></li>
       <li><b>PUBLISHER</b><span>Acclaim Entertainment, Inc.</span></li>
       <li><b>DEVELOPER</b><span>Rare, Ltd.</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Wizards%20%26%20Warriors%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
-  </div>
-</div>
+  </ul>
+</section>
 
 <h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>
 <ul class="ranks">
@@ -213,6 +223,17 @@
 <ul class="mentions">
   <li><a href="/lists.html#game=Wizards%20%26%20Warriors"><em>A tier</em>I decided to make a tier ranking based on the NES games I own</a></li>
 </ul>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/track-field-nes.html"><img src="/images/track-field-nes.webp" alt="" loading="lazy"><span>Track &amp; Field</span></a>
+    <a href="/game/adventure-island-nes.html"><img src="/images/adventure-island-nes.webp" alt="" loading="lazy"><span>Adventure Island</span></a>
+    <a href="/game/popeye-nes.html"><img src="/images/popeye-nes.webp" alt="" loading="lazy"><span>Popeye</span></a>
+    <a href="/game/super-mario-bros-2-nes.html"><img src="/images/super-mario-bros-2-nes.webp" alt="" loading="lazy"><span>Super Mario Bros. 2</span></a>
+    <a href="/game/adventures-of-tom-sawyer-nes.html"><img src="/images/adventures-of-tom-sawyer-nes.webp" alt="" loading="lazy"><span>Adventures of Tom Sawyer</span></a>
+    <a href="/game/mega-man-2-nes.html"><img src="/images/mega-man-2-nes.webp" alt="" loading="lazy"><span>Mega Man 2</span></a>
+  </div>
+</section>
 
 <h2 class="barlabel">MORE NES GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -230,6 +251,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

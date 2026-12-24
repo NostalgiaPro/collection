@@ -60,7 +60,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 22px 90px}
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}
   .wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}
@@ -181,6 +181,8 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/css/console-hub.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 </head>
 <body style="--c:#ff3c5f">
 <script src="/eras.js"></script>
@@ -188,19 +190,22 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
-  <h1>Nintendo Switch 2</h1>
-  <p class="standfirst">5 games on the shelf. <a href="/#nintendo-switch-2" style="color:inherit">See them all on the shelf</a>.</p>
+  
+  <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
+<div class="hub-banner"><div></div><div><h1>Nintendo Switch 2</h1><p class="standfirst">5 games on the shelf · launched 2025 · 2020s hardware.</p><div class="hub-stats"><span><b>5</b> owned</span><span><b>0</b> complete</span><span><b>3</b> loose</span><span><b>2</b> sealed</span><span><b>2025</b> era / year</span></div></div></div>
 </header>
+<section class="hub-strip"><h2>RC's Reviews on This System</h2><div class="hub-rail"><a href="/reviews/no-73-star-fox.html"><img src="/images/star-fox-nintendo-switch-2.webp" alt="" loading="lazy"><b>Star Fox</b><em>No. 73 · 4.5/5</em></a><a href="/reviews/no-72-donkey-kong-bananza.html"><img src="/images/donkey-kong-bananza-nintendo-switch-2.webp" alt="" loading="lazy"><b>Donkey Kong Bananza</b><em>No. 72 · 4.0/5</em></a><a href="/reviews/no-64-legend-of-zelda-ocarina-of-time.html"><img src="/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp" alt="" loading="lazy"><b>Legend of Zelda: Ocarina of Time</b><em>No. 64 · 5.0/5</em></a></div></section>
 
-<p class="sec">ON THE SHELF, A TO Z &middot; 5 GAMES</p>
-<div class="shelfgrid">
-<a class="tile" href="/game/donkey-kong-bananza-nintendo-switch-2.html"><div class="im" style="background-image:url('/images/donkey-kong-bananza-nintendo-switch-2.webp')"></div><span>Donkey Kong Bananza</span></a>
-<a class="tile" href="/game/kirby-air-riders-nintendo-switch-2.html"><div class="im" style="background-image:url('/images/kirby-air-riders-nintendo-switch-2.webp')"></div><span>Kirby Air Riders</span></a>
-<a class="tile" href="/game/legend-of-zelda-ocarina-of-time-nintendo-switch-2.html"><div class="im" style="background-image:url('/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp')"></div><span>Legend of Zelda: Ocarina of Time</span></a>
-<a class="tile" href="/game/marvel-cosmic-invasion-nintendo-switch-2.html"><div class="im" style="background-image:url('/images/marvel-cosmic-invasion-nintendo-switch-2.webp')"></div><span>Marvel Cosmic Invasion</span></a>
-<a class="tile" href="/game/star-fox-nintendo-switch-2.html"><div class="im" style="background-image:url('/images/star-fox-nintendo-switch-2.webp')"></div><span>Star Fox</span></a>
+<section class="hub-shelf"><h2>Shelf · 5 games</h2>
+<div class="hub-tools" id="hubPills"><button type="button" data-mode="all" aria-pressed="true">All</button><button type="button" data-mode="complete" aria-pressed="false">Complete</button><button type="button" data-mode="loose" aria-pressed="false">Loose</button><button type="button" data-mode="sealed" aria-pressed="false">Sealed</button><button type="button" data-mode="reviewed" aria-pressed="false">Reviewed</button><button type="button" data-mode="ranked" aria-pressed="false">Ranked</button><select id="hubSort" aria-label="Sort shelf"><option value="title">Sort by title</option><option value="year">Sort by year</option></select><input id="hubFilter" type="search" placeholder="Filter titles" aria-label="Filter titles"></div>
+<div class="hub-grid shelfgrid" id="hubGrid">
+<a class="tile" href="/game/donkey-kong-bananza-nintendo-switch-2.html" data-cond="sealed" data-year="2025" data-reviewed="1" data-ranked="0" data-title="Donkey Kong Bananza"><div class="im" style="background-image:url('/images/donkey-kong-bananza-nintendo-switch-2.webp')"></div><span>Donkey Kong Bananza</span></a>
+<a class="tile" href="/game/kirby-air-riders-nintendo-switch-2.html" data-cond="sealed" data-year="2025" data-reviewed="0" data-ranked="0" data-title="Kirby Air Riders"><div class="im" style="background-image:url('/images/kirby-air-riders-nintendo-switch-2.webp')"></div><span>Kirby Air Riders</span></a>
+<a class="tile" href="/game/legend-of-zelda-ocarina-of-time-nintendo-switch-2.html" data-cond="loose" data-year="2026" data-reviewed="1" data-ranked="1" data-title="Legend of Zelda: Ocarina of Time"><div class="im" style="background-image:url('/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp')"></div><span>Legend of Zelda: Ocarina of Time</span></a>
+<a class="tile" href="/game/marvel-cosmic-invasion-nintendo-switch-2.html" data-cond="loose" data-year="2025" data-reviewed="0" data-ranked="0" data-title="Marvel Cosmic Invasion"><div class="im" style="background-image:url('/images/marvel-cosmic-invasion-nintendo-switch-2.webp')"></div><span>Marvel Cosmic Invasion</span></a>
+<a class="tile" href="/game/star-fox-nintendo-switch-2.html" data-cond="loose" data-year="2026" data-reviewed="1" data-ranked="0" data-title="Star Fox"><div class="im" style="background-image:url('/images/star-fox-nintendo-switch-2.webp')"></div><span>Star Fox</span></a>
 </div>
+</section>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>
@@ -213,6 +218,8 @@
 </footer>
 
 </div>
+<script src="/js/console-hub.js"></script>
+<script src="/js/challenge-card.js"></script>
 <script>
 /* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)

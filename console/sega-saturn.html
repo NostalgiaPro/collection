@@ -60,7 +60,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 22px 90px}
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}
   .wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}
@@ -181,6 +181,8 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/css/console-hub.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 </head>
 <body style="--c:#4a63c9">
 <script src="/eras.js"></script>
@@ -188,22 +190,24 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
-  <h1>Sega Saturn</h1>
-  <p class="standfirst">8 games on the shelf. <a href="/#sega-saturn" style="color:inherit">See them all on the shelf</a>.</p>
+  
+  <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
+<div class="hub-banner"><img src="/images/sega-saturn-console.webp" alt="Sega Saturn hardware"><div><h1>Sega Saturn</h1><p class="standfirst">8 games on the shelf · launched 1995 · 1990s hardware.</p><div class="hub-stats"><span><b>8</b> owned</span><span><b>8</b> complete</span><span><b>0</b> loose</span><span><b>0</b> sealed</span><span><b>1995</b> era / year</span></div></div></div>
 </header>
 
-<p class="sec">ON THE SHELF, A TO Z &middot; 8 GAMES</p>
-<div class="shelfgrid">
-<a class="tile" href="/game/black-dawn-sega-saturn.html"><div class="im" style="background-image:url('/images/black-dawn-sega-saturn.webp')"></div><span>Black Dawn</span></a>
-<a class="tile" href="/game/christmas-nights-into-dreams-sega-saturn.html"><div class="im" style="background-image:url('/images/christmas-nights-into-dreams-sega-saturn.webp')"></div><span>Christmas Nights Into Dreams</span></a>
-<a class="tile" href="/game/congo-the-movie-the-lost-city-of-zinj-sega-saturn.html"><div class="im" style="background-image:url('/images/congo-the-movie-the-lost-city-of-zinj-sega-saturn.webp')"></div><span>Congo The Movie: The Lost City of Zinj</span></a>
-<a class="tile" href="/game/doom-sega-saturn.html"><div class="im" style="background-image:url('/images/doom-sega-saturn.webp')"></div><span>Doom</span></a>
-<a class="tile" href="/game/grandread-sega-saturn.html"><div class="im" style="background-image:url('/images/grandread-sega-saturn.webp')"></div><span>Grandread</span></a>
-<a class="tile" href="/game/space-jam-sega-saturn.html"><div class="im" style="background-image:url('/images/space-jam-sega-saturn.webp')"></div><span>Space Jam</span></a>
-<a class="tile" href="/game/virtua-fighter-2-sega-saturn.html"><div class="im" style="background-image:url('/images/virtua-fighter-2-sega-saturn.webp')"></div><span>Virtua Fighter 2</span></a>
-<a class="tile" href="/game/x-men-children-of-the-atom-sega-saturn.html"><div class="im" style="background-image:url('/images/x-men-children-of-the-atom-sega-saturn.webp')"></div><span>X-Men: Children Of The Atom</span></a>
+<section class="hub-shelf"><h2>Shelf · 8 games</h2>
+<div class="hub-tools" id="hubPills"><button type="button" data-mode="all" aria-pressed="true">All</button><button type="button" data-mode="complete" aria-pressed="false">Complete</button><button type="button" data-mode="loose" aria-pressed="false">Loose</button><button type="button" data-mode="sealed" aria-pressed="false">Sealed</button><button type="button" data-mode="reviewed" aria-pressed="false">Reviewed</button><button type="button" data-mode="ranked" aria-pressed="false">Ranked</button><select id="hubSort" aria-label="Sort shelf"><option value="title">Sort by title</option><option value="year">Sort by year</option></select><input id="hubFilter" type="search" placeholder="Filter titles" aria-label="Filter titles"></div>
+<div class="hub-grid shelfgrid" id="hubGrid">
+<a class="tile" href="/game/black-dawn-sega-saturn.html" data-cond="cib" data-year="1996" data-reviewed="0" data-ranked="0" data-title="Black Dawn"><div class="im" style="background-image:url('/images/black-dawn-sega-saturn.webp')"></div><span>Black Dawn</span></a>
+<a class="tile" href="/game/christmas-nights-into-dreams-sega-saturn.html" data-cond="cib" data-year="1996" data-reviewed="0" data-ranked="0" data-title="Christmas Nights Into Dreams"><div class="im" style="background-image:url('/images/christmas-nights-into-dreams-sega-saturn.webp')"></div><span>Christmas Nights Into Dreams</span></a>
+<a class="tile" href="/game/congo-the-movie-the-lost-city-of-zinj-sega-saturn.html" data-cond="cib" data-year="1996" data-reviewed="0" data-ranked="0" data-title="Congo The Movie: The Lost City of Zinj"><div class="im" style="background-image:url('/images/congo-the-movie-the-lost-city-of-zinj-sega-saturn.webp')"></div><span>Congo The Movie: The Lost City of Zinj</span></a>
+<a class="tile" href="/game/doom-sega-saturn.html" data-cond="cib" data-year="1997" data-reviewed="0" data-ranked="0" data-title="Doom"><div class="im" style="background-image:url('/images/doom-sega-saturn.webp')"></div><span>Doom</span></a>
+<a class="tile" href="/game/grandread-sega-saturn.html" data-cond="cib" data-year="1997" data-reviewed="0" data-ranked="0" data-title="Grandread"><div class="im" style="background-image:url('/images/grandread-sega-saturn.webp')"></div><span>Grandread</span></a>
+<a class="tile" href="/game/space-jam-sega-saturn.html" data-cond="cib" data-year="1996" data-reviewed="0" data-ranked="0" data-title="Space Jam"><div class="im" style="background-image:url('/images/space-jam-sega-saturn.webp')"></div><span>Space Jam</span></a>
+<a class="tile" href="/game/virtua-fighter-2-sega-saturn.html" data-cond="cib" data-year="1995" data-reviewed="0" data-ranked="1" data-title="Virtua Fighter 2"><div class="im" style="background-image:url('/images/virtua-fighter-2-sega-saturn.webp')"></div><span>Virtua Fighter 2</span></a>
+<a class="tile" href="/game/x-men-children-of-the-atom-sega-saturn.html" data-cond="cib" data-year="1996" data-reviewed="0" data-ranked="1" data-title="X-Men: Children Of The Atom"><div class="im" style="background-image:url('/images/x-men-children-of-the-atom-sega-saturn.webp')"></div><span>X-Men: Children Of The Atom</span></a>
 </div>
+</section>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>
@@ -216,6 +220,8 @@
 </footer>
 
 </div>
+<script src="/js/console-hub.js"></script>
+<script src="/js/challenge-card.js"></script>
 <script>
 /* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)

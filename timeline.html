@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
+<title>1985–2026 Gaming Timeline | The Nostalgia Pro</title>
+<meta name="description" content="RC's hand-ranked Top 3 games per year from 1985 to 2026, plus the rest of the shelf, movies, TV, and music from each year.">
+<link rel="canonical" href="https://thenostalgiapro.com/timeline.html">
+<meta property="og:title" content="1985–2026 Gaming Timeline | The Nostalgia Pro">
+<meta property="og:description" content="RC's hand-ranked Top 3 games per year from 1985 to 2026.">
+<meta property="og:url" content="https://thenostalgiapro.com/timeline.html">
+<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
+<link rel="stylesheet" href="/fonts/site.css">
+<link rel="stylesheet" href="/retro.css">
+<link rel="stylesheet" href="/themes.css">
+<link rel="stylesheet" href="/eras.css">
+<link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/timeline.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
+<script src="/theme.js"></script>
+<style>
+  :root{ --bg:#101219; --bg2:#171a23; --panel:#1d2029; --text:#eceae2; --dim:#8e93a2; --line:#2c3040; --hot:#ff4b3e; }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Titillium Web",system-ui,sans-serif;font-size:16px;line-height:1.5}
+  .wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:18px 22px 90px}
+  h1{font-family:"Righteous",sans-serif;font-size:clamp(22px,3.6vw,34px);line-height:1.2;margin:0}
+  footer{margin:56px 0 0;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:13.5px}
+  footer a{color:var(--dim)}
+</style>
+</head>
+<body>
+<script src="/eras.js"></script>
+<script src="/js/site-header.js"></script>
+<div class="wrap">
+  <div class="tl-hero">
+    <p class="mag-kicker" style="margin:0 0 6px;font-family:Righteous,sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--hot)">1985–2026</p>
+    <h1>Gaming Timeline</h1>
+    <p>RC's hand-ranked Top 3 games per year, in the December 21, 2026 order. 1998 opens on Metal Gear Solid at #1.</p>
+  </div>
+
+  <div class="tl-decades" id="tlDecades" role="tablist" aria-label="Decades"></div>
+  <div class="tl-years" id="tlYears" aria-label="Years"></div>
+
+  <p class="tl-year-label" id="tlYearLabel">1998</p>
+  <h2 style="font-family:Righteous,sans-serif;font-weight:400;font-size:20px;margin:0">RC's Top 3 Games of That Year</h2>
+  <div class="tl-top3" id="tlTop3"></div>
+  <div class="tl-actions">
+    <button type="button" class="np-challenge-launch" id="tlChallenge">Challenge My Year</button>
+  </div>
+
+  <section class="tl-also">
+    <h2>Also on the Shelf from That Year</h2>
+    <div class="tl-grid" id="tlAlso"></div>
+  </section>
+  <section class="tl-media">
+    <h2>Movies from That Year</h2>
+    <div id="tlMovies"></div>
+  </section>
+  <section class="tl-media">
+    <h2>TV from That Year</h2>
+    <div id="tlTv"></div>
+  </section>
+  <section class="tl-media">
+    <h2>Music from That Year</h2>
+    <div id="tlMusic"></div>
+  </section>
+
+  <footer>
+    <p>The Nostalgia Pro. <a href="/time-machine.html">Time Machine</a> · <a href="/best/">Best games</a></p>
+  </footer>
+</div>
+<script src="/js/challenge-card.js"></script>
+<script src="/js/timeline.js"></script>
+<script>
+if ("serviceWorker" in navigator)
+  addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
+</script>
+<script src="/growth.js"></script>
+</body>
+</html>

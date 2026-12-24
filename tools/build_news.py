@@ -400,7 +400,7 @@ def home_block(stories):
         "          <p class=\"hp-news-text\">The newest stories from the gaming outlets. Each headline links to the original article.</p>\n"
         "        </div>\n"
         "        <div class=\"hp-news-acts\">\n"
-        "          <a class=\"hp-news-cta\" href=\"/news/\">All gaming news <span aria-hidden=\"true\">&#8599;</span></a>\n"
+        "          <a class=\"hp-news-cta\" href=\"/news/\">All Headlines -&gt;</a>\n"
         "        </div>\n"
         "        <ul class=\"hp-news-updates\" aria-label=\"Latest headlines\">\n"
         + "\n".join(rows) + "\n"

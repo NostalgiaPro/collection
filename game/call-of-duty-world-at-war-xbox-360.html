@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/call-of-duty-world-at-war-xbox-360.html#game","name":"Call of Duty: World at War","url":"https://thenostalgiapro.com/game/call-of-duty-world-at-war-xbox-360.html","gamePlatform":"Xbox 360","description":"Call of Duty: World at War for the Xbox 360, released in 2008 by Activision, developed by Treyarch. Complete in box. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/call-of-duty-world-at-war-xbox-360.webp","genre":"Shooter","publisher":{"@type":"Organization","name":"Activision"},"author":{"@type":"Organization","name":"Treyarch"},"datePublished":"2008-11-11","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":18}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Xbox 360","item":"https://thenostalgiapro.com/console/xbox-360.html"},{"@type":"ListItem","position":3,"name":"Call of Duty: World at War","item":"https://thenostalgiapro.com/game/call-of-duty-world-at-war-xbox-360.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-360.html">Xbox 360</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-360.html">Xbox 360</a></p>
 </header>
 
-<div class="game" style="--c:#5fbf3a;--ink:#0b0d12">
-  <div><img class="photo" src="/images/call-of-duty-world-at-war-xbox-360.webp" width="753" height="1000" alt="Call of Duty: World at War, my complete-in-box Xbox 360 copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/xbox-360.html">Xbox 360</a>
-    <h1>Call of Duty: World at War (Xbox 360)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#5fbf3a;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/xbox-360.html">Xbox 360</a>
+    <span class="gm-badge">2008</span>
+    <span class="gm-badge">Complete in box</span>
+  </div>
+  <h1>Call of Duty: World at War</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/call-of-duty-world-at-war-xbox-360.webp" width="753" height="1000" alt="Call of Duty: World at War, my complete-in-box Xbox 360 copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Shooter</span></li>
       <li><b>RELEASED</b><span>November 11, 2008</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/xbox-360.html" style="color:inherit">Xbox 360 hub</a></span></li>
       <li><b>PUBLISHER</b><span>Activision</span></li>
       <li><b>DEVELOPER</b><span>Treyarch</span></li>
       <li><b>PLAYERS</b><span>18 (possibly online)</span></li>
       <li><b>CO-OP</b><span>Yes</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Call%20of%20Duty%3A%20World%20at%20War%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/battlefield-bad-company-xbox-360.html"><img src="/images/battlefield-bad-company-xbox-360.webp" alt="" loading="lazy"><span>Battlefield: Bad Company</span></a>
+    <a href="/game/fable-ii-xbox-360.html"><img src="/images/fable-ii-xbox-360.webp" alt="" loading="lazy"><span>Fable II</span></a>
+    <a href="/game/007-quantum-of-solace-xbox-360.html"><img src="/images/007-quantum-of-solace-xbox-360.webp" alt="" loading="lazy"><span>007: Quantum of Solace</span></a>
+    <a href="/game/gears-of-war-2-limited-edition-xbox-360.html"><img src="/images/gears-of-war-2-limited-edition-xbox-360.webp" alt="" loading="lazy"><span>Gears of War 2 [Limited Edition]</span></a>
+    <a href="/game/america-s-army-true-soldiers-xbox-360.html"><img src="/images/america-s-army-true-soldiers-xbox-360.webp" alt="" loading="lazy"><span>America's Army: True Soldiers</span></a>
+    <a href="/game/call-of-duty-modern-warfare-2-xbox-360.html"><img src="/images/call-of-duty-modern-warfare-2-xbox-360.webp" alt="" loading="lazy"><span>Call of Duty: Modern Warfare 2</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE XBOX 360 GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

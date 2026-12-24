@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/battle-clash-snes.html#game","name":"Battle Clash","url":"https://thenostalgiapro.com/game/battle-clash-snes.html","gamePlatform":"SNES","description":"Battle Clash for the SNES, released in 1992 by Nintendo, developed by Intelligent Systems Co., Ltd. Loose. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/battle-clash-snes.webp","genre":"Shooter","publisher":{"@type":"Organization","name":"Nintendo"},"author":{"@type":"Organization","name":"Intelligent Systems Co., Ltd."},"datePublished":"1992-10-01","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":2}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"SNES","item":"https://thenostalgiapro.com/console/snes.html"},{"@type":"ListItem","position":3,"name":"Battle Clash","item":"https://thenostalgiapro.com/game/battle-clash-snes.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/snes.html">SNES</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/snes.html">SNES</a></p>
 </header>
 
-<div class="game" style="--c:#8f6fd6;--ink:#0b0d12">
-  <div><img class="photo" src="/images/battle-clash-snes.webp" width="753" height="1000" alt="Battle Clash, my loose SNES cartridge" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/snes.html">SNES</a>
-    <h1>Battle Clash (SNES)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#8f6fd6;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/snes.html">SNES</a>
+    <span class="gm-badge">1992</span>
+    <span class="gm-badge">Loose</span>
+  </div>
+  <h1>Battle Clash</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/battle-clash-snes.webp" width="753" height="1000" alt="Battle Clash, my loose SNES cartridge" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Shooter</span></li>
       <li><b>RELEASED</b><span>October 1, 1992</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/snes.html" style="color:inherit">SNES hub</a></span></li>
       <li><b>PUBLISHER</b><span>Nintendo</span></li>
       <li><b>DEVELOPER</b><span>Intelligent Systems Co., Ltd.</span></li>
       <li><b>PLAYERS</b><span>2</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Battle%20Clash%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/super-mario-world-snes.html"><img src="/images/super-mario-world-snes.webp" alt="" loading="lazy"><span>Super Mario World</span></a>
+    <a href="/game/final-fantasy-mystic-quest-snes.html"><img src="/images/final-fantasy-mystic-quest-snes.webp" alt="" loading="lazy"><span>Final Fantasy: Mystic Quest</span></a>
+    <a href="/game/hunt-for-red-october-snes.html"><img src="/images/hunt-for-red-october-snes.webp" alt="" loading="lazy"><span>Hunt for Red October</span></a>
+    <a href="/game/star-fox-snes.html"><img src="/images/star-fox-snes.webp" alt="" loading="lazy"><span>Star Fox</span></a>
+    <a href="/game/doom-snes.html"><img src="/images/doom-snes.webp" alt="" loading="lazy"><span>Doom</span></a>
+    <a href="/game/legend-of-zelda-a-link-to-the-past-snes.html"><img src="/images/legend-of-zelda-a-link-to-the-past-snes.webp" alt="" loading="lazy"><span>Legend of Zelda: A Link to the Past</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE SNES GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

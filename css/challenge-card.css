@@ -1,0 +1,47 @@
+.np-challenge-launch{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  margin:16px 0 0;padding:0 16px;border-radius:6px;border:2px solid var(--hot);
+  background:var(--hot);color:#12070a;cursor:pointer;
+  font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;
+}
+.np-cc-back{
+  position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;
+  padding:18px;background:rgba(6,7,11,.82);
+}
+.np-cc-back.on{display:flex}
+.np-cc{
+  width:min(980px,100%);max-height:92vh;overflow:auto;background:#12141c;
+  border:1px solid #2c3040;border-radius:12px;padding:18px 18px 20px;color:#eceae2;
+}
+.np-cc h2{margin:0 0 10px;font-family:"Righteous",sans-serif;font-weight:400;font-size:22px}
+.np-cc-tabs{display:flex;gap:8px;margin:0 0 14px}
+.np-cc-tabs button{
+  min-height:40px;padding:0 12px;border-radius:999px;border:1px solid #2c3040;
+  background:#1d2029;color:#eceae2;cursor:pointer;font-family:"Righteous",sans-serif;font-size:12px;
+}
+.np-cc-tabs button[aria-pressed="true"]{background:#ff4b3e;border-color:#ff4b3e;color:#12070a}
+.np-cc canvas{
+  width:100%;max-height:46vh;object-fit:contain;height:auto;display:block;
+  background:#0a0c11;border:1px solid #2c3040;border-radius:8px;
+}
+.np-cc-pool{max-height:140px;overflow:auto}
+.np-cc-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.np-cc-actions button,.np-cc-actions a{
+  min-height:42px;padding:0 14px;border-radius:6px;border:1px solid #2c3040;
+  background:#1d2029;color:#eceae2;text-decoration:none;cursor:pointer;
+  font-family:"Righteous",sans-serif;font-size:12px;display:inline-flex;align-items:center;
+}
+.np-cc-actions .hot{background:#ff4b3e;border-color:#ff4b3e;color:#12070a}
+.np-cc-pool{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin:12px 0}
+.np-cc-pool button{
+  text-align:left;padding:8px;border:1px solid #2c3040;border-radius:6px;background:#171a23;
+  color:#eceae2;cursor:pointer;font-size:13px;
+}
+.np-cc-pool button[aria-pressed="true"]{border-color:#ff4b3e}
+.np-cc-mine{display:grid;gap:8px;margin:8px 0 12px}
+.np-cc-mine div{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 10px;border:1px solid #2c3040;border-radius:6px;background:#171a23;
+}
+.np-cc-mine button{min-width:36px;min-height:32px;cursor:pointer}
+.np-cc-close{float:right;background:none;border:0;color:#8e93a2;cursor:pointer;font-size:14px}

@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v244";
+const CACHE = "nostalgiapro-v245";
 
 const PAGES = [
   "/", "/index.html", "/anniversaries.html", "/consoles.html", "/reviews.html",
@@ -8,6 +8,12 @@ const PAGES = [
   "/overrated.html", "/rankings.html", "/best/", "/best/nes-games.html", "/best/snes-games.html", "/best/sega-genesis-games.html", "/best/n64-games.html", "/best/ps1-games.html", "/best/gamecube-games.html", "/best/original-xbox-games.html", "/best/xbox-360-games.html", "/onthisday.html", "/digital.html", "/data/on-this-day/shelf.json",
   "/match.html", "/first.html", "/data/shelf-games.json", "/data/search-index.json",
   "/css/site-header.css", "/js/site-header.js",
+  "/timeline.html", "/data/timeline-top3.json",
+  "/css/magazine.css", "/js/magazine-home.js",
+  "/css/timeline.css", "/js/timeline.js",
+  "/css/challenge-card.css", "/js/challenge-card.js",
+  "/css/console-hub.css", "/js/console-hub.js",
+  "/css/game-magazine.css", "/best/n64.html",
   "/streaks.html", "/spines.html", "/tonight.html", "/np-progress.js", "/theme.js", "/themes.css", "/data/themes.json",
   "/console/game-boy-color.html", "/console/game-boy.html", "/console/gamecube.html", "/console/nes.html", "/console/nintendo-3ds.html", "/console/nintendo-64.html", "/console/nintendo-ds.html", "/console/nintendo-switch.html", "/console/pc.html", "/console/playstation-1.html", "/console/playstation-2.html", "/console/playstation-3.html", "/console/playstation-4.html", "/console/psp.html", "/console/sega-dreamcast.html", "/console/sega-genesis.html", "/console/sega-saturn.html", "/console/snes.html", "/console/wii.html", "/console/xbox-360.html", "/console/xbox-one.html", "/console/xbox-series-x-s.html", "/console/xbox.html",
   "/fonts/site.css", "/fonts/Righteous-400-normal-latin.woff2", "/fonts/Graduate-400-normal-latin.woff2", "/fonts/TitilliumWeb-400-normal-latin.woff2", "/fonts/TitilliumWeb-600-normal-latin.woff2", "/fonts/TitilliumWeb-700-normal-latin.woff2", "/count.js", "/favicon.ico", "/merch.css", "/shop-layout.css", "/site-chrome.js",

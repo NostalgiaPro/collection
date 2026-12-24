@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/superman-sega-genesis.html#game","name":"Superman","url":"https://thenostalgiapro.com/game/superman-sega-genesis.html","gamePlatform":"Sega Genesis","description":"Superman for the Sega Genesis, released in 1992 by Sun Corporation of America, developed by Sunsoft, Thinking Rabbit. missing manual. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/superman-sega-genesis.webp","genre":"Action","publisher":{"@type":"Organization","name":"Sun Corporation of America"},"author":{"@type":"Organization","name":"Sunsoft, Thinking Rabbit"},"datePublished":"1992-12","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Sega Genesis","item":"https://thenostalgiapro.com/console/sega-genesis.html"},{"@type":"ListItem","position":3,"name":"Superman","item":"https://thenostalgiapro.com/game/superman-sega-genesis.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/sega-genesis.html">Sega Genesis</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/sega-genesis.html">Sega Genesis</a></p>
 </header>
 
-<div class="game" style="--c:#e04a3c;--ink:#0b0d12">
-  <div><img class="photo" src="/images/superman-sega-genesis.webp" width="753" height="1000" alt="Superman, my Sega Genesis copy, missing the manual" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/sega-genesis.html">Sega Genesis</a>
-    <h1>Superman (Sega Genesis)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#e04a3c;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/sega-genesis.html">Sega Genesis</a>
+    <span class="gm-badge">1992</span>
+    <span class="gm-badge">missing manual</span>
+  </div>
+  <h1>Superman</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/superman-sega-genesis.webp" width="753" height="1000" alt="Superman, my Sega Genesis copy, missing the manual" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>missing manual</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Action</span></li>
       <li><b>RELEASED</b><span>December 1992</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/sega-genesis.html" style="color:inherit">Sega Genesis hub</a></span></li>
       <li><b>PUBLISHER</b><span>Sun Corporation of America</span></li>
       <li><b>DEVELOPER</b><span>Sunsoft, Thinking Rabbit</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Superman%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/streets-of-rage-2-sega-genesis.html"><img src="/images/streets-of-rage-2-sega-genesis.webp" alt="" loading="lazy"><span>Streets of Rage 2</span></a>
+    <a href="/game/t2-the-arcade-game-sega-genesis.html"><img src="/images/t2-the-arcade-game-sega-genesis.webp" alt="" loading="lazy"><span>T2: The Arcade Game</span></a>
+    <a href="/game/teenage-mutant-ninja-turtles-the-hyperstone-heist-sega-genesis.html"><img src="/images/teenage-mutant-ninja-turtles-the-hyperstone-heist-sega-genesis.webp" alt="" loading="lazy"><span>Teenage Mutant Ninja Turtles: The Hyperstone Heist</span></a>
+    <a href="/game/terminator-sega-genesis.html"><img src="/images/terminator-sega-genesis.webp" alt="" loading="lazy"><span>Terminator</span></a>
+    <a href="/game/captain-america-and-the-avengers-sega-genesis.html"><img src="/images/captain-america-and-the-avengers-sega-genesis.webp" alt="" loading="lazy"><span>Captain America and the Avengers</span></a>
+    <a href="/game/cliffhanger-sega-genesis.html"><img src="/images/cliffhanger-sega-genesis.webp" alt="" loading="lazy"><span>Cliffhanger</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE SEGA GENESIS GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/metal-gear-famicom.html#game","name":"Metal Gear","url":"https://thenostalgiapro.com/game/metal-gear-famicom.html","gamePlatform":"Famicom","description":"Metal Gear for the Famicom, released in 1987 by Konami, developed by Konami. missing manual. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/metal-gear-famicom.webp","genre":"Action","publisher":{"@type":"Organization","name":"Konami"},"author":{"@type":"Organization","name":"Konami"},"datePublished":"1987-12-22","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Famicom","item":"https://thenostalgiapro.com/console/famicom.html"},{"@type":"ListItem","position":3,"name":"Metal Gear","item":"https://thenostalgiapro.com/game/metal-gear-famicom.html"}]}]}</script>
 </head>
 <body>
@@ -179,31 +181,50 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/famicom.html">Famicom</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/famicom.html">Famicom</a></p>
 </header>
 
-<div class="game" style="--c:#d1553f;--ink:#0b0d12">
-  <div><img class="photo" src="/images/metal-gear-famicom.webp" width="753" height="1000" alt="Metal Gear, my Famicom copy, missing the manual" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/famicom.html">Famicom</a>
-    <h1>Metal Gear (Famicom)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#d1553f;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/famicom.html">Famicom</a>
+    <span class="gm-badge">1987</span>
+    <span class="gm-badge">missing manual</span>
+  </div>
+  <h1>Metal Gear</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/metal-gear-famicom.webp" width="753" height="1000" alt="Metal Gear, my Famicom copy, missing the manual" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>missing manual</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Action</span></li>
       <li><b>RELEASED</b><span>December 22, 1987</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/famicom.html" style="color:inherit">Famicom hub</a></span></li>
       <li><b>PUBLISHER</b><span>Konami</span></li>
       <li><b>DEVELOPER</b><span>Konami</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
       <li><b>CO-OP</b><span>No</span></li>
       <li><b>REGION</b><span>Japan</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Metal%20Gear%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/ikari-warriors-nes.html"><img src="/images/ikari-warriors-nes.webp" alt="" loading="lazy"><span>Ikari Warriors</span></a>
+    <a href="/game/jaws-nes.html"><img src="/images/jaws-nes.webp" alt="" loading="lazy"><span>Jaws</span></a>
+    <a href="/game/karate-kid-nes.html"><img src="/images/karate-kid-nes.webp" alt="" loading="lazy"><span>Karate Kid</span></a>
+    <a href="/game/legend-of-zelda-nes.html"><img src="/images/legend-of-zelda-nes.webp" alt="" loading="lazy"><span>Legend of Zelda</span></a>
+    <a href="/game/mike-tyson-s-punch-out-nes.html"><img src="/images/mike-tyson-s-punch-out-nes.webp" alt="" loading="lazy"><span>Mike Tyson's Punch-Out!!</span></a>
+    <a href="/game/top-gun-nes.html"><img src="/images/top-gun-nes.webp" alt="" loading="lazy"><span>Top Gun</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE FAMICOM GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -211,6 +232,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/south-park-the-fractured-but-whole-xbox-one.html#game","name":"South Park: The Fractured but Whole","url":"https://thenostalgiapro.com/game/south-park-the-fractured-but-whole-xbox-one.html","gamePlatform":"Xbox One","description":"South Park: The Fractured but Whole for the Xbox One, released in 2017 by Ubisoft Entertainment, developed by Ubisoft San Francisco. Complete in box. Beaten. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/south-park-the-fractured-but-whole-xbox-one.webp","genre":"RPG","publisher":{"@type":"Organization","name":"Ubisoft Entertainment"},"author":{"@type":"Organization","name":"Ubisoft San Francisco"},"datePublished":"2017-10-17","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Xbox One","item":"https://thenostalgiapro.com/console/xbox-one.html"},{"@type":"ListItem","position":3,"name":"South Park: The Fractured but Whole","item":"https://thenostalgiapro.com/game/south-park-the-fractured-but-whole-xbox-one.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-one.html">Xbox One</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-one.html">Xbox One</a></p>
 </header>
 
-<div class="game" style="--c:#3aa832;--ink:#0b0d12">
-  <div><img class="photo" src="/images/south-park-the-fractured-but-whole-xbox-one.webp" width="753" height="1000" alt="South Park: The Fractured but Whole, my complete-in-box Xbox One copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/xbox-one.html">Xbox One</a>
-    <h1>South Park: The Fractured but Whole (Xbox One)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#3aa832;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/xbox-one.html">Xbox One</a>
+    <span class="gm-badge">2017</span>
+    <span class="gm-badge">Complete in box</span>
+  </div>
+  <h1>South Park: The Fractured but Whole</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/south-park-the-fractured-but-whole-xbox-one.webp" width="753" height="1000" alt="South Park: The Fractured but Whole, my complete-in-box Xbox One copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span class="yes">Beaten</span></li>
       <li><b>GENRE</b><span>RPG</span></li>
       <li><b>RELEASED</b><span>October 17, 2017</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/xbox-one.html" style="color:inherit">Xbox One hub</a></span></li>
       <li><b>PUBLISHER</b><span>Ubisoft Entertainment</span></li>
       <li><b>DEVELOPER</b><span>Ubisoft San Francisco</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=South%20Park%3A%20The%20Fractured%20but%20Whole%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/sonic-mania-collector-s-edition-xbox-one.html"><img src="/images/sonic-mania-collector-s-edition-xbox-one.webp" alt="" loading="lazy"><span>Sonic Mania Collector's Edition</span></a>
+    <a href="/game/wolfenstein-ii-the-new-colossus-xbox-one.html"><img src="/images/wolfenstein-ii-the-new-colossus-xbox-one.webp" alt="" loading="lazy"><span>Wolfenstein II: The New Colossus</span></a>
+    <a href="/game/cyberpunk-2077-xbox-one.html"><img src="/images/cyberpunk-2077-xbox-one.webp" alt="" loading="lazy"><span>Cyberpunk 2077</span></a>
+    <a href="/game/halo-wars-2-ultimate-edition-xbox-one.html"><img src="/images/halo-wars-2-ultimate-edition-xbox-one.webp" alt="" loading="lazy"><span>Halo Wars 2 [Ultimate Edition]</span></a>
+    <a href="/game/doom-collector-s-edition-xbox-one.html"><img src="/images/doom-collector-s-edition-xbox-one.webp" alt="" loading="lazy"><span>DOOM [Collector's Edition]</span></a>
+    <a href="/game/gears-of-war-4-xbox-one.html"><img src="/images/gears-of-war-4-xbox-one.webp" alt="" loading="lazy"><span>Gears of War 4</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE XBOX ONE GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

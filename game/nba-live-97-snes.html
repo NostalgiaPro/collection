@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/nba-live-97-snes.html#game","name":"NBA Live 97","url":"https://thenostalgiapro.com/game/nba-live-97-snes.html","gamePlatform":"SNES","description":"NBA Live 97 for the SNES, released in 1996 by Electronic Arts, developed by EA Sports. Loose. No ending. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/nba-live-97-snes.webp","genre":"Sports","publisher":{"@type":"Organization","name":"Electronic Arts"},"author":{"@type":"Organization","name":"EA Sports"},"datePublished":"1996-10","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":4}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"SNES","item":"https://thenostalgiapro.com/console/snes.html"},{"@type":"ListItem","position":3,"name":"NBA Live 97","item":"https://thenostalgiapro.com/game/nba-live-97-snes.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/snes.html">SNES</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/snes.html">SNES</a></p>
 </header>
 
-<div class="game" style="--c:#8f6fd6;--ink:#0b0d12">
-  <div><img class="photo" src="/images/nba-live-97-snes.webp" width="753" height="1000" alt="NBA Live 97, my loose SNES cartridge" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/snes.html">SNES</a>
-    <h1>NBA Live 97 (SNES)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#8f6fd6;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/snes.html">SNES</a>
+    <span class="gm-badge">1996</span>
+    <span class="gm-badge">Loose</span>
+  </div>
+  <h1>NBA Live 97</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/nba-live-97-snes.webp" width="753" height="1000" alt="NBA Live 97, my loose SNES cartridge" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span>No ending</span></li>
       <li><b>GENRE</b><span>Sports</span></li>
       <li><b>RELEASED</b><span>October 1996</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/snes.html" style="color:inherit">SNES hub</a></span></li>
       <li><b>PUBLISHER</b><span>Electronic Arts</span></li>
       <li><b>DEVELOPER</b><span>EA Sports</span></li>
       <li><b>PLAYERS</b><span>4</span></li>
       <li><b>CO-OP</b><span>Yes</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=NBA%20Live%2097%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/ken-griffey-jr-s-winning-run-snes.html"><img src="/images/ken-griffey-jr-s-winning-run-snes.webp" alt="" loading="lazy"><span>Ken Griffey Jr.'s Winning Run</span></a>
+    <a href="/game/college-slam-snes.html"><img src="/images/college-slam-snes.webp" alt="" loading="lazy"><span>College Slam</span></a>
+    <a href="/game/frank-thomas-big-hurt-baseball-snes.html"><img src="/images/frank-thomas-big-hurt-baseball-snes.webp" alt="" loading="lazy"><span>Frank Thomas' Big Hurt Baseball</span></a>
+    <a href="/game/nba-jam-tournament-edition-snes.html"><img src="/images/nba-jam-tournament-edition-snes.webp" alt="" loading="lazy"><span>NBA Jam Tournament Edition</span></a>
+    <a href="/game/ken-griffey-jr-presents-major-league-baseball-snes.html"><img src="/images/ken-griffey-jr-presents-major-league-baseball-snes.webp" alt="" loading="lazy"><span>Ken Griffey Jr. Presents Major League Baseball</span></a>
+    <a href="/game/nba-jam-snes.html"><img src="/images/nba-jam-snes.webp" alt="" loading="lazy"><span>NBA Jam</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE SNES GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -219,6 +240,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>
