@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T02:44:04Z",
+  "generated": "2026-12-24T02:44:59Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -125,7 +125,12 @@
       "also": [],
       "shelf": [],
       "game": "Spencer",
-      "trailer": null
+      "trailer": {
+        "id": "mzuLJehhojg",
+        "title": "Resident Evil Requiem: Echoes of Spencer - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=mzuLJehhojg"
+      }
     },
     {
       "headline": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
