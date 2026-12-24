@@ -368,7 +368,8 @@ def build_page(sysinfo, games, thread, matcher):
              '<button type="button" data-mode="ranked" aria-pressed="false">Ranked</button>'
              '<select id="hubSort" aria-label="Sort shelf">'
              '<option value="title">Sort by title</option>'
-             '<option value="year">Sort by year</option></select>'
+             '<option value="year-desc">Year (Newest)</option>'
+             '<option value="year">Year (Oldest)</option></select>'
              '<input id="hubFilter" type="search" placeholder="Filter titles" aria-label="Filter titles">'
              '</div>\n')
     h.append('<div class="hub-grid shelfgrid" id="hubGrid">\n' + "\n".join(tile(g) for g in shelf_games) + '\n</div>\n')
@@ -378,7 +379,7 @@ def build_page(sysinfo, games, thread, matcher):
     h.append("\n" + elsewhere())
     h.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/consoles.html">All consoles</a> &middot; '
              f'<a href="https://x.com/{cfg.X_HANDLE}" target="_blank" rel="noopener">@{cfg.X_HANDLE} on X</a></p>\n</footer>\n\n</div>\n')
-    h.append('<script src="/js/console-hub.js"></script>\n')
+    h.append('<script src="/js/console-hub.js?v=255"></script>\n')
     h.append('<script src="/js/challenge-card.js"></script>\n')
     if BEST_SLUG.get(name):
         h.append(

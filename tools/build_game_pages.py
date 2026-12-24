@@ -241,21 +241,63 @@ def _same_words(a, b):
     return re.sub(r"\s+", " ", a or "").strip() == re.sub(r"\s+", " ", b or "").strip()
 
 
+_ABBREV = re.compile(r"\b(?:No|Bros|St|Mr|Mrs|Ms|Dr|Jr|Sr|vs|Vol|Pt|Ch|Fig|Inc|Ltd|Co)\.$", re.I)
+
+
+def split_sentences(text):
+    """Split into sentences without cutting on No., Mr., Dr., vs., and similar."""
+    flat = re.sub(r"\s+", " ", text or "").strip()
+    if not flat:
+        return []
+    parts = re.split(r"(?<=[.!?])\s+", flat)
+    out = []
+    for p in parts:
+        p = p.strip()
+        if not p:
+            continue
+        if out and _ABBREV.search(out[-1]):
+            out[-1] = out[-1] + " " + p
+        else:
+            out.append(p)
+    return out
+
+
 def first_sentence(text):
     """The first sentence, for the meta description. Whitespace is flattened.
-    The words are his."""
-    flat = re.sub(r"\s+", " ", text or "").strip()
-    m = re.search(r".+?[.!?](?:\s|$)", flat)
-    return (m.group(0) if m else flat).strip()
+    The words are his. Abbreviations like No. do not end the sentence."""
+    sents = split_sentences(text)
+    return sents[0] if sents else re.sub(r"\s+", " ", text or "").strip()
+
+
+def review_pull_quote(text, max_sents=2):
+    """One or two real sentences from the review body.
+    Drops the series header, the game-title line, and the closing score line."""
+    lines = []
+    for ln in (text or "").splitlines():
+        ln = ln.strip()
+        if not ln:
+            continue
+        low = ln.lower()
+        if low.startswith("honest and unpopular reviews"):
+            continue
+        if re.match(r"^i rate\b", low) and ("/5" in low or "out of 5" in low):
+            continue
+        lines.append(ln)
+    if lines and not re.search(r"[.!?]", lines[0]) and len(lines[0]) < 90:
+        lines = lines[1:]
+    blob = " ".join(lines)
+    sents = split_sentences(blob)
+    if not sents:
+        return blob
+    return " ".join(sents[:max_sents])
 
 
 def take_description(text):
     """The first sentence or two of his take, for the meta description.
     Nothing is added around it."""
-    flat = re.sub(r"\s+", " ", text or "").strip()
-    parts = [p.strip() for p in re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"“])', flat) if p.strip()]
+    parts = split_sentences(text)
     if not parts:
-        return flat
+        return re.sub(r"\s+", " ", text or "").strip()
     return " ".join(parts[:2])
 
 
@@ -679,7 +721,7 @@ def posts_for(posts, matcher):
         while root.get("reply_to") and root["reply_to"] in by_id and seen < 50:
             root = by_id[root["reply_to"]]; seen += 1
         ctx = root["text"] if root is not p else ""
-        for g in matcher.games_in(p["text"], ctx):
+        for g in matcher.games_in(p["text"], ctx, p.get("created_at") or ""):
             out.setdefault(g["slug"], []).append(p)
     for k in out:
         out[k].sort(key=lambda p: p["created_at"], reverse=True)
@@ -847,8 +889,8 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         css += FACADE_CSS
     h = [head(title, desc, path, photo, "980px", css, image_alt=alt)]
     h[0] = h[0].replace("</head>",
-                        '<link rel="stylesheet" href="/css/game-magazine.css">\n'
-                        '<link rel="stylesheet" href="/css/challenge-card.css">\n</head>', 1)
+                        '<link rel="stylesheet" href="/css/game-magazine.css?v=255">\n'
+                        '<link rel="stylesheet" href="/css/challenge-card.css?v=255">\n</head>', 1)
     # No <base> tag. Game pages use root-absolute URLs, so local servers and
     # GitHub Pages load this checkout's CSS/JS instead of the live site.
     if score:
@@ -917,12 +959,13 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     if quotes:
         h.append(quote_html(quotes[0]))
     elif review_rec and review_rec.get("text"):
-        first = first_sentence(review_rec.get("text") or "")
+        first = review_pull_quote(review_rec.get("text") or "")
         if first:
             h.append(f'<blockquote class="take">&ldquo;{esc(first)}&rdquo;</blockquote>\n')
     h.append('  <div class="gm-pills">\n')
     if score and review:
         href = sd.review_page_path(review[0], review[3])
+        h.append(f'    <a class="gm-pill-hot" href="{esc(href)}">Read Full Review</a>\n')
         h.append(f'    <a href="{esc(href)}">Substack Review</a>\n')
         if review[2]:
             h.append(f'    <a href="{esc(review[2])}" target="_blank" rel="noopener">X Thread</a>\n')
@@ -930,6 +973,8 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         h.append(f'    <a href="{esc(video["watch"])}" target="_blank" rel="noopener">YouTube</a>\n')
     if best_rank:
         h.append('    <button type="button" class="np-challenge-launch" id="gmChallenge">Challenge My List</button>\n')
+    h.append(f'    <a href="/compare.html?a={esc(g["slug"])}">Compare this game</a>\n')
+    h.append('    <a href="/wars.html">Console Wars</a>\n')
     h.append('  </div>\n</section>\n')
 
     if quotes:
@@ -959,13 +1004,10 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     h.append(f'      <li><b>CONSOLE</b><span><a href="/console/{esc(g["system_id"])}.html" style="color:inherit">{esc(g["system"])} hub</a></span></li>\n')
     h.append(fact_rows(g))
     h.append('  </ul>\n</section>\n')
-    if ranks or overrated or (score and review):
+    if ranks or overrated:
         h.append('\n<h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>\n<ul class="ranks">\n')
         h.append(rank_rows(ranks))
         h.append(rank_rows(overrated))
-        if score and review:
-            h.append(rank_rows([{"place": f"No. {review[0]}", "title": "Honest and Unpopular Reviews",
-                                 "href": sd.review_page_path(review[0], review[3]), "x": review[2]}]))
         h.append('</ul>\n')
     if mentions:
         h.append('\n<h2 class="barlabel">ON MY LISTS</h2>\n<ul class="mentions">\n')

@@ -120,7 +120,9 @@
 .mag-shelf{margin:36px 0 0}
 .mag-tabs{
   display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 0 12px;
+  scrollbar-width:none;-ms-overflow-style:none;
 }
+.mag-tabs::-webkit-scrollbar{display:none;height:0}
 .mag-tabs button{
   flex:none;scroll-snap-align:start;min-height:40px;padding:0 12px;border-radius:999px;
   border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer;

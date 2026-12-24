@@ -29,10 +29,18 @@
     if (stem) return "/images/thumbs/" + stem + ".webp";
     return src.charAt(0) === "/" ? src : "/" + path;
   }
-  function cover(g) {
-    if (g && g.i) return thumb("/" + String(g.i).replace(/^\//, ""));
-    if (g && g.k) return thumb("/images/" + g.k + ".webp");
+  function fullCover(g) {
+    if (g && g.i) {
+      var path = "/" + String(g.i).replace(/^\//, "");
+      if (path.indexOf("/placeholders/") !== -1 && g.k) return "/images/" + g.k + ".webp";
+      return path;
+    }
+    if (g && g.k) return "/images/" + g.k + ".webp";
     return "";
+  }
+  function cover(g) {
+    var full = fullCover(g);
+    return full ? thumb(full) : "";
   }
   function reviewSlug(r) {
     var href = String((r && (r.h || r.href)) || "");
@@ -210,9 +218,12 @@
       if (!grid) return;
       var rows = (shelf.games || []).filter(function (g) { return g.s === idx; });
       grid.innerHTML = rows.map(function (g) {
-        return '<a href="/game/' + esc(g.k) + '.html"><img src="' + esc(cover(g)) + '" alt="" loading="lazy" decoding="async" width="240" height="320"><span>' +
+        var full = fullCover(g);
+        return '<a href="/game/' + esc(g.k) + '.html"><img src="' + esc(cover(g)) + '" alt="" loading="lazy" decoding="async" width="240" height="320"' +
+          (full ? ' data-fallback="' + esc(full) + '"' : "") + "><span>" +
           esc(g.d || g.t) + "</span></a>";
       }).join("");
+      bindImageFallbacks(grid);
     }
     if (tabs) {
       tabs.innerHTML = systems.map(function (s, i) {

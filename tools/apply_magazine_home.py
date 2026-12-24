@@ -61,7 +61,7 @@ MAGAZINE = r'''
     <section class="mag-rail-wrap" aria-labelledby="magAddH">
       <div class="mag-head">
         <h2 id="magAddH">Recently Added</h2>
-        <a class="mag-more" href="/shelf.html">See all -&gt;</a>
+        <a class="mag-more" href="#recently-added">See all -&gt;</a>
       </div>
       <div class="mag-rail" id="magAddedRail"></div>
     </section>
@@ -98,7 +98,7 @@ AFTER_VIDEOS = r'''
     <section class="mag-shelf" aria-labelledby="theshelf">
       <div class="mag-head">
         <h2 id="theshelf">The shelf, one console at a time</h2>
-        <a class="mag-more" href="/shelf.html">Browse Full 870-Game Shelf -&gt;</a>
+        <a class="mag-more" href="#results">Browse Full 870-Game Shelf -&gt;</a>
       </div>
       <div class="mag-tabs" id="magShelfTabs" role="tablist" aria-label="Consoles"></div>
       <div class="mag-shelf-grid" id="magShelfGrid"></div>

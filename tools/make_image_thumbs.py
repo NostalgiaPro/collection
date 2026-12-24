@@ -37,10 +37,21 @@ def thumb_one(src, dest, max_w=MAX_W):
         save_webp(im, dest)
 
 
+def real_photo_exists(stem):
+    """True when images/<stem> has a real photo, not just a placeholder."""
+    for ext in (".webp", ".jpg", ".jpeg", ".png"):
+        if os.path.exists(os.path.join(IMG, stem + ext)):
+            return True
+    return False
+
+
 def main():
     os.makedirs(THUMBS, exist_ok=True)
     made = 0
     skipped = 0
+    # Placeholders first, then real photos, so a later placeholder pass
+    # cannot overwrite a thumb made from RC's actual picture.
+    sources = []
     for dirpath, dirnames, filenames in os.walk(IMG):
         dirnames[:] = [d for d in dirnames if d not in ("thumbs", "strip")]
         for name in filenames:
@@ -51,17 +62,21 @@ def main():
                 continue
             src = os.path.join(dirpath, name)
             rel = os.path.relpath(src, IMG)
-            if rel.startswith("placeholders" + os.sep):
-                dest_name = name.rsplit(".", 1)[0] + ".webp"
-            else:
-                dest_name = name.rsplit(".", 1)[0] + ".webp"
-            dest = os.path.join(THUMBS, dest_name)
-            try:
-                thumb_one(src, dest)
-                made += 1
-            except Exception as exc:
-                skipped += 1
-                print("skip", rel, exc)
+            sources.append((rel.startswith("placeholders" + os.sep), src, rel, name))
+    sources.sort(key=lambda row: (0 if row[0] else 1, row[2]))
+    for is_placeholder, src, rel, name in sources:
+        dest_name = name.rsplit(".", 1)[0] + ".webp"
+        dest = os.path.join(THUMBS, dest_name)
+        stem = dest_name.rsplit(".", 1)[0]
+        if is_placeholder and real_photo_exists(stem):
+            skipped += 1
+            continue
+        try:
+            thumb_one(src, dest)
+            made += 1
+        except Exception as exc:
+            skipped += 1
+            print("skip", rel, exc)
     logo = os.path.join(IMG, "np-script.webp")
     if os.path.exists(logo):
         with Image.open(logo) as im:
