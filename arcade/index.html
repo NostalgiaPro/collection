@@ -1,435 +1,394 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- np-head -->
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
 <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
+<link rel="preload" href="/fonts/TitilliumWeb-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/count.js" defer></script>
 <!-- /np-head -->
-<meta name="theme-color" content="#0b2a9a">
 <link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#15161B">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="NP Arcade">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="canonical" href="https://thenostalgiapro.com/arcade/">
-<title>Nostalgia Pro Arcade | Free sports and arcade games</title>
-<meta name="description" content="Free sports and arcade games from Nostalgia Pro. No ads, no login, high scores stay on your device.">
+<meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="description" content="Free Nostalgia Pro arcade: 27 original browser games, no ads, no login. Jump into Shelf Trivia, Console Wars, and Honest and Unpopular Reviews.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="Nostalgia Pro Arcade | Free sports and arcade games">
-<meta property="og:description" content="Free sports and arcade games from Nostalgia Pro. No ads, no login, high scores stay on your device.">
-<meta property="og:url" content="https://thenostalgiapro.com/arcade/">
+<meta property="og:title" content="Free Arcade | The Nostalgia Pro">
+<meta property="og:description" content="27 original Nostalgia Pro browser games. No ads, no login, no download. Play Shelf Links, mini golf, karts, puzzles, and more.">
+<meta property="og:url" content="https://thenostalgiapro.com/arcade.html">
 <meta property="og:image" content="https://thenostalgiapro.com/arcade/og-hub.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nostalgia Pro Arcade">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="Nostalgia Pro Arcade | Free sports and arcade games">
-<meta name="twitter:description" content="Free sports and arcade games from Nostalgia Pro. No ads, no login, high scores stay on your device.">
+<meta name="twitter:title" content="Free Arcade | The Nostalgia Pro">
+<meta name="twitter:description" content="27 original Nostalgia Pro browser games. No ads, no login, no download. Play Shelf Links, mini golf, karts, puzzles, and more.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/arcade/og-hub.jpg">
-<link rel="stylesheet" href="/fonts/fredoka.css">
-<link rel="stylesheet" href="hub-v2.css">
-<script>
-/* GoatCounter page view, same counter as /play/ (code "nostalgiapro"): one small image request, no cookies, no third-party script. */
-(function(){try{if(!/^https?:$/.test(location.protocol))return;var i=new Image();i.referrerPolicy="no-referrer";i.src="https://nostalgiapro.goatcounter.com/count?p="+encodeURIComponent(location.pathname)+"&t="+encodeURIComponent(document.title)+"&r="+encodeURIComponent(document.referrer||"")+"&rnd="+Math.random().toString(36).slice(2);}catch(e){}})();
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "CollectionPage",
-      "@id": "https://thenostalgiapro.com/arcade/#page",
-      "name": "Nostalgia Pro Arcade",
-      "url": "https://thenostalgiapro.com/arcade/",
-      "description": "Free sports, arcade and puzzle games from The Nostalgia Pro. No ads, no login.",
-      "isPartOf": {
-        "@type": "WebSite",
-        "name": "The Nostalgia Pro",
-        "url": "https://thenostalgiapro.com/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "The Nostalgia Pro",
-        "url": "https://thenostalgiapro.com/"
-      },
-      "mainEntity": {
-        "@id": "https://thenostalgiapro.com/arcade/#games"
-      }
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://thenostalgiapro.com/arcade/#games",
-      "name": "Nostalgia Pro Arcade games",
-      "numberOfItems": 27,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "url": "https://thenostalgiapro.com/arcade/shelf-links/",
-          "name": "Shelf Links"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "url": "https://thenostalgiapro.com/arcade/bargain-bin-buckets/",
-          "name": "Bargain Bin Buckets"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "url": "https://thenostalgiapro.com/arcade/bleacher-carts/",
-          "name": "Bleacher Carts"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "url": "https://thenostalgiapro.com/arcade/tape-pin-lanes/",
-          "name": "Tape Pin Lanes"
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "url": "https://thenostalgiapro.com/arcade/ticket-roll-alley/",
-          "name": "Ticket Roll Alley"
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "url": "https://thenostalgiapro.com/arcade/pawn-shop-pool/",
-          "name": "Pawn Shop Pool"
-        },
-        {
-          "@type": "ListItem",
-          "position": 7,
-          "url": "https://thenostalgiapro.com/arcade/rink-rat-shootout/",
-          "name": "Rink Rat Shootout"
-        },
-        {
-          "@type": "ListItem",
-          "position": 8,
-          "url": "https://thenostalgiapro.com/arcade/fourth-and-collect/",
-          "name": "Fourth and Collect"
-        },
-        {
-          "@type": "ListItem",
-          "position": 9,
-          "url": "https://thenostalgiapro.com/arcade/powder-day-haul/",
-          "name": "Powder Day Haul"
-        },
-        {
-          "@type": "ListItem",
-          "position": 10,
-          "url": "https://thenostalgiapro.com/arcade/table-rink-rumble/",
-          "name": "Table Rink Rumble"
-        },
-        {
-          "@type": "ListItem",
-          "position": 11,
-          "url": "https://thenostalgiapro.com/arcade/creature-feature-ko/",
-          "name": "Creature Feature KO"
-        },
-        {
-          "@type": "ListItem",
-          "position": 12,
-          "url": "https://thenostalgiapro.com/arcade/battle-karts/",
-          "name": "Battle Karts"
-        },
-        {
-          "@type": "ListItem",
-          "position": 13,
-          "url": "https://thenostalgiapro.com/arcade/shift-racing/",
-          "name": "Shift Racing"
-        },
-        {
-          "@type": "ListItem",
-          "position": 14,
-          "url": "https://thenostalgiapro.com/arcade/marble-drop/",
-          "name": "Marble Drop"
-        },
-        {
-          "@type": "ListItem",
-          "position": 15,
-          "url": "https://thenostalgiapro.com/arcade/pinball-rings/",
-          "name": "Pinball Rings"
-        },
-        {
-          "@type": "ListItem",
-          "position": 16,
-          "url": "https://thenostalgiapro.com/arcade/circuit-box/",
-          "name": "Circuit Box"
-        },
-        {
-          "@type": "ListItem",
-          "position": 17,
-          "url": "https://thenostalgiapro.com/arcade/clutch-ball-4000/",
-          "name": "Clutch Ball 4000"
-        },
-        {
-          "@type": "ListItem",
-          "position": 18,
-          "url": "https://thenostalgiapro.com/arcade/flea-fortress-flyby/",
-          "name": "Flea Fortress Flyby"
-        },
-        {
-          "@type": "ListItem",
-          "position": 19,
-          "url": "https://thenostalgiapro.com/arcade/gem-shop/",
-          "name": "Gem Shop"
-        },
-        {
-          "@type": "ListItem",
-          "position": 20,
-          "url": "https://thenostalgiapro.com/arcade/mini-golf-classic/",
-          "name": "Mini Golf Classic"
-        },
-        {
-          "@type": "ListItem",
-          "position": 21,
-          "url": "https://thenostalgiapro.com/arcade/monster-truck-rally/",
-          "name": "Monster Truck Rally"
-        },
-        {
-          "@type": "ListItem",
-          "position": 22,
-          "url": "https://thenostalgiapro.com/arcade/paintball-blitz/",
-          "name": "Paintball Blitz"
-        },
-        {
-          "@type": "ListItem",
-          "position": 23,
-          "url": "https://thenostalgiapro.com/arcade/pool-hall-hustle/",
-          "name": "Pool Hall Hustle"
-        },
-        {
-          "@type": "ListItem",
-          "position": 24,
-          "url": "https://thenostalgiapro.com/arcade/vector-siege/",
-          "name": "Vector Siege"
-        },
-        {
-          "@type": "ListItem",
-          "position": 25,
-          "url": "https://thenostalgiapro.com/arcade/gravy-or-bust/",
-          "name": "Gravy or Bust!"
-        },
-        {
-          "@type": "ListItem",
-          "position": 26,
-          "url": "https://thenostalgiapro.com/arcade/mall-santa-dash/",
-          "name": "Mall Santa Dash '94"
-        },
-        {
-          "@type": "ListItem",
-          "position": 27,
-          "url": "https://thenostalgiapro.com/arcade/before-the-ball/",
-          "name": "Before the Ball"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="stylesheet" href="/css/site-header.css">
+<link rel="canonical" href="https://thenostalgiapro.com/arcade.html">
+<title>Free Arcade | The Nostalgia Pro</title>
+<link rel="stylesheet" href="/fonts/site.css">
+<link rel="stylesheet" href="/retro.css">
+<link rel="stylesheet" href="/themes.css">
+<link rel="stylesheet" href="/eras.css">
+<link rel="stylesheet" href="/growth.css">
+<link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css?v=252">
+<link rel="stylesheet" href="/css/inner-pages.css?v=252">
+<link rel="stylesheet" href="/css/play.css?v=252">
+<script src="/theme.js"></script>
+<style>
+  :root{ --bg:#101219; --bg2:#171a23; --panel:#1d2029; --text:#eceae2; --dim:#8e93a2; --line:#2c3040; --hot:#ff4b3e; }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Titillium Web",system-ui,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px)}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px 90px}
+</style>
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
 </head>
-<body>
-<script src="/js/site-header.js"></script>
-<a class="skip" href="#games">Skip to games</a>
-<div class="page">
-
-<header class="hd">
-  <a class="hd-made" href="https://thenostalgiapro.com/" aria-label="Nostalgia Pro home">
-    <span>Made by:</span>
-    <img src="img/np-logo-120.webp" width="120" height="119" alt="">
-  </a>
-  <a class="hd-logo" href="./" aria-label="Nostalgia Pro Games arcade">
-    <img src="/images/np-script-arcade.webp" width="1800" height="748" alt="Nostalgia Pro Arcade">
-  </a>
-  <nav class="hd-nav" aria-label="Site">
-    <a class="nav-home" href="https://thenostalgiapro.com/" data-site="COLLECTION_URL">COLLECTION</a>
-    <a href="/arcade/trophies/">TROPHIES</a>
-    <a class="nav-merch" href="https://shop.thenostalgiapro.com/" data-site="MERCH_URL">MERCH</a>
-    <a class="nav-fb" href="https://tally.so/r/rDDJJl" data-site="FEEDBACK_URL" target="_blank" rel="noopener">FEEDBACK</a>
-    <a class="nav-privacy" href="/privacy.html">PRIVACY</a>
-    <a class="hd-red support" href="https://shop.thenostalgiapro.com/pages/donate" data-donate target="_blank" rel="noopener">SUPPORT</a>
-  </nav>
-</header>
-<!-- np-arcade-seo -->
-<h1 class="hub-title">Nostalgia Pro Arcade — Free 3D Browser Games</h1>
-<!-- /np-arcade-seo -->
-
-
-<nav class="tabs" aria-label="Game categories">
-  <button type="button" class="tab" data-cat="sports" aria-pressed="false">SPORTS</button>
-  <button type="button" class="tab" data-cat="arcade" aria-pressed="false">ARCADE</button>
-  <button type="button" class="tab" data-cat="puzzles" aria-pressed="false">PUZZLES</button>
-  <button type="button" class="tab" data-cat="mp" aria-pressed="false">MULTI-PLAYER</button>
-  <a class="tab tab-link" href="/arcade/trophies/">TROPHIES</a>
-  <button type="button" class="tab tab-all" data-cat="all" aria-pressed="true"><span>ALL</span>GAMES</button>
-</nav>
-
-<div class="main">
-  <aside class="left">
-    <section class="welcome" aria-labelledby="wel-h">
-      <h2 id="wel-h">WELCOME<span id="welName"></span>!</h2>
-      <p>Free games, no ads and no login. Your high scores and trophies stay right here on this device.</p>
-      <a class="badge-ask" href="/arcade/trophies/"><b>HOW FULL<br>IS YOUR<br>SHELF?</b><i>CLICK HERE</i></a>
-    </section>
-
-    <section class="tag" aria-labelledby="tag-h">
-      <h2 id="tag-h" class="tag-h">NAME TAG</h2>
-      <form id="tagForm" class="tag-form" autocomplete="off">
-        <label for="tagIn">Initials &#9656;</label>
-        <input id="tagIn" name="initials" maxlength="3" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="AAA">
-        <p class="tag-note">3 letters, saved on this device only. They fill in when you set a high score.</p>
-        <button class="pill pill-blue" type="submit">SAVE</button>
-        <p class="tag-msg" id="tagMsg" role="status" aria-live="polite"></p>
-      </form>
-      <div class="tag-shelf">
-        <p class="tag-sh"><b id="tagTro">0/0</b> trophies on your shelf</p>
-        <h3>YOUR BESTS</h3>
-        <ol id="myBests" class="my-bests"><li class="none">Play a game to post your first best.</li></ol>
-      </div>
-      <div class="tag-new">
-        <p>Want to see every trophy?</p>
-        <a class="pill pill-grey" href="/arcade/trophies/">TROPHY SHELF</a>
-      </div>
-    </section>
-  </aside>
-
-  <div class="center">
-    <section class="banner" id="banner" aria-roledescription="carousel" aria-label="Featured games">
-      <div class="banner-slides" id="bannerSlides"></div>
-      <div class="banner-dots" id="bannerDots" role="group" aria-label="Choose featured game"></div>
-    </section>
-    <div class="promos">
-      <a class="promo promo-game" href="https://thenostalgiapro.itch.io/nostalgia-pro-the-game" target="_blank" rel="noopener">
-        <span class="promo-tag">$1 ON ITCH.IO</span>
-        <img src="img/np-game-480.jpg" width="480" height="270" alt="" loading="lazy">
-        <b class="promo-big"><img class="promo-logo" src="/images/np-script-the-game.webp" width="1800" height="748" alt="Nostalgia Pro: The Game"></b>
-        <span class="promo-click">&#9654; click here</span>
-      </a>
-      <a class="promo promo-shelf" href="/arcade/trophies/">
-        <span class="promo-box"><b>Click Here<br>To Look</b></span>
-        <b class="promo-big">THE TROPHY<br>SHELF</b>
-        <span class="promo-sub">Loose, Boxed, Sealed, Slabbed</span>
-      </a>
-    </div>
-    <a class="more" href="#games">more &#9654;</a>
+<body class="np-inner np-play">
+<script src="/eras.js"></script>
+<script src="/js/site-header.js?v=252"></script>
+<div class="wrap">
+<header>
+  <p class="np-kicker">Free to play</p>
+  <h1>Free Arcade</h1>
+  <p class="np-standfirst">Twenty-seven original Nostalgia Pro cabinets. No ads, no login, no download. High scores stay on this device. Every launch link still opens the same game.</p>
+  <div class="np-play-links">
+    <a class="hot" href="/trivia.html">Shelf Trivia</a>
+    <a href="/wars.html">Console Wars</a>
+    <a href="/reviews.html">Reviews</a>
+    <a href="/arcade/trophies/">Trophy shelf</a>
   </div>
-
-  <aside class="right">
-    <section class="box" aria-labelledby="top-h">
-      <h2 id="top-h" class="bar">TOP 10 GAMES</h2>
-      <ol class="top10" id="top10"></ol>
-      <p class="top-note" id="topNote"></p>
-    </section>
-    <section class="box" aria-labelledby="fg-h">
-      <h2 id="fg-h" class="bar">FEATURED GAMES</h2>
-      <ul class="fg" id="featGames"></ul>
-    </section>
-  </aside>
+</header>
+<a class="np-spot-cab" href="/arcade/shelf-links/">
+  <img src="/arcade/og-hub.jpg" alt="Nostalgia Pro Arcade cabinets" width="1200" height="630" decoding="async">
+  <div class="np-spot-cab-copy">
+    <p class="np-kicker">Featured cabinet</p>
+    <h2>Shelf Links</h2>
+    <p>Nine holes of mini golf through a collector's room of game boxes, shelves, and tape decks. Drag to putt. Low score wins.</p>
+    <div class="np-play-links"><span class="np-play-btn hot">Play Shelf Links</span></div>
+  </div>
+</a>
+<div class="np-toolbar">
+  <div>
+    <p class="np-barlabel">Filter cabinets</p>
+    <div class="np-pills" id="arcadePills">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="sports" aria-pressed="false">Sports</button>
+      <button type="button" data-filter="arcade" aria-pressed="false">Arcade</button>
+      <button type="button" data-filter="puzzle" aria-pressed="false">Puzzles</button>
+      <button type="button" data-filter="table" aria-pressed="false">Table</button>
+      <button type="button" data-filter="multi" aria-pressed="false">Multiplayer</button>
+      <button type="button" data-filter="seasonal" aria-pressed="false">Seasonal</button>
+    </div>
+  </div>
 </div>
-
-
-<section class="prizes" aria-labelledby="pz-h">
-  <div class="bar bar-wide"><h2 id="pz-h">PRIZES</h2><a href="/arcade/trophies/">more prizes &#9654;</a></div>
-  <ul class="pz">
-    <li>
-      <div class="pz-art"><span class="tro tro-loose"></span><span class="tro tro-boxed"></span></div>
-      <p>Every game has its own trophies to unlock, in four tiers that start with <b>Loose</b> and <b>Boxed</b>.</p>
-      <a href="/arcade/trophies/">&#9654; see the trophies</a>
-    </li>
-    <li>
-      <div class="pz-art"><span class="tro tro-sealed"></span><span class="tro tro-slabbed"></span></div>
-      <p><b>Sealed</b> and <b>Slabbed</b> are the higher tiers. Slabbed is worth the most on your shelf.</p>
-      <a href="/arcade/trophies/">&#9654; see the trophies</a>
-    </li>
-    <li>
-      <div class="pz-art pz-count"><b id="pzGot">0</b><span>of <i id="pzTotal">0</i></span></div>
-      <p>Trophies on your shelf so far. They live on this device, so there is nothing to sign up for.</p>
-      <a href="/arcade/trophies/">&#9654; see the trophies</a>
-    </li>
-    <li>
-      <div class="pz-art"><img src="img/np-game-480.jpg" width="480" height="270" alt="" loading="lazy"></div>
-      <p>Nostalgia Pro: The Game. One Saturday, $100, every yard sale in town. Get it for $1.</p>
-      <a href="https://thenostalgiapro.itch.io/nostalgia-pro-the-game" target="_blank" rel="noopener">&#9654; get the game</a>
-    </li>
-  </ul>
-</section>
-
-<section class="games" id="games" aria-labelledby="games-h">
-  <div class="bar bar-wide"><h2 id="games-h">ALL GAMES</h2><span id="gamesCount"></span></div>
-  <p class="games-note" id="gamesNote" hidden></p>
-  <ul class="grid" id="grid">
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/shelf-links/">Shelf Links</a></h3><p class="kind">Mini golf</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/bargain-bin-buckets/">Bargain Bin Buckets</a></h3><p class="kind">Arcade basketball</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/bleacher-carts/">Bleacher Carts</a></h3><p class="kind">Home run derby</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/tape-pin-lanes/">Tape Pin Lanes</a></h3><p class="kind">Ten-pin bowling</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/ticket-roll-alley/">Ticket Roll Alley</a></h3><p class="kind">Boardwalk ball roll</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/pawn-shop-pool/">Pawn Shop Pool</a></h3><p class="kind">Billiards speed rack</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/rink-rat-shootout/">Rink Rat Shootout</a></h3><p class="kind">Hockey shootout</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/fourth-and-collect/">Fourth and Collect</a></h3><p class="kind">Field goal kicking</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/powder-day-haul/">Powder Day Haul</a></h3><p class="kind">Downhill snowboarding</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/table-rink-rumble/">Table Rink Rumble</a></h3><p class="kind">Air hockey</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/creature-feature-ko/">Creature Feature KO</a></h3><p class="kind">Halloween boss rush</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/battle-karts/">Battle Karts</a></h3><p class="kind">Kart racing</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/shift-racing/">Shift Racing</a></h3><p class="kind">Street racing</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/marble-drop/">Marble Drop</a></h3><p class="kind">Marble matcher</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/pinball-rings/">Pinball Rings</a></h3><p class="kind">Pinball</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/circuit-box/">Circuit Box</a></h3><p class="kind">Wiring puzzle</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/clutch-ball-4000/">Clutch Ball 4000</a></h3><p class="kind">Arcade basketball</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/flea-fortress-flyby/">Flea Fortress Flyby</a></h3><p class="kind">Space shooter</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/gem-shop/">Gem Shop</a></h3><p class="kind">Match three</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/mini-golf-classic/">Mini Golf Classic</a></h3><p class="kind">Mini golf</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/monster-truck-rally/">Monster Truck Rally</a></h3><p class="kind">Monster trucks</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/paintball-blitz/">Paintball Blitz</a></h3><p class="kind">Paintball</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/pool-hall-hustle/">Pool Hall Hustle</a></h3><p class="kind">Pool</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/vector-siege/">Vector Siege</a></h3><p class="kind">Tower defense</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/gravy-or-bust/">Gravy or Bust!</a></h3><p class="kind">Thanksgiving travel dash</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/mall-santa-dash/">Mall Santa Dash '94</a></h3><p class="kind">Christmas mall runner</p></div></li>
-    <li class="gm"><div class="gm-body"><h3><a href="/arcade/before-the-ball/">Before the Ball</a></h3><p class="kind">New Year's Eve countdown</p></div></li>
-  </ul>
-</section>
-
-<section class="sponsors" aria-labelledby="sp-h">
-  <h2 id="sp-h"><b>OUR</b> SPONSORS</h2>
-  <ul class="sp">
-    <li><a class="sp-np" href="/arcade/"><img src="img/np-logo-120.webp" width="120" height="119" alt=""><span>NP<br>GAMES</span></a></li>
-    <li><a class="sp-game" href="https://thenostalgiapro.itch.io/nostalgia-pro-the-game" target="_blank" rel="noopener"><img class="sp-logo" src="/images/np-script-the-game.webp" width="1800" height="748" alt="Nostalgia Pro: The Game"><i>$1</i></a></li>
-    <li><a class="sp-sub" href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener"><span>Substack</span></a></li>
-    <li><a class="sp-yt" href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener"><span class="sp-play" aria-hidden="true"></span><span>YouTube</span></a></li>
-    <li><a class="sp-tt" href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener"><span>TikTok</span></a></li>
-    <li><a class="sp-ig" href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener"><span>Instagram</span></a></li>
-    <li><a class="sp-club" href="https://club.com/nostalgiapro" target="_blank" rel="me noopener"><span>Club</span></a></li>
-    <li><a class="sp-merch" href="https://shop.thenostalgiapro.com/" data-site="MERCH_URL" target="_blank" rel="noopener"><span>MERCH</span><b>SHOP</b></a></li>
-  </ul>
-</section>
-
-<footer class="ft">
-  <nav class="ft-nav" aria-label="Footer">
-    <a href="https://thenostalgiapro.com/" data-site="SITE_URL">COLLECTION</a>
-    <a href="/arcade/trophies/">TROPHIES</a>
-    <a href="https://shop.thenostalgiapro.com/" data-site="MERCH_URL">MERCH</a>
-    <a href="https://shop.thenostalgiapro.com/pages/donate" data-donate target="_blank" rel="noopener">SUPPORT</a>
-    <a href="https://tally.so/r/rDDJJl" data-site="FEEDBACK_URL" target="_blank" rel="noopener">FEEDBACK</a>
-    <a href="/play/">NP: THE GAME DEMO</a>
-  </nav>
-  <p class="ft-warn">HEADS UP: HIGH SCORES, NAME TAGS AND TROPHIES ARE SAVED ON THIS DEVICE ONLY.<br><span>Clearing your browser data clears them too. Back them up from the <a href="/arcade/trophies/">Trophy Shelf</a>.</span></p>
-  <p class="ft-priv"><a href="/privacy.html">Privacy Notice</a></p>
-  <p class="ft-copy">All games are original parodies. No ads, no logins.</p>
-  <a class="ft-friend" href="https://thenostalgiapro.com/"><img src="img/np-logo-240.webp" width="240" height="238" alt="" loading="lazy"><span>VISIT THE COLLECTION AT THENOSTALGIAPRO.COM</span></a>
+<p class="np-countline" id="arcadeCount">27 cabinets ready to play</p>
+<div class="np-cab-grid" id="arcadeGrid">
+    <a class="np-cab" href="/arcade/shelf-links/" data-tags="sports lanes">
+      <span class="np-cab-cover"><img src="/arcade/covers/01-shelf-links.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Mini golf</p>
+        <h2>Shelf Links</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>lanes</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/bargain-bin-buckets/" data-tags="sports court">
+      <span class="np-cab-cover"><img src="/arcade/covers/02-bargain-bin-buckets.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Arcade basketball</p>
+        <h2>Bargain Bin Buckets</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>court</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/bleacher-carts/" data-tags="sports court">
+      <span class="np-cab-cover"><img src="/arcade/covers/03-bleacher-carts.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Home run derby</p>
+        <h2>Bleacher Carts</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>court</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/tape-pin-lanes/" data-tags="sports lanes">
+      <span class="np-cab-cover"><img src="/arcade/covers/04-tape-pin-lanes.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Ten-pin bowling</p>
+        <h2>Tape Pin Lanes</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>lanes</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/ticket-roll-alley/" data-tags="sports lanes">
+      <span class="np-cab-cover"><img src="/arcade/covers/05-ticket-roll-alley.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Boardwalk ball roll</p>
+        <h2>Ticket Roll Alley</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>lanes</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/pawn-shop-pool/" data-tags="table multi">
+      <span class="np-cab-cover"><img src="/arcade/covers/06-pawn-shop-pool.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Billiards speed rack</p>
+        <h2>Pawn Shop Pool</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>table</span><span>multi</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/rink-rat-shootout/" data-tags="sports ice">
+      <span class="np-cab-cover"><img src="/arcade/covers/07-rink-rat-shootout.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Hockey shootout</p>
+        <h2>Rink Rat Shootout</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>ice</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/fourth-and-collect/" data-tags="sports court">
+      <span class="np-cab-cover"><img src="/arcade/covers/08-fourth-and-collect.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Field goal kicking</p>
+        <h2>Fourth and Collect</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>court</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/powder-day-haul/" data-tags="sports ice">
+      <span class="np-cab-cover"><img src="/arcade/covers/09-powder-day-haul.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Downhill snowboarding</p>
+        <h2>Powder Day Haul</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>ice</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/table-rink-rumble/" data-tags="table ice multi">
+      <span class="np-cab-cover"><img src="/arcade/covers/10-table-rink-rumble.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Air hockey</p>
+        <h2>Table Rink Rumble</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>table</span><span>ice</span><span>multi</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/creature-feature-ko/" data-tags="arcade">
+      <span class="np-cab-cover"><img src="/arcade/covers/11-creature-feature-ko.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Halloween boss rush</p>
+        <h2>Creature Feature KO</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/battle-karts/" data-tags="arcade multi">
+      <span class="np-cab-cover"><img src="/arcade/covers/12-battle-karts.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Kart racing</p>
+        <h2>Battle Karts</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span><span>multi</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/shift-racing/" data-tags="arcade">
+      <span class="np-cab-cover"><img src="/arcade/covers/13-shift-racing.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Street racing</p>
+        <h2>Shift Racing</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/marble-drop/" data-tags="puzzle">
+      <span class="np-cab-cover"><img src="/arcade/covers/14-marble-drop.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Marble matcher</p>
+        <h2>Marble Drop</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>puzzle</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/pinball-rings/" data-tags="arcade">
+      <span class="np-cab-cover"><img src="/arcade/covers/15-pinball-rings.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Pinball</p>
+        <h2>Pinball Rings</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/circuit-box/" data-tags="puzzle">
+      <span class="np-cab-cover"><img src="/arcade/covers/16-circuit-box.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Wiring puzzle</p>
+        <h2>Circuit Box</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>puzzle</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/clutch-ball-4000/" data-tags="sports court">
+      <span class="np-cab-cover"><img src="/arcade/covers/17-clutch-ball-4000.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Arcade basketball</p>
+        <h2>Clutch Ball 4000</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>court</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/flea-fortress-flyby/" data-tags="arcade">
+      <span class="np-cab-cover"><img src="/arcade/covers/18-flea-fortress-flyby.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Space shooter</p>
+        <h2>Flea Fortress Flyby</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/gem-shop/" data-tags="puzzle">
+      <span class="np-cab-cover"><img src="/arcade/covers/19-gem-shop.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Match three</p>
+        <h2>Gem Shop</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>puzzle</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/mini-golf-classic/" data-tags="sports lanes">
+      <span class="np-cab-cover"><img src="/arcade/covers/20-mini-golf-classic.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Mini golf</p>
+        <h2>Mini Golf Classic</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>sports</span><span>lanes</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/monster-truck-rally/" data-tags="arcade">
+      <span class="np-cab-cover"><img src="/arcade/covers/21-monster-truck-rally.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Monster trucks</p>
+        <h2>Monster Truck Rally</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/paintball-blitz/" data-tags="arcade multi">
+      <span class="np-cab-cover"><img src="/arcade/covers/22-paintball-blitz.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Paintball</p>
+        <h2>Paintball Blitz</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span><span>multi</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/pool-hall-hustle/" data-tags="table multi">
+      <span class="np-cab-cover"><img src="/arcade/covers/23-pool-hall-hustle.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Pool</p>
+        <h2>Pool Hall Hustle</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>table</span><span>multi</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/vector-siege/" data-tags="puzzle arcade">
+      <span class="np-cab-cover"><img src="/arcade/covers/24-vector-siege.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Tower defense</p>
+        <h2>Vector Siege</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>puzzle</span><span>arcade</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/gravy-or-bust/" data-tags="arcade seasonal">
+      <span class="np-cab-cover"><img src="/arcade/covers/25-gravy-or-bust.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Thanksgiving travel dash</p>
+        <h2>Gravy or Bust!</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span><span>seasonal</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/mall-santa-dash/" data-tags="arcade seasonal">
+      <span class="np-cab-cover"><img src="/arcade/covers/26-mall-santa-dash.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">Christmas mall runner</p>
+        <h2>Mall Santa Dash '94</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span><span>seasonal</span></span>
+      </span>
+    </a>
+    <a class="np-cab" href="/arcade/before-the-ball/" data-tags="arcade seasonal">
+      <span class="np-cab-cover"><img src="/arcade/covers/27-before-the-ball.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></span>
+      <span class="np-cab-body">
+        <p class="np-kicker">New Year's Eve countdown</p>
+        <h2>Before the Ball</h2>
+        <p>Free to play. No ads, no login.</p>
+        <span class="np-cab-tags"><span>arcade</span><span>seasonal</span></span>
+      </span>
+    </a>
+</div>
+<footer>
+  <div class="elsewhere">
+    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
+    <a href="https://club.com/nostalgiapro" target="_blank" rel="me noopener">Club</a>
+    <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
+    <a class="applink" data-np-applink hidden href="https://play.google.com/store/apps/details?id=com.thenostalgiapro.shelf" target="_blank" rel="noopener">Get the Android app</a>
+    <a class="applink" data-np-applink hidden href="https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360" target="_blank" rel="noopener">Get the iOS app</a>
+    <a href="/">The shelf</a>
+    <a href="/arcade.html">Arcade</a>
+    <a href="/trivia.html">Shelf Trivia</a>
+    <a href="/wars.html">Console Wars</a>
+    <a href="/compare.html">Compare</a>
+    <a href="/reviews.html">Reviews</a>
+    <a href="/consoles.html">Consoles</a>
+    <a href="/rankings.html">Rankings</a>
+    <a href="/stats.html">Stats</a>
+    <a href="/movies.html">Movies</a>
+    <a href="/tv.html">TV</a>
+    <a href="/music.html">Music</a>
+    <a href="/news/">News</a>
+    <a href="/media.html">Partnerships</a>
+  </div>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
 </footer>
 </div>
-
-<script src="/arcade/shared/config.js"></script>
-<script src="/arcade/shared/trophy-list.js"></script>
-<script src="/arcade/shared/trophies.js"></script>
-<script src="hub-v2.js"></script>
+<script src="/js/arcade-lobby.js?v=252"></script>
+<script>
+if ("serviceWorker" in navigator)
+  addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
+</script>
+<script>
+(function(){
+  var b = document.createElement("button");
+  b.id = "totop";
+  b.type = "button";
+  b.setAttribute("aria-label", "Back to top");
+  b.innerHTML = "&#9650;";
+  b.addEventListener("click", function(){ window.scrollTo({ top: 0, behavior: "smooth" }); });
+  document.body.appendChild(b);
+  function check(){ b.classList.toggle("on", window.scrollY > 600); }
+  addEventListener("scroll", check, { passive: true });
+  check();
+})();
+</script>
+<script src="/growth.js"></script>
 </body>
 </html>

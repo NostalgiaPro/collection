@@ -97,8 +97,10 @@
               ["Rankings", "rankings.html"],
               ["Console Wars", "wars.html"],
               ["Compare Games", "compare.html"],
+              ["Shelf Trivia", "trivia.html"],
               ["Stats", "stats.html"]
             ]) +
+            '<a href="' + href("arcade.html") + '">Arcade</a>' +
             '<a href="' + href("reviews.html") + '">Reviews</a>' +
             drop("Media", [
               ["Movies", "movies.html"],
@@ -138,7 +140,11 @@
           link("Rankings", "rankings.html") +
           link("Console Wars", "wars.html") +
           link("Compare Games", "compare.html") +
+          link("Shelf Trivia", "trivia.html") +
           link("Stats", "stats.html") +
+          "<h2>Play</h2>" +
+          link("Free Arcade", "arcade.html") +
+          link("Shelf Trivia", "trivia.html") +
           "<h2>Reviews</h2>" +
           link("Honest and Unpopular Reviews", "reviews.html") +
           "<h2>Media</h2>" +
@@ -148,7 +154,7 @@
           link("Comics", "comics.html") +
           "<h2>Store</h2>" +
           '<a href="' + STORE + '" target="_blank" rel="noopener">Merch store</a>' +
-          "<h2>Play</h2>" +
+          "<h2>More</h2>" +
           '<button type="button" class="np-random-drawer">Random Game</button>' +
           link("Time Machine", "time-machine.html") +
         "</div>" +
