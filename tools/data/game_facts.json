@@ -12135,6 +12135,48 @@
       "co_op": "",
       "region": "United States of America",
       "region_abbr": "USA"
+    },
+    "john-madden-football-93-limited-1st-round-edition-sega-genesis": {
+      "title": "John Madden Football '93 [Limited 1st Round Edition]",
+      "system": "Sega Genesis",
+      "nkey": "john madden football 93",
+      "item_id": 161901,
+      "publisher": "Electronic Arts",
+      "developer": "LookingGlass Technologies",
+      "players": 2,
+      "players_possibly_online": false,
+      "co_op": true,
+      "region": "United States of America",
+      "region_abbr": "USA",
+      "gameye_release_date": "1992-01-01"
+    },
+    "nhl-95-sega-genesis": {
+      "title": "NHL 95",
+      "system": "Sega Genesis",
+      "nkey": "nhl 95",
+      "item_id": 634,
+      "publisher": "EA Sports",
+      "developer": "High Score Productions",
+      "players": 4,
+      "players_possibly_online": false,
+      "co_op": true,
+      "region": "United States of America",
+      "region_abbr": "USA",
+      "gameye_release_date": "1994-09-01"
+    },
+    "legend-of-zelda-a-link-to-the-past-snes": {
+      "title": "Legend of Zelda: A Link to the Past",
+      "system": "SNES",
+      "nkey": "legend of zelda a link to the past",
+      "item_id": 1267,
+      "publisher": "Nintendo of America, Inc.",
+      "developer": "Nintendo EAD",
+      "players": 1,
+      "players_possibly_online": false,
+      "co_op": false,
+      "region": "United States of America",
+      "region_abbr": "USA",
+      "gameye_release_date": "1992-04-13"
     }
   }
 }
