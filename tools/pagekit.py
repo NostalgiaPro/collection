@@ -107,12 +107,12 @@ def head(title, desc, path, image=None, width="900px", css="", image_alt=None):
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css">
 <script src="/theme.js"></script>
 <style>
 {BASE_CSS.replace("WIDTH", width)}{css}</style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<script src="/site-chrome.js" defer></script>
 </head>
 """, path.lstrip("/"))
 
@@ -130,22 +130,9 @@ NAV_CSS = """  .navtoggle{display:none;align-items:center;gap:8px;margin:18px 0 
 
 
 def nav(here=None, collapse=False):
-    """The row of page links. collapse=True folds it behind a Menu button on
-    phones, so the page's own content is on the first screen."""
-    out = []
-    for href, label in NAV:
-        cls = "navbtn here" if href == here else "navbtn"
-        out.append(f'    <a class="{cls}" href="{href}">{label}</a>')
-    row = '  <div class="navrow" id="siteNav">\n' + "\n".join(out) + "\n  </div>\n"
-    if not collapse:
-        return row.replace(' id="siteNav"', "")
-    return ('  <nav class="navmenu" aria-label="Site">\n'
-            '  <button type="button" class="navtoggle" aria-expanded="false" aria-controls="siteNav">&#9776; Menu</button>\n'
-            + row +
-            '  </nav>\n'
-            '  <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");'
-            'b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>\n'
-            '  <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>\n')
+    """The unified sticky header replaced the old 18-button nav row.
+    Generators still call nav(); it now emits nothing."""
+    return ""
 
 
 FOOT_CSS = """  .elsewhere{margin:44px 0 0;padding:18px 18px 20px;background:var(--bg2);border:1px solid var(--line);border-radius:2px}
@@ -179,7 +166,8 @@ def elsewhere(lead="Watch the ASMR shorts, get the weekly roundup, or play the f
 
 # Time Machine (eras.js + eras.css): first thing inside <body>, so the era's
 # class is on before the page paints. Replaces the old inline 1996 switch.
-BODY_JS = '<script src="/eras.js"></script>\n'
+# The unified header script follows immediately and stays synchronous with it.
+BODY_JS = '<script src="/eras.js"></script>\n<script src="/js/site-header.js"></script>\n'
 
 
 FOOT_JS = """<script>
@@ -226,11 +214,8 @@ SCRIPT_SRC = {
 }
 
 def wordmark(href="/", variant="games", alt="The Nostalgia Pro"):
-    src = SCRIPT_SRC[variant]
-    img = f'<img src="{src}" width="1200" height="498" alt="{alt}">'
-    if href:
-        return f'<p class="wordmark"><a href="{href}" aria-label="The Nostalgia Pro home">{img}</a></p>'
-    return f'<p class="wordmark">{img}</p>'
+    """Brand mark now lives in the sticky header."""
+    return ""
 
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
