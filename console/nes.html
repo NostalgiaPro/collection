@@ -181,7 +181,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/css/console-hub.css?v=258">
+<link rel="stylesheet" href="/css/console-hub.css?v=260">
 <link rel="stylesheet" href="/css/challenge-card.css">
 </head>
 <body style="--c:#d3d0c8">
@@ -328,7 +328,7 @@
 </footer>
 
 </div>
-<script src="/js/console-hub.js?v=256"></script>
+<script src="/js/console-hub.js?v=260"></script>
 <script src="/js/challenge-card.js"></script>
 <script>document.getElementById('hubChallenge')&&document.getElementById('hubChallenge').addEventListener('click',function(){if(!window.npChallenge)return;var cards=[].slice.call(document.querySelectorAll('.hub-strip .hub-rail a')).slice(0,5).map(function(a,i){var img=a.querySelector('img');return {rank:i+1,title:(a.querySelector('b')||{}).textContent||'',cover:img?img.getAttribute('src'):'',href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});var pool=[].slice.call(document.querySelectorAll('#hubGrid a')).map(function(a){var img=a.querySelector('.im');var bg=img?img.style.backgroundImage:'';var cover=(bg.match(/url\(['\"]?(.*?)['\"]?\)/)||[])[1]||'';return {title:a.getAttribute('data-title'),cover:cover,href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});window.npChallenge.open({kind:'console',title:'Best NES Games',shareText:'The Nostalgia Pro\'s Top 5 NES Games — thenostalgiapro.com/console/nes.html',picks:cards,pool:pool,count:Math.min(5,cards.length||5)});});</script>
 <script>

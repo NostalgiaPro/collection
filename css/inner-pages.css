@@ -203,8 +203,9 @@
 }
 .np-card.console img,.np-card.console .np-ph{
   aspect-ratio:4/3;
-  object-fit:contain;
-  padding:12px;
+  object-fit:cover;
+  object-position:var(--np-focus, 50% 52%);
+  padding:0;
   background:#0d1018;
 }
 .np-card.media img,.np-card.media .np-ph{aspect-ratio:2/3}

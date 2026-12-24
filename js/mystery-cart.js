@@ -172,53 +172,35 @@
   function drawShareCard(game, n, guesses, won, img) {
     var canvas = document.createElement("canvas");
     canvas.width = 1200; canvas.height = 675;
-    var ctx = canvas.getContext("2d");
-    ctx.fillStyle = "#0c0e14";
-    ctx.fillRect(0, 0, 1200, 675);
-    ctx.fillStyle = "#151821";
-    ctx.fillRect(24, 24, 1152, 627);
-    ctx.strokeStyle = "#e63946";
-    ctx.lineWidth = 3;
-    ctx.strokeRect(24, 24, 1152, 627);
-    ctx.fillStyle = "#e63946";
-    ctx.font = "700 18px 'Titillium Web', sans-serif";
-    ctx.fillText("THE NOSTALGIA PRO", 56, 68);
-    ctx.fillStyle = "#eceae2";
-    ctx.font = "400 36px Righteous, sans-serif";
-    ctx.fillText("Mystery Cart #" + n, 56, 114);
-    ctx.fillStyle = "#f4c430";
-    ctx.font = "600 18px 'Titillium Web', sans-serif";
-    ctx.fillText(won ? "Solved in " + guesses.length + "/5" : "Out of guesses", 56, 146);
-    if (img) {
-      ctx.save();
-      ctx.beginPath();
-      ctx.rect(56, 170, 360, 400);
-      ctx.clip();
-      var ir = img.width / img.height, boxR = 360 / 400;
-      var dw = 360, dh = 400, dx = 56, dy = 170;
-      if (ir > boxR) { dh = 400; dw = 400 * ir; dx = 56 - (dw - 360) / 2; }
-      else { dw = 360; dh = 360 / ir; dy = 170 - (dh - 400) / 2; }
-      ctx.drawImage(img, dx, dy, dw, dh);
-      ctx.restore();
-    }
-    ctx.fillStyle = "#eceae2";
-    ctx.font = "600 28px 'Titillium Web', sans-serif";
-    ctx.fillText(game.d || game.t, 448, 230);
-    ctx.fillStyle = "#8e93a2";
-    ctx.font = "600 20px 'Titillium Web', sans-serif";
-    ctx.fillText((game.sys || "") + (game.y ? " · " + game.y : ""), 448, 266);
-    ctx.fillText(condLabel(game.c), 448, 296);
     var marks = [];
     for (var i = 0; i < MAX; i++) {
       var g = guesses[i];
       marks.push(!g ? "⬜" : g.hit ? "🟩" : g.skip ? "🟨" : "🟥");
     }
-    ctx.font = "36px sans-serif";
-    ctx.fillText(marks.join(" "), 448, 360);
-    ctx.fillStyle = "#8e93a2";
-    ctx.font = "600 16px 'Titillium Web', sans-serif";
-    ctx.fillText("thenostalgiapro.com  ·  @NostalgiaPro", 56, 620);
-    return canvas;
+    var st = statsFrom(readStore());
+    var payload = {
+      title: "Mystery Cart #" + n,
+      kicker: "Daily Mystery Cart · " + new Date().toISOString().slice(0, 10),
+      game: game.d || game.t,
+      result: won ? "Solved in " + guesses.length + "/5" : "Out of guesses",
+      meta: (game.sys || "") + (game.y ? " · " + game.y : "") + " · " + condLabel(game.c),
+      attempts: won ? guesses.length + "/5" : "X/5",
+      streak: st.current,
+      marks: marks.join(" "),
+      photo: photoOf(game),
+      image: img && img.naturalWidth ? img : null
+    };
+    if (window.NPCard && window.NPCard.drawMystery) {
+      return window.NPCard.drawMystery(canvas, payload).then(function () { return canvas; });
+    }
+    var ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#0c0e14";
+    ctx.fillRect(0, 0, 1200, 675);
+    ctx.fillStyle = "#eceae2";
+    ctx.font = "600 28px 'Titillium Web', sans-serif";
+    ctx.fillText(payload.game, 56, 80);
+    ctx.fillText("thenostalgiapro.com", 56, 640);
+    return Promise.resolve(canvas);
   }
 
   function widgetHTML(compact) {
@@ -346,7 +328,8 @@
         (game.y ? " · " + game.y : "") + " · " + esc(condLabel(game.c)) + "</p>" +
         '<div class="mc-share">' +
           '<button type="button" class="hot" data-mc-copy>Copy Result</button>' +
-          '<button type="button" data-mc-png>Download 1200×675 X Result Card PNG</button>' +
+          '<button type="button" data-mc-png>Save Share Card (PNG)</button>' +
+          '<button type="button" data-mc-x>Share on X</button>' +
           '<a href="' + href + '">Open game page</a>' +
         "</div>";
       statusEl.textContent = didWin
@@ -361,13 +344,24 @@
         } else statusEl.textContent = text;
       });
       $("[data-mc-png]", resultBox).addEventListener("click", function () {
-        var card = drawShareCard({
+        Promise.resolve(drawShareCard({
           t: game.t, d: game.d, y: game.y, c: game.c, sys: sysName(game)
-        }, mode === "daily" ? todayNo : "P", guesses, won, img.naturalWidth ? img : null);
-        var a = document.createElement("a");
-        a.download = "nostalgia-pro-mystery-cart.png";
-        a.href = card.toDataURL("image/png");
-        a.click();
+        }, mode === "daily" ? todayNo : "P", guesses, won, img.naturalWidth ? img : null)).then(function (card) {
+          if (window.NPCard && window.NPCard.download) window.NPCard.download(card, "nostalgia-pro-mystery-cart.png");
+          else {
+            var a = document.createElement("a");
+            a.download = "nostalgia-pro-mystery-cart.png";
+            a.href = card.toDataURL("image/png");
+            a.click();
+          }
+        }).catch(function () {
+          statusEl.textContent = "Share card could not be exported.";
+        });
+      });
+      $("[data-mc-x]", resultBox).addEventListener("click", function () {
+        var text = shareText(mode === "daily" ? todayNo : "P", guesses, won);
+        if (window.NPCard && window.NPCard.shareX) window.NPCard.shareX(text);
+        else window.open("https://twitter.com/intent/tweet?text=" + encodeURIComponent(text), "_blank", "noopener");
       });
     }
     function applyGuess(raw, skip) {

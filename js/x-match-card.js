@@ -1,4 +1,4 @@
-/* 1200x675 X cards for console wars, game compare, and tier lists. */
+/* 1200x675 X cards for Mystery Cart, Console Wars, Game vs Game, and tiers. */
 (function (root) {
   "use strict";
 
@@ -8,6 +8,11 @@
     return new Promise(function (resolve) {
       if (!src) return resolve(null);
       var img = new Image();
+      img.decoding = "async";
+      try {
+        var abs = new URL(src, location.href);
+        if (abs.origin !== location.origin) img.crossOrigin = "anonymous";
+      } catch (e) {}
       img.onload = function () { resolve(img); };
       img.onerror = function () { resolve(null); };
       img.src = src;
@@ -59,7 +64,10 @@
   function frame(ctx, kicker, title) {
     ctx.fillStyle = "#0c0e14";
     ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = "#151821";
+    var g = ctx.createLinearGradient(0, 0, W, H);
+    g.addColorStop(0, "#171b27");
+    g.addColorStop(1, "#10131c");
+    ctx.fillStyle = g;
     roundRect(ctx, 24, 24, W - 48, H - 48, 18);
     ctx.fill();
     ctx.strokeStyle = "#ff4b3e";
@@ -101,6 +109,7 @@
       var avail = W - 112;
       var cw = (avail - gap * (n - 1)) / n;
       return Promise.all(sides.map(function (s) { return loadImage(s.photo); })).then(function (imgs) {
+        var winner = payload.winner || "";
         sides.forEach(function (s, i) {
           var x = left + i * (cw + gap);
           drawCover(ctx, imgs[i], x, top, cw, 168);
@@ -115,6 +124,11 @@
           ctx.fillText(s.games + " games · " + s.cibPct + "% CIB", x, top + 278);
           ctx.fillText(s.reviews ? (s.reviews + " reviews · " + s.avg + "/5") : "No game reviews yet", x, top + 300);
         });
+        if (winner) {
+          ctx.fillStyle = "#f4c430";
+          ctx.font = "400 20px Righteous, sans-serif";
+          ctx.fillText(winner, 56, H - 78);
+        }
         canvas.setAttribute("data-ready", "1");
         return canvas;
       });
@@ -166,7 +180,9 @@
         ctx.fillText(row.tier, 70, y + 44);
         ctx.fillStyle = "#eceae2";
         ctx.font = "600 16px 'Titillium Web', sans-serif";
-        wrap(ctx, (row.names || []).join("  ·  "), 126, y + 30, 1000, 20, 2);
+        wrap(ctx, "You: " + ((row.names || []).join("  ·  ") || "—"), 126, y + 26, 1000, 20, 1);
+        ctx.fillStyle = "#8e93a2";
+        wrap(ctx, "RC: " + ((row.rc || []).join("  ·  ") || "—"), 126, y + 50, 1000, 20, 1);
         y += 78;
       });
       ctx.fillStyle = "#8e93a2";
@@ -174,6 +190,31 @@
       ctx.fillText(payload.match || "", 56, H - 72);
       canvas.setAttribute("data-ready", "1");
       return canvas;
+    });
+  }
+
+  function drawMystery(canvas, payload) {
+    var ctx = paintCanvas(canvas);
+    return readyFonts().then(function () {
+      frame(ctx, payload.kicker || "Daily Mystery Cart", payload.title || "Mystery Cart");
+      return loadImage(payload.photo).then(function (img) {
+        if (payload.image) img = payload.image;
+        drawCover(ctx, img, 56, 160, 300, 400);
+        ctx.fillStyle = "#eceae2";
+        ctx.font = "600 28px 'Titillium Web', sans-serif";
+        wrap(ctx, payload.game || "", 388, 210, 740, 32, 2);
+        ctx.fillStyle = "#f4c430";
+        ctx.font = "600 20px 'Titillium Web', sans-serif";
+        ctx.fillText(payload.result || "", 388, 280);
+        ctx.fillStyle = "#8e93a2";
+        ctx.font = "600 18px 'Titillium Web', sans-serif";
+        ctx.fillText(payload.meta || "", 388, 314);
+        ctx.fillText("Attempts " + (payload.attempts || "—") + "  ·  Streak " + (payload.streak || 0), 388, 348);
+        ctx.font = "36px sans-serif";
+        ctx.fillText(payload.marks || "", 388, 410);
+        canvas.setAttribute("data-ready", "1");
+        return canvas;
+      });
     });
   }
 
@@ -207,15 +248,55 @@
     });
   }
 
+  function canvasBlob(canvas) {
+    return new Promise(function (resolve, reject) {
+      try {
+        if (canvas.toBlob) {
+          canvas.toBlob(function (blob) {
+            if (!blob) reject(new Error("empty blob"));
+            else resolve(blob);
+          }, "image/png");
+        } else {
+          var data = canvas.toDataURL("image/png");
+          var bin = atob(data.split(",")[1]);
+          var arr = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+          resolve(new Blob([arr], { type: "image/png" }));
+        }
+      } catch (err) {
+        reject(err);
+      }
+    });
+  }
+
   function download(canvas, name) {
-    var a = document.createElement("a");
-    a.download = name || "nostalgia-pro-card.png";
-    a.href = canvas.toDataURL("image/png");
-    a.click();
+    return canvasBlob(canvas).then(function (blob) {
+      var a = document.createElement("a");
+      a.download = name || "nostalgia-pro-card.png";
+      a.href = URL.createObjectURL(blob);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 1500);
+      return blob;
+    }).catch(function () {
+      var a = document.createElement("a");
+      a.download = name || "nostalgia-pro-card.png";
+      a.href = canvas.toDataURL("image/png");
+      a.click();
+    });
+  }
+
+  function shareX(text) {
+    var url = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(text || "thenostalgiapro.com");
+    window.open(url, "_blank", "noopener");
   }
 
   function preview(canvas, img) {
-    if (img) img.src = canvas.toDataURL("image/png");
+    if (!img) return;
+    canvasBlob(canvas).then(function (blob) {
+      img.src = URL.createObjectURL(blob);
+    }).catch(function () {
+      try { img.src = canvas.toDataURL("image/png"); } catch (e) {}
+    });
   }
 
   root.NPCard = {
@@ -224,8 +305,12 @@
     drawWars: drawWars,
     drawCompare: drawCompare,
     drawTiers: drawTiers,
+    drawMystery: drawMystery,
     drawTrivia: drawTrivia,
     download: download,
-    preview: preview
+    shareX: shareX,
+    preview: preview,
+    blob: canvasBlob,
+    loadImage: loadImage
   };
 })(window);

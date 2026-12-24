@@ -13,7 +13,8 @@
     "Atari 7800+": "#e07a35", "PC": "#9aa3b5"
   };
   /* Owned hardware only. Game Boy, PSP, Master System, Intellivision,
-     Game & Watch and Arcade1Up stay off this list. */
+     Game & Watch and Arcade1Up stay off this list.
+     Photos are RC's real /images/*-console.webp shots. Stock thumbs stay unused. */
   var OWNED = [
     { name: "Nintendo Entertainment System", shelf: "NES", photo: "/images/nintendo-entertainment-system-console.webp", gen: "8-bit", year: 1985, slug: "nes", best: "/best/nes-games.html", tier: "A" },
     { name: "Famicom", shelf: "Famicom", photo: "/images/famicom-console.webp", gen: "8-bit", year: 1983, slug: "famicom", tier: "A" },
@@ -99,14 +100,14 @@
         return c ? '<i style="width:' + (c / n * 100) + '%;background:' + TINT[k] + '"></i>' : "";
       }).join("") : "";
       var shot = hw.photo
-        ? '<img src="' + hw.photo + '" alt="' + hw.name + '" width="360" height="270" loading="lazy" decoding="async">'
-        : '<div class="np-ph" aria-hidden="true">' + hw.name + "</div>";
+        ? '<img class="np-focus-' + hw.slug + '" src="' + hw.photo + '" alt="' + hw.name + '" width="753" height="1000" loading="lazy" decoding="async">'
+        : '<div class="np-hw-missing" aria-hidden="true">' + hw.name + "</div>";
       var tier = hw.tier
         ? '<span class="np-tier ' + hw.tier.toLowerCase() + '">' + (hw.tierLabel || ("Tier " + hw.tier)) + "</span>"
         : "";
       var best = hw.best ? '<a href="' + hw.best + '">Best list</a>' : "";
       var el = document.createElement("article");
-      el.className = "np-card console";
+      el.className = "np-card console np-focus-" + hw.slug;
       el.style.setProperty("--c", color);
       el.innerHTML =
         '<a href="' + href + '">' + shot + "</a>" +

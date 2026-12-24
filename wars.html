@@ -42,9 +42,9 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=255">
-<link rel="stylesheet" href="/css/inner-pages.css?v=259">
-<link rel="stylesheet" href="/css/play.css?v=259">
+<link rel="stylesheet" href="/css/site-header.css?v=260">
+<link rel="stylesheet" href="/css/inner-pages.css?v=260">
+<link rel="stylesheet" href="/css/play.css?v=260">
 <script src="/theme.js"></script>
 <style>
   :root{ --bg:#101219; --bg2:#171a23; --panel:#1d2029; --text:#eceae2; --dim:#8e93a2; --line:#2c3040; --hot:#ff4b3e; }
@@ -59,7 +59,7 @@
 </head>
 <body class="np-inner np-play">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=255"></script>
+<script src="/js/site-header.js?v=260"></script>
 <div class="wrap">
 <header>
   <p class="np-kicker">Generation matchups</p>
@@ -102,8 +102,9 @@
   <p class="np-barlabel">Share matchup card</p>
   <canvas id="xCard" width="1200" height="675" hidden></canvas>
   <img id="xPreview" alt="Console Wars matchup card preview" width="1200" height="675">
-  <div class="np-play-links">
-    <button type="button" class="np-play-btn hot" id="downloadCard">Share Matchup Card (1200×675 PNG)</button>
+  <div class="np-play-links np-share-row">
+    <button type="button" class="np-play-btn hot" id="downloadCard">Save Share Card (PNG)</button>
+    <button type="button" class="np-play-btn" id="shareCardX">Share on X</button>
   </div>
 </div>
 <p class="np-note">Game Boy, PSP, Sega Master System, Intellivision, Game &amp; Watch, and Arcade1Up copies stay on the shelf, but that hardware is not in this owned-console list. Review averages use my Honest and Unpopular game reviews on each system. A dash means I have not scored a game on that console yet.</p>
@@ -137,8 +138,8 @@
 </footer>
 </div>
 <script src="/js/play-data.js?v=256"></script>
-<script src="/js/x-match-card.js?v=253"></script>
-<script src="/js/wars.js?v=256"></script>
+<script src="/js/x-match-card.js?v=260"></script>
+<script src="/js/wars.js?v=260"></script>
 <script>
 if ("serviceWorker" in navigator)
   addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));

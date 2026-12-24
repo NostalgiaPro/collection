@@ -1,0 +1,176 @@
+/* Flagship visual system: layered surfaces, type hierarchy, full-bleed hardware.
+   Injected site-wide by /js/site-header.js so nested /game, /reviews, and /console
+   pages pick it up without a 900-file rewrite. */
+
+:root{
+  --np-ink:#0b0d13;
+  --np-raise:#151925;
+  --np-raise-2:#1b2030;
+  --np-edge:rgba(255,255,255,.08);
+  --np-glow:0 18px 40px rgba(0,0,0,.38);
+  --np-hot:#ff4b3e;
+  --np-gold:#f4c430;
+}
+
+html,body{overflow-x:hidden}
+img,video,canvas,svg{max-width:100%}
+
+body.np-has-head{
+  background:
+    radial-gradient(1200px 480px at 50% -8%, rgba(255,75,62,.16), transparent 58%),
+    radial-gradient(800px 360px at 100% 0%, rgba(244,196,48,.08), transparent 46%),
+    var(--bg,#101219);
+}
+
+body.np-has-head .wrap > header h1,
+body.np-inner h1,
+body.np-magazine .shophero h1{
+  letter-spacing:.01em;
+  text-wrap:balance;
+}
+body.np-has-head .wrap > header{
+  padding-top:26px;
+}
+.np-kicker,.mag-kicker{
+  letter-spacing:.16em;
+}
+
+/* Layered cards instead of identical flat boxes */
+.np-card,
+.np-war-card,
+.np-cmp-card,
+.np-cab,
+.np-spot,
+.np-spot-cab,
+.np-tier-board,
+.np-play-panel,
+.np-card-stage,
+.np-toolbar,
+.np-kpi,
+.hub-banner,
+.hub-rail a,
+.gm-hero,
+.xpost,
+.mag-card,
+.mag-spot-main,
+.mag-spot-card,
+.np-home-play a{
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.035), transparent 42%),
+    var(--np-raise);
+  border-color:var(--np-edge);
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset, 0 10px 24px rgba(0,0,0,.22);
+}
+.np-card:hover,.np-card:focus-visible,
+.np-war-card:hover,.np-cmp-card:hover,
+.np-cab:hover,.np-cab:focus-visible,
+.mag-card:hover,.mag-card:focus-visible,
+.hub-rail a:hover,.hub-rail a:focus-visible,
+.np-home-play a:hover,.np-home-play a:focus-visible{
+  transform:translateY(-3px);
+  border-color:rgba(255,75,62,.7);
+  box-shadow:0 1px 0 rgba(255,255,255,.06) inset, var(--np-glow), 0 0 0 1px rgba(255,75,62,.28);
+}
+.np-card,.np-cab,.mag-card,.hub-rail a,.np-home-play a,.np-war-card,.np-cmp-card{
+  transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+
+/* Full-bleed hardware photography: cover, no padding, no side bars */
+.np-card.console img,
+.np-card.console .np-ph,
+.np-war-card .hw,
+.np-ph-box,
+.hub-banner img,
+.mag-card.console img,
+.np-tier-chip img,
+.np-tier-chip .np-ph-box{
+  object-fit:cover !important;
+  object-position:var(--np-focus, 50% 52%);
+  padding:0 !important;
+  background:#0a0c11;
+  width:100%;
+  height:auto;
+}
+.np-card.console img,
+.np-card.console .np-ph{
+  aspect-ratio:4/3;
+  display:block;
+}
+.np-war-card .hw,
+.np-ph-box{
+  aspect-ratio:4/3;
+}
+.hub-banner{
+  overflow:hidden;
+  padding:0;
+  grid-template-columns:minmax(0,280px) minmax(0,1fr);
+  align-items:stretch;
+}
+.hub-banner img{
+  max-height:none;
+  height:100%;
+  min-height:180px;
+  aspect-ratio:4/3;
+}
+.hub-banner > div{padding:18px 18px 18px 0}
+.np-tier-chip img,.np-tier-chip .np-ph-box{
+  width:64px;height:48px;max-width:64px;
+}
+
+.np-hw-missing{
+  display:flex;align-items:center;justify-content:center;
+  aspect-ratio:4/3;width:100%;
+  background:
+    radial-gradient(circle at 50% 40%, rgba(255,75,62,.18), transparent 58%),
+    #10131c;
+  color:#eceae2;
+  font-family:"Righteous",sans-serif;
+  font-size:15px;
+  letter-spacing:.04em;
+  text-align:center;
+  padding:16px;
+}
+
+/* Console focal points for RC's real hardware photos */
+.np-focus-nes{--np-focus:50% 58%}
+.np-focus-famicom{--np-focus:50% 46%}
+.np-focus-snes{--np-focus:50% 54%}
+.np-focus-nintendo-64{--np-focus:50% 50%}
+.np-focus-gamecube{--np-focus:50% 46%}
+.np-focus-nintendo-ds{--np-focus:52% 58%}
+.np-focus-wii{--np-focus:50% 50%}
+.np-focus-playstation-1{--np-focus:50% 56%}
+.np-focus-playstation-2{--np-focus:50% 48%}
+.np-focus-playstation-3{--np-focus:50% 50%}
+.np-focus-playstation-4{--np-focus:50% 52%}
+.np-focus-xbox{--np-focus:50% 62%}
+.np-focus-xbox-360{--np-focus:50% 50%}
+.np-focus-xbox-one{--np-focus:50% 52%}
+.np-focus-xbox-series-x-s{--np-focus:58% 50%}
+.np-focus-sega-genesis{--np-focus:50% 46%}
+.np-focus-sega-dreamcast{--np-focus:50% 54%}
+.np-focus-sega-saturn{--np-focus:50% 50%}
+.np-focus-atari-7800-{--np-focus:50% 42%}
+
+.np-share-row{
+  display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;
+}
+.np-share-row .np-play-btn{min-height:44px}
+
+@media (max-width:640px){
+  .hub-banner{grid-template-columns:minmax(0,1fr)}
+  .hub-banner > div{padding:14px 16px 16px}
+  .hub-banner img{min-height:0;max-height:none}
+}
+@media (max-width:412px){
+  .np-card,.np-spot,.np-kpi,.np-war-card,.np-cmp-card,.np-cab,.np-spot-cab,
+  .np-card-stage,.np-home-play a,.hub-banner{
+    max-width:100%;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  .np-card,.np-cab,.mag-card,.hub-rail a,.np-home-play a,.np-war-card,.np-cmp-card{
+    transition:none;
+  }
+  .np-card:hover,.np-cab:hover,.mag-card:hover{transform:none}
+}

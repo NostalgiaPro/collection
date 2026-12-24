@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v259";
+const CACHE = "nostalgiapro-v260";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
@@ -7,16 +7,16 @@ const PRECACHE = [
   "/consoles.html", "/rankings.html", "/reviews.html", "/timeline.html",
   "/shelf.html", "/stats.html", "/time-machine.html",
   "/wars.html", "/compare.html", "/arcade.html", "/trivia.html", "/mystery.html",
-  "/css/site-header.css", "/css/site-header.css?v=255", "/js/site-header.js", "/js/site-header.js?v=255",
+  "/css/flagship.css", "/css/flagship.css?v=260", "/css/site-header.css", "/css/site-header.css?v=260", "/js/site-header.js", "/js/site-header.js?v=260",
   "/css/magazine.css", "/css/magazine.css?v=255", "/js/magazine-home.js", "/js/magazine-home.js?v=255",
-  "/css/inner-pages.css?v=259", "/css/play.css?v=259", "/css/mystery.css?v=253", "/css/home-pop.css?v=259",
-  "/js/reviews-hub.js?v=253", "/js/consoles-museum.js?v=256",
+  "/css/inner-pages.css?v=260", "/css/play.css?v=260", "/css/mystery.css?v=253", "/css/home-pop.css?v=259",
+  "/js/reviews-hub.js?v=253", "/js/consoles-museum.js?v=260",
   "/js/stats-dashboard.js?v=253", "/js/media-shelf.js?v=253",
-  "/js/play-data.js?v=256", "/js/x-match-card.js?v=253", "/js/wars.js?v=256",
-  "/js/compare.js?v=259", "/js/tier-maker.js?v=256",
-  "/js/arcade-lobby.js?v=253", "/js/trivia.js?v=253", "/js/mystery-cart.js?v=253", "/data/reviews-index.json",
+  "/js/play-data.js?v=256", "/js/x-match-card.js?v=260", "/js/wars.js?v=260",
+  "/js/compare.js?v=260", "/js/tier-maker.js?v=260",
+  "/js/arcade-lobby.js?v=260", "/js/trivia.js?v=253", "/js/mystery-cart.js?v=260", "/data/reviews-index.json",
   "/css/timeline.css", "/js/timeline.js",
-  "/css/console-hub.css?v=258", "/js/console-hub.js", "/js/console-hub.js?v=256",
+  "/css/console-hub.css?v=260", "/js/console-hub.js", "/js/console-hub.js?v=260",
   "/css/game-magazine.css", "/css/game-magazine.css?v=255", "/css/challenge-card.css", "/css/challenge-card.css?v=255", "/js/challenge-card.js",
   "/retro.css", "/type.css", "/themes.css", "/eras.css", "/eras.js", "/theme.js",
   "/growth.css", "/growth.js", "/home.css", "/home.js",

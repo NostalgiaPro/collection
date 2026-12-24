@@ -133,6 +133,64 @@ def media_index():
     return items
 
 
+OWNED_PHOTOS = {
+    "NES": ("nes", "/images/nintendo-entertainment-system-console.webp"),
+    "Famicom": ("famicom", "/images/famicom-console.webp"),
+    "SNES": ("snes", "/images/super-nintendo-console.webp"),
+    "Nintendo 64": ("nintendo-64", "/images/nintendo-64-console.webp"),
+    "GameCube": ("gamecube", "/images/nintendo-gamecube-console.webp"),
+    "Game Boy Color": ("game-boy-color", "/images/legend-of-zelda-oracle-of-seasons-game-boy-color.webp"),
+    "Nintendo DS": ("nintendo-ds", "/images/nintendo-ds-console.webp"),
+    "Nintendo 3DS": ("nintendo-3ds", "/images/legend-of-zelda-a-link-between-worlds-nintendo-3ds.webp"),
+    "Wii": ("wii", "/images/nintendo-wii-console.webp"),
+    "Nintendo Switch": ("nintendo-switch", "/images/legend-of-zelda-breath-of-the-wild-nintendo-switch.webp"),
+    "Nintendo Switch 2": ("nintendo-switch-2", "/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp"),
+    "PlayStation 1": ("playstation-1", "/images/sony-playstation-console.webp"),
+    "PlayStation 2": ("playstation-2", "/images/playstation-2-console.webp"),
+    "PlayStation 3": ("playstation-3", "/images/playstation-3-console.webp"),
+    "PlayStation 4": ("playstation-4", "/images/playstation-4-console.webp"),
+    "Xbox": ("xbox", "/images/xbox-console.webp"),
+    "Xbox 360": ("xbox-360", "/images/xbox-360-console.webp"),
+    "Xbox One": ("xbox-one", "/images/xbox-one-x-console.webp"),
+    "Xbox Series X/S": ("xbox-series-x-s", "/images/xbox-series-x-console.webp"),
+    "Sega Genesis": ("sega-genesis", "/images/sega-genesis-console.webp"),
+    "Sega Dreamcast": ("sega-dreamcast", "/images/sega-dreamcast-console.webp"),
+    "Sega Saturn": ("sega-saturn", "/images/sega-saturn-console.webp"),
+    "Atari 7800+": ("atari-7800-", "/images/atari-7800-console.webp"),
+    "PC": ("pc", "/images/battlefield-2-pc.webp"),
+}
+
+ARCADE = [
+    ("shelf-links", "Shelf Links", "Mini golf", "01-shelf-links"),
+    ("bargain-bin-buckets", "Bargain Bin Buckets", "Arcade basketball", "02-bargain-bin-buckets"),
+    ("bleacher-carts", "Bleacher Carts", "Home run derby", "03-bleacher-carts"),
+    ("tape-pin-lanes", "Tape Pin Lanes", "Ten-pin bowling", "04-tape-pin-lanes"),
+    ("ticket-roll-alley", "Ticket Roll Alley", "Boardwalk ball roll", "05-ticket-roll-alley"),
+    ("pawn-shop-pool", "Pawn Shop Pool", "Billiards speed rack", "06-pawn-shop-pool"),
+    ("rink-rat-shootout", "Rink Rat Shootout", "Hockey shootout", "07-rink-rat-shootout"),
+    ("fourth-and-collect", "Fourth and Collect", "Field goal kicking", "08-fourth-and-collect"),
+    ("powder-day-haul", "Powder Day Haul", "Downhill snowboarding", "09-powder-day-haul"),
+    ("table-rink-rumble", "Table Rink Rumble", "Air hockey", "10-table-rink-rumble"),
+    ("creature-feature-ko", "Creature Feature KO", "Halloween boss rush", "11-creature-feature-ko"),
+    ("battle-karts", "Battle Karts", "Kart racing", "12-battle-karts"),
+    ("shift-racing", "Shift Racing", "Street racing", "13-shift-racing"),
+    ("marble-drop", "Marble Drop", "Marble matcher", "14-marble-drop"),
+    ("pinball-rings", "Pinball Rings", "Pinball", "15-pinball-rings"),
+    ("circuit-box", "Circuit Box", "Wiring puzzle", "16-circuit-box"),
+    ("clutch-ball-4000", "Clutch Ball 4000", "Arcade basketball", "17-clutch-ball-4000"),
+    ("flea-fortress-flyby", "Flea Fortress Flyby", "Space shooter", "18-flea-fortress-flyby"),
+    ("gem-shop", "Gem Shop", "Match three", "19-gem-shop"),
+    ("mini-golf-classic", "Mini Golf Classic", "Mini golf", "20-mini-golf-classic"),
+    ("monster-truck-rally", "Monster Truck Rally", "Monster trucks", "21-monster-truck-rally"),
+    ("paintball-blitz", "Paintball Blitz", "Paintball", "22-paintball-blitz"),
+    ("pool-hall-hustle", "Pool Hall Hustle", "Pool", "23-pool-hall-hustle"),
+    ("vector-siege", "Vector Siege", "Tower defense", "24-vector-siege"),
+    ("gravy-or-bust", "Gravy or Bust!", "Thanksgiving travel dash", "25-gravy-or-bust"),
+    ("mall-santa-dash", "Mall Santa Dash '94", "Christmas mall runner", "26-mall-santa-dash"),
+    ("before-the-ball", "Before the Ball", "New Year's Eve countdown", "27-before-the-ball"),
+]
+
+
 def consoles(shelf):
     systems = shelf.get("systems") or []
     games = shelf.get("games") or []
@@ -146,11 +204,30 @@ def consoles(shelf):
         page = "/console/%s.html" % sid
         if not os.path.exists(os.path.join(ROOT, "console", sid + ".html")):
             page = "/consoles.html"
-        out.append({
+        owned = name in OWNED_PHOTOS
+        photo = OWNED_PHOTOS.get(name, ("", ""))[1]
+        row = {
             "t": name,
             "h": page,
             "n": counts.get(i, 0),
             "c": sysinfo.get("c") or "",
+            "owned": owned,
+        }
+        if photo:
+            row["i"] = photo.lstrip("/")
+        out.append(row)
+    return out
+
+
+def arcade_index():
+    out = []
+    for slug, title, kind, cover in ARCADE:
+        out.append({
+            "k": slug,
+            "t": title,
+            "kind": kind,
+            "h": "/arcade/%s/" % slug,
+            "i": "arcade/covers/%s.webp" % cover,
         })
     return out
 
@@ -169,6 +246,9 @@ def reviews_by_slug(revs):
             "ss": r.get("substack_url") or "",
             "sys": (r.get("systems") or [r.get("posted_system") or ""])[0],
         })
+        shelf_rows = r.get("shelf") or []
+        if shelf_rows and shelf_rows[0].get("slug"):
+            cards[-1]["i"] = "images/thumbs/%s.webp" % shelf_rows[0]["slug"]
         for s in r.get("shelf") or []:
             slug = s.get("slug")
             if slug:
@@ -244,6 +324,7 @@ def main():
             "y": g.get("y") or "",
             "i": cover,
             "h": "/game/%s.html" % slug,
+            "cd": g.get("c") or "",
         }
         if rev:
             if rev.get("score") is not None:
@@ -266,14 +347,15 @@ def main():
         "consoles": consoles(shelf),
         "reviews": review_cards,
         "media": media_index(),
+        "arcade": arcade_index(),
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
         f.write("\n")
-    print("search-index: %d games, %d random, %d consoles, %d reviews, %d media"
+    print("search-index: %d games, %d random, %d consoles, %d reviews, %d media, %d arcade"
           % (len(games), len(random_pool), len(index["consoles"]),
-             len(review_cards), len(index["media"])))
+             len(review_cards), len(index["media"]), len(index["arcade"])))
     if missing:
         print("search-index: skipped %d shelf slugs with no game page" % len(missing))
     if len(random_pool) != len(shelf.get("games") or []):
