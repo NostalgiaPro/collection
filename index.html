@@ -47,10 +47,9 @@
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/latest-videos.css?v=249">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=264">
+<link rel="stylesheet" href="/css/site-header.css?v=265">
 <link rel="stylesheet" href="/css/magazine.css?v=264">
 <link rel="stylesheet" href="/css/play.css?v=260">
-<link rel="stylesheet" href="/css/mystery.css?v=253">
 <link rel="stylesheet" href="/css/live.css?v=262">
 <link rel="stylesheet" href="/css/shelf.css?v=262">
 <link rel="stylesheet" href="/css/home-index.css?v=262">
@@ -94,14 +93,14 @@
 </script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<link rel="stylesheet" href="/css/home-pop.css?v=264">
+<link rel="stylesheet" href="/css/home-pop.css?v=265">
 
 </head>
 <body class="np-magazine">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=264"></script>
+<script src="/js/site-header.js?v=265"></script>
 <div class="wrap ht ht-a hp">
-<section class="shophero" aria-label="The Nostalgia Pro: real games, honest reviews, and Today's Mystery Cart">
+<section class="shophero" aria-label="The Nostalgia Pro: real games, honest reviews, and free arcade">
     <div class="o1-strip" aria-hidden="true">
       <div class="o1-track">
         <img src="/images/strip/super-mario-bros-3-nes.webp" alt="" width="120" height="160" decoding="async" fetchpriority="high">
@@ -146,11 +145,10 @@
     <div class="np-hero-split">
       <div class="np-hero-copy">
         <p class="np-hero-kicker">The Nostalgia Pro</p>
-        <h1>Real carts. Honest scores. A new mystery every day.</h1>
+        <h1>Real games. Honest scores. Free arcade.</h1>
         <p class="standfirst"><b id="gamecount">870</b> physical games across 30 systems · 24 consoles owned · 72 honest reviews · 27 free arcade games</p>
         <div class="np-hero-ctas">
-          <a class="np-cta-hot" href="#mysteryCart">Play Today's Mystery Cart</a>
-          <a class="np-cta-ghost" href="/arcade.html">Play Free Arcade</a>
+          <a class="np-cta-hot" href="/arcade.html">Play Free Arcade</a>
           <a class="np-cta-ghost" href="/games.html">Browse the Shelf</a>
           <a class="np-cta-ghost" href="/reviews.html">Read Reviews</a>
         </div>
@@ -162,7 +160,23 @@
         <p class="np-hero-stats">870 GAMES · 30 SYSTEMS · 24 CONSOLES OWNED · 72 REVIEWS · 27 ARCADE GAMES</p>
         <div id="verdict" role="status" aria-live="polite"></div>
       </div>
-      <div class="np-hero-game" id="mysteryCart" data-mystery-cart data-compact="true"></div>
+      <aside class="np-hero-review" aria-label="Featured latest review">
+        <a class="np-hero-review-photo" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">
+          <img src="/images/reviews/74-retro-fighters-brawler64-pro-controller.webp" alt="Retro Fighters Brawler64 Pro Controller, RC's photo from the review" width="600" height="799" decoding="async" fetchpriority="high">
+        </a>
+        <div class="np-hero-review-copy">
+          <p class="np-hero-kicker">Featured review · No. 74</p>
+          <h2>Retro Fighters Brawler64 Pro Controller</h2>
+          <p class="np-hero-review-score">4.5 / 5</p>
+          <p>Retro Fighters sent this 3rd party Nintendo 64 controller over for me to review. This will be my long term N64 controller going forward.</p>
+          <div class="np-hero-review-actions">
+            <a class="np-cta-hot" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">Read the review</a>
+            <a class="np-cta-ghost" href="https://nostalgiapro.substack.com/p/honest-and-unpopular-reviews-no-74" target="_blank" rel="noopener">Substack</a>
+            <a class="np-cta-ghost" href="https://x.com/NostalgiaPro/status/2136217247740055641" target="_blank" rel="noopener">X</a>
+            <a class="np-cta-ghost" href="https://youtu.be/JmTZEbmclXQ" target="_blank" rel="noopener">Watch gameplay</a>
+          </div>
+        </div>
+      </aside>
     </div>
   </section>
 
@@ -205,7 +219,7 @@
     <section class="np-pulse" id="npPulse" aria-live="polite">
       <div class="np-pulse-head"><h2>Happening Now</h2><span>Live community pulse</span></div>
       <div class="np-pulse-grid">
-        <a href="/mystery.html"><b>Mystery Cart</b><span>Today's Mystery Cart is waiting for the first solve.</span><em>Today's puzzle</em></a>
+        <a href="/reviews.html"><b>Latest review</b><span>Honest and Unpopular Reviews No. 74 is up.</span><em>4.5 / 5</em></a>
         <a href="/arcade.html"><b>Arcade #1</b><span>No arcade high score posted yet today.</span><em>Today's high score</em></a>
         <a href="/trivia.html"><b>Trivia #1</b><span>Today's trivia board is open.</span><em>Daily photo trivia</em></a>
         <a href="/overrated.html"><b>Hottest debate</b><span>No heated debate yet. Cast the first vote.</span><em>Community votes</em></a>
@@ -382,7 +396,6 @@
         <h2 id="magArcadeH">Free 3D Browser Arcade</h2>
         <p>Original Nostalgia Pro arcade games. No ads, no login, no download.</p>
         <a class="mag-btn" href="/arcade.html">Play the arcade</a>
-        <a class="mag-btn ghost" href="/mystery.html" style="margin-left:8px">Mystery Cart</a>
         <a class="mag-btn ghost" href="/trivia.html" style="margin-left:8px">Shelf Trivia</a>
         <a class="mag-btn ghost" href="/play/" style="margin-left:8px">Try the free demo</a>
       </div>
@@ -688,8 +701,7 @@ if ("serviceWorker" in navigator)
 <script src="/js/magazine-home.js?v=264"></script>
 <script src="/js/x-match-card.js?v=260"></script>
 <script src="/js/live-api.js?v=262"></script>
-<script src="/js/mystery-cart.js?v=261"></script>
-<script src="/js/home-pulse.js?v=262"></script>
+<script src="/js/home-pulse.js?v=265"></script>
 <script src="/js/my-shelf.js?v=262"></script>
 <script src="/home.js"></script>
 </body>

@@ -134,7 +134,6 @@
               ["Console Wars", "wars.html"],
               ["Compare Games", "compare.html"],
               ["Shelf Trivia", "trivia.html"],
-              ["Mystery Cart", "mystery.html"],
               ["Stats", "stats.html"]
             ]) +
             '<a href="' + href("arcade.html") + '">Arcade</a>' +
@@ -182,11 +181,9 @@
           link("Console Wars", "wars.html") +
           link("Compare Games", "compare.html") +
           link("Shelf Trivia", "trivia.html") +
-          link("Mystery Cart", "mystery.html") +
           link("Stats", "stats.html") +
           "<h2>Play</h2>" +
           link("Free Arcade", "arcade.html") +
-          link("Today's Mystery Cart", "mystery.html") +
           link("Shelf Trivia", "trivia.html") +
           "<h2>Reviews</h2>" +
           link("Honest and Unpopular Reviews", "reviews.html") +
