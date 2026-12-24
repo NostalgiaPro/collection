@@ -25,7 +25,7 @@
 <meta property="og:title" content="The Nostalgia Pro | Books">
 <meta property="og:description" content="Novels, art books, and strategy guides on the shelf.">
 <meta property="og:url" content="https://thenostalgiapro.com/books.html">
-<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
+<meta property="og:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Nostalgia Pro: 870 games on the shelf">
@@ -33,7 +33,7 @@
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="The Nostalgia Pro | Books">
 <meta name="twitter:description" content="Novels, art books, and strategy guides on the shelf.">
-<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
+<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <link rel="canonical" href="https://thenostalgiapro.com/books.html">
 <title>The Nostalgia Pro | Books</title>
 <link rel="stylesheet" href="/fonts/site.css">
@@ -132,6 +132,7 @@
   }
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
+  .lightbox.on img{display:block!important}
   .lightbox p{
     position:absolute;bottom:20px;left:0;right:0;text-align:center;
     color:var(--dim);font-family:"Righteous",sans-serif;font-size:12px;margin:0;
@@ -157,7 +158,7 @@
 
 <div id="results"></div>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="Cover"><img alt=""><p>Click anywhere to close</p></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Cover"><img alt="" hidden><p>Click anywhere to close</p></div>
 
 <p class="note">Photographed November 2026. Sealed copies are marked. A guide with two photos opens on its own page.</p>
 </div>

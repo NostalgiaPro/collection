@@ -11,7 +11,7 @@ import unicodedata
 from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = "250"
+V = "258"
 
 HEAD_COMMON = """<!DOCTYPE html>
 <html lang="en">
@@ -170,11 +170,65 @@ def review_href(n, title):
     return f"/reviews/no-{n}-{slug}.html"
 
 
+def excerpt_from_review_page(review):
+    href = review_href(review["n"], review["title"]).lstrip("/")
+    path = os.path.join(ROOT, href)
+    if not os.path.exists(path):
+        return ""
+    text = read(href)
+    m = re.search(r'<div class="review">([\s\S]*?)</div>', text)
+    if not m:
+        return ""
+    title = str(review.get("title") or "")
+    cleaned = []
+    for p in re.findall(r"<p>([\s\S]*?)</p>", m.group(1)):
+        t = re.sub(r"<[^>]+>", " ", p)
+        t = re.sub(r"\s+", " ", t).strip()
+        t = (t.replace("&amp;", "&").replace("&quot;", '"').replace("&#x27;", "'")
+             .replace("&middot;", "·"))
+        if not t:
+            continue
+        low = t.lower()
+        if low.startswith("honest and unpopular reviews"):
+            continue
+        if t.lower() == title.lower() or (len(t) < 90 and title.lower() in t.lower() and not t.endswith(".")):
+            continue
+        if low.startswith("i'm starting a new thing") or low in {"here's the first one:"}:
+            continue
+        cleaned.append(t)
+    blob = " ".join(cleaned).strip()
+    if len(blob) > 180:
+        blob = blob[:177].rsplit(" ", 1)[0] + "..."
+    return blob
+
+
 def excerpt_from_html(html, n):
-    m = re.search(rf'id="r-{n}"[\s\S]*?<p class="excerpt">([\s\S]*?)<a href=', html)
+    m = re.search(rf'id="r-{n}"[\s\S]*?<p class="(?:np-)?excerpt">([\s\S]*?)</p>', html)
     if m:
         text = re.sub(r"<[^>]+>", "", m.group(1))
-        return re.sub(r"\s+", " ", text).strip()
+        text = re.sub(r"\s+", " ", text).strip()
+        if text:
+            return text
+    return excerpt_from_blurbs(n)
+
+
+def excerpt_from_blurbs(n):
+    path = os.path.join(ROOT, "data/review-blurbs.json")
+    if not os.path.exists(path):
+        return ""
+    data = json.load(open(path, encoding="utf-8"))
+    for group in data.values():
+        if not isinstance(group, dict):
+            continue
+        for item in group.values():
+            if isinstance(item, dict) and item.get("n") == n:
+                blurb = re.sub(r"\s+", " ", str(item.get("blurb") or "")).strip()
+                title = str(item.get("title") or "")
+                systems = item.get("systems") or []
+                prefix = title + (f" ({' / '.join(systems)})" if systems else "")
+                if prefix and blurb.startswith(prefix):
+                    blurb = blurb[len(prefix):].strip()
+                return blurb
     return ""
 
 
@@ -199,7 +253,7 @@ def page_head(title, desc, url, extra=""):
         + f'<meta property="og:title" content="{t}">\n'
         + f'<meta property="og:description" content="{d}">\n'
         + f'<meta property="og:url" content="{url}">\n'
-        + '<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">\n'
+        + '<meta property="og:image" content="https://thenostalgiapro.com/og-image.png?v=870">\n'
         + '<meta property="og:image:width" content="1200">\n'
         + '<meta property="og:image:height" content="630">\n'
         + f'<meta property="og:image:alt" content="{t}">\n'
@@ -207,7 +261,7 @@ def page_head(title, desc, url, extra=""):
         + '<meta name="twitter:site" content="@NostalgiaPro">\n'
         + f'<meta name="twitter:title" content="{t}">\n'
         + f'<meta name="twitter:description" content="{d}">\n'
-        + '<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">\n'
+        + '<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png?v=870">\n'
         + f'<link rel="canonical" href="{url}">\n'
         + f"<title>{t}</title>\n"
         + '<link rel="stylesheet" href="/fonts/site.css">\n'
@@ -258,7 +312,7 @@ def build_reviews():
         href = review_href(r["n"], r["title"])
         img = (r.get("image") or {}).get("src") or ""
         img_href = "/" + img if img and os.path.exists(os.path.join(ROOT, img)) else ""
-        excerpt = excerpt_from_html(old, r["n"]) or ""
+        excerpt = excerpt_from_review_page(r) or excerpt_from_html(old, r["n"]) or excerpt_from_blurbs(r["n"])
         sysl = " / ".join(r["systems"])
         color = COLORS.get(r["systems"][0], "#7b8294")
         game = ""
@@ -307,7 +361,7 @@ def build_reviews():
 
     latest_href = review_href(latest["n"], latest["title"])
     latest_img = "/" + latest["image"]["src"]
-    latest_excerpt = excerpt_from_html(old, latest["n"])
+    latest_excerpt = excerpt_from_review_page(latest) or excerpt_from_html(old, latest["n"]) or excerpt_from_blurbs(latest["n"])
     latest_game = ""
     for sh in latest.get("shelf") or []:
         slug = sh.get("slug")
@@ -336,10 +390,10 @@ def build_reviews():
     html += f"""<header>
   <p class="np-kicker">Honest &amp; Unpopular Reviews</p>
   <h1>The review magazine</h1>
-  <p class="np-standfirst">Every review I've posted, newest first. Scores are out of five. Filter by console or score, search a title, or sort the stack.</p>
+  <p class="np-standfirst">Every review I've posted, newest first. Scores are out of five. Filter by system or score, search a title, or sort the stack.</p>
   <div class="np-kpis">
     <div class="np-kpi"><b>{len(revs)}</b><span>Reviews</span></div>
-    <div class="np-kpi"><b>{len(order)}</b><span>Consoles</span></div>
+    <div class="np-kpi"><b>{len(order)}</b><span>Systems</span></div>
     <div class="np-kpi"><b>{avg:.1f}</b><span>Average</span></div>
     <div class="np-kpi"><b>{fives}</b><span>Perfect scores</span></div>
   </div>
@@ -365,7 +419,7 @@ def build_reviews():
     <input id="find" type="search" placeholder="Search by title" autocomplete="off" spellcheck="false">
   </div>
   <div>
-    <p class="np-barlabel">Console</p>
+    <p class="np-barlabel">System</p>
     <div class="np-pills" id="sysChips">
     {"".join(sys_pills)}
     </div>
@@ -403,7 +457,7 @@ def build_reviews():
 
 
 def build_consoles():
-    desc = "Every console on my shelf: 24 systems I own, what I have for each one, how much of it is complete in box, and when each system launched."
+    desc = "The 24 consoles I own, with the games I have for each one, how much of it is complete in box, and when each system launched. 870 physical games across 30 systems."
     html = page_head(
         "Retro Game Consoles I Collect | The Nostalgia Pro",
         desc,
@@ -416,7 +470,7 @@ def build_consoles():
     html += f"""<header>
   <p class="np-kicker">Owned hardware museum</p>
   <h1>The consoles</h1>
-  <p class="np-standfirst">Every console on my shelf: 24 systems I own, what I have for each one, and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> game shelf list as the rest of the site (<a href="/data/shelf-games.json">shelf-games.json</a>).</p>
+  <p class="np-standfirst">The 24 consoles I own, what I have for each one, and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> physical games across 30 systems (<a href="/data/shelf-games.json">shelf list</a>).</p>
 </header>
 <div class="np-legend">
   <span><i style="background:#3fbf6a"></i>Complete in box</span>
@@ -450,7 +504,7 @@ def build_consoles():
 <p class="np-countline" id="shownCount">24 consoles</p>
 <div class="np-grid consoles" id="grid"><p class="np-note">Loading <b data-count="games">870</b> games across the consoles I own.</p></div>
 <p class="np-empty" id="empty" hidden>No owned consoles in that generation.</p>
-<p class="np-note">Launch dates are North American where there was one. Photos I haven't taken yet use a stand-in (<a href="credits.html">image credits</a>). Game Boy, PSP, Sega Master System, Intellivision, Game &amp; Watch, and Arcade1Up copies stay on the shelf, but that hardware is not in this owned-console list.</p>
+<p class="np-note">Launch dates are North American where there was one. Every photo is a real copy from my shelves. Game Boy, PSP, Sega Master System, Intellivision, Game &amp; Watch, and Arcade1Up copies stay on the shelf, but that hardware is not in this owned-console list.</p>
 {FOOT}</div>
 <script src="/js/consoles-museum.js?v={V}"></script>
 {TAIL_JS}"""
@@ -469,7 +523,7 @@ def build_consoles():
 def build_stats():
     html = page_head(
         "The Nostalgia Pro | The numbers",
-        "The collection by the numbers. Games per console, complete vs loose, generation breakdown, and review scores.",
+        "The collection by the numbers. Games per system, complete vs loose, generation breakdown, and review scores.",
         "https://thenostalgiapro.com/stats.html",
     )
     html = html.replace(
@@ -491,12 +545,12 @@ def build_stats():
 </header>
 
 <section class="np-chart">
-  <h2>Games by console</h2>
+  <h2>Games by system</h2>
   <div id="bySys"></div>
 </section>
 
 <section class="np-chart">
-  <h2>Complete vs. loose by console</h2>
+  <h2>Complete vs. loose by system</h2>
   <div class="np-legend">
     <span><i style="background:#3fbf6a"></i>Complete in box</span>
     <span><i style="background:#c9c34a"></i>Missing a piece</span>
@@ -607,7 +661,7 @@ def build_media(page, title, heading, kicker, standfirst, kind, wiki, music=Fals
 <p class="np-empty" id="empty" hidden>Nothing matches that.</p>
 <div class="np-lightbox" id="lightbox" role="dialog" aria-label="Cover">
   {"<div class='sides' hidden><button type='button' data-side='front' aria-pressed='true'>Front</button><button type='button' data-side='back' aria-pressed='false'>Back</button></div>" if music else ""}
-  <img alt="">
+  <img alt="" hidden>
 </div>
 <p class="np-note">Covers I haven't photographed yet are stand-ins (<a href="credits.html">image credits</a>).</p>
 {FOOT}</div>

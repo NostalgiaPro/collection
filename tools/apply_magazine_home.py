@@ -123,7 +123,7 @@ STUBS = r'''
       <button type="button" id="saveBtn">Save to site</button>
       <button type="button" class="ghost" id="undoBtn">Undo</button>
     </div>
-    <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""><p>Click anywhere to close</p></div>
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt="" hidden><p>Click anywhere to close</p></div>
     <span data-media="film">245</span>
   </div>
 '''
@@ -160,9 +160,9 @@ def main():
 
     src = src.replace(
         'All gaming news <span aria-hidden="true">&#8599;</span>',
-        "All Headlines -&gt;",
+        "All gaming news -&gt;",
     )
-    src = src.replace("All gaming news", "All Headlines -&gt;")
+    src = src.replace("All Headlines -&gt;", "All gaming news -&gt;")
 
     if 'src="/js/magazine-home.js"' not in src:
         src = src.replace(

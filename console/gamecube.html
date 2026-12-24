@@ -181,7 +181,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/css/console-hub.css">
+<link rel="stylesheet" href="/css/console-hub.css?v=258">
 <link rel="stylesheet" href="/css/challenge-card.css">
 </head>
 <body style="--c:#6f68c9">
@@ -192,7 +192,7 @@
 <header>
   
   <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
-<div class="hub-banner"><img src="/images/thumbs/nintendo-gamecube-console.webp" alt="GameCube hardware" width="360" decoding="async" fetchpriority="high"><div><h1>GameCube</h1><p class="standfirst">47 games on the shelf · launched 2001 · 2000s hardware.</p><div class="hub-stats"><span><b>47</b> owned</span><span><b>46</b> complete</span><span><b>1</b> loose</span><span><b>0</b> sealed</span><span><b>2001</b> era / year</span></div><p class="standfirst"><a class="hub-best" href="/best/gamecube-games.html">GameCube best games</a></p><button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button></div></div>
+<div class="hub-banner"><img src="/images/nintendo-gamecube-console.webp" alt="GameCube hardware" width="360" decoding="async" fetchpriority="high"><div><h1>GameCube</h1><p class="standfirst">47 games on the shelf · launched 2001 · 2000s hardware.</p><div class="hub-stats"><span><b>47</b> owned</span><span><b>46</b> complete</span><span><b>1</b> loose</span><span><b>0</b> sealed</span><span><b>2001</b> era / year</span></div><p class="standfirst"><a class="hub-best" href="/best/gamecube-games.html">GameCube best games</a></p><button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button></div></div>
 </header>
 <section class="hub-strip"><h2>Best Games on This System</h2><p class="why"><a href="/best/gamecube-games.html">See the full ranking</a></p><div class="hub-rail"><a href="/game/metroid-prime-gamecube.html"><img src="/images/thumbs/metroid-prime-gamecube.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Metroid Prime</b><em>#1</em></a><a href="/game/star-fox-adventures-gamecube.html"><img src="/images/thumbs/star-fox-adventures-gamecube.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Star Fox Adventures</b><em>#2</em></a><a href="/game/mario-kart-double-dash-gamecube.html"><img src="/images/thumbs/mario-kart-double-dash-gamecube.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Mario Kart: Double Dash</b><em>#3</em></a><a href="/game/metal-gear-solid-the-twin-snakes-gamecube.html"><img src="/images/thumbs/metal-gear-solid-the-twin-snakes-gamecube.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Metal Gear Solid: The Twin Snakes</b><em>#4</em></a><a href="/game/super-smash-bros-melee-gamecube.html"><img src="/images/thumbs/super-smash-bros-melee-gamecube.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Super Smash Bros. Melee</b><em>#5</em></a></div></section>
 <section class="hub-strip"><h2>RC's Reviews on This System</h2><div class="hub-rail"><a href="/reviews/no-47-mario-kart-double-dash.html"><img src="/images/thumbs/mario-kart-double-dash-gamecube.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Mario Kart: Double Dash!!</b><em>No. 47 · 4.0/5</em></a><a href="/reviews/no-32-star-fox-adventures.html"><img src="/images/thumbs/star-fox-adventures-gamecube.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Star Fox Adventures</b><em>No. 32 · 4.5/5</em></a><a href="/reviews/no-14-mvp-baseball-2005.html"><img src="/images/thumbs/mvp-baseball-2005-gamecube.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>MVP Baseball 2005</b><em>No. 14 · 5.0/5</em></a><a href="/reviews/no-13-metroid-prime.html"><img src="/images/thumbs/metroid-prime-gamecube.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Metroid Prime</b><em>No. 13 · 4.5/5</em></a></div></section>
@@ -261,7 +261,7 @@
 </footer>
 
 </div>
-<script src="/js/console-hub.js?v=255"></script>
+<script src="/js/console-hub.js?v=256"></script>
 <script src="/js/challenge-card.js"></script>
 <script>document.getElementById('hubChallenge')&&document.getElementById('hubChallenge').addEventListener('click',function(){if(!window.npChallenge)return;var cards=[].slice.call(document.querySelectorAll('.hub-strip .hub-rail a')).slice(0,5).map(function(a,i){var img=a.querySelector('img');return {rank:i+1,title:(a.querySelector('b')||{}).textContent||'',cover:img?img.getAttribute('src'):'',href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});var pool=[].slice.call(document.querySelectorAll('#hubGrid a')).map(function(a){var img=a.querySelector('.im');var bg=img?img.style.backgroundImage:'';var cover=(bg.match(/url\(['\"]?(.*?)['\"]?\)/)||[])[1]||'';return {title:a.getAttribute('data-title'),cover:cover,href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});window.npChallenge.open({kind:'console',title:'Best GameCube Games',shareText:'The Nostalgia Pro\'s Top 5 GameCube Games — thenostalgiapro.com/console/gamecube.html',picks:cards,pool:pool,count:Math.min(5,cards.length||5)});});</script>
 <script>

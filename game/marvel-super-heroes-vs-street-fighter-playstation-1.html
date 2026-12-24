@@ -147,6 +147,7 @@
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
+  .lightbox.on img{display:block!important}
   footer{margin:56px 0 0;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
   footer a{color:#d5d8e2}
   .photo{height:auto}
@@ -279,7 +280,7 @@ Loudest, fastest, most ridiculous fun you can have with a fighting game.</blockq
   <li><a href="/console/playstation-1.html"><em>All</em>63 PlayStation 1 games on the shelf</a></li>
 </ul>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt="" hidden></div>
 <script src="/js/challenge-card.js"></script>
 <script>document.getElementById('gmChallenge')&&document.getElementById('gmChallenge').addEventListener('click',function(){if(!window.npChallenge)return;window.npChallenge.open({kind:'console',title:'Best PlayStation 1 Games',shareText:'The Nostalgia Pro — thenostalgiapro.com/game/marvel-super-heroes-vs-street-fighter-playstation-1.html',picks:[{rank:8,title:"Marvel Super Heroes vs. Street Fighter",cover:"/images/marvel-super-heroes-vs-street-fighter-playstation-1.webp",slug:"marvel-super-heroes-vs-street-fighter-playstation-1"}],pool:[{rank:8,title:"Marvel Super Heroes vs. Street Fighter",cover:"/images/marvel-super-heroes-vs-street-fighter-playstation-1.webp",slug:"marvel-super-heroes-vs-street-fighter-playstation-1"}],count:1});});</script>
 

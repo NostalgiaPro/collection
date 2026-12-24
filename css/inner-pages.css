@@ -62,7 +62,10 @@
   background:var(--bg2);
   border:1px solid var(--line);
   border-radius:12px;
+  min-width:0;
+  max-width:100%;
 }
+.np-toolbar > *{min-width:0;max-width:100%}
 .np-toolbar label,.np-barlabel{
   display:block;
   margin:0 0 6px;
@@ -132,12 +135,14 @@
   color:inherit;
   text-decoration:none;
 }
+.np-spot > a{display:block;min-width:0;background:#0a0c11}
 .np-spot img{
   width:100%;
   height:auto;
-  aspect-ratio:16/9;
-  object-fit:cover;
-  object-position:center top;
+  max-height:420px;
+  aspect-ratio:auto;
+  object-fit:contain;
+  object-position:center;
   background:#0a0c11;
   display:block;
 }
@@ -385,6 +390,8 @@
 }
 .np-lightbox.on{display:flex}
 .np-lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:8px}
+.np-lightbox img:not([src]),.np-lightbox img[src=""]{display:none}
+.np-lightbox.on img{display:block!important}
 .np-lightbox .sides{
   position:absolute;top:18px;left:0;right:0;display:flex;justify-content:center;gap:8px;
 }
@@ -396,11 +403,25 @@
 }
 .np-lightbox .sides button[aria-pressed="true"]{border-color:var(--hot);background:var(--hot);color:#12070a}
 
+@media (max-width:719px){
+  .np-spot img{max-height:280px;width:auto;max-width:100%;margin:0 auto}
+  #rivalPills.np-pills{
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    width:100%;
+    max-width:100%;
+    min-width:0;
+    -webkit-overflow-scrolling:touch;
+    padding-bottom:6px;
+    scrollbar-width:thin;
+  }
+  #rivalPills.np-pills button{flex:0 0 auto;white-space:nowrap}
+}
 @media (min-width:720px){
   .np-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
   .np-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-  .np-spot{grid-template-columns:minmax(0,280px) minmax(0,1fr)}
-  .np-spot img{aspect-ratio:3/4;height:100%;object-fit:cover}
+  .np-spot{grid-template-columns:minmax(0,280px) minmax(0,1fr);align-items:center}
+  .np-spot img{aspect-ratio:auto;height:auto;max-height:420px;object-fit:contain}
   .np-chart-row{grid-template-columns:minmax(0,180px) minmax(0,1fr) 48px}
 }
 @media (min-width:1040px){

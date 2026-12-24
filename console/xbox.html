@@ -181,7 +181,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/css/console-hub.css">
+<link rel="stylesheet" href="/css/console-hub.css?v=258">
 <link rel="stylesheet" href="/css/challenge-card.css">
 </head>
 <body style="--c:#8ec63f">
@@ -192,7 +192,7 @@
 <header>
   
   <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
-<div class="hub-banner"><img src="/images/thumbs/xbox-console.webp" alt="Xbox hardware" width="360" decoding="async" fetchpriority="high"><div><h1>Xbox</h1><p class="standfirst">98 games on the shelf · launched 2001 · 2000s hardware.</p><div class="hub-stats"><span><b>98</b> owned</span><span><b>90</b> complete</span><span><b>8</b> loose</span><span><b>0</b> sealed</span><span><b>2001</b> era / year</span></div><p class="standfirst"><a class="hub-best" href="/best/original-xbox-games.html">Xbox best games</a></p><button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button></div></div>
+<div class="hub-banner"><img src="/images/xbox-console.webp" alt="Xbox hardware" width="360" decoding="async" fetchpriority="high"><div><h1>Xbox</h1><p class="standfirst">98 games on the shelf · launched 2001 · 2000s hardware.</p><div class="hub-stats"><span><b>98</b> owned</span><span><b>90</b> complete</span><span><b>8</b> loose</span><span><b>0</b> sealed</span><span><b>2001</b> era / year</span></div><p class="standfirst"><a class="hub-best" href="/best/original-xbox-games.html">Xbox best games</a></p><button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button></div></div>
 </header>
 <section class="hub-strip"><h2>Best Games on This System</h2><p class="why"><a href="/best/original-xbox-games.html">See the full ranking</a></p><div class="hub-rail"><a href="/game/halo-2-xbox.html"><img src="/images/thumbs/halo-2-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Halo 2</b><em>#1</em></a><a href="/game/tom-clancy-s-splinter-cell-pandora-tomorrow-xbox.html"><img src="/images/thumbs/tom-clancy-s-splinter-cell-pandora-tomorrow-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Splinter Cell: Pandora Tomorrow</b><em>#2</em></a><a href="/game/star-wars-knights-of-the-old-republic-xbox.html"><img src="/images/thumbs/star-wars-knights-of-the-old-republic-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Star Wars: Knights of the Old Republic</b><em>#3</em></a><a href="/game/halo-combat-evolved-xbox.html"><img src="/images/thumbs/halo-combat-evolved-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Halo: Combat Evolved</b><em>#4</em></a><a href="/game/doom-3-xbox.html"><img src="/images/thumbs/doom-3-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>DOOM 3</b><em>#5</em></a><a href="/game/advent-rising-xbox.html"><img src="/images/thumbs/advent-rising-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Advent Rising</b><em>#6</em></a></div></section>
 <section class="hub-strip"><h2>RC's Reviews on This System</h2><div class="hub-rail"><a href="/reviews/no-62-halo-2.html"><img src="/images/thumbs/halo-2-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Halo 2</b><em>No. 62 · 5.0/5</em></a><a href="/reviews/no-46-halo-combat-evolved.html"><img src="/images/thumbs/halo-combat-evolved-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Halo: Combat Evolved</b><em>No. 46 · 5.0/5</em></a><a href="/reviews/no-37-x-men-legends.html"><img src="/images/thumbs/x-men-legends-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>X-Men Legends</b><em>No. 37 · 4.5/5</em></a><a href="/reviews/no-28-gun.html"><img src="/images/thumbs/gun-xbox.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Gun</b><em>No. 28 · 4.0/5</em></a></div></section>
@@ -312,7 +312,7 @@
 </footer>
 
 </div>
-<script src="/js/console-hub.js?v=255"></script>
+<script src="/js/console-hub.js?v=256"></script>
 <script src="/js/challenge-card.js"></script>
 <script>document.getElementById('hubChallenge')&&document.getElementById('hubChallenge').addEventListener('click',function(){if(!window.npChallenge)return;var cards=[].slice.call(document.querySelectorAll('.hub-strip .hub-rail a')).slice(0,5).map(function(a,i){var img=a.querySelector('img');return {rank:i+1,title:(a.querySelector('b')||{}).textContent||'',cover:img?img.getAttribute('src'):'',href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});var pool=[].slice.call(document.querySelectorAll('#hubGrid a')).map(function(a){var img=a.querySelector('.im');var bg=img?img.style.backgroundImage:'';var cover=(bg.match(/url\(['\"]?(.*?)['\"]?\)/)||[])[1]||'';return {title:a.getAttribute('data-title'),cover:cover,href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});window.npChallenge.open({kind:'console',title:'Best Xbox Games',shareText:'The Nostalgia Pro\'s Top 5 Xbox Games — thenostalgiapro.com/console/xbox.html',picks:cards,pool:pool,count:Math.min(5,cards.length||5)});});</script>
 <script>

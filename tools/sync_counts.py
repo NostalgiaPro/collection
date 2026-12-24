@@ -36,7 +36,10 @@ def main():
         h = src.index("</head>")
         head, body = src[:h], src[h:]
         head = re.sub(r"(?<![\d,])\d{3,4}\+?(?= (?:physical )?[Gg]ames\b)", str(n), head)
-        head = re.sub(r"(?<![\d,])\d{1,2}(?= (?:consoles|systems)\b)", str(ns), head)
+        # 24 owned consoles and 30 shelf systems are different counts.
+        # Never rewrite "24 consoles" into the system total.
+        head = re.sub(r"(?<![\d,])\d{1,2}(?= systems\b)", str(ns), head)
+        head = re.sub(r"(?<![\d,])\d{1,2}(?= consoles\b)", "24", head)
         body = re.sub(r'(<b id="gamecount">)\d+(</b>)', rf"\g<1>{n}\g<2>", body)
         body = re.sub(r"(<b data-syscount>)\d+(</b>)", rf"\g<1>{ns}\g<2>", body)
         body = re.sub(r'(<[a-z]+ [^>]*data-count="games"[^>]*>)\d+', rf"\g<1>{n}", body)

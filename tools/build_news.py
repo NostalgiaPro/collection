@@ -289,7 +289,7 @@ def render(data):
 <meta property="og:title" content="%s">
 <meta property="og:description" content="%s">
 <meta property="og:url" content="%s/news/">
-<meta property="og:image" content="%s/og-image.png">
+<meta property="og:image" content="%s/og-image.png?v=870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Nostalgia Pro">
@@ -297,7 +297,7 @@ def render(data):
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="%s">
 <meta name="twitter:description" content="%s">
-<meta name="twitter:image" content="%s/og-image.png">
+<meta name="twitter:image" content="%s/og-image.png?v=870">
 <link rel="canonical" href="%s/news/">
 <title>%s</title>
 <link rel="stylesheet" href="/fonts/site.css">
@@ -400,7 +400,7 @@ def home_block(stories):
         "          <p class=\"hp-news-text\">The newest stories from the gaming outlets. Each headline links to the original article.</p>\n"
         "        </div>\n"
         "        <div class=\"hp-news-acts\">\n"
-        "          <a class=\"hp-news-cta\" href=\"/news/\">All Headlines -&gt;</a>\n"
+        "          <a class=\"hp-news-cta\" href=\"/news/\">All gaming news -&gt;</a>\n"
         "        </div>\n"
         "        <ul class=\"hp-news-updates\" aria-label=\"Latest headlines\">\n"
         + "\n".join(rows) + "\n"

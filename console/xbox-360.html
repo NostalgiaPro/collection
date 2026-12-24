@@ -181,7 +181,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/css/console-hub.css">
+<link rel="stylesheet" href="/css/console-hub.css?v=258">
 <link rel="stylesheet" href="/css/challenge-card.css">
 </head>
 <body style="--c:#5fbf3a">
@@ -192,7 +192,7 @@
 <header>
   
   <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
-<div class="hub-banner"><img src="/images/thumbs/xbox-360-console.webp" alt="Xbox 360 hardware" width="360" decoding="async" fetchpriority="high"><div><h1>Xbox 360</h1><p class="standfirst">74 games on the shelf · launched 2005 · 2000s hardware.</p><div class="hub-stats"><span><b>74</b> owned</span><span><b>66</b> complete</span><span><b>8</b> loose</span><span><b>0</b> sealed</span><span><b>2005</b> era / year</span></div><p class="standfirst"><a class="hub-best" href="/best/xbox-360-games.html">Xbox 360 best games</a></p><button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button></div></div>
+<div class="hub-banner"><img src="/images/xbox-360-console.webp" alt="Xbox 360 hardware" width="360" decoding="async" fetchpriority="high"><div><h1>Xbox 360</h1><p class="standfirst">74 games on the shelf · launched 2005 · 2000s hardware.</p><div class="hub-stats"><span><b>74</b> owned</span><span><b>66</b> complete</span><span><b>8</b> loose</span><span><b>0</b> sealed</span><span><b>2005</b> era / year</span></div><p class="standfirst"><a class="hub-best" href="/best/xbox-360-games.html">Xbox 360 best games</a></p><button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button></div></div>
 </header>
 <section class="hub-strip"><h2>Best Games on This System</h2><p class="why"><a href="/best/xbox-360-games.html">See the full ranking</a></p><div class="hub-rail"><a href="/game/halo-reach-limited-edition-xbox-360.html"><img src="/images/thumbs/halo-reach-limited-edition-xbox-360.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Halo Reach</b><em>#1</em></a><a href="/game/halo-3-xbox-360.html"><img src="/images/thumbs/halo-3-xbox-360.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Halo 3</b><em>#2</em></a><a href="/game/batman-arkham-city-xbox-360.html"><img src="/images/thumbs/batman-arkham-city-xbox-360.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Batman Arkham City</b><em>#3</em></a></div></section>
 <section class="hub-strip"><h2>RC's Reviews on This System</h2><div class="hub-rail"><a href="/reviews/no-59-max-payne-3.html"><img src="/images/thumbs/max-payne-3-xbox-360.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Max Payne 3</b><em>No. 59 · 4.5/5</em></a><a href="/reviews/no-55-fable-ii.html"><img src="/images/thumbs/fable-ii-xbox-360.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Fable II</b><em>No. 55 · 3.5/5</em></a><a href="/reviews/no-52-gears-of-war.html"><img src="/images/thumbs/gears-of-war-xbox-360.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Gears of War</b><em>No. 52 · 4.0/5</em></a><a href="/reviews/no-41-halo-reach.html"><img src="/images/thumbs/halo-reach-with-recon-helmet-dlc-xbox-360.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Halo: Reach</b><em>No. 41 · 4.5/5</em></a><a href="/reviews/no-38-x-men-origins-wolverine.html"><img src="/images/thumbs/x-men-origins-wolverine-xbox-360.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>X-Men Origins: Wolverine</b><em>No. 38 · 4.5/5</em></a></div></section>
@@ -288,7 +288,7 @@
 </footer>
 
 </div>
-<script src="/js/console-hub.js?v=255"></script>
+<script src="/js/console-hub.js?v=256"></script>
 <script src="/js/challenge-card.js"></script>
 <script>document.getElementById('hubChallenge')&&document.getElementById('hubChallenge').addEventListener('click',function(){if(!window.npChallenge)return;var cards=[].slice.call(document.querySelectorAll('.hub-strip .hub-rail a')).slice(0,5).map(function(a,i){var img=a.querySelector('img');return {rank:i+1,title:(a.querySelector('b')||{}).textContent||'',cover:img?img.getAttribute('src'):'',href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});var pool=[].slice.call(document.querySelectorAll('#hubGrid a')).map(function(a){var img=a.querySelector('.im');var bg=img?img.style.backgroundImage:'';var cover=(bg.match(/url\(['\"]?(.*?)['\"]?\)/)||[])[1]||'';return {title:a.getAttribute('data-title'),cover:cover,href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});window.npChallenge.open({kind:'console',title:'Best Xbox 360 Games',shareText:'The Nostalgia Pro\'s Top 5 Xbox 360 Games — thenostalgiapro.com/console/xbox-360.html',picks:cards,pool:pool,count:Math.min(5,cards.length||5)});});</script>
 <script>

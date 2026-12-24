@@ -132,6 +132,18 @@ HW_PHOTO = {
     "Sega Dreamcast": "/images/sega-dreamcast-console.webp",
     "Sega Saturn": "/images/sega-saturn-console.webp",
     "Atari 7800+": "/images/atari-7800-console.webp",
+    # No hardware photo on file: use a real photographed copy from that shelf.
+    "Game Boy Color": "/images/legend-of-zelda-oracle-of-seasons-game-boy-color.webp",
+    "Nintendo 3DS": "/images/legend-of-zelda-a-link-between-worlds-nintendo-3ds.webp",
+    "Nintendo Switch": "/images/legend-of-zelda-breath-of-the-wild-nintendo-switch.webp",
+    "Nintendo Switch 2": "/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp",
+    "PC": "/images/battlefield-2-pc.webp",
+    "Game Boy": "/images/tetris-game-boy.webp",
+    "PSP": "/images/metal-gear-solid-peace-walker-limited-edition-psp.webp",
+    "Sega Master System": "/images/ghostbusters-sega-master-system.webp",
+    "Intellivision": "/images/pitfall-intellivision.webp",
+    "Game & Watch": "/images/super-mario-bros-game-watch-game-watch.webp",
+    "Arcade1Up": "/images/arcade1up-teenage-mutant-ninja-turtles-turtles-in-time-arcade-machine-arcade1up.webp",
 }
 HW_YEAR = {
     "NES": 1985, "Famicom": 1983, "SNES": 1991, "Nintendo 64": 1996, "GameCube": 2001,
@@ -273,7 +285,7 @@ def build_page(sysinfo, games, thread, matcher):
                   "1100px", CSS + NAV_CSS + FOOT_CSS,
                   image_alt=f"{card['title']}, one of my {name} games" if card else None).replace("</head>\n", ld_tag + "</head>\n", 1)
     page_head = page_head.replace("</head>",
-        '<link rel="stylesheet" href="/css/console-hub.css">\n'
+        '<link rel="stylesheet" href="/css/console-hub.css?v=258">\n'
         '<link rel="stylesheet" href="/css/challenge-card.css">\n</head>', 1)
     h.append(page_head)
     h.append(f'<body style="--c:{color}">\n' + BODY_JS + f'<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
@@ -282,18 +294,20 @@ def build_page(sysinfo, games, thread, matcher):
     complete = sum(1 for g in games if cond_key(g) == "cib")
     loose = sum(1 for g in games if cond_key(g) in ("loose", "part"))
     sealed = sum(1 for g in games if cond_key(g) == "sealed")
-    photo = sd.thumb_for(HW_PHOTO.get(name)) if HW_PHOTO.get(name) else None
+    photo = HW_PHOTO.get(name)
     year = HW_YEAR.get(name)
     era = ""
     if year:
         era = f"{year} · {(year // 10) * 10}s"
     h.append('<div class="hub-banner">')
     if photo:
-        h.append(f'<img src="{esc(photo)}" alt="{esc(name)} hardware" width="360" decoding="async" fetchpriority="high">')
+        hw_shot = photo.endswith("-console.webp")
+        alt = f"{name} hardware" if hw_shot else f"{name}, a photographed copy from my shelf"
+        h.append(f'<img src="{esc(photo)}" alt="{esc(alt)}" width="360" decoding="async" fetchpriority="high">')
     else:
         h.append('<div></div>')
     h.append(f'<div><h1>{esc(name)}</h1>')
-    h.append(f'<p class="standfirst">{n} games on the shelf'
+    h.append(f'<p class="standfirst">{n} game{"s" if n != 1 else ""} on the shelf'
              + (f" · launched {year}" if year else "")
              + (f" · {era.split(' · ')[-1]} hardware" if era else "") + ".</p>")
     h.append('<div class="hub-stats">'
@@ -379,7 +393,7 @@ def build_page(sysinfo, games, thread, matcher):
     h.append("\n" + elsewhere())
     h.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/consoles.html">All consoles</a> &middot; '
              f'<a href="https://x.com/{cfg.X_HANDLE}" target="_blank" rel="noopener">@{cfg.X_HANDLE} on X</a></p>\n</footer>\n\n</div>\n')
-    h.append('<script src="/js/console-hub.js?v=255"></script>\n')
+    h.append('<script src="/js/console-hub.js?v=256"></script>\n')
     h.append('<script src="/js/challenge-card.js"></script>\n')
     if BEST_SLUG.get(name):
         h.append(

@@ -2,8 +2,7 @@
 (function () {
   "use strict";
 
-  /* Full /images/*-console.webp files are RC's real hardware photos.
-     The matching /images/thumbs/*-console.webp files are stock cutouts. */
+  /* Full /images/*-console.webp files are RC's real hardware photos. */
   var BEST = [
     { href: "/best/nes-games.html", name: "Best NES Games", sys: "NES", img: "/images/nintendo-entertainment-system-console.webp" },
     { href: "/best/snes-games.html", name: "Best SNES Games", sys: "SNES", img: "/images/super-nintendo-console.webp" },
