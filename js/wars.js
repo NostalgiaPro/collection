@@ -106,6 +106,65 @@
     }).then(function () { C.preview(els.canvas, els.preview); });
   }
 
+  function loadLive(cb) {
+    if (window.NPLive) return cb(window.NPLive);
+    var s = document.createElement("script");
+    s.src = "/js/live-api.js?v=261";
+    s.onload = function () { cb(window.NPLive || null); };
+    s.onerror = function () { cb(null); };
+    document.head.appendChild(s);
+  }
+  function paintWarVote(rows) {
+    var host = document.getElementById("warVote");
+    if (!host) {
+      host = document.createElement("div");
+      host.id = "warVote";
+      host.className = "np-vote np-war-vote";
+      var grid = document.getElementById("warGrid");
+      if (grid && grid.parentNode) grid.parentNode.insertBefore(host, grid.nextSibling);
+    }
+    if (!rows || rows.length < 2) { host.innerHTML = ""; return; }
+    loadLive(function (L) {
+      var slugs = rows.map(function (r) { return r.hw.slug; });
+      var id = L ? (slugs.length === 2 ? L.sortedPair(slugs[0], slugs[1]) : L.sortedJoin(slugs)) : slugs.slice().sort().join("__");
+      var picked = L ? L.votedChoice("wars", id) : "";
+      function paint(counts, total, note) {
+        counts = counts || {};
+        host.innerHTML =
+          '<p class="np-vote-kicker">Community vote</p><h2>Vote Your Winner</h2>' +
+          '<div class="np-vote-actions">' + rows.map(function (r) {
+            return '<button type="button" data-choice="' + P.esc(r.hw.slug) + '" aria-pressed="' + (picked === r.hw.slug) + '"' +
+              (picked ? " disabled" : "") + ">" + P.esc(r.hw.short || r.hw.name) + "</button>";
+          }).join("") + "</div>" +
+          '<div class="np-vote-bars">' + rows.map(function (r, i) {
+            var n = L ? L.countFor(counts, r.hw.slug) : (counts[r.hw.slug] || 0);
+            var p = total ? Math.round(n * 1000 / total) / 10 : 0;
+            return '<div class="np-vote-row"><b>' + P.esc(r.hw.short || r.hw.name) + "</b><span>" + p + "%</span>" +
+              '<i class="np-vote-track"><i class="np-vote-fill' + (i ? " alt" : "") + '" style="width:' + p + '%"></i></i></div>';
+          }).join("") + "</div>" +
+          '<p class="np-vote-note">' + P.esc(note || (total ? total + " votes" : "Tap a winner.")) + "</p>";
+      }
+      paint({}, 0, L ? "Loading live votes…" : "Live votes are offline.");
+      if (!L) return;
+      L.votesGet("wars", id).then(function (res) {
+        if (res && res.ok) paint(res.counts, res.total, picked ? "Your vote is in." : "");
+        else paint({}, 0, "Live votes are offline. The matchup still works.");
+      });
+      host.onclick = function (e) {
+        var btn = e.target.closest("button[data-choice]");
+        if (!btn || picked) return;
+        var choice = btn.getAttribute("data-choice");
+        L.votesPost({ type: "wars", id: id, choice: L.choiceKey(choice) }).then(function (res) {
+          if (res && res.ok) {
+            picked = choice;
+            L.markVoted("wars", id, choice);
+            paint(res.counts, res.total, "Vote counted.");
+          } else paint({}, 0, "Could not send that vote.");
+        });
+      };
+    });
+  }
+
   function render() {
     var slugs = currentSlugs();
     var rows = slugs.map(statsFor).filter(Boolean);
@@ -120,6 +179,7 @@
       els.grid.className = "np-war-grid " + (rows.length === 4 ? "four" : rows.length === 3 ? "three" : "two");
       els.grid.innerHTML = rows.map(cardHTML).join("");
     }
+    paintWarVote(rows);
     if (els.pills) {
       els.pills.querySelectorAll("button").forEach(function (b) {
         b.setAttribute("aria-pressed", b.getAttribute("data-war") === state.war ? "true" : "false");

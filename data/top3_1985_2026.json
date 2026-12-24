@@ -1,0 +1,1463 @@
+{
+  "title": "RC's Top 3 Games I Own Per Year, 1985-2026",
+  "source": "RC verified Top 3 games per year, 1985-2026",
+  "order": "picks are ordered #1 to #3 as RC ranked them (left to right on his charts), not alphabetical",
+  "notes": [
+    "1986 has only one pick (Popeye).",
+    "1998: Metal Gear Solid is #1, ahead of The Legend of Zelda: Ocarina of Time (#2)."
+  ],
+  "year_count": 42,
+  "game_count": 124,
+  "years": [
+    {
+      "year": 1985,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Super Mario Bros.",
+          "console": "NES",
+          "year": 1985,
+          "slug": "super-mario-bros-5-screw-nes",
+          "href": "/game/super-mario-bros-5-screw-nes.html",
+          "cover": "/images/super-mario-bros-5-screw-nes.webp",
+          "shelfTitle": "Super Mario Bros."
+        },
+        {
+          "rank": 2,
+          "title": "Excitebike",
+          "console": "NES",
+          "year": 1985,
+          "slug": "excitebike-5-screw-nes",
+          "href": "/game/excitebike-5-screw-nes.html",
+          "cover": "/images/excitebike-5-screw-nes.webp",
+          "shelfTitle": "Excitebike"
+        },
+        {
+          "rank": 3,
+          "title": "Wrecking Crew",
+          "console": "NES",
+          "year": 1985,
+          "slug": "wrecking-crew-nes",
+          "href": "/game/wrecking-crew-nes.html",
+          "cover": "/images/wrecking-crew-nes.webp",
+          "shelfTitle": "Wrecking Crew"
+        }
+      ]
+    },
+    {
+      "year": 1986,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Popeye",
+          "console": "NES",
+          "year": 1986,
+          "slug": "popeye-nes",
+          "href": "/game/popeye-nes.html",
+          "cover": "/images/popeye-nes.webp",
+          "shelfTitle": "Popeye"
+        }
+      ]
+    },
+    {
+      "year": 1987,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Legend of Zelda",
+          "console": "NES",
+          "year": 1987,
+          "slug": "legend-of-zelda-nes",
+          "href": "/game/legend-of-zelda-nes.html",
+          "cover": "/images/legend-of-zelda-nes.webp",
+          "shelfTitle": "Legend of Zelda"
+        },
+        {
+          "rank": 2,
+          "title": "Mike Tyson's Punch-Out!!",
+          "console": "NES",
+          "year": 1987,
+          "slug": "mike-tyson-s-punch-out-nes",
+          "href": "/game/mike-tyson-s-punch-out-nes.html",
+          "cover": "/images/mike-tyson-s-punch-out-nes.webp",
+          "shelfTitle": "Mike Tyson's Punch-Out!!"
+        },
+        {
+          "rank": 3,
+          "title": "Track & Field",
+          "console": "NES",
+          "year": 1987,
+          "slug": "track-field-nes",
+          "href": "/game/track-field-nes.html",
+          "cover": "/images/track-field-nes.webp",
+          "shelfTitle": "Track & Field"
+        }
+      ]
+    },
+    {
+      "year": 1988,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Contra",
+          "console": "NES",
+          "year": 1988,
+          "slug": "contra-nes",
+          "href": "/game/contra-nes.html",
+          "cover": "/images/contra-nes.webp",
+          "shelfTitle": "Contra"
+        },
+        {
+          "rank": 2,
+          "title": "Super Mario Bros. 2",
+          "console": "NES",
+          "year": 1988,
+          "slug": "super-mario-bros-2-nes",
+          "href": "/game/super-mario-bros-2-nes.html",
+          "cover": "/images/super-mario-bros-2-nes.webp",
+          "shelfTitle": "Super Mario Bros. 2"
+        },
+        {
+          "rank": 3,
+          "title": "Adventure Island",
+          "console": "NES",
+          "year": 1988,
+          "slug": "adventure-island-nes",
+          "href": "/game/adventure-island-nes.html",
+          "cover": "/images/adventure-island-nes.webp",
+          "shelfTitle": "Adventure Island"
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Adventures of Lolo",
+          "console": "NES",
+          "year": 1989,
+          "slug": "adventures-of-lolo-nes",
+          "href": "/game/adventures-of-lolo-nes.html",
+          "cover": "/images/adventures-of-lolo-nes.webp",
+          "shelfTitle": "Adventures of Lolo"
+        },
+        {
+          "rank": 2,
+          "title": "Uncanny X-Men",
+          "console": "NES",
+          "year": 1989,
+          "slug": "uncanny-x-men-nes",
+          "href": "/game/uncanny-x-men-nes.html",
+          "cover": "/images/uncanny-x-men-nes.webp",
+          "shelfTitle": "Uncanny X-Men"
+        },
+        {
+          "rank": 3,
+          "title": "RoboCop",
+          "console": "NES",
+          "year": 1989,
+          "slug": "robocop-nes",
+          "href": "/game/robocop-nes.html",
+          "cover": "/images/robocop-nes.webp",
+          "shelfTitle": "RoboCop"
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Super Mario Bros. 3",
+          "console": "NES",
+          "year": 1990,
+          "slug": "super-mario-bros-3-nes",
+          "href": "/game/super-mario-bros-3-nes.html",
+          "cover": "/images/super-mario-bros-3-nes.webp",
+          "shelfTitle": "Super Mario Bros. 3"
+        },
+        {
+          "rank": 2,
+          "title": "Batman: The Video Game",
+          "console": "NES",
+          "year": 1990,
+          "slug": "batman-the-video-game-nes",
+          "href": "/game/batman-the-video-game-nes.html",
+          "cover": "/images/batman-the-video-game-nes.webp",
+          "shelfTitle": "Batman: The Video Game"
+        },
+        {
+          "rank": 3,
+          "title": "River City Ransom",
+          "console": "NES",
+          "year": 1990,
+          "slug": "river-city-ransom-nes",
+          "href": "/game/river-city-ransom-nes.html",
+          "cover": "/images/river-city-ransom-nes.webp",
+          "shelfTitle": "River City Ransom"
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Super Mario World",
+          "console": "SNES",
+          "year": 1991,
+          "slug": "super-mario-world-snes",
+          "href": "/game/super-mario-world-snes.html",
+          "cover": "/images/super-mario-world-snes.webp",
+          "shelfTitle": "Super Mario World"
+        },
+        {
+          "rank": 2,
+          "title": "Streets of Rage",
+          "console": "Sega Genesis",
+          "year": 1991,
+          "slug": "streets-of-rage-sega-genesis",
+          "href": "/game/streets-of-rage-sega-genesis.html",
+          "cover": "/images/streets-of-rage-sega-genesis.webp",
+          "shelfTitle": "Streets of Rage"
+        },
+        {
+          "rank": 3,
+          "title": "Sonic the Hedgehog",
+          "console": "Sega Genesis",
+          "year": 1991,
+          "slug": "sonic-the-hedgehog-sega-genesis",
+          "href": "/game/sonic-the-hedgehog-sega-genesis.html",
+          "cover": "/images/sonic-the-hedgehog-sega-genesis.webp",
+          "shelfTitle": "Sonic the Hedgehog"
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Teenage Mutant Ninja Turtles IV: Turtles In Time",
+          "console": "SNES",
+          "year": 1992,
+          "slug": "teenage-mutant-ninja-turtles-iv-turtles-in-time-snes",
+          "href": "/game/teenage-mutant-ninja-turtles-iv-turtles-in-time-snes.html",
+          "cover": "/images/teenage-mutant-ninja-turtles-iv-turtles-in-time-snes.webp",
+          "shelfTitle": "Teenage Mutant Ninja Turtles IV: Turtles In Time"
+        },
+        {
+          "rank": 2,
+          "title": "Street Fighter II",
+          "console": "SNES",
+          "year": 1992,
+          "slug": "street-fighter-ii-snes",
+          "href": "/game/street-fighter-ii-snes.html",
+          "cover": "/images/street-fighter-ii-snes.webp",
+          "shelfTitle": "Street Fighter II"
+        },
+        {
+          "rank": 3,
+          "title": "Streets of Rage 2",
+          "console": "Sega Genesis",
+          "year": 1992,
+          "slug": "streets-of-rage-2-sega-genesis",
+          "href": "/game/streets-of-rage-2-sega-genesis.html",
+          "cover": "/images/streets-of-rage-2-sega-genesis.webp",
+          "shelfTitle": "Streets of Rage 2"
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Street Fighter II Turbo",
+          "console": "SNES",
+          "year": 1993,
+          "slug": "street-fighter-ii-turbo-snes",
+          "href": "/game/street-fighter-ii-turbo-snes.html",
+          "cover": "/images/street-fighter-ii-turbo-snes.webp",
+          "shelfTitle": "Street Fighter II Turbo"
+        },
+        {
+          "rank": 2,
+          "title": "Batman Returns",
+          "console": "SNES",
+          "year": 1993,
+          "slug": "batman-returns-snes",
+          "href": "/game/batman-returns-snes.html",
+          "cover": "/images/batman-returns-snes.webp",
+          "shelfTitle": "Batman Returns"
+        },
+        {
+          "rank": 3,
+          "title": "RoboCop versus The Terminator",
+          "console": "Sega Genesis",
+          "year": 1993,
+          "slug": "robocop-versus-the-terminator-sega-genesis",
+          "href": "/game/robocop-versus-the-terminator-sega-genesis.html",
+          "cover": "/images/robocop-versus-the-terminator-sega-genesis.webp",
+          "shelfTitle": "RoboCop versus The Terminator"
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Spider-Man & Venom: Maximum Carnage",
+          "console": "SNES",
+          "year": 1994,
+          "slug": "spider-man-venom-maximum-carnage-special-limited-edition-red-cartridge-snes",
+          "href": "/game/spider-man-venom-maximum-carnage-special-limited-edition-red-cartridge-snes.html",
+          "cover": "/images/spider-man-venom-maximum-carnage-special-limited-edition-red-cartridge-snes.webp",
+          "shelfTitle": "Spider-Man & Venom: Maximum Carnage"
+        },
+        {
+          "rank": 2,
+          "title": "Mortal Kombat II",
+          "console": "Sega Genesis",
+          "year": 1994,
+          "slug": "mortal-kombat-ii-sega-genesis",
+          "href": "/game/mortal-kombat-ii-sega-genesis.html",
+          "cover": "/images/mortal-kombat-ii-sega-genesis.webp",
+          "shelfTitle": "Mortal Kombat II"
+        },
+        {
+          "rank": 3,
+          "title": "NBA Jam",
+          "console": "SNES",
+          "year": 1994,
+          "slug": "nba-jam-snes",
+          "href": "/game/nba-jam-snes.html",
+          "cover": "/images/nba-jam-snes.webp",
+          "shelfTitle": "NBA Jam"
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Super Mario World 2: Yoshi's Island",
+          "console": "SNES",
+          "year": 1995,
+          "slug": "super-mario-world-2-yoshi-s-island-snes",
+          "href": "/game/super-mario-world-2-yoshi-s-island-snes.html",
+          "cover": "/images/super-mario-world-2-yoshi-s-island-snes.webp",
+          "shelfTitle": "Super Mario World 2: Yoshi's Island"
+        },
+        {
+          "rank": 2,
+          "title": "Adventures of Batman & Robin",
+          "console": "Sega Genesis",
+          "year": 1995,
+          "slug": "adventures-of-batman-robin-sega-genesis",
+          "href": "/game/adventures-of-batman-robin-sega-genesis.html",
+          "cover": "/images/adventures-of-batman-robin-sega-genesis.webp",
+          "shelfTitle": "Adventures of Batman & Robin"
+        },
+        {
+          "rank": 3,
+          "title": "Virtua Fighter 2",
+          "console": "Sega Saturn",
+          "year": 1995,
+          "slug": "virtua-fighter-2-sega-saturn",
+          "href": "/game/virtua-fighter-2-sega-saturn.html",
+          "cover": "/images/virtua-fighter-2-sega-saturn.webp",
+          "shelfTitle": "Virtua Fighter 2"
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Wave Race 64",
+          "console": "Nintendo 64",
+          "year": 1996,
+          "slug": "wave-race-64-nintendo-64",
+          "href": "/game/wave-race-64-nintendo-64.html",
+          "cover": "/images/wave-race-64-nintendo-64.webp",
+          "shelfTitle": "Wave Race 64"
+        },
+        {
+          "rank": 2,
+          "title": "Pilotwings 64",
+          "console": "Nintendo 64",
+          "year": 1996,
+          "slug": "pilotwings-64-nintendo-64",
+          "href": "/game/pilotwings-64-nintendo-64.html",
+          "cover": "/images/pilotwings-64-nintendo-64.webp",
+          "shelfTitle": "Pilotwings 64"
+        },
+        {
+          "rank": 3,
+          "title": "Super Mario 64",
+          "console": "Nintendo 64",
+          "year": 1996,
+          "slug": "super-mario-64-nintendo-64",
+          "href": "/game/super-mario-64-nintendo-64.html",
+          "cover": "/images/super-mario-64-nintendo-64.webp",
+          "shelfTitle": "Super Mario 64"
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "GoldenEye 007",
+          "console": "Nintendo 64",
+          "year": 1997,
+          "slug": "goldeneye-007-nintendo-64",
+          "href": "/game/goldeneye-007-nintendo-64.html",
+          "cover": "/images/goldeneye-007-nintendo-64.webp",
+          "shelfTitle": "GoldenEye 007"
+        },
+        {
+          "rank": 2,
+          "title": "Star Fox 64",
+          "console": "Nintendo 64",
+          "year": 1997,
+          "slug": "star-fox-64-player-s-choice-nintendo-64",
+          "href": "/game/star-fox-64-player-s-choice-nintendo-64.html",
+          "cover": "/images/star-fox-64-player-s-choice-nintendo-64.webp",
+          "shelfTitle": "Star Fox 64"
+        },
+        {
+          "rank": 3,
+          "title": "Diddy Kong Racing",
+          "console": "Nintendo 64",
+          "year": 1997,
+          "slug": "diddy-kong-racing-nintendo-64",
+          "href": "/game/diddy-kong-racing-nintendo-64.html",
+          "cover": "/images/diddy-kong-racing-nintendo-64.webp",
+          "shelfTitle": "Diddy Kong Racing"
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Metal Gear Solid",
+          "console": "PlayStation 1",
+          "year": 1998,
+          "slug": "metal-gear-solid-greatest-hits-playstation-1",
+          "href": "/game/metal-gear-solid-greatest-hits-playstation-1.html",
+          "cover": "/images/metal-gear-solid-greatest-hits-playstation-1.webp",
+          "shelfTitle": "Metal Gear Solid"
+        },
+        {
+          "rank": 2,
+          "title": "Legend of Zelda: Ocarina of Time",
+          "console": "Nintendo 64",
+          "year": 1998,
+          "slug": "legend-of-zelda-ocarina-of-time-nintendo-64",
+          "href": "/game/legend-of-zelda-ocarina-of-time-nintendo-64.html",
+          "cover": "/images/legend-of-zelda-ocarina-of-time-nintendo-64.webp",
+          "shelfTitle": "Legend of Zelda: Ocarina of Time"
+        },
+        {
+          "rank": 3,
+          "title": "Mega Man Legends",
+          "console": "PlayStation 1",
+          "year": 1998,
+          "slug": "mega-man-legends-playstation-1",
+          "href": "/game/mega-man-legends-playstation-1.html",
+          "cover": "/images/mega-man-legends-playstation-1.webp",
+          "shelfTitle": "Mega Man Legends"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Star Wars Episode I: Racer",
+          "console": "Nintendo 64",
+          "year": 1999,
+          "slug": "star-wars-episode-i-racer-nintendo-64",
+          "href": "/game/star-wars-episode-i-racer-nintendo-64.html",
+          "cover": "/images/star-wars-episode-i-racer-nintendo-64.webp",
+          "shelfTitle": "Star Wars Episode I: Racer"
+        },
+        {
+          "rank": 2,
+          "title": "Syphon Filter",
+          "console": "PlayStation 1",
+          "year": 1999,
+          "slug": "syphon-filter-playstation-1",
+          "href": "/game/syphon-filter-playstation-1.html",
+          "cover": "/images/syphon-filter-playstation-1.webp",
+          "shelfTitle": "Syphon Filter"
+        },
+        {
+          "rank": 3,
+          "title": "Sonic Adventure",
+          "console": "Sega Dreamcast",
+          "year": 1999,
+          "slug": "sonic-adventure-sega-dreamcast",
+          "href": "/game/sonic-adventure-sega-dreamcast.html",
+          "cover": "/images/sonic-adventure-sega-dreamcast.webp",
+          "shelfTitle": "Sonic Adventure"
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Perfect Dark",
+          "console": "Nintendo 64",
+          "year": 2000,
+          "slug": "perfect-dark-nintendo-64",
+          "href": "/game/perfect-dark-nintendo-64.html",
+          "cover": "/images/perfect-dark-nintendo-64.webp",
+          "shelfTitle": "Perfect Dark"
+        },
+        {
+          "rank": 2,
+          "title": "Legend of Zelda: Majora's Mask",
+          "console": "Nintendo 64",
+          "year": 2000,
+          "slug": "legend-of-zelda-majora-s-mask-collector-s-edition-nintendo-64",
+          "href": "/game/legend-of-zelda-majora-s-mask-collector-s-edition-nintendo-64.html",
+          "cover": "/images/legend-of-zelda-majora-s-mask-collector-s-edition-nintendo-64.webp",
+          "shelfTitle": "Legend of Zelda: Majora's Mask"
+        },
+        {
+          "rank": 3,
+          "title": "Crazy Taxi",
+          "console": "Sega Dreamcast",
+          "year": 2000,
+          "slug": "crazy-taxi-sega-dreamcast",
+          "href": "/game/crazy-taxi-sega-dreamcast.html",
+          "cover": "/images/crazy-taxi-sega-dreamcast.webp",
+          "shelfTitle": "Crazy Taxi"
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Halo: Combat Evolved",
+          "console": "Xbox",
+          "year": 2001,
+          "slug": "halo-combat-evolved-xbox",
+          "href": "/game/halo-combat-evolved-xbox.html",
+          "cover": "/images/halo-combat-evolved-xbox.webp",
+          "shelfTitle": "Halo: Combat Evolved"
+        },
+        {
+          "rank": 2,
+          "title": "Metal Gear Solid 2: Sons Of Liberty",
+          "console": "PlayStation 2",
+          "year": 2001,
+          "slug": "metal-gear-solid-2-sons-of-liberty-playstation-2",
+          "href": "/game/metal-gear-solid-2-sons-of-liberty-playstation-2.html",
+          "cover": "/images/metal-gear-solid-2-sons-of-liberty-playstation-2.webp",
+          "shelfTitle": "Metal Gear Solid 2: Sons Of Liberty"
+        },
+        {
+          "rank": 3,
+          "title": "Legend of Zelda: Oracle of Seasons",
+          "console": "Game Boy Color",
+          "year": 2001,
+          "slug": "legend-of-zelda-oracle-of-seasons-game-boy-color",
+          "href": "/game/legend-of-zelda-oracle-of-seasons-game-boy-color.html",
+          "cover": "/images/legend-of-zelda-oracle-of-seasons-game-boy-color.webp",
+          "shelfTitle": "Legend of Zelda: Oracle of Seasons"
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Metroid Prime",
+          "console": "GameCube",
+          "year": 2002,
+          "slug": "metroid-prime-gamecube",
+          "href": "/game/metroid-prime-gamecube.html",
+          "cover": "/images/metroid-prime-gamecube.webp",
+          "shelfTitle": "Metroid Prime"
+        },
+        {
+          "rank": 2,
+          "title": "Star Fox Adventures",
+          "console": "GameCube",
+          "year": 2002,
+          "slug": "star-fox-adventures-gamecube",
+          "href": "/game/star-fox-adventures-gamecube.html",
+          "cover": "/images/star-fox-adventures-gamecube.webp",
+          "shelfTitle": "Star Fox Adventures"
+        },
+        {
+          "rank": 3,
+          "title": "007: NightFire",
+          "console": "Xbox",
+          "year": 2002,
+          "slug": "007-nightfire-xbox",
+          "href": "/game/007-nightfire-xbox.html",
+          "cover": "/images/007-nightfire-xbox.webp",
+          "shelfTitle": "007: NightFire"
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Star Wars: Knights of the Old Republic",
+          "console": "Xbox",
+          "year": 2003,
+          "slug": "star-wars-knights-of-the-old-republic-xbox",
+          "href": "/game/star-wars-knights-of-the-old-republic-xbox.html",
+          "cover": "/images/star-wars-knights-of-the-old-republic-xbox.webp",
+          "shelfTitle": "Star Wars: Knights of the Old Republic"
+        },
+        {
+          "rank": 2,
+          "title": "Mario Kart: Double Dash!!",
+          "console": "GameCube",
+          "year": 2003,
+          "slug": "mario-kart-double-dash-gamecube",
+          "href": "/game/mario-kart-double-dash-gamecube.html",
+          "cover": "/images/mario-kart-double-dash-gamecube.webp",
+          "shelfTitle": "Mario Kart: Double Dash!!"
+        },
+        {
+          "rank": 3,
+          "title": "Tiger Woods PGA Tour 2004",
+          "console": "Xbox",
+          "year": 2003,
+          "slug": "tiger-woods-pga-tour-2004-xbox",
+          "href": "/game/tiger-woods-pga-tour-2004-xbox.html",
+          "cover": "/images/tiger-woods-pga-tour-2004-xbox.webp",
+          "shelfTitle": "Tiger Woods PGA Tour 2004"
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Halo 2",
+          "console": "Xbox",
+          "year": 2004,
+          "slug": "halo-2-xbox",
+          "href": "/game/halo-2-xbox.html",
+          "cover": "/images/halo-2-xbox.webp",
+          "shelfTitle": "Halo 2"
+        },
+        {
+          "rank": 2,
+          "title": "Metal Gear Solid 3: Snake Eater",
+          "console": "PlayStation 2",
+          "year": 2004,
+          "slug": "metal-gear-solid-3-snake-eater-playstation-2",
+          "href": "/game/metal-gear-solid-3-snake-eater-playstation-2.html",
+          "cover": "/images/metal-gear-solid-3-snake-eater-playstation-2.webp",
+          "shelfTitle": "Metal Gear Solid 3: Snake Eater"
+        },
+        {
+          "rank": 3,
+          "title": "X-Men Legends",
+          "console": "Xbox",
+          "year": 2004,
+          "slug": "x-men-legends-xbox",
+          "href": "/game/x-men-legends-xbox.html",
+          "cover": "/images/x-men-legends-xbox.webp",
+          "shelfTitle": "X-Men Legends"
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Batman Begins",
+          "console": "GameCube",
+          "year": 2005,
+          "slug": "batman-begins-gamecube",
+          "href": "/game/batman-begins-gamecube.html",
+          "cover": "/images/batman-begins-gamecube.webp",
+          "shelfTitle": "Batman Begins"
+        },
+        {
+          "rank": 2,
+          "title": "MVP Baseball 2005",
+          "console": "GameCube",
+          "year": 2005,
+          "slug": "mvp-baseball-2005-gamecube",
+          "href": "/game/mvp-baseball-2005-gamecube.html",
+          "cover": "/images/mvp-baseball-2005-gamecube.webp",
+          "shelfTitle": "MVP Baseball 2005"
+        },
+        {
+          "rank": 3,
+          "title": "Gun",
+          "console": "Xbox",
+          "year": 2005,
+          "slug": "gun-xbox",
+          "href": "/game/gun-xbox.html",
+          "cover": "/images/gun-xbox.webp",
+          "shelfTitle": "Gun"
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Marvel: Ultimate Alliance",
+          "console": "Wii",
+          "year": 2006,
+          "slug": "marvel-ultimate-alliance-wii",
+          "href": "/game/marvel-ultimate-alliance-wii.html",
+          "cover": "/images/marvel-ultimate-alliance-wii.webp",
+          "shelfTitle": "Marvel: Ultimate Alliance"
+        },
+        {
+          "rank": 2,
+          "title": "Gears of War",
+          "console": "Xbox 360",
+          "year": 2006,
+          "slug": "gears-of-war-xbox-360",
+          "href": "/game/gears-of-war-xbox-360.html",
+          "cover": "/images/gears-of-war-xbox-360.webp",
+          "shelfTitle": "Gears of War"
+        },
+        {
+          "rank": 3,
+          "title": "Justice League Heroes",
+          "console": "Xbox",
+          "year": 2006,
+          "slug": "justice-league-heroes-xbox",
+          "href": "/game/justice-league-heroes-xbox.html",
+          "cover": "/images/justice-league-heroes-xbox.webp",
+          "shelfTitle": "Justice League Heroes"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Halo 3",
+          "console": "Xbox 360",
+          "year": 2007,
+          "slug": "halo-3-xbox-360",
+          "href": "/game/halo-3-xbox-360.html",
+          "cover": "/images/halo-3-xbox-360.webp",
+          "shelfTitle": "Halo 3"
+        },
+        {
+          "rank": 2,
+          "title": "Crackdown",
+          "console": "Xbox 360",
+          "year": 2007,
+          "slug": "crackdown-xbox-360",
+          "href": "/game/crackdown-xbox-360.html",
+          "cover": "/images/crackdown-xbox-360.webp",
+          "shelfTitle": "Crackdown"
+        },
+        {
+          "rank": 3,
+          "title": "DK: Jungle Climber",
+          "console": "Nintendo DS",
+          "year": 2007,
+          "slug": "dk-jungle-climber-nintendo-ds",
+          "href": "/game/dk-jungle-climber-nintendo-ds.html",
+          "cover": "/images/dk-jungle-climber-nintendo-ds.webp",
+          "shelfTitle": "DK: Jungle Climber"
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Metal Gear Solid 4: Guns of the Patriots",
+          "console": "PlayStation 3",
+          "year": 2008,
+          "slug": "metal-gear-solid-4-guns-of-the-patriots-playstation-3",
+          "href": "/game/metal-gear-solid-4-guns-of-the-patriots-playstation-3.html",
+          "cover": "/images/metal-gear-solid-4-guns-of-the-patriots-playstation-3.webp",
+          "shelfTitle": "Metal Gear Solid 4: Guns of the Patriots"
+        },
+        {
+          "rank": 2,
+          "title": "Gears of War 2",
+          "console": "Xbox 360",
+          "year": 2008,
+          "slug": "gears-of-war-2-limited-edition-xbox-360",
+          "href": "/game/gears-of-war-2-limited-edition-xbox-360.html",
+          "cover": "/images/gears-of-war-2-limited-edition-xbox-360.webp",
+          "shelfTitle": "Gears of War 2"
+        },
+        {
+          "rank": 3,
+          "title": "Battlefield: Bad Company",
+          "console": "Xbox 360",
+          "year": 2008,
+          "slug": "battlefield-bad-company-xbox-360",
+          "href": "/game/battlefield-bad-company-xbox-360.html",
+          "cover": "/images/battlefield-bad-company-xbox-360.webp",
+          "shelfTitle": "Battlefield: Bad Company"
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Batman: Arkham Asylum",
+          "console": "Xbox 360",
+          "year": 2009,
+          "slug": "batman-arkham-asylum-game-of-the-year-edition-xbox-360",
+          "href": "/game/batman-arkham-asylum-game-of-the-year-edition-xbox-360.html",
+          "cover": "/images/batman-arkham-asylum-game-of-the-year-edition-xbox-360.webp",
+          "shelfTitle": "Batman: Arkham Asylum"
+        },
+        {
+          "rank": 2,
+          "title": "Halo 3: ODST",
+          "console": "Xbox 360",
+          "year": 2009,
+          "slug": "halo-3-odst-xbox-360",
+          "href": "/game/halo-3-odst-xbox-360.html",
+          "cover": "/images/halo-3-odst-xbox-360.webp",
+          "shelfTitle": "Halo 3: ODST"
+        },
+        {
+          "rank": 3,
+          "title": "X-Men Origins: Wolverine",
+          "console": "Xbox 360",
+          "year": 2009,
+          "slug": "x-men-origins-wolverine-xbox-360",
+          "href": "/game/x-men-origins-wolverine-xbox-360.html",
+          "cover": "/images/x-men-origins-wolverine-xbox-360.webp",
+          "shelfTitle": "X-Men Origins: Wolverine"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Halo: Reach",
+          "console": "Xbox 360",
+          "year": 2010,
+          "slug": "halo-reach-with-recon-helmet-dlc-xbox-360",
+          "href": "/game/halo-reach-with-recon-helmet-dlc-xbox-360.html",
+          "cover": "/images/halo-reach-with-recon-helmet-dlc-xbox-360.webp",
+          "shelfTitle": "Halo Reach"
+        },
+        {
+          "rank": 2,
+          "title": "Battlefield: Bad Company 2",
+          "console": "Xbox 360",
+          "year": 2010,
+          "slug": "battlefield-bad-company-2-xbox-360",
+          "href": "/game/battlefield-bad-company-2-xbox-360.html",
+          "cover": "/images/battlefield-bad-company-2-xbox-360.webp",
+          "shelfTitle": "Battlefield: Bad Company 2"
+        },
+        {
+          "rank": 3,
+          "title": "Metal Gear Solid: Peace Walker",
+          "console": "PSP",
+          "year": 2010,
+          "slug": "metal-gear-solid-peace-walker-limited-edition-psp",
+          "href": "/game/metal-gear-solid-peace-walker-limited-edition-psp.html",
+          "cover": "/images/metal-gear-solid-peace-walker-limited-edition-psp.webp",
+          "shelfTitle": "Metal Gear Solid: Peace Walker"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Batman: Arkham City",
+          "console": "Xbox 360",
+          "year": 2011,
+          "slug": "batman-arkham-city-xbox-360",
+          "href": "/game/batman-arkham-city-xbox-360.html",
+          "cover": "/images/batman-arkham-city-xbox-360.webp",
+          "shelfTitle": "Batman: Arkham City"
+        },
+        {
+          "rank": 2,
+          "title": "Battlefield 3",
+          "console": "Xbox 360",
+          "year": 2011,
+          "slug": "battlefield-3-limited-edition-xbox-360",
+          "href": "/game/battlefield-3-limited-edition-xbox-360.html",
+          "cover": "/images/battlefield-3-limited-edition-xbox-360.webp",
+          "shelfTitle": "Battlefield 3"
+        },
+        {
+          "rank": 3,
+          "title": "Gears of War 3",
+          "console": "Xbox 360",
+          "year": 2011,
+          "slug": "gears-of-war-3-xbox-360",
+          "href": "/game/gears-of-war-3-xbox-360.html",
+          "cover": "/images/gears-of-war-3-xbox-360.webp",
+          "shelfTitle": "Gears of War 3"
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Max Payne 3",
+          "console": "Xbox 360",
+          "year": 2012,
+          "slug": "max-payne-3-xbox-360",
+          "href": "/game/max-payne-3-xbox-360.html",
+          "cover": "/images/max-payne-3-xbox-360.webp",
+          "shelfTitle": "Max Payne 3"
+        },
+        {
+          "rank": 2,
+          "title": "Spec Ops: The Line",
+          "console": "Xbox 360",
+          "year": 2012,
+          "slug": "spec-ops-the-line-xbox-360",
+          "href": "/game/spec-ops-the-line-xbox-360.html",
+          "cover": "/images/spec-ops-the-line-xbox-360.webp",
+          "shelfTitle": "Spec Ops: The Line"
+        },
+        {
+          "rank": 3,
+          "title": "Halo 4",
+          "console": "Xbox 360",
+          "year": 2012,
+          "slug": "halo-4-xbox-360",
+          "href": "/game/halo-4-xbox-360.html",
+          "cover": "/images/halo-4-xbox-360.webp",
+          "shelfTitle": "Halo 4"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Legend of Zelda: A Link Between Worlds",
+          "console": "Nintendo 3DS",
+          "year": 2013,
+          "slug": "legend-of-zelda-a-link-between-worlds-nintendo-3ds",
+          "href": "/game/legend-of-zelda-a-link-between-worlds-nintendo-3ds.html",
+          "cover": "/images/legend-of-zelda-a-link-between-worlds-nintendo-3ds.webp",
+          "shelfTitle": "Legend of Zelda: A Link Between Worlds"
+        },
+        {
+          "rank": 2,
+          "title": "Deadpool",
+          "console": "Xbox 360",
+          "year": 2013,
+          "slug": "deadpool-xbox-360",
+          "href": "/game/deadpool-xbox-360.html",
+          "cover": "/images/deadpool-xbox-360.webp",
+          "shelfTitle": "Deadpool"
+        },
+        {
+          "rank": 3,
+          "title": "Battlefield 4",
+          "console": "Xbox 360",
+          "year": 2013,
+          "slug": "battlefield-4-china-rising-expansion-pack-xbox-360",
+          "href": "/game/battlefield-4-china-rising-expansion-pack-xbox-360.html",
+          "cover": "/images/battlefield-4-china-rising-expansion-pack-xbox-360.webp",
+          "shelfTitle": "Battlefield 4: China Rising Expansion Pack"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Wolfenstein: The New Order",
+          "console": "Xbox One",
+          "year": 2014,
+          "slug": "wolfenstein-the-new-order-xbox-one",
+          "href": "/game/wolfenstein-the-new-order-xbox-one.html",
+          "cover": "/images/wolfenstein-the-new-order-xbox-one.webp",
+          "shelfTitle": "Wolfenstein: The New Order"
+        },
+        {
+          "rank": 2,
+          "title": "Ultra Street Fighter IV",
+          "console": "PlayStation 3",
+          "year": 2014,
+          "slug": "ultra-street-fighter-iv-playstation-3",
+          "href": "/game/ultra-street-fighter-iv-playstation-3.html",
+          "cover": "/images/ultra-street-fighter-iv-playstation-3.webp",
+          "shelfTitle": "Ultra Street Fighter IV"
+        },
+        {
+          "rank": 3,
+          "title": "Halo: The Master Chief Collection",
+          "console": "Xbox One",
+          "year": 2014,
+          "slug": "halo-the-master-chief-collection-xbox-one",
+          "href": "/game/halo-the-master-chief-collection-xbox-one.html",
+          "cover": "/images/halo-the-master-chief-collection-xbox-one.webp",
+          "shelfTitle": "Halo: The Master Chief Collection"
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Metal Gear Solid V: The Phantom Pain",
+          "console": "PlayStation 4",
+          "year": 2015,
+          "slug": "metal-gear-solid-v-the-phantom-pain-playstation-4",
+          "href": "/game/metal-gear-solid-v-the-phantom-pain-playstation-4.html",
+          "cover": "/images/metal-gear-solid-v-the-phantom-pain-playstation-4.webp",
+          "shelfTitle": "Metal Gear Solid V: The Phantom Pain"
+        },
+        {
+          "rank": 2,
+          "title": "Batman: Arkham Knight",
+          "console": "Xbox One",
+          "year": 2015,
+          "slug": "batman-arkham-knight-xbox-one",
+          "href": "/game/batman-arkham-knight-xbox-one.html",
+          "cover": "/images/batman-arkham-knight-xbox-one.webp",
+          "shelfTitle": "Batman: Arkham Knight"
+        },
+        {
+          "rank": 3,
+          "title": "Nickleodeon Teenage Mutant Ninja Turtles: Master Splinter's Training Pack",
+          "console": "Nintendo 3DS",
+          "year": 2015,
+          "slug": "nickleodeon-teenage-mutant-ninja-turtles-master-splinter-s-training-pack-nintendo-3ds",
+          "href": "/game/nickleodeon-teenage-mutant-ninja-turtles-master-splinter-s-training-pack-nintendo-3ds.html",
+          "cover": "/images/nickleodeon-teenage-mutant-ninja-turtles-master-splinter-s-training-pack-nintendo-3ds.webp",
+          "shelfTitle": "Nickleodeon Teenage Mutant Ninja Turtles: Master Splinter's Training Pack"
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "DOOM",
+          "console": "Xbox One",
+          "year": 2016,
+          "slug": "doom-collector-s-edition-xbox-one",
+          "href": "/game/doom-collector-s-edition-xbox-one.html",
+          "cover": "/images/doom-collector-s-edition-xbox-one.webp",
+          "shelfTitle": "DOOM"
+        },
+        {
+          "rank": 2,
+          "title": "Titanfall 2",
+          "console": "Xbox One",
+          "year": 2016,
+          "slug": "titanfall-2-xbox-one",
+          "href": "/game/titanfall-2-xbox-one.html",
+          "cover": "/images/titanfall-2-xbox-one.webp",
+          "shelfTitle": "Titanfall 2"
+        },
+        {
+          "rank": 3,
+          "title": "Mario Party: Star Rush",
+          "console": "Nintendo 3DS",
+          "year": 2016,
+          "slug": "mario-party-star-rush-nintendo-3ds",
+          "href": "/game/mario-party-star-rush-nintendo-3ds.html",
+          "cover": "/images/mario-party-star-rush-nintendo-3ds.webp",
+          "shelfTitle": "Mario Party: Star Rush"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "South Park: The Fractured but Whole",
+          "console": "Xbox One",
+          "year": 2017,
+          "slug": "south-park-the-fractured-but-whole-xbox-one",
+          "href": "/game/south-park-the-fractured-but-whole-xbox-one.html",
+          "cover": "/images/south-park-the-fractured-but-whole-xbox-one.webp",
+          "shelfTitle": "South Park: The Fractured but Whole"
+        },
+        {
+          "rank": 2,
+          "title": "Wolfenstein II: The New Colossus",
+          "console": "Xbox One",
+          "year": 2017,
+          "slug": "wolfenstein-ii-the-new-colossus-xbox-one",
+          "href": "/game/wolfenstein-ii-the-new-colossus-xbox-one.html",
+          "cover": "/images/wolfenstein-ii-the-new-colossus-xbox-one.webp",
+          "shelfTitle": "Wolfenstein II: The New Colossus"
+        },
+        {
+          "rank": 3,
+          "title": "Super Mario Odyssey",
+          "console": "Nintendo Switch",
+          "year": 2017,
+          "slug": "super-mario-odyssey-nintendo-switch",
+          "href": "/game/super-mario-odyssey-nintendo-switch.html",
+          "cover": "/images/super-mario-odyssey-nintendo-switch.webp",
+          "shelfTitle": "Super Mario Odyssey"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Marvel's Spider-Man",
+          "console": "PlayStation 4",
+          "year": 2018,
+          "slug": "marvel-s-spider-man-game-of-the-year-edition-playstation-4",
+          "href": "/game/marvel-s-spider-man-game-of-the-year-edition-playstation-4.html",
+          "cover": "/images/marvel-s-spider-man-game-of-the-year-edition-playstation-4.webp",
+          "shelfTitle": "Marvel's Spider-Man"
+        },
+        {
+          "rank": 2,
+          "title": "Red Dead Redemption II",
+          "console": "Xbox One",
+          "year": 2018,
+          "slug": "red-dead-redemption-ii-xbox-one",
+          "href": "/game/red-dead-redemption-ii-xbox-one.html",
+          "cover": "/images/red-dead-redemption-ii-xbox-one.webp",
+          "shelfTitle": "Red Dead Redemption II"
+        },
+        {
+          "rank": 3,
+          "title": "God of War",
+          "console": "PlayStation 4",
+          "year": 2018,
+          "slug": "god-of-war-playstation-hits-playstation-4",
+          "href": "/game/god-of-war-playstation-hits-playstation-4.html",
+          "cover": "/images/god-of-war-playstation-hits-playstation-4.webp",
+          "shelfTitle": "God of War"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Tom Clancy's: The Division 2",
+          "console": "Xbox One",
+          "year": 2019,
+          "slug": "tom-clancy-s-the-division-2-xbox-one",
+          "href": "/game/tom-clancy-s-the-division-2-xbox-one.html",
+          "cover": "/images/tom-clancy-s-the-division-2-xbox-one.webp",
+          "shelfTitle": "Tom Clancy's: The Division 2"
+        },
+        {
+          "rank": 2,
+          "title": "Call of Duty: Modern Warfare",
+          "console": "PlayStation 4",
+          "year": 2019,
+          "slug": "call-of-duty-modern-warfare-playstation-4",
+          "href": "/game/call-of-duty-modern-warfare-playstation-4.html",
+          "cover": "/images/call-of-duty-modern-warfare-playstation-4.webp",
+          "shelfTitle": "Call of Duty: Modern Warfare"
+        },
+        {
+          "rank": 3,
+          "title": "Luigi's Mansion 3",
+          "console": "Nintendo Switch",
+          "year": 2019,
+          "slug": "luigi-s-mansion-3-nintendo-switch",
+          "href": "/game/luigi-s-mansion-3-nintendo-switch.html",
+          "cover": "/images/luigi-s-mansion-3-nintendo-switch.webp",
+          "shelfTitle": "Luigi's Mansion 3"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Cyberpunk 2077",
+          "console": "Xbox One",
+          "year": 2020,
+          "slug": "cyberpunk-2077-xbox-one",
+          "href": "/game/cyberpunk-2077-xbox-one.html",
+          "cover": "/images/cyberpunk-2077-xbox-one.webp",
+          "shelfTitle": "Cyberpunk 2077"
+        },
+        {
+          "rank": 2,
+          "title": "DOOM Eternal",
+          "console": "Xbox One",
+          "year": 2020,
+          "slug": "doom-eternal-xbox-one",
+          "href": "/game/doom-eternal-xbox-one.html",
+          "cover": "/images/doom-eternal-xbox-one.webp",
+          "shelfTitle": "DOOM Eternal"
+        },
+        {
+          "rank": 3,
+          "title": "Streets of Rage 4: Anniversary Edition",
+          "console": "PlayStation 4",
+          "year": 2020,
+          "slug": "streets-of-rage-4-anniversary-edition-playstation-4",
+          "href": "/game/streets-of-rage-4-anniversary-edition-playstation-4.html",
+          "cover": "/images/streets-of-rage-4-anniversary-edition-playstation-4.webp",
+          "shelfTitle": "Streets of Rage 4: Anniversary Edition"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Metroid Dread",
+          "console": "Nintendo Switch",
+          "year": 2021,
+          "slug": "metroid-dread-nintendo-switch",
+          "href": "/game/metroid-dread-nintendo-switch.html",
+          "cover": "/images/metroid-dread-nintendo-switch.webp",
+          "shelfTitle": "Metroid Dread"
+        },
+        {
+          "rank": 2,
+          "title": "Sonic Colors Ultimate",
+          "console": "Nintendo Switch",
+          "year": 2021,
+          "slug": "sonic-colors-ultimate-launch-edition-nintendo-switch",
+          "href": "/game/sonic-colors-ultimate-launch-edition-nintendo-switch.html",
+          "cover": "/images/sonic-colors-ultimate-launch-edition-nintendo-switch.webp",
+          "shelfTitle": "Sonic Colors Ultimate"
+        },
+        {
+          "rank": 3,
+          "title": "Cruis'n Blast",
+          "console": "Nintendo Switch",
+          "year": 2021,
+          "slug": "cruis-n-blast-nintendo-switch",
+          "href": "/game/cruis-n-blast-nintendo-switch.html",
+          "cover": "/images/cruis-n-blast-nintendo-switch.webp",
+          "shelfTitle": "Cruis'n Blast"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Sonic Frontiers",
+          "console": "Xbox One",
+          "year": 2022,
+          "slug": "sonic-frontiers-xbox-one",
+          "href": "/game/sonic-frontiers-xbox-one.html",
+          "cover": "/images/sonic-frontiers-xbox-one.webp",
+          "shelfTitle": "Sonic Frontiers"
+        },
+        {
+          "rank": 2,
+          "title": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+          "console": "Xbox One",
+          "year": 2022,
+          "slug": "teenage-mutant-ninja-turtles-the-cowabunga-collection-xbox-one",
+          "href": "/game/teenage-mutant-ninja-turtles-the-cowabunga-collection-xbox-one.html",
+          "cover": "/images/teenage-mutant-ninja-turtles-the-cowabunga-collection-xbox-one.webp",
+          "shelfTitle": "Teenage Mutant Ninja Turtles: The Cowabunga Collection"
+        },
+        {
+          "rank": 3,
+          "title": "Goat Simulator 3",
+          "console": "Xbox Series X/S",
+          "year": 2022,
+          "slug": "goat-simulator-3-xbox-series-x-s",
+          "href": "/game/goat-simulator-3-xbox-series-x-s.html",
+          "cover": "/images/goat-simulator-3-xbox-series-x-s.webp",
+          "shelfTitle": "Goat Simulator 3"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Super Mario Bros. Wonder",
+          "console": "Nintendo Switch",
+          "year": 2023,
+          "slug": "super-mario-bros-wonder-nintendo-switch",
+          "href": "/game/super-mario-bros-wonder-nintendo-switch.html",
+          "cover": "/images/super-mario-bros-wonder-nintendo-switch.webp",
+          "shelfTitle": "Super Mario Bros. Wonder"
+        },
+        {
+          "rank": 2,
+          "title": "Metal Gear Solid: Master Collection Vol. 1",
+          "console": "Xbox Series X/S",
+          "year": 2023,
+          "slug": "metal-gear-solid-master-collection-vol-1-xbox-series-x-s",
+          "href": "/game/metal-gear-solid-master-collection-vol-1-xbox-series-x-s.html",
+          "cover": "/images/metal-gear-solid-master-collection-vol-1-xbox-series-x-s.webp",
+          "shelfTitle": "Metal Gear Solid: Master Collection Vol. 1"
+        },
+        {
+          "rank": 3,
+          "title": "Sonic Superstars",
+          "console": "Xbox One",
+          "year": 2023,
+          "slug": "sonic-superstars-xbox-one",
+          "href": "/game/sonic-superstars-xbox-one.html",
+          "cover": "/images/sonic-superstars-xbox-one.webp",
+          "shelfTitle": "Sonic Superstars"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Epic Mickey: Rebrushed",
+          "console": "Xbox One",
+          "year": 2024,
+          "slug": "epic-mickey-rebrushed-xbox-one",
+          "href": "/game/epic-mickey-rebrushed-xbox-one.html",
+          "cover": "/images/epic-mickey-rebrushed-xbox-one.webp",
+          "shelfTitle": "Epic Mickey: Rebrushed"
+        },
+        {
+          "rank": 2,
+          "title": "Star Wars Outlaws",
+          "console": "Xbox Series X/S",
+          "year": 2024,
+          "slug": "star-wars-outlaws-gold-edition-xbox-series-x-s",
+          "href": "/game/star-wars-outlaws-gold-edition-xbox-series-x-s.html",
+          "cover": "/images/star-wars-outlaws-gold-edition-xbox-series-x-s.webp",
+          "shelfTitle": "Star Wars Outlaws"
+        },
+        {
+          "rank": 3,
+          "title": "Warhammer 40,000: Space Marine 2",
+          "console": "Xbox Series X/S",
+          "year": 2024,
+          "slug": "warhammer-40-000-space-marine-2-xbox-series-x-s",
+          "href": "/game/warhammer-40-000-space-marine-2-xbox-series-x-s.html",
+          "cover": "/images/warhammer-40-000-space-marine-2-xbox-series-x-s.webp",
+          "shelfTitle": "Warhammer 40,000: Space Marine 2"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Metal Gear Solid Delta: Snake Eater",
+          "console": "Xbox Series X/S",
+          "year": 2025,
+          "slug": "metal-gear-solid-delta-snake-eater-tactical-edition-xbox-series-x-s",
+          "href": "/game/metal-gear-solid-delta-snake-eater-tactical-edition-xbox-series-x-s.html",
+          "cover": "/images/metal-gear-solid-delta-snake-eater-tactical-edition-xbox-series-x-s.webp",
+          "shelfTitle": "Metal Gear Solid Delta: Snake Eater"
+        },
+        {
+          "rank": 2,
+          "title": "Doom: The Dark Ages",
+          "console": "Xbox Series X/S",
+          "year": 2025,
+          "slug": "doom-the-dark-ages-xbox-series-x-s",
+          "href": "/game/doom-the-dark-ages-xbox-series-x-s.html",
+          "cover": "/images/doom-the-dark-ages-xbox-series-x-s.webp",
+          "shelfTitle": "Doom: The Dark Ages"
+        },
+        {
+          "rank": 3,
+          "title": "Donkey Kong Bananza",
+          "console": "Nintendo Switch 2",
+          "year": 2025,
+          "slug": "donkey-kong-bananza-nintendo-switch-2",
+          "href": "/game/donkey-kong-bananza-nintendo-switch-2.html",
+          "cover": "/images/donkey-kong-bananza-nintendo-switch-2.webp",
+          "shelfTitle": "Donkey Kong Bananza"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "picks": [
+        {
+          "rank": 1,
+          "title": "Legend of Zelda: Ocarina of Time",
+          "console": "Nintendo Switch 2",
+          "year": 2026,
+          "slug": "legend-of-zelda-ocarina-of-time-nintendo-switch-2",
+          "href": "/game/legend-of-zelda-ocarina-of-time-nintendo-switch-2.html",
+          "cover": "/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp",
+          "shelfTitle": "Legend of Zelda: Ocarina of Time"
+        },
+        {
+          "rank": 2,
+          "title": "LEGO Batman: Legacy of the Dark Knight",
+          "console": "Xbox Series X/S",
+          "year": 2026,
+          "slug": "lego-batman-legacy-of-the-dark-knight-xbox-series-x-s",
+          "href": "/game/lego-batman-legacy-of-the-dark-knight-xbox-series-x-s.html",
+          "cover": "/images/lego-batman-legacy-of-the-dark-knight-xbox-series-x-s.webp",
+          "shelfTitle": "LEGO Batman: Legacy of the Dark Knight"
+        },
+        {
+          "rank": 3,
+          "title": "Gears of War: E-Day",
+          "console": "Xbox Series X/S",
+          "year": 2026,
+          "slug": "gears-of-war-e-day-xbox-series-x-s",
+          "href": "/game/gears-of-war-e-day-xbox-series-x-s.html",
+          "cover": "/images/gears-of-war-e-day-xbox-series-x-s.webp",
+          "shelfTitle": "Gears of War: E-Day"
+        }
+      ]
+    }
+  ]
+}

@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="/css/site-header.css">
 <link rel="stylesheet" href="/css/timeline.css">
 <link rel="stylesheet" href="/css/challenge-card.css">
+<link rel="stylesheet" href="/css/live.css?v=261">
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <script src="/theme.js"></script>
@@ -46,6 +47,19 @@
     <h1>Gaming Timeline</h1>
     <p>RC's hand-ranked Top 3 games per year, in the December 21, 2026 order. 1998 opens on Metal Gear Solid at #1.</p>
   </div>
+
+  <section class="tl-flag" id="tlFlagship" aria-labelledby="tlFlagTitle">
+    <p class="np-vote-kicker">Verified rankings</p>
+    <h2 id="tlFlagTitle">RC's Top 3 Games Per Year (1985–2026)</h2>
+    <p class="tl-flag-lead">Forty-two years, 124 picks, kept in RC's exact #1 to #3 order. Every cover is a real physical copy from the 870-game shelf. 1998 is Metal Gear Solid, then Ocarina of Time, then Mega Man Legends. 2026 is Ocarina of Time on Switch 2, then LEGO Batman, then Gears of War: E-Day.</p>
+    <div class="tl-flag-decades" id="tlFlagDecades" role="tablist" aria-label="Flagship decades"></div>
+    <div class="tl-scrub">
+      <label for="tlScrub" id="tlScrubLabel">Jump to 1998</label>
+      <input id="tlScrub" type="range" min="1985" max="2026" value="1998">
+    </div>
+    <div class="tl-flag-years" id="tlFlagYears" aria-label="Jump years"></div>
+    <div id="tlFlagRows"></div>
+  </section>
 
   <div class="tl-decades" id="tlDecades" role="tablist" aria-label="Decades"></div>
   <div class="tl-years" id="tlYears" aria-label="Years"></div>
@@ -78,8 +92,9 @@
     <p>The Nostalgia Pro. <a href="/time-machine.html">Time Machine</a> · <a href="/best/">Best games</a></p>
   </footer>
 </div>
+<script src="/js/live-api.js?v=261"></script>
 <script src="/js/challenge-card.js"></script>
-<script src="/js/timeline.js"></script>
+<script src="/js/timeline.js?v=261"></script>
 <script>
 if ("serviceWorker" in navigator)
   addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
