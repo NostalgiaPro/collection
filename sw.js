@@ -1,19 +1,19 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v248";
+const CACHE = "nostalgiapro-v249";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
   "/", "/index.html",
   "/consoles.html", "/rankings.html", "/reviews.html", "/timeline.html",
   "/shelf.html", "/stats.html", "/time-machine.html",
-  "/css/site-header.css", "/js/site-header.js",
-  "/css/magazine.css", "/js/magazine-home.js",
+  "/css/site-header.css", "/css/site-header.css?v=249", "/js/site-header.js", "/js/site-header.js?v=249",
+  "/css/magazine.css", "/css/magazine.css?v=249", "/js/magazine-home.js", "/js/magazine-home.js?v=249",
   "/css/timeline.css", "/js/timeline.js",
   "/css/console-hub.css", "/js/console-hub.js",
   "/css/game-magazine.css", "/css/challenge-card.css", "/js/challenge-card.js",
   "/retro.css", "/type.css", "/themes.css", "/eras.css", "/eras.js", "/theme.js",
   "/growth.css", "/growth.js", "/home.css", "/home.js",
-  "/latest-videos.css", "/latest-videos.js",
+  "/latest-videos.css", "/latest-videos.css?v=249", "/latest-videos.js", "/latest-videos.js?v=249",
   "/fonts/site.css",
   "/fonts/Righteous-400-normal-latin.woff2",
   "/fonts/Graduate-400-normal-latin.woff2",
