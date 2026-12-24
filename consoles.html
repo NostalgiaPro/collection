@@ -42,9 +42,9 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=264">
-<link rel="stylesheet" href="/css/inner-pages.css?v=264">
-<link rel="stylesheet" href="/css/collection-browser.css?v=264">
+<link rel="stylesheet" href="/css/site-header.css?v=266">
+<link rel="stylesheet" href="/css/inner-pages.css?v=266">
+<link rel="stylesheet" href="/css/collection-browser.css?v=266">
 <link rel="stylesheet" href="/css/play.css?v=260">
 <script src="/theme.js"></script>
 <style>
@@ -72,7 +72,7 @@
 </head>
 <body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=264"></script>
+<script src="/js/site-header.js?v=266"></script>
 <div class="wrap">
 <header>
   <p class="np-kicker">Owned hardware museum</p>
@@ -129,21 +129,31 @@
 <div class="np-grid consoles" id="grid"><p class="np-note">Loading <b data-count="games">870</b> games across the consoles I own.</p></div>
 <p class="np-empty" id="empty" hidden>No owned consoles in that generation.</p>
 <div class="np-modal" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
-  <div class="np-modal-card">
+  <div class="np-modal-card np-dossier">
     <div class="np-modal-photo">
-      <img id="modalPhoto" alt="">
+      <button type="button" class="np-photo-zoom" id="photoZoom" aria-label="Zoom photo">
+        <img id="modalPhoto" alt="">
+      </button>
+      <p class="np-photo-hint">Click the photo to zoom</p>
     </div>
     <div class="np-modal-copy">
-      <p class="np-kicker">Owned hardware</p>
+      <p class="np-kicker">Owned hardware dossier</p>
       <h2 id="modalTitle"></h2>
       <div id="modalMeta"></div>
-      <div class="np-modal-actions" id="modalActions"></div>
-      <div class="np-modal-actions">
+      <div id="modalRank" class="np-dossier-rank"></div>
+      <div id="modalPieces" class="np-piece-row"></div>
+      <div id="modalRelated" class="np-related"></div>
+      <div class="np-modal-bar">
+        <a id="openGamePage" href="/consoles.html">Open console hub</a>
         <button type="button" class="np-copy-link" id="copyLink">Copy Link</button>
         <button type="button" class="np-modal-close" id="modalClose">Close</button>
       </div>
     </div>
   </div>
+</div>
+<div class="np-lightbox" id="photoLightbox" hidden>
+  <img id="lightboxPhoto" alt="">
+  <p>Click anywhere to close</p>
 </div>
 <p class="np-note">Launch dates are North American where there was one. Every photo is a real copy from my shelves. Game Boy, PSP, Sega Master System, Intellivision, Game &amp; Watch, and Arcade1Up copies stay on the shelf, but that hardware is not in this owned-console list.</p>
 <footer>
@@ -172,7 +182,7 @@
   <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
 </footer>
 </div>
-<script src="/js/consoles-museum.js?v=264"></script>
+<script src="/js/consoles-museum.js?v=266"></script>
 <script src="/js/my-shelf.js?v=262"></script>
 <script>
 if ("serviceWorker" in navigator)

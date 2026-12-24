@@ -42,8 +42,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=264">
-<link rel="stylesheet" href="/css/inner-pages.css?v=264">
+<link rel="stylesheet" href="/css/site-header.css?v=266">
+<link rel="stylesheet" href="/css/inner-pages.css?v=266">
 <link rel="stylesheet" href="/css/live.css?v=261">
 <script src="/theme.js"></script>
 <style>
@@ -72,7 +72,7 @@
 </head>
 <body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=264"></script>
+<script src="/js/site-header.js?v=266"></script>
 <div class="wrap">
 <header>
   <p class="np-kicker">Honest &amp; Unpopular Reviews</p>
@@ -87,7 +87,10 @@
 </header>
 
 <div class="np-spot np-spot-flagship">
-  <a href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html"><img src="/images/reviews/74-retro-fighters-brawler64-pro-controller.webp" alt="Retro Fighters Brawler64 Pro Controller" width="600" height="799" decoding="async" fetchpriority="high"></a>
+  <a class="np-spot-frame" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">
+    <img class="np-spot-blur" src="/images/reviews/74-retro-fighters-brawler64-pro-controller.webp" alt="" aria-hidden="true" width="600" height="799" decoding="async">
+    <img class="np-spot-photo" src="/images/reviews/74-retro-fighters-brawler64-pro-controller.webp" alt="Retro Fighters Brawler64 Pro Controller" width="600" height="799" decoding="async" fetchpriority="high">
+  </a>
   <div class="np-spot-copy">
     <p class="np-kicker">Featured review</p>
     <div class="np-meta"><span class="np-badge">No. 74</span><span class="np-score np-score-hero">4.5 / 5</span><span class="np-plat">Nintendo 64</span></div>
@@ -99,18 +102,18 @@
   </div>
 </div>
 
-<div class="np-toolbar">
-  <div>
+<div class="np-toolbar np-toolbar-compact">
+  <div class="np-tool-search">
     <label for="find">Search</label>
     <input id="find" type="search" placeholder="Search reviews instantly" autocomplete="off" spellcheck="false">
   </div>
   <div>
-    <p class="np-barlabel">System</p>
-    <div class="np-pills" id="sysChips">
-    <button type="button" data-sys="all" aria-pressed="true">All</button><button type="button" data-sys="NES" aria-pressed="false">NES</button><button type="button" data-sys="Nintendo 64" aria-pressed="false">Nintendo 64</button><button type="button" data-sys="SNES" aria-pressed="false">SNES</button><button type="button" data-sys="Xbox Series X/S" aria-pressed="false">Xbox Series X/S</button><button type="button" data-sys="PlayStation 1" aria-pressed="false">PlayStation 1</button><button type="button" data-sys="Xbox 360" aria-pressed="false">Xbox 360</button><button type="button" data-sys="GameCube" aria-pressed="false">GameCube</button><button type="button" data-sys="Xbox" aria-pressed="false">Xbox</button><button type="button" data-sys="Nintendo Switch 2" aria-pressed="false">Nintendo Switch 2</button><button type="button" data-sys="PlayStation 3" aria-pressed="false">PlayStation 3</button><button type="button" data-sys="Game Boy" aria-pressed="false">Game Boy</button><button type="button" data-sys="PlayStation 2" aria-pressed="false">PlayStation 2</button><button type="button" data-sys="Sega Dreamcast" aria-pressed="false">Sega Dreamcast</button><button type="button" data-sys="Sega Genesis" aria-pressed="false">Sega Genesis</button><button type="button" data-sys="Xbox One" aria-pressed="false">Xbox One</button>
-    </div>
+    <label for="sysSelect">System</label>
+    <select id="sysSelect">
+      <option value="all">All systems</option>
+    </select>
   </div>
-  <div>
+  <div class="np-tool-score">
     <p class="np-barlabel">Score</p>
     <div class="np-pills" id="scoreChips">
       <button type="button" data-score="all" aria-pressed="true">All</button>
@@ -124,9 +127,8 @@
     <label for="sortReviews">Sort</label>
     <select id="sortReviews">
       <option value="new">Newest</option>
-      <option value="high">Highest rated</option>
-      <option value="low">Lowest Score</option>
-      <option value="az">A–Z</option>
+      <option value="high">Highest Rated</option>
+      <option value="az">A-Z</option>
     </select>
   </div>
 </div>
@@ -807,7 +809,7 @@
   <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
 </footer>
 </div>
-<script src="/js/reviews-hub.js?v=264"></script>
+<script src="/js/reviews-hub.js?v=266"></script>
 <script src="/js/live-api.js?v=261"></script>
 <script src="/js/live-votes.js?v=261"></script>
 <script>
