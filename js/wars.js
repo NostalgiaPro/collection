@@ -15,6 +15,7 @@
     canvas: document.getElementById("xCard"),
     preview: document.getElementById("xPreview"),
     download: document.getElementById("downloadCard"),
+    shareX: document.getElementById("shareCardX"),
     title: document.getElementById("warTitle"),
     blurb: document.getElementById("warBlurb")
   };
@@ -31,9 +32,9 @@
 
   function hwImg(hw) {
     if (hw.photo) {
-      return '<img class="hw" src="' + P.esc(hw.photo) + '" alt="' + P.esc(hw.name) + '" width="360" height="270" loading="lazy" decoding="async">';
+      return '<img class="hw np-focus-' + P.esc(hw.slug) + '" src="' + P.esc(hw.photo) + '" alt="' + P.esc(hw.name) + '" width="753" height="1000" loading="lazy" decoding="async">';
     }
-    return '<div class="np-ph-box">' + P.esc(hw.name) + "</div>";
+    return '<div class="np-hw-missing">' + P.esc(hw.name) + "</div>";
   }
 
   function gemHTML(g) {
@@ -81,9 +82,16 @@
   function paintCard(rows) {
     if (!C || !els.canvas) return Promise.resolve();
     var title = els.title ? els.title.textContent : "Console Wars";
+    var ranked = rows.slice().sort(function (a, b) {
+      return b.games - a.games || b.cibPct - a.cibPct;
+    });
+    var winner = ranked.length > 1
+      ? ranked[0].hw.short + " leads on shelf count (" + ranked[0].games + " games, " + ranked[0].cibPct + "% CIB)"
+      : "";
     return C.drawWars(els.canvas, {
       title: title,
       kicker: "RC's real collection · 870 games · 24 owned consoles",
+      winner: winner,
       sides: rows.map(function (r) {
         return {
           name: r.hw.short,
@@ -149,6 +157,11 @@
     if (els.download) {
       els.download.addEventListener("click", function () {
         C.download(els.canvas, "nostalgia-pro-console-wars.png");
+      });
+    }
+    if (els.shareX) {
+      els.shareX.addEventListener("click", function () {
+        C.shareX((els.title ? els.title.textContent : "Console Wars") + " · thenostalgiapro.com/wars.html");
       });
     }
   }

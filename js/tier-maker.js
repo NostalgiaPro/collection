@@ -18,6 +18,7 @@
   var canvas = document.getElementById("tierCard");
   var preview = document.getElementById("tierPreview");
   var download = document.getElementById("downloadTiers");
+  var shareX = document.getElementById("shareTiersX");
   var reset = document.getElementById("resetTiers");
 
   function official(hw) { return hw.tier || "U"; }
@@ -48,7 +49,8 @@
       return {
         tier: t,
         color: COLORS[t],
-        names: P.OWNED.filter(function (hw) { return picks[hw.slug] === t; }).map(function (hw) { return hw.short; })
+        names: P.OWNED.filter(function (hw) { return picks[hw.slug] === t; }).map(function (hw) { return hw.short; }),
+        rc: P.OWNED.filter(function (hw) { return official(hw) === t; }).map(function (hw) { return hw.short; })
       };
     });
     return C.drawTiers(canvas, {
@@ -130,6 +132,11 @@
   if (download) {
     download.addEventListener("click", function () {
       C.download(canvas, "nostalgia-pro-console-tiers.png");
+    });
+  }
+  if (shareX) {
+    shareX.addEventListener("click", function () {
+      C.shareX("My console tiers vs RC · " + matchCount() + "/24 match · thenostalgiapro.com/rankings.html#challenge-tiers");
     });
   }
 

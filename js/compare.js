@@ -18,7 +18,8 @@
     random: document.getElementById("randomMatch"),
     canvas: document.getElementById("xCard"),
     preview: document.getElementById("xPreview"),
-    download: document.getElementById("downloadCard")
+    download: document.getElementById("downloadCard"),
+    shareX: document.getElementById("shareCardX")
   };
 
   function game(slug) {
@@ -141,6 +142,12 @@
     if (els.download) {
       els.download.addEventListener("click", function () {
         C.download(els.canvas, "nostalgia-pro-game-compare.png");
+      });
+    }
+    if (els.shareX) {
+      els.shareX.addEventListener("click", function () {
+        var a = game(state.a), b = game(state.b);
+        C.shareX((a ? a.t : "Game A") + " vs. " + (b ? b.t : "Game B") + " · thenostalgiapro.com/compare.html");
       });
     }
     render();

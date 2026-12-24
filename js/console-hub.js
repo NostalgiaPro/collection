@@ -1,6 +1,9 @@
 /* Console hub filters: All / Complete / Loose / Sealed / Reviewed / Ranked. */
 (function () {
   "use strict";
+  var slug = (location.pathname.split("/").pop() || "").replace(/\.html$/i, "");
+  var banner = document.querySelector(".hub-banner");
+  if (banner && slug) banner.classList.add("np-focus-" + slug);
   var grid = document.getElementById("hubGrid");
   if (!grid) return;
   var pills = document.getElementById("hubPills");

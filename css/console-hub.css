@@ -4,7 +4,7 @@
 }
 .hub-banner > div:empty{display:none}
 .hub-banner:not(:has(img)){grid-template-columns:1fr}
-.hub-banner img{width:100%;height:auto;display:block;object-fit:contain;max-height:220px;background:#0d1018;border-radius:8px}
+.hub-banner img{width:100%;height:100%;display:block;object-fit:cover;object-position:var(--np-focus, 50% 52%);max-height:none;min-height:180px}
 .hub-banner h1{margin:0;color:var(--c,var(--hot))}
 .hub-banner a.hub-best{
   display:inline-flex;align-items:center;min-height:36px;margin:12px 0 0;padding:0 12px;
@@ -46,7 +46,7 @@
 .hub-grid span{display:block;margin-top:6px;font-size:14px;line-height:1.3}
 .hub-grid a[hidden]{display:none}
 @media (max-width:640px){
-  .hub-banner{grid-template-columns:1fr;justify-items:center;text-align:center}
-  .hub-banner img{max-height:200px;width:auto;max-width:100%;margin:0 auto}
+  .hub-banner{grid-template-columns:1fr}
+  .hub-banner img{max-height:none;min-height:0;aspect-ratio:16/10;width:100%}
   .hub-stats,.hub-banner .hub-best{justify-content:center}
 }

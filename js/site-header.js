@@ -1,4 +1,4 @@
-/* Unified sticky header, Content Router search, and Random Game.
+/* Unified sticky header, live visual search, and Random Game.
    Root path is taken from this script's URL so nested pages work on
    GitHub Pages and on a local HTTP server. theme.js and eras.js stay
    synchronous and are not loaded from here. */
@@ -10,6 +10,16 @@
   var INDEX = null;
   var SHELF = null;
   var ROOT = detectRoot();
+  var HIT = [];
+  var HIT_AT = -1;
+  var OWNED_SYS = {
+    "NES": 1, "Famicom": 1, "SNES": 1, "Nintendo 64": 1, "GameCube": 1,
+    "Game Boy Color": 1, "Nintendo DS": 1, "Nintendo 3DS": 1, "Wii": 1,
+    "Nintendo Switch": 1, "Nintendo Switch 2": 1, "PlayStation 1": 1,
+    "PlayStation 2": 1, "PlayStation 3": 1, "PlayStation 4": 1, "Xbox": 1,
+    "Xbox 360": 1, "Xbox One": 1, "Xbox Series X/S": 1, "Xbox Series X|S": 1,
+    "Sega Genesis": 1, "Sega Dreamcast": 1, "Sega Saturn": 1, "Atari 7800+": 1, "PC": 1
+  };
 
   function detectRoot() {
     try {
@@ -49,6 +59,15 @@
     return (el || document).querySelector(sel);
   }
 
+  function injectCSS() {
+    if (document.getElementById("npFlagshipCSS")) return;
+    var link = document.createElement("link");
+    link.id = "npFlagshipCSS";
+    link.rel = "stylesheet";
+    link.href = href("css/flagship.css?v=260");
+    document.head.appendChild(link);
+  }
+
   function loadJSON(url, key) {
     try {
       var cached = sessionStorage.getItem(key);
@@ -67,7 +86,7 @@
 
   function loadIndex() {
     if (INDEX) return Promise.resolve(INDEX);
-    return loadJSON(href("data/search-index.json"), "np-search-index-v1").then(function (d) {
+    return loadJSON(href("data/search-index.json"), "np-search-index-v3").then(function (d) {
       INDEX = d;
       return d;
     });
@@ -113,7 +132,10 @@
           "</nav>" +
           '<div class="np-actions">' +
             '<div class="np-search-desk">' +
-              '<input id="npSearchDesk" type="search" placeholder="Search  /" autocomplete="off" spellcheck="false" aria-label="Search the site">' +
+              '<input id="npSearchDesk" type="search" placeholder="Search  /" autocomplete="off" spellcheck="false" aria-label="Search the site" aria-autocomplete="list" aria-controls="npSearchPanel" aria-expanded="false">' +
+              '<div class="np-search-drop" id="npSearchDrop" hidden>' +
+                '<div class="np-results" id="npResultsDesk" role="listbox"></div>' +
+              "</div>" +
             "</div>" +
             '<button type="button" class="np-search-launch" aria-label="Search">Search</button>' +
             '<button type="button" class="np-random" aria-label="Random Game">' +
@@ -122,15 +144,15 @@
             '<button type="button" class="np-burger" aria-expanded="false" aria-controls="npDrawer" aria-label="Menu">Menu</button>' +
           "</div>" +
         "</div>" +
-        '<div class="np-search-panel" id="npSearchPanel">' +
-          '<div class="np-search-panel-inner"><div class="np-results" id="npResultsDesk"></div></div>' +
+        '<div class="np-search-panel" id="npSearchPanel" hidden>' +
+          '<div class="np-search-panel-inner"><div class="np-results" id="npResultsPanel"></div></div>' +
         "</div>" +
         '<div class="np-search-overlay" id="npSearchOverlay">' +
           '<div class="np-search-overlay-top">' +
-            '<input id="npSearchMobile" type="search" placeholder="Search games, reviews, media" autocomplete="off" spellcheck="false" aria-label="Search the site">' +
+            '<input id="npSearchMobile" type="search" placeholder="Search games, consoles, reviews, arcade" autocomplete="off" spellcheck="false" aria-label="Search the site">' +
             '<button type="button" class="np-search-close np-iconbtn" aria-label="Close search">Close</button>' +
           "</div>" +
-          '<div class="np-results" id="npResultsMobile"></div>' +
+          '<div class="np-results" id="npResultsMobile" role="listbox"></div>' +
         "</div>" +
         '<div class="np-drawer" id="npDrawer">' +
           "<h2>Games</h2>" +
@@ -184,6 +206,7 @@
 
   function mount() {
     if (document.getElementById("npSiteHead")) return;
+    injectCSS();
     document.body.classList.add("np-has-head");
     document.body.insertAdjacentHTML("afterbegin", headerHTML());
     bind();
@@ -237,6 +260,8 @@
     desk.addEventListener("focus", function () { openSearch(desk.value, true); });
     desk.addEventListener("input", function () { syncFields(desk.value); runSearch(desk.value); });
     mobile.addEventListener("input", function () { syncFields(mobile.value); runSearch(mobile.value); });
+    desk.addEventListener("keydown", onSearchKey);
+    mobile.addEventListener("keydown", onSearchKey);
     document.addEventListener("focusin", function (e) {
       if (e.target && e.target.id === "npHeroSearch" && e.target.value.trim()) runSearch(e.target.value);
     });
@@ -245,6 +270,9 @@
         syncFields(e.target.value);
         runSearch(e.target.value);
       }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.target && e.target.id === "npHeroSearch") onSearchKey(e);
     });
 
     head.querySelectorAll(".np-drop > button").forEach(function (btn) {
@@ -262,9 +290,14 @@
 
     document.addEventListener("click", function (e) {
       var heroWrap = document.querySelector(".np-hero-search");
+      var deskWrap = document.querySelector(".np-search-desk");
       if (!head.contains(e.target)) {
         closeDrops();
         if (window.matchMedia("(min-width:900px)").matches) closeSearch(true);
+      }
+      if (deskWrap && !deskWrap.contains(e.target) && window.matchMedia("(min-width:900px)").matches) {
+        var dropEl = document.getElementById("npSearchDrop");
+        if (dropEl && !desk.value) dropEl.hidden = true;
       }
       if (heroWrap && !heroWrap.contains(e.target) && !head.contains(e.target)) {
         hideHeroResults();
@@ -339,6 +372,7 @@
     head.classList.add("is-searching");
     var desk = $("#npSearchDesk");
     var mobile = $("#npSearchMobile");
+    if (desk) desk.setAttribute("aria-expanded", "true");
     if (prefill != null && prefill !== "") {
       syncFields(prefill);
     }
@@ -348,55 +382,70 @@
     var q = field.value.trim();
     if (q) runSearch(q);
     else if (!keepIfEmpty) {
-      $("#npResultsDesk").innerHTML = "";
-      $("#npResultsMobile").innerHTML = "";
+      setResults('<p class="np-empty">Type a game, console, review, or arcade cabinet.</p>');
+    } else {
+      showDrop(true);
     }
   }
 
   function closeSearch(soft) {
     var head = headEl();
     if (!head) return;
-    if (soft && !$("#npSearchDesk").value) head.classList.remove("is-searching");
+    var desk = $("#npSearchDesk");
+    if (soft && desk && !desk.value) head.classList.remove("is-searching");
     else if (!soft) head.classList.remove("is-searching");
+    if (desk) desk.setAttribute("aria-expanded", head.classList.contains("is-searching") ? "true" : "false");
+    showDrop(false);
+    HIT = [];
+    HIT_AT = -1;
+  }
+
+  function showDrop(on) {
+    var dropEl = document.getElementById("npSearchDrop");
+    if (dropEl) dropEl.hidden = !on;
+  }
+
+  function setResults(html) {
+    var deskBox = $("#npResultsDesk");
+    var panelBox = $("#npResultsPanel");
+    var mobBox = $("#npResultsMobile");
+    var hero = heroBox();
+    if (deskBox) deskBox.innerHTML = html;
+    if (panelBox) panelBox.innerHTML = html;
+    if (mobBox) mobBox.innerHTML = html;
+    if (hero) {
+      hero.innerHTML = html;
+      hero.hidden = false;
+    }
+    bindHits(deskBox);
+    bindHits(panelBox);
+    bindHits(mobBox);
+    if (hero) bindHits(hero);
+    collectHits();
+    showDrop(true);
   }
 
   function runSearch(raw) {
     var q = fold(raw);
-    var deskBox = $("#npResultsDesk");
-    var mobBox = $("#npResultsMobile");
     var hero = heroBox();
     if (!q) {
-      deskBox.innerHTML = "";
-      mobBox.innerHTML = "";
+      setResults("");
       if (hero) {
         hero.innerHTML = "";
         hero.hidden = true;
       }
+      showDrop(false);
       return;
     }
     loadIndex().then(function (idx) {
-      var html = renderResults(idx, q);
-      deskBox.innerHTML = html;
-      mobBox.innerHTML = html;
-      bindHits(deskBox);
-      bindHits(mobBox);
-      if (hero) {
-        hero.innerHTML = html;
-        hero.hidden = false;
-        bindHits(hero);
-      }
+      setResults(renderResults(idx, q));
     }).catch(function () {
-      var msg = '<p class="np-empty">Search is unavailable right now.</p>';
-      deskBox.innerHTML = msg;
-      mobBox.innerHTML = msg;
-      if (hero) {
-        hero.innerHTML = msg;
-        hero.hidden = false;
-      }
+      setResults('<p class="np-empty">Search is unavailable right now.</p>');
     });
   }
 
   function bindHits(box) {
+    if (!box) return;
     box.querySelectorAll(".np-hit img").forEach(function (img) {
       img.addEventListener("error", function () {
         var fb = document.createElement("span");
@@ -417,6 +466,51 @@
     });
   }
 
+  function collectHits() {
+    var box = window.matchMedia("(max-width:899px)").matches
+      ? $("#npResultsMobile")
+      : ($("#npResultsDesk") || $("#npResultsPanel"));
+    HIT = box ? Array.prototype.slice.call(box.querySelectorAll(".np-hit, .np-hit-main")) : [];
+    HIT_AT = HIT.length ? 0 : -1;
+    paintActive();
+  }
+
+  function paintActive() {
+    document.querySelectorAll(".np-hit.is-active, .np-hit-main.is-active").forEach(function (el) {
+      el.classList.remove("is-active");
+    });
+    if (HIT_AT < 0 || !HIT[HIT_AT]) return;
+    var hrefNow = HIT[HIT_AT].getAttribute("href") || (HIT[HIT_AT].querySelector && HIT[HIT_AT].querySelector("[href]") && HIT[HIT_AT].querySelector("[href]").href);
+    document.querySelectorAll(".np-hit, .np-hit-main").forEach(function (el) {
+      var h = el.getAttribute("href") || (el.querySelector && el.querySelector(".np-hit-main") && el.querySelector(".np-hit-main").getAttribute("href"));
+      if (h && hrefNow && (el.getAttribute("href") === HIT[HIT_AT].getAttribute("href") || h === hrefNow)) {
+        el.classList.add("is-active");
+      }
+    });
+    HIT[HIT_AT].classList.add("is-active");
+    if (HIT[HIT_AT].scrollIntoView) HIT[HIT_AT].scrollIntoView({ block: "nearest" });
+  }
+
+  function onSearchKey(e) {
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      if (!HIT.length) return;
+      HIT_AT = Math.min(HIT.length - 1, HIT_AT + 1);
+      paintActive();
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!HIT.length) return;
+      HIT_AT = Math.max(0, HIT_AT - 1);
+      paintActive();
+    } else if (e.key === "Enter" && HIT_AT >= 0 && HIT[HIT_AT]) {
+      var go = HIT[HIT_AT].getAttribute("href") || (HIT[HIT_AT].querySelector(".np-hit-main") && HIT[HIT_AT].querySelector(".np-hit-main").href);
+      if (go) {
+        e.preventDefault();
+        location.href = go;
+      }
+    }
+  }
+
   function scoreMatch(text, q) {
     var t = fold(text);
     if (!t) return 0;
@@ -428,53 +522,73 @@
     return 0;
   }
 
+  function condBadge(cd) {
+    var c = String(cd || "").toLowerCase();
+    if (!c) return "";
+    if (c === "cib" || c === "cib+" || c === "sealed") return c === "sealed" ? "Sealed" : "CIB";
+    if (c.indexOf("missing") === 0 || c === "partial" || c === "manual only") return "Partial";
+    return "Loose";
+  }
+
   function renderResults(idx, q) {
     var games = (idx.games || []).map(function (g) {
-      return { g: g, n: Math.max(scoreMatch(g.t, q), scoreMatch(g.s, q), scoreMatch(g.k, q)) };
+      return { g: g, n: Math.max(scoreMatch(g.t, q), scoreMatch(g.s, q), scoreMatch(g.k, q), scoreMatch(g.ssys, q)) };
     }).filter(function (x) { return x.n; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 8);
 
-    var consoles = (idx.consoles || []).map(function (c) {
-      return { c: c, n: scoreMatch(c.t, q) };
-    }).filter(function (x) { return x.n; }).slice(0, 4);
+    var consoles = (idx.consoles || []).filter(function (c) {
+      return c.owned || OWNED_SYS[c.t];
+    }).map(function (c) {
+      return { c: c, n: Math.max(scoreMatch(c.t, q), scoreMatch(c.short, q)) };
+    }).filter(function (x) { return x.n; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 4);
 
     var reviews = (idx.reviews || []).map(function (r) {
-      return { r: r, n: Math.max(scoreMatch(r.t, q), scoreMatch("review " + r.n, q)) };
-    }).filter(function (x) { return x.n; }).slice(0, 4);
+      return { r: r, n: Math.max(scoreMatch(r.t, q), scoreMatch("review " + r.n, q), scoreMatch(r.sys, q)) };
+    }).filter(function (x) { return x.n; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 4);
 
-    var media = (idx.media || []).map(function (m) {
-      return { m: m, n: scoreMatch(m.t, q) };
-    }).filter(function (x) { return x.n; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 6);
+    var arcade = (idx.arcade || []).map(function (a) {
+      return { a: a, n: Math.max(scoreMatch(a.t, q), scoreMatch(a.k, q), scoreMatch(a.kind, q)) };
+    }).filter(function (x) { return x.n; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 4);
 
-    if (!games.length && !consoles.length && !reviews.length && !media.length) {
+    if (!games.length && !consoles.length && !reviews.length && !arcade.length) {
       return '<p class="np-empty">No matches for “' + esc(q) + '”.</p>';
     }
 
     var html = "";
     if (games.length) {
-      html += games.map(function (x) { return gameHit(x.g); }).join("");
+      html += '<p class="np-group">Games · 870 on the shelf</p>' + games.map(function (x) { return gameHit(x.g); }).join("");
     }
     if (consoles.length) {
-      html += '<p class="np-group">Consoles</p>' + consoles.map(function (x) {
-        return '<a class="np-hit" href="' + href(x.c.h) + '"><span class="np-cover-fallback">SYS</span><div><p class="np-hit-title">' +
-          esc(x.c.t) + '</p><div class="np-hit-meta"><span class="np-badge">' + esc(x.c.n) + " games</span></div></div></a>";
+      html += '<p class="np-group">Owned consoles</p>' + consoles.map(function (x) {
+        var c = x.c;
+        var cover = c.i
+          ? '<img src="' + href(c.i) + '" alt="" width="48" height="64" loading="lazy">'
+          : '<span class="np-cover-fallback">SYS</span>';
+        return '<a class="np-hit" href="' + href(c.h) + '">' + cover + '<div><p class="np-hit-title">' +
+          esc(c.t) + '</p><div class="np-hit-meta"><span class="np-badge">' + esc(c.n) + " games</span><span class=\"np-badge\">Owned</span></div></div></a>";
       }).join("");
     }
     if (reviews.length) {
       html += '<p class="np-group">Reviews</p>' + reviews.map(function (x) {
         var r = x.r;
-        return '<a class="np-hit" href="' + href(r.h) + '"><span class="np-cover-fallback">REV</span><div><p class="np-hit-title">' +
+        var cover = r.i
+          ? '<img src="' + href(r.i) + '" alt="" width="48" height="64" loading="lazy">'
+          : '<span class="np-cover-fallback">REV</span>';
+        return '<a class="np-hit" href="' + href(r.h) + '">' + cover + '<div><p class="np-hit-title">' +
           esc(r.t) + '</p><div class="np-hit-meta">' +
           (r.sc != null ? '<span class="np-badge np-badge-score">' + esc(r.sc) + "/5</span>" : "") +
           (r.sys ? '<span class="np-badge">' + esc(r.sys) + "</span>" : "") +
           "</div></div></a>";
       }).join("");
     }
-    if (media.length) {
-      html += '<p class="np-group">Media</p>' + media.map(function (x) {
-        var m = x.m;
-        return '<a class="np-hit" href="' + href(m.h) + '"><span class="np-cover-fallback">' + esc((m.k || "MED").slice(0, 3)) +
-          '</span><div><p class="np-hit-title">' + esc(m.t) + '</p><div class="np-hit-meta"><span class="np-badge">' +
-          esc(m.k) + (m.f ? " · " + esc(m.f) : "") + "</span></div></div></a>";
+    if (arcade.length) {
+      html += '<p class="np-group">Free Arcade</p>' + arcade.map(function (x) {
+        var a = x.a;
+        var cover = a.i
+          ? '<img src="' + href(a.i) + '" alt="" width="48" height="64" loading="lazy">'
+          : '<span class="np-cover-fallback">ARC</span>';
+        return '<a class="np-hit" href="' + href(a.h) + '">' + cover + '<div><p class="np-hit-title">' +
+          esc(a.t) + '</p><div class="np-hit-meta"><span class="np-badge">' + esc(a.kind || "Arcade") +
+          '</span><span class="np-badge">Free</span></div></div></a>';
       }).join("");
     }
     return html;
@@ -489,6 +603,7 @@
     if (reviewHref) pills += '<a href="' + href(reviewHref) + '"' + (g.sub ? ' target="_blank" rel="noopener"' : "") + ">Review</a>";
     if (g.x) pills += '<a href="' + esc(g.x) + '" target="_blank" rel="noopener">X Thread</a>';
     if (g.yt) pills += '<a href="' + esc(g.yt) + '" target="_blank" rel="noopener">YouTube</a>';
+    var cond = condBadge(g.cd);
     return (
       '<div class="np-hit np-hit-game">' +
         '<a class="np-hit-main" href="' + href(g.h) + '">' + cover +
@@ -496,6 +611,7 @@
           '<div class="np-hit-meta">' +
             (g.s ? '<span class="np-badge">' + esc(g.ssys || g.s) + "</span>" : "") +
             (g.y ? '<span class="np-badge">' + esc(g.y) + "</span>" : "") +
+            (cond ? '<span class="np-badge">' + esc(cond) + "</span>" : "") +
             (g.sc != null ? '<span class="np-badge np-badge-score">' + esc(g.sc) + "/5</span>" : "") +
             (g.rk ? '<span class="np-badge np-badge-rank">' + esc(g.rk) + "</span>" : "") +
           "</div></div>" +
