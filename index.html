@@ -47,9 +47,10 @@
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/latest-videos.css?v=249">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=252">
-<link rel="stylesheet" href="/css/magazine.css?v=252">
-<link rel="stylesheet" href="/css/play.css?v=252">
+<link rel="stylesheet" href="/css/site-header.css?v=253">
+<link rel="stylesheet" href="/css/magazine.css?v=254">
+<link rel="stylesheet" href="/css/play.css?v=253">
+<link rel="stylesheet" href="/css/mystery.css?v=253">
 <style>
 /* =====================================================================
    The Nostalgia Pro: homepage
@@ -1674,6 +1675,7 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 </script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/home-pop.css?v=254">
 <style>
 /* Shop look: keep the memorial quieter than the cream-and-red signs. merch.css
    paints every h2 as uppercase Graduate; the name stays in mixed case. */
@@ -1742,9 +1744,9 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
 </head>
 <body class="np-magazine">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=252"></script>
+<script src="/js/site-header.js?v=253"></script>
 <div class="wrap ht ht-a hp">
-<section class="shophero" aria-label="Retro video game collection, honest reviews, and a free arcade">
+<section class="shophero" aria-label="The Nostalgia Pro: real games, honest reviews, and Today's Mystery Cart">
     <div class="o1-strip" aria-hidden="true">
       <div class="o1-track">
         <img src="/images/strip/super-mario-bros-3-nes.webp" alt="" width="120" height="160" decoding="async" fetchpriority="high">
@@ -1786,22 +1788,28 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
       </div>
     </div>
     <div class="shophero-shade" aria-hidden="true"></div>
-    <div class="shophero-copy">
-      <h1>Retro video game collection, honest reviews, and a free arcade</h1>
-      <p class="standfirst"><b id="gamecount">870</b> games across <b data-syscount>30</b> systems, plus movies, TV, music, and the rest of the shelf.</p>
-      <div class="searchbar np-hero-search">
-        <label class="np-hero-search-label" for="npHeroSearch">Search the collection</label>
-        <input id="npHeroSearch" type="search" placeholder="Search 870 games, reviews, consoles, movies..." autocomplete="off" spellcheck="false" aria-label="Search 870 games, reviews, consoles, movies">
-        <div class="np-results" id="npResultsHero" hidden></div>
+    <div class="np-hero-split">
+      <div class="np-hero-copy">
+        <p class="np-hero-kicker">The Nostalgia Pro</p>
+        <h1>Real carts. Honest scores. A new mystery every day.</h1>
+        <p class="standfirst"><b id="gamecount">870</b> physical games across 24 consoles · 71 honest reviews · 27 free arcade games</p>
+        <div class="np-hero-ctas">
+          <a class="np-cta-hot" href="#mysteryCart">Play Today's Mystery Cart</a>
+          <a class="np-cta-ghost" href="/arcade.html">Play Free Arcade</a>
+          <a class="np-cta-ghost" href="/shelf.html">Browse the Shelf</a>
+          <a class="np-cta-ghost" href="/reviews.html">Read Reviews</a>
+        </div>
+        <p class="np-hero-stats">870 GAMES · 24 CONSOLES · 71 REVIEWS · 27 ARCADE GAMES</p>
+        <div id="verdict" role="status" aria-live="polite"></div>
       </div>
-    <div id="verdict" role="status" aria-live="polite"></div>
+      <div class="np-hero-game" id="mysteryCart" data-mystery-cart data-compact="true"></div>
     </div>
   </section>
 
     <section class="hp-memoriam" aria-labelledby="hpMemoriamH">
       <p class="hp-memoriam-k">In memoriam</p>
       <h2 class="hp-memoriam-name" id="hpMemoriamH">Clint Eastwood</h2>
-      <p class="hp-memoriam-dates"><time datetime="1930-05-31">May 31, 1930</time> – <time datetime="2026-12-22">December 22, 2026</time></p>
+      <p class="hp-memoriam-dates"><time datetime="1930-05-31">May 31, 1930</time> — <time datetime="2026-12-22">December 22, 2026</time></p>
       <hr class="hp-memoriam-rule">
       <div class="hp-memoriam-body">
         <figure class="hp-memoriam-game">
@@ -1812,10 +1820,84 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
         </figure>
         <div class="hp-memoriam-copy">
           <p class="hp-memoriam-text">The icon passed away on December 22, 2026, at age 96, at his ranch in Carmel, California. Across seven decades as an actor and director, his films included <cite>The Good, the Bad and the Ugly</cite>, <cite>Dirty Harry</cite>, <cite>Unforgiven</cite>, and <cite>Million Dollar Baby</cite>.</p>
-          <p class="hp-memoriam-shelf">On my game shelf: <a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES), complete in box.</p>
-          <p class="hp-memoriam-shelf">On my movie shelf: <a href="/movies.html?q=Unforgiven">Unforgiven</a> (VHS), <a href="/movies.html?q=Gran%20Torino">Gran Torino</a> (DVD), and <a href="/movies.html?q=In%20the%20Line%20of%20Fire">In the Line of Fire</a> (DVD, double feature with Air Force One).</p>
+          <p class="hp-memoriam-shelf">Shelf: <a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES) · <a href="/movies.html?q=Unforgiven">Unforgiven</a> · <a href="/movies.html?q=Gran%20Torino">Gran Torino</a> · <a href="/movies.html?q=In%20the%20Line%20of%20Fire">In the Line of Fire</a></p>
         </div>
       </div>
+    </section>
+
+    <section class="mag-spot" aria-label="Editorial spotlight">
+      <article class="mag-spot-main" id="magSpotReview">
+        <img src="/images/reviews/73-star-fox.webp" alt="" width="360" height="478" decoding="async">
+        <div class="mag-spot-copy">
+          <p class="mag-kicker">Honest &amp; Unpopular Review</p>
+          <h2>Star Fox</h2>
+          <p class="mag-spot-excerpt">DO A BARREL ROLL! I bought this game right after my Zelda edition Switch 2 showed up and I played for about 30 minutes or so. My immediate thoughts were “wow!” and “impressive.” But then Ocarina of Time showed up and I put Star Fox on hold.</p>
+          <div class="mag-spot-meta">
+            <span class="mag-badge">No. 73</span>
+            <span class="mag-score">4.5 / 5</span>
+          </div>
+          <a class="mag-spot-cta" href="/reviews/no-73-star-fox.html">Read Full Review →</a>
+        </div>
+      </article>
+      <div class="mag-spot-side" id="magSpotSide">
+        <a class="mag-spot-card" href="/timeline.html">
+          <img src="/images/thumbs/metal-gear-solid-greatest-hits-playstation-1.webp" alt="" width="360" height="478" loading="lazy" decoding="async">
+          <div class="mag-spot-copy">
+            <p class="mag-kicker">1985–2026</p>
+            <h3>Gaming Timeline</h3>
+            <p>RC's Top 3 games per year. 1998 opens on Metal Gear Solid at #1.</p>
+            <span class="mag-spot-cta">Open Timeline →</span>
+          </div>
+        </a>
+        <a class="mag-spot-card" href="/best/n64-games.html">
+          <img src="/images/thumbs/wave-race-64-nintendo-64.webp" alt="" width="360" height="478" loading="lazy" decoding="async">
+          <div class="mag-spot-copy">
+            <p class="mag-kicker">Best Games</p>
+            <h3>Best N64 Games</h3>
+            <p>Wave Race 64 leads the Nintendo 64 list, in the order RC ranked them.</p>
+            <span class="mag-spot-cta">See the List →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="np-home-play" aria-label="Console Wars, game compare, tier challenge, and Shelf Trivia">
+      <a href="/wars.html">
+        <span class="np-play-frame"><img src="/images/super-nintendo-console.webp" alt="" width="360" height="270" loading="lazy" decoding="async"></span>
+        <div class="np-play-body">
+          <p class="mag-kicker">Console Wars</p>
+          <h3>SNES vs. Genesis and more</h3>
+          <p class="np-play-desc">Generation matchups from the 24 consoles I own, with real shelf counts.</p>
+          <span class="np-play-cta">Play Now →</span>
+        </div>
+      </a>
+      <a href="/compare.html">
+        <span class="np-play-frame"><img src="/images/thumbs/metal-gear-solid-greatest-hits-playstation-1.webp" alt="" width="360" height="478" loading="lazy" decoding="async"></span>
+        <div class="np-play-body">
+          <p class="mag-kicker">Game vs. Game</p>
+          <h3>Metal Gear Solid vs. Ocarina</h3>
+          <p class="np-play-desc">Pick any two of the 870 games on the shelf and download a matchup card.</p>
+          <span class="np-play-cta">Compare →</span>
+        </div>
+      </a>
+      <a href="/rankings.html#challenge-tiers">
+        <span class="np-play-frame"><img src="/images/sega-dreamcast-console.webp" alt="" width="360" height="270" loading="lazy" decoding="async"></span>
+        <div class="np-play-body">
+          <p class="mag-kicker">Challenge RC</p>
+          <h3>Rebuild my console tiers</h3>
+          <p class="np-play-desc">Move the 24 owned consoles through S to D and compare against my list.</p>
+          <span class="np-play-cta">Build Tiers →</span>
+        </div>
+      </a>
+      <a href="/trivia.html">
+        <span class="np-play-frame"><img src="/images/thumbs/adventure-island-nes.webp" alt="" width="360" height="478" loading="lazy" decoding="async"></span>
+        <div class="np-play-body">
+          <p class="mag-kicker">Shelf Trivia</p>
+          <h3>10 rounds from my real shelf</h3>
+          <p class="np-play-desc">Guess the year, console, condition, and my score, then share your X card.</p>
+          <span class="np-play-cta">Start Quiz →</span>
+        </div>
+      </a>
     </section>
 
     <!-- latest headlines: written by tools/build_news.py -->
@@ -1869,70 +1951,6 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
       </div>
     </section>
     <!-- /latest headlines -->
-
-    <section class="mag-spot" aria-label="Editorial spotlight">
-      <a class="mag-spot-main" id="magSpotReview" href="/reviews.html">
-        <img src="/images/thumbs/star-fox-nintendo-switch-2.webp" alt="" width="360" height="478" decoding="async">
-        <div class="mag-spot-copy">
-          <p class="mag-kicker">Honest &amp; Unpopular Review</p>
-          <h2>Latest review</h2>
-          <p>RC's newest Honest and Unpopular Review, with the score and the copy on the shelf.</p>
-        </div>
-      </a>
-      <div class="mag-spot-side">
-        <a class="mag-spot-card" href="/timeline.html">
-          <img src="/images/thumbs/metal-gear-solid-greatest-hits-playstation-1.webp" alt="" width="360" height="478" loading="lazy" decoding="async">
-          <div class="mag-spot-copy">
-            <p class="mag-kicker">1985–2026</p>
-            <h3>Gaming Timeline</h3>
-            <p>RC's Top 3 games per year. 1998 opens on Metal Gear Solid at #1.</p>
-          </div>
-        </a>
-        <a class="mag-spot-card" href="/best/n64-games.html">
-          <img src="/images/thumbs/wave-race-64-nintendo-64.webp" alt="" width="360" height="478" loading="lazy" decoding="async">
-          <div class="mag-spot-copy">
-            <p class="mag-kicker">Best Games</p>
-            <h3>Best N64 Games</h3>
-            <p>Wave Race 64 leads the Nintendo 64 list, in the order RC ranked them.</p>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <section class="np-home-play" aria-label="Console Wars, game compare, tier challenge, and Shelf Trivia">
-      <a href="/wars.html">
-        <img src="/images/thumbs/super-nintendo-console.webp" alt="" width="360" height="270" loading="lazy" decoding="async">
-        <div>
-          <p class="mag-kicker">Console Wars</p>
-          <h3>SNES vs. Genesis and more</h3>
-          <p>Generation matchups from the 24 consoles I own, with real shelf counts.</p>
-        </div>
-      </a>
-      <a href="/compare.html">
-        <img src="/images/thumbs/metal-gear-solid-greatest-hits-playstation-1.webp" alt="" width="360" height="478" loading="lazy" decoding="async">
-        <div>
-          <p class="mag-kicker">Game vs. Game</p>
-          <h3>Metal Gear Solid vs. Ocarina</h3>
-          <p>Pick any two of the 870 games on the shelf and download a matchup card.</p>
-        </div>
-      </a>
-      <a href="/rankings.html#challenge-tiers">
-        <img src="/images/thumbs/sega-dreamcast-console.webp" alt="" width="360" height="270" loading="lazy" decoding="async">
-        <div>
-          <p class="mag-kicker">Challenge RC</p>
-          <h3>Rebuild my console tiers</h3>
-          <p>Move the 24 owned consoles through S to D and compare against my list.</p>
-        </div>
-      </a>
-      <a href="/trivia.html">
-        <img src="/images/thumbs/adventure-island-nes.webp" alt="" width="360" height="478" loading="lazy" decoding="async">
-        <div>
-          <p class="mag-kicker">Shelf Trivia</p>
-          <h3>10 rounds from my real shelf</h3>
-          <p>Guess the year, the console, CIB or loose, and my review score. Then download an X card.</p>
-        </div>
-      </a>
-    </section>
 
     <section class="mag-rail-wrap" aria-labelledby="magBestH">
       <div class="mag-head">
@@ -1994,6 +2012,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
         <h2 id="magArcadeH">Free 3D Browser Arcade</h2>
         <p>Original Nostalgia Pro arcade games. No ads, no login, no download.</p>
         <a class="mag-btn" href="/arcade.html">Play the arcade</a>
+        <a class="mag-btn ghost" href="/mystery.html" style="margin-left:8px">Mystery Cart</a>
         <a class="mag-btn ghost" href="/trivia.html" style="margin-left:8px">Shelf Trivia</a>
         <a class="mag-btn ghost" href="/play/" style="margin-left:8px">Try the free demo</a>
       </div>
@@ -4720,7 +4739,8 @@ if ("serviceWorker" in navigator)
 })();
 </script>
 <script src="/growth.js" data-rate="visit"></script>
-<script src="/js/magazine-home.js?v=252"></script>
+<script src="/js/magazine-home.js?v=254"></script>
+<script src="/js/mystery-cart.js?v=253"></script>
 <script src="/home.js"></script>
 </body>
 </html>

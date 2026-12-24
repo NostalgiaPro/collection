@@ -20,7 +20,7 @@
 .mag-more:hover,.mag-more:focus-visible{color:var(--hot)}
 
 .mag-spot{
-  display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;margin:28px 0 0;
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:28px 0 0;
   align-items:stretch;
 }
 .mag-spot-main,.mag-spot-card{
@@ -71,7 +71,10 @@
 .mag-card.wide{flex-basis:260px;width:260px;max-width:260px}
 .mag-card.wide img,.mag-card.wide .mag-ph{aspect-ratio:16/9}
 .mag-card.console{flex-basis:200px;width:200px;max-width:200px}
-.mag-card.console img,.mag-card.console .mag-ph{aspect-ratio:4/3;object-fit:contain;padding:12px;background:#0d1018}
+.mag-card.console img,.mag-card.console .mag-ph{
+  width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center;
+  padding:0;background:#0d1018;
+}
 .mag-card-body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
 .mag-card-body b{
   font-size:14px;line-height:1.3;

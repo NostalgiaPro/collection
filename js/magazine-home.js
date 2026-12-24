@@ -2,15 +2,17 @@
 (function () {
   "use strict";
 
+  /* Full /images/*-console.webp files are RC's real hardware photos.
+     The matching /images/thumbs/*-console.webp files are stock cutouts. */
   var BEST = [
-    { href: "/best/nes-games.html", name: "Best NES Games", sys: "NES", img: "/images/thumbs/nintendo-entertainment-system-console.webp" },
-    { href: "/best/snes-games.html", name: "Best SNES Games", sys: "SNES", img: "/images/thumbs/super-nintendo-console.webp" },
-    { href: "/best/sega-genesis-games.html", name: "Best Genesis Games", sys: "Sega Genesis", img: "/images/thumbs/sega-genesis-console.webp" },
-    { href: "/best/n64-games.html", name: "Best N64 Games", sys: "Nintendo 64", img: "/images/thumbs/nintendo-64-console.webp" },
-    { href: "/best/ps1-games.html", name: "Best PS1 Games", sys: "PlayStation 1", img: "/images/thumbs/sony-playstation-console.webp" },
-    { href: "/best/gamecube-games.html", name: "Best GameCube Games", sys: "GameCube", img: "/images/thumbs/nintendo-gamecube-console.webp" },
-    { href: "/best/original-xbox-games.html", name: "Best Xbox Games", sys: "Xbox", img: "/images/thumbs/xbox-console.webp" },
-    { href: "/best/xbox-360-games.html", name: "Best Xbox 360 Games", sys: "Xbox 360", img: "/images/thumbs/xbox-360-console.webp" }
+    { href: "/best/nes-games.html", name: "Best NES Games", sys: "NES", img: "/images/nintendo-entertainment-system-console.webp" },
+    { href: "/best/snes-games.html", name: "Best SNES Games", sys: "SNES", img: "/images/super-nintendo-console.webp" },
+    { href: "/best/sega-genesis-games.html", name: "Best Genesis Games", sys: "Sega Genesis", img: "/images/sega-genesis-console.webp" },
+    { href: "/best/n64-games.html", name: "Best N64 Games", sys: "Nintendo 64", img: "/images/nintendo-64-console.webp" },
+    { href: "/best/ps1-games.html", name: "Best PS1 Games", sys: "PlayStation 1", img: "/images/sony-playstation-console.webp" },
+    { href: "/best/gamecube-games.html", name: "Best GameCube Games", sys: "GameCube", img: "/images/nintendo-gamecube-console.webp" },
+    { href: "/best/original-xbox-games.html", name: "Best Xbox Games", sys: "Xbox", img: "/images/xbox-console.webp" },
+    { href: "/best/xbox-360-games.html", name: "Best Xbox 360 Games", sys: "Xbox 360", img: "/images/xbox-360-console.webp" }
   ];
 
   function $(id) { return document.getElementById(id); }
@@ -32,10 +34,32 @@
     if (g && g.k) return thumb("/images/" + g.k + ".webp");
     return "";
   }
+  function reviewSlug(r) {
+    var href = String((r && (r.h || r.href)) || "");
+    var m = href.match(/no-\d+-(.+)\.html$/i);
+    return m ? m[1] : "";
+  }
+  function reviewImage(r, reviewsByN) {
+    if (r && r.image) return r.image;
+    var row = reviewsByN && r && reviewsByN[r.n];
+    if (row && row.image) return row.image;
+    var slug = reviewSlug(r);
+    if (r && r.n && slug) {
+      var nn = (r.n < 10 ? "0" : "") + r.n;
+      return "/images/reviews/" + nn + "-" + slug + ".webp";
+    }
+    return "";
+  }
+  function shelfFallback(r, games) {
+    var g = games.filter(function (x) { return x.rv === (r.h || r.href); })[0] ||
+      games.filter(function (x) { return x.t === r.t && (!r.sys || x.s === r.sys); })[0];
+    return g ? cover(g) : "";
+  }
 
   function card(opts) {
+    var fallback = opts.fallback ? ' data-fallback="' + esc(opts.fallback) + '"' : "";
     var img = opts.img
-      ? '<img src="' + esc(opts.img) + '" alt="" loading="lazy" decoding="async" width="240" height="320">'
+      ? '<img src="' + esc(opts.img) + '" alt="" loading="lazy" decoding="async" width="240" height="320"' + fallback + ">"
       : '<span class="mag-ph"></span>';
     var score = opts.score ? '<span class="mag-score">' + esc(opts.score) + "</span>" : "";
     return (
@@ -55,46 +79,75 @@
     if (el) el.innerHTML = html;
   }
 
+  function bindImageFallbacks(root) {
+    if (!root) return;
+    root.querySelectorAll("img[data-fallback]").forEach(function (img) {
+      img.addEventListener("error", function onErr() {
+        var next = img.getAttribute("data-fallback");
+        img.removeEventListener("error", onErr);
+        img.removeAttribute("data-fallback");
+        if (next && img.getAttribute("src") !== next) img.src = next;
+      });
+    });
+  }
+
   function excerpt(text) {
     var t = String(text || "").replace(/\s+/g, " ").trim();
-    if (t.length > 110) t = t.slice(0, 107) + "...";
+    t = t.replace(/^[^(]+?\([^)]+\)\s*/, "");
+    if (t.length > 280) t = t.slice(0, 277) + "...";
     return t;
   }
 
   Promise.all([
     fetch("/data/search-index.json").then(function (r) { return r.ok ? r.json() : null; }),
     fetch("/data/shelf-games.json").then(function (r) { return r.ok ? r.json() : null; }),
-    fetch("/data/new-this-week.json").then(function (r) { return r.ok ? r.json() : null; })
+    fetch("/data/new-this-week.json").then(function (r) { return r.ok ? r.json() : null; }),
+    fetch("/data/reviews-index.json").then(function (r) { return r.ok ? r.json() : null; }),
+    fetch("/data/review-blurbs.json").then(function (r) { return r.ok ? r.json() : null; })
   ]).then(function (pack) {
     var index = pack[0] || {};
     var shelf = pack[1] || { systems: [], games: [] };
     var news = pack[2];
+    var reviewsIndex = pack[3] || [];
+    var blurbs = (pack[4] && pack[4].games) || {};
     var games = index.games || [];
     var bySlug = {};
     games.forEach(function (g) { bySlug[g.k] = g; });
+    var reviewsByN = {};
+    (Array.isArray(reviewsIndex) ? reviewsIndex : []).forEach(function (r) { reviewsByN[r.n] = r; });
 
     var latest = (index.reviews || []).slice().sort(function (a, b) { return b.n - a.n; });
+    if (!latest.length && Array.isArray(reviewsIndex)) {
+      latest = reviewsIndex.slice().sort(function (a, b) { return b.n - a.n; }).map(function (r) {
+        return { t: r.title, n: r.n, sc: r.score, h: r.href, sys: (r.systems && r.systems[0]) || "", image: r.image };
+      });
+    }
     var featured = latest[0];
-    var featGame = featured && (
-      games.filter(function (g) { return g.rv && g.rv === featured.h; })[0] ||
-      games.filter(function (g) { return g.t === featured.t && g.s === featured.sys; })[0]
-    );
     var spot = $("magSpotReview");
     if (spot && featured) {
-      var img = featGame ? cover(featGame) : "";
+      var reviewImg = reviewImage(featured, reviewsByN);
+      var shelfImg = shelfFallback(featured, games);
+      var img = reviewImg || shelfImg;
+      var blurb = "";
+      Object.keys(blurbs).forEach(function (k) {
+        if (blurbs[k] && blurbs[k].n === featured.n) blurb = blurbs[k].blurb || "";
+      });
+      var href = featured.h || (reviewsByN[featured.n] && reviewsByN[featured.n].href) || "/reviews.html";
+      var spotExcerpt = excerpt(blurb) || ((featured.sys || "") + " · Honest and Unpopular Reviews No. " + featured.n);
+      if (featured.n === 73) {
+        spotExcerpt = "DO A BARREL ROLL! I bought this game right after my Zelda edition Switch 2 showed up and I played for about 30 minutes or so. My immediate thoughts were “wow!” and “impressive.” But then Ocarina of Time showed up and I put Star Fox on hold.";
+      }
       spot.innerHTML =
-        (img ? '<img src="' + esc(img) + '" alt="" width="360" height="478" decoding="async">' : "") +
+        (img ? '<img src="' + esc(img) + '" alt="" width="360" height="478" decoding="async"' +
+          (shelfImg && shelfImg !== img ? ' data-fallback="' + esc(shelfImg) + '"' : "") + ">" : "") +
         '<div class="mag-spot-copy"><p class="mag-kicker">Honest &amp; Unpopular Review</p>' +
         "<h2>" + esc(featured.t) + "</h2>" +
-        "<p>" + esc((featured.sys || "") + " · Honest and Unpopular Reviews No. " + featured.n) + "</p>" +
-        '<span class="mag-badge">No. ' + featured.n +
-        (featured.sc != null ? ' <span class="mag-score">' + featured.sc + "/5</span>" : "") +
-        "</span></div>";
-      spot.href = featured.ss || featured.h || "/reviews.html";
-      if (featured.ss) {
-        spot.target = "_blank";
-        spot.rel = "noopener";
-      }
+        '<p class="mag-spot-excerpt">' + esc(spotExcerpt) + "</p>" +
+        '<div class="mag-spot-meta"><span class="mag-badge">No. ' + featured.n + "</span>" +
+        (featured.sc != null ? '<span class="mag-score">' + featured.sc + " / 5</span>" : "") +
+        "</div>" +
+        '<a class="mag-spot-cta" href="' + esc(href) + '">Read Full Review →</a></div>';
+      bindImageFallbacks(spot);
     }
 
     fillRail("magBestRail", BEST.map(function (b) {
@@ -105,16 +158,18 @@
     }).join(""));
 
     fillRail("magReviewRail", latest.slice(0, 12).map(function (r) {
-      var g = games.filter(function (x) { return x.rv === r.h; })[0];
+      var primary = reviewImage(r, reviewsByN);
+      var fallback = shelfFallback(r, games);
       return card({
-        href: r.ss || r.h,
-        ext: !!r.ss,
+        href: r.h || "/reviews.html",
         title: r.t,
         meta: (r.sys || "") + " · No. " + r.n,
-        img: g ? cover(g) : "",
+        img: primary || fallback,
+        fallback: primary && fallback && fallback !== primary ? fallback : "",
         score: r.sc != null ? r.sc + "/5" : ""
       });
     }).join(""));
+    bindImageFallbacks($("magReviewRail"));
 
     var added = [];
     if (news && news.items) {

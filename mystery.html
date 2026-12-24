@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- np-head -->
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
+<link rel="preload" href="/fonts/TitilliumWeb-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/count.js" defer></script>
+<!-- /np-head -->
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#15161B">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="description" content="Today's Mystery Cart: a daily zoomed-in guessing game from the 870 photographed games on my shelf. Same cart for everyone, five guesses, new puzzle every day.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Nostalgia Pro">
+<meta property="og:title" content="Today's Mystery Cart | The Nostalgia Pro">
+<meta property="og:description" content="Guess the physical game from a zoomed photo of my real copy. Five guesses, daily clues, streaks, and a share card.">
+<meta property="og:url" content="https://thenostalgiapro.com/mystery.html">
+<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Nostalgia Pro Mystery Cart">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@NostalgiaPro">
+<meta name="twitter:title" content="Today's Mystery Cart | The Nostalgia Pro">
+<meta name="twitter:description" content="Guess the physical game from a zoomed photo of my real copy. Five guesses, daily clues, streaks, and a share card.">
+<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
+<link rel="canonical" href="https://thenostalgiapro.com/mystery.html">
+<title>Today's Mystery Cart | The Nostalgia Pro</title>
+<link rel="stylesheet" href="/fonts/site.css">
+<link rel="stylesheet" href="/retro.css">
+<link rel="stylesheet" href="/themes.css">
+<link rel="stylesheet" href="/eras.css">
+<link rel="stylesheet" href="/growth.css">
+<link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css?v=253">
+<link rel="stylesheet" href="/css/inner-pages.css?v=253">
+<link rel="stylesheet" href="/css/play.css?v=253">
+<link rel="stylesheet" href="/css/mystery.css?v=253">
+<script src="/theme.js"></script>
+<style>
+  :root{ --bg:#101219; --bg2:#171a23; --panel:#1d2029; --text:#eceae2; --dim:#8e93a2; --line:#2c3040; --hot:#e63946; }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Titillium Web",system-ui,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(circle at 50% 0%, rgba(230,57,70,.2), transparent 62%),repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px)}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px 90px}
+</style>
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
+</head>
+<body class="np-inner np-play">
+<script src="/eras.js"></script>
+<script src="/js/site-header.js?v=253"></script>
+<div class="wrap">
+<header>
+  <p class="np-kicker">Same cart for everyone, every day</p>
+  <h1>Today's Mystery Cart</h1>
+  <p class="np-standfirst">A real photo of a real copy from my 870-game shelf, zoomed in hard. You get five guesses. Every miss or skip zooms out and unlocks a clue from the shelf: year, console, complete or loose, then letters and a review hint if I reviewed it.</p>
+  <div class="np-play-links">
+    <a class="hot" href="/arcade.html">Free Arcade</a>
+    <a href="/trivia.html">Shelf Trivia</a>
+    <a href="/shelf.html">Browse the Shelf</a>
+    <a href="/reviews.html">Reviews</a>
+  </div>
+</header>
+<div class="mc-page-grid">
+  <div id="mysteryCart" class="mc-mount" data-mystery-cart></div>
+  <aside>
+    <p class="np-kicker">How it plays</p>
+    <p class="np-standfirst">Puzzle numbers start on December 24, 2026. The cart is picked from photographed copies only, so the picture is always a real game I own. Streaks stay on this device. After today's cart, Practice Mode deals unlimited random photos.</p>
+    <div class="mc-archive" id="mysteryArchive"></div>
+  </aside>
+</div>
+<footer>
+  <p class="elsewhere"><a href="/">Home</a> · <a href="/arcade.html">Arcade</a> · <a href="/reviews.html">Reviews</a></p>
+</footer>
+</div>
+<script src="/js/mystery-cart.js?v=253"></script>
+<script src="/growth.js" data-rate="visit"></script>
+</body>
+</html>
