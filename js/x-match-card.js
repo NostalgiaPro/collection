@@ -177,6 +177,36 @@
     });
   }
 
+  function drawTrivia(canvas, payload) {
+    var ctx = paintCanvas(canvas);
+    var thumbs = payload.thumbs || [];
+    return readyFonts().then(function () {
+      frame(ctx, payload.kicker || "Shelf Trivia · 10 rounds from the real collection", payload.title || "Shelf Trivia");
+      ctx.fillStyle = "#f2c94c";
+      ctx.font = "400 22px Righteous, sans-serif";
+      ctx.fillText(payload.rank || "Shelf Regular", 56, 176);
+      ctx.fillStyle = "#eceae2";
+      ctx.font = "400 72px Righteous, sans-serif";
+      ctx.fillText((payload.score != null ? payload.score : 0) + " / 10", 56, 250);
+      ctx.fillStyle = "#8e93a2";
+      ctx.font = "600 18px 'Titillium Web', sans-serif";
+      ctx.fillText("Personal best " + (payload.best != null ? payload.best : payload.score) + "/10  ·  Daily streak " + (payload.streak || 1), 56, 286);
+      var left = 56;
+      var top = 318;
+      var size = 96;
+      var gap = 12;
+      return Promise.all(thumbs.slice(0, 10).map(function (src) { return loadImage(src); })).then(function (imgs) {
+        imgs.forEach(function (img, i) {
+          var x = left + (i % 10) * (size + gap);
+          if (x + size > W - 56) return;
+          drawCover(ctx, img, x, top, size, 128);
+        });
+        canvas.setAttribute("data-ready", "1");
+        return canvas;
+      });
+    });
+  }
+
   function download(canvas, name) {
     var a = document.createElement("a");
     a.download = name || "nostalgia-pro-card.png";
@@ -194,6 +224,7 @@
     drawWars: drawWars,
     drawCompare: drawCompare,
     drawTiers: drawTiers,
+    drawTrivia: drawTrivia,
     download: download,
     preview: preview
   };
