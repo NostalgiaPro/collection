@@ -14,21 +14,21 @@
 <link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/count.js" defer></script>
 <!-- /np-head -->
-<meta name="description" content="I'm RC, the Nostalgia Pro. Search all 870 physical games I own across 30 consoles, from NES and SNES to N64 and PlayStation, and see what's on my shelf, what shape it's in, and if I've beaten it.">
+<meta name="description" content="I'm RC, the Nostalgia Pro. Search all 870 physical games I own across 30 systems, from NES and SNES to N64 and PlayStation. I own 24 consoles. See what's on my shelf, what shape it's in, and if I've beaten it.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
 <meta property="og:title" content="The Nostalgia Pro | RC's Game Collection, 870 Games">
-<meta property="og:description" content="I'm RC, the Nostalgia Pro. Search all 870 physical games I own across 30 consoles, from NES and SNES to N64 and PlayStation, and see what's on my shelf, what shape it's in, and if I've beaten it.">
+<meta property="og:description" content="I'm RC, the Nostalgia Pro. Search all 870 physical games I own across 30 systems, from NES and SNES to N64 and PlayStation. I own 24 consoles. See what's on my shelf, what shape it's in, and if I've beaten it.">
 <meta property="og:url" content="https://thenostalgiapro.com/">
-<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
+<meta property="og:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Nostalgia Pro: 870 games on the shelf">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="The Nostalgia Pro | RC's Game Collection, 870 Games">
-<meta name="twitter:description" content="I'm RC, the Nostalgia Pro. Search all 870 physical games I own across 30 consoles, from NES and SNES to N64 and PlayStation, and see what's on my shelf, what shape it's in, and if I've beaten it.">
-<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
+<meta name="twitter:description" content="I'm RC, the Nostalgia Pro. Search all 870 physical games I own across 30 systems, from NES and SNES to N64 and PlayStation. I own 24 consoles. See what's on my shelf, what shape it's in, and if I've beaten it.">
+<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <link rel="canonical" href="https://thenostalgiapro.com/">
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#15161B">
@@ -49,7 +49,7 @@
 <link rel="stylesheet" href="/type.css">
 <link rel="stylesheet" href="/css/site-header.css?v=255">
 <link rel="stylesheet" href="/css/magazine.css?v=255">
-<link rel="stylesheet" href="/css/play.css?v=253">
+<link rel="stylesheet" href="/css/play.css?v=259">
 <link rel="stylesheet" href="/css/mystery.css?v=253">
 <style>
 /* =====================================================================
@@ -1245,6 +1245,7 @@ body:not(.editing) .savebar{display:none}
 }
 .lightbox.on{display:flex}
 .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:4px}
+.lightbox.on img{display:block!important}
 .lightbox p{
   position:absolute;bottom:20px;left:0;right:0;text-align:center;
   color:var(--dim);font-family:"Righteous",sans-serif;font-size:12px;margin:0;
@@ -1676,7 +1677,7 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 </script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<link rel="stylesheet" href="/css/home-pop.css?v=255">
+<link rel="stylesheet" href="/css/home-pop.css?v=259">
 <style>
 /* Shop look: keep the memorial quieter than the cream-and-red signs. merch.css
    paints every h2 as uppercase Graduate; the name stays in mixed case. */
@@ -1793,14 +1794,14 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
       <div class="np-hero-copy">
         <p class="np-hero-kicker">The Nostalgia Pro</p>
         <h1>Real carts. Honest scores. A new mystery every day.</h1>
-        <p class="standfirst"><b id="gamecount">870</b> physical games across 24 consoles · 71 honest reviews · 27 free arcade games</p>
+        <p class="standfirst"><b id="gamecount">870</b> physical games across 30 systems · 24 consoles owned · 71 honest reviews · 27 free arcade games</p>
         <div class="np-hero-ctas">
           <a class="np-cta-hot" href="#mysteryCart">Play Today's Mystery Cart</a>
           <a class="np-cta-ghost" href="/arcade.html">Play Free Arcade</a>
           <a class="np-cta-ghost" href="#results">Browse the Shelf</a>
           <a class="np-cta-ghost" href="/reviews.html">Read Reviews</a>
         </div>
-        <p class="np-hero-stats">870 GAMES · 24 CONSOLES · 71 REVIEWS · 27 ARCADE GAMES</p>
+        <p class="np-hero-stats">870 GAMES · 30 SYSTEMS · 24 CONSOLES OWNED · 71 REVIEWS · 27 ARCADE GAMES</p>
         <div id="verdict" role="status" aria-live="polite"></div>
       </div>
       <div class="np-hero-game" id="mysteryCart" data-mystery-cart data-compact="true"></div>
@@ -1910,7 +1911,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
           <p class="hp-news-text">The newest stories from the gaming outlets. Each headline links to the original article.</p>
         </div>
         <div class="hp-news-acts">
-          <a class="hp-news-cta" href="/news/">All Headlines -&gt;</a>
+          <a class="hp-news-cta" href="/news/">All gaming news -&gt;</a>
         </div>
         <ul class="hp-news-updates" aria-label="Latest headlines">
         <li>
@@ -2080,7 +2081,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
       <button type="button" id="saveBtn">Save to site</button>
       <button type="button" class="ghost" id="undoBtn">Undo</button>
     </div>
-    <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""><p>Click anywhere to close</p></div>
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt="" hidden><p>Click anywhere to close</p></div>
     <span data-media="film">245</span>
   </div>
 

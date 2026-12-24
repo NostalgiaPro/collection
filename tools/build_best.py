@@ -194,7 +194,7 @@ def rankings_links_html():
         f'    <a class="navbtn" href="/best/{c["slug"]}.html">{esc(c["menu"])}</a>\n' for c in CONSOLES)
     return (
         "  <!-- best-games -->\n"
-        "  <p class=\"standfirst\">Best games by console, in the order I ranked them.</p>\n"
+        "  <p class=\"standfirst\">Best games by system, in the order I ranked them.</p>\n"
         "  <div class=\"navrow\">\n" + links + "  </div>\n"
         "  <!-- /best-games -->\n"
     )

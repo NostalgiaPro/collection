@@ -93,6 +93,7 @@ CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:12px;letter-spaci
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
+  .lightbox.on img{display:block!important}
   footer{margin:56px 0 0;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
   footer a{color:#d5d8e2}
   .photo{height:auto}
@@ -1044,7 +1045,7 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         h.append(f'    <a href="/game/{esc(x["slug"])}.html">{img}<span>{esc(x["title"])}</span></a>\n')
     h.append('  </div>\n</section>\n')
     h.append(more_games_html(g, pack["all_games"], prev, nxt, more, reviewish))
-    h.append('\n<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>\n')
+    h.append('\n<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt="" hidden></div>\n')
     if best_rank:
         h.append(
             "<script src=\"/js/challenge-card.js\"></script>\n"

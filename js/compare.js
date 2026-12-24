@@ -9,6 +9,8 @@
   var els = {
     qa: document.getElementById("qA"),
     qb: document.getElementById("qB"),
+    nameA: document.getElementById("nameA"),
+    nameB: document.getElementById("nameB"),
     sa: document.getElementById("sugA"),
     sb: document.getElementById("sugB"),
     grid: document.getElementById("cmpGrid"),
@@ -74,6 +76,8 @@
     var a = game(state.a), b = game(state.b);
     if (els.qa && a) els.qa.value = a.t + " · " + a.s;
     if (els.qb && b) els.qb.value = b.t + " · " + b.s;
+    if (els.nameA && a) els.nameA.textContent = a.t + " · " + a.s;
+    if (els.nameB && b) els.nameB.textContent = b.t + " · " + b.s;
     if (els.grid) els.grid.innerHTML = cardHTML(a) + cardHTML(b);
     paintCard();
     var q = new URLSearchParams();

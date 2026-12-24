@@ -147,6 +147,7 @@
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
+  .lightbox.on img{display:block!important}
   footer{margin:56px 0 0;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
   footer a{color:#d5d8e2}
   .photo{height:auto}
@@ -332,7 +333,7 @@ I rate this one a 4.5 out of 5.</blockquote><div class="meta"><span>September 2,
   <li><a href="/console/nintendo-64.html"><em>All</em>49 Nintendo 64 games on the shelf</a></li>
 </ul>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt="" hidden></div>
 <script src="/js/challenge-card.js"></script>
 <script>document.getElementById('gmChallenge')&&document.getElementById('gmChallenge').addEventListener('click',function(){if(!window.npChallenge)return;window.npChallenge.open({kind:'console',title:'Best Nintendo 64 Games',shareText:'The Nostalgia Pro — thenostalgiapro.com/game/star-wars-episode-i-racer-nintendo-64.html',picks:[{rank:3,title:"Star Wars Episode I: Racer",cover:"/images/star-wars-episode-i-racer-nintendo-64.webp",slug:"star-wars-episode-i-racer-nintendo-64"}],pool:[{rank:3,title:"Star Wars Episode I: Racer",cover:"/images/star-wars-episode-i-racer-nintendo-64.webp",slug:"star-wars-episode-i-racer-nintendo-64"}],count:1});});</script>
 

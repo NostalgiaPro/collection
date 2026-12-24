@@ -147,6 +147,7 @@
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
+  .lightbox.on img{display:block!important}
   footer{margin:56px 0 0;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
   footer a{color:#d5d8e2}
   .photo{height:auto}
@@ -242,7 +243,7 @@
   <li><a href="/console/nintendo-switch-2.html"><em>All</em>5 Nintendo Switch 2 games on the shelf</a></li>
 </ul>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt="" hidden></div>
 <script src="/js/challenge-card.js"></script>
 <script>document.getElementById('gmChallenge')&&document.getElementById('gmChallenge').addEventListener('click',function(){if(!window.npChallenge)return;window.npChallenge.open({kind:'console',title:'Best Nintendo Switch 2 Games',shareText:'The Nostalgia Pro — thenostalgiapro.com/game/legend-of-zelda-ocarina-of-time-nintendo-switch-2.html',picks:[{rank:5,title:"Legend of Zelda: Ocarina of Time",cover:"/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp",slug:"legend-of-zelda-ocarina-of-time-nintendo-switch-2"}],pool:[{rank:5,title:"Legend of Zelda: Ocarina of Time",cover:"/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp",slug:"legend-of-zelda-ocarina-of-time-nintendo-switch-2"}],count:1});});</script>
 

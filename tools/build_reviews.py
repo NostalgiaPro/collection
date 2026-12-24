@@ -208,10 +208,15 @@ def item(r, colors):
 
 
 PAGE_CSS = """  .dek{color:var(--dim);font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;margin:12px 0 0}
-  .review{margin:22px 0 0;max-width:68ch}
+  .review-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:22px 0 0}
+  .review{margin:0;max-width:68ch}
   .review p{margin:0 0 1em;font-size:17px;line-height:1.65}
-  .shot{margin:22px 0 0;max-width:360px}
-  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#0a0c11}
+  .shot{margin:0;max-width:420px}
+  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#0a0c11}
+  @media (min-width:860px){
+    .review-hero{grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:start;gap:28px}
+    .shot{max-width:none}
+  }
   .links{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
   .links a{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
     border:1px solid var(--line);border-radius:2px;padding:6px 10px}
@@ -387,7 +392,7 @@ def review_page(r, prev_r=None, next_r=None):
     image = None
     if r.get("image"):
         image = "/" + r["image"]["src"].lstrip("/")
-    doc = head(html_title(r), review_meta_desc(r), path, image, "760px", PAGE_CSS,
+    doc = head(html_title(r), review_meta_desc(r), path, image, "980px", PAGE_CSS,
                f"{r['title']}, the photo from the post")
     doc = doc.replace("</head>\n", review_jsonld(r) + "</head>\n", 1)
     h = [doc, "<body>\n", BODY_JS, '<div class="wrap">\n\n<header>\n  ', wordmark(), "\n"]
@@ -399,13 +404,14 @@ def review_page(r, prev_r=None, next_r=None):
     h.append(f'  <p class="dek">{" &middot; ".join(bits)}</p>\n')
     h.append(nav("/reviews.html"))
     h.append("</header>\n\n")
+    h.append('<div class="review-hero">\n')
     if image:
         im = r["image"]
         h.append(f'<figure class="shot"><img src="{esc(image)}" width="{im["w"]}" height="{im["h"]}" '
                  f'alt="{esc(r["title"])}, the photo from the post"></figure>\n')
     h.append('<div class="review">\n')
     h.append(review_paragraphs(r["text"]))
-    h.append("</div>\n")
+    h.append("</div>\n</div>\n")
     links = [f'<a href="/reviews.html#r-{r["n"]}">All reviews</a>']
     if r.get("url"):
         links.append(f'<a href="{esc(r["url"])}" target="_blank" rel="noopener">Read on X</a>')

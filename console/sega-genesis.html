@@ -181,7 +181,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/css/console-hub.css">
+<link rel="stylesheet" href="/css/console-hub.css?v=258">
 <link rel="stylesheet" href="/css/challenge-card.css">
 </head>
 <body style="--c:#e04a3c">
@@ -192,7 +192,7 @@
 <header>
   
   <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>
-<div class="hub-banner"><img src="/images/thumbs/sega-genesis-console.webp" alt="Sega Genesis hardware" width="360" decoding="async" fetchpriority="high"><div><h1>Sega Genesis</h1><p class="standfirst">87 games on the shelf · launched 1989 · 1980s hardware.</p><div class="hub-stats"><span><b>87</b> owned</span><span><b>75</b> complete</span><span><b>12</b> loose</span><span><b>0</b> sealed</span><span><b>1989</b> era / year</span></div><p class="standfirst"><a class="hub-best" href="/best/sega-genesis-games.html">Sega Genesis best games</a></p><button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button></div></div>
+<div class="hub-banner"><img src="/images/sega-genesis-console.webp" alt="Sega Genesis hardware" width="360" decoding="async" fetchpriority="high"><div><h1>Sega Genesis</h1><p class="standfirst">87 games on the shelf · launched 1989 · 1980s hardware.</p><div class="hub-stats"><span><b>87</b> owned</span><span><b>75</b> complete</span><span><b>12</b> loose</span><span><b>0</b> sealed</span><span><b>1989</b> era / year</span></div><p class="standfirst"><a class="hub-best" href="/best/sega-genesis-games.html">Sega Genesis best games</a></p><button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button></div></div>
 </header>
 <section class="hub-strip"><h2>Best Games on This System</h2><p class="why"><a href="/best/sega-genesis-games.html">See the full ranking</a></p><div class="hub-rail"><a href="/game/sonic-the-hedgehog-2-not-for-resale-sega-genesis.html"><img src="/images/thumbs/sonic-the-hedgehog-2-not-for-resale-sega-genesis.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Sonic the Hedgehog 2</b><em>#1</em></a><a href="/game/mortal-kombat-ii-sega-genesis.html"><img src="/images/thumbs/mortal-kombat-ii-sega-genesis.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Mortal Kombat II</b><em>#2</em></a><a href="/game/robocop-versus-the-terminator-sega-genesis.html"><img src="/images/thumbs/robocop-versus-the-terminator-sega-genesis.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>RoboCop Versus The Terminator</b><em>#3</em></a><a href="/game/x-men-sega-genesis.html"><img src="/images/thumbs/x-men-sega-genesis.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>X-Men</b><em>#4</em></a><a href="/game/eswat-city-under-siege-sega-genesis.html"><img src="/images/thumbs/eswat-city-under-siege-sega-genesis.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>ESWAT: City Under Siege</b><em>#5</em></a><a href="/game/judge-dredd-sega-genesis.html"><img src="/images/thumbs/judge-dredd-sega-genesis.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Judge Dredd</b><em>#6</em></a></div></section>
 <section class="hub-strip"><h2>RC's Reviews on This System</h2><div class="hub-rail"><a href="/reviews/no-44-streets-of-rage-2.html"><img src="/images/thumbs/streets-of-rage-2-sega-genesis.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><b>Streets of Rage 2</b><em>No. 44 · 5.0/5</em></a></div></section>
@@ -409,7 +409,7 @@ Thirty seven years in and the library is deeper than the same six games people k
 </footer>
 
 </div>
-<script src="/js/console-hub.js?v=255"></script>
+<script src="/js/console-hub.js?v=256"></script>
 <script src="/js/challenge-card.js"></script>
 <script>document.getElementById('hubChallenge')&&document.getElementById('hubChallenge').addEventListener('click',function(){if(!window.npChallenge)return;var cards=[].slice.call(document.querySelectorAll('.hub-strip .hub-rail a')).slice(0,5).map(function(a,i){var img=a.querySelector('img');return {rank:i+1,title:(a.querySelector('b')||{}).textContent||'',cover:img?img.getAttribute('src'):'',href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});var pool=[].slice.call(document.querySelectorAll('#hubGrid a')).map(function(a){var img=a.querySelector('.im');var bg=img?img.style.backgroundImage:'';var cover=(bg.match(/url\(['\"]?(.*?)['\"]?\)/)||[])[1]||'';return {title:a.getAttribute('data-title'),cover:cover,href:a.getAttribute('href'),slug:(a.getAttribute('href')||'').replace(/^\/game\//,'').replace(/\.html$/,'')};});window.npChallenge.open({kind:'console',title:'Best Sega Genesis Games',shareText:'The Nostalgia Pro\'s Top 5 Sega Genesis Games — thenostalgiapro.com/console/sega-genesis.html',picks:cards,pool:pool,count:Math.min(5,cards.length||5)});});</script>
 <script>

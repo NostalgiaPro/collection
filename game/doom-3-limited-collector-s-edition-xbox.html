@@ -147,6 +147,7 @@
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
+  .lightbox.on img{display:block!important}
   footer{margin:56px 0 0;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
   footer a{color:#d5d8e2}
   .photo{height:auto}
@@ -251,7 +252,7 @@
   <li><a href="/console/xbox.html"><em>All</em>98 Xbox games on the shelf</a></li>
 </ul>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt="" hidden></div>
 <script src="/js/challenge-card.js"></script>
 <script>document.getElementById('gmChallenge')&&document.getElementById('gmChallenge').addEventListener('click',function(){if(!window.npChallenge)return;window.npChallenge.open({kind:'console',title:'Best Xbox Games',shareText:'The Nostalgia Pro — thenostalgiapro.com/game/doom-3-limited-collector-s-edition-xbox.html',picks:[{rank:5,title:"DOOM 3 [Limited Collector's Edition]",cover:"/images/doom-3-limited-collector-s-edition-xbox.webp",slug:"doom-3-limited-collector-s-edition-xbox"}],pool:[{rank:5,title:"DOOM 3 [Limited Collector's Edition]",cover:"/images/doom-3-limited-collector-s-edition-xbox.webp",slug:"doom-3-limited-collector-s-edition-xbox"}],count:1});});</script>
 
