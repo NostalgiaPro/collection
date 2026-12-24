@@ -299,18 +299,22 @@ def entry_js(e):
 
 
 def write_lists(entries):
-    src = open(LISTS_HTML, encoding="utf-8").read()
-    if MARK not in src:
-        i = src.index("const LISTS = [")
-        j = src.index("\n];", i)
-        before = src[:j].rstrip()
-        if not before.endswith(","):
-            before += ","
-        src = before + "\n" + MARK + "\n" + src[j + 1:]
-    block = "".join(entry_js(e) for e in entries)
-    # oldest first above the marker, so new ones always land just above it
-    src = src.replace(MARK, block + MARK, 1)
-    open(LISTS_HTML, "w", encoding="utf-8").write(src)
+    """Append new lists to tools/data/lists.json. lists.html is a rankings redirect."""
+    path = os.path.join(sd.DATA, "lists.json")
+    lists = sd.load_lists()
+    for e in entries:
+        lists.append({
+            "title": e["title"],
+            "kind": e["kind"],
+            "snub": "",
+            "date": e["date"],
+            "xid": e["xid"],
+            "solo": bool(e.get("solo")),
+            "picks": [([name, sysv, label] if label else [name, sysv]) for name, sysv, label in e["picks"]],
+        })
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(lists, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
 
 # ---------------------------------------------------------------- main

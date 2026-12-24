@@ -173,6 +173,19 @@ def photo_for(slug_):
     return None
 
 
+def thumb_for(path):
+    """Display-sized WebP under /images/thumbs/ when that file exists."""
+    if not path:
+        return path
+    rel = path[1:] if path.startswith("/") else path
+    base = os.path.basename(rel)
+    stem, _ext = os.path.splitext(base)
+    thumb = os.path.join("images", "thumbs", stem + ".webp")
+    if os.path.exists(os.path.join(ROOT, thumb)):
+        return "/" + thumb.replace(os.sep, "/")
+    return path if path.startswith("/") else "/" + rel
+
+
 def _js_to_json(s):
     """lists.html writes LISTS as a JS literal; make it JSON."""
     s = re.sub(r"/\*[\s\S]*?\*/", "", s)
@@ -183,6 +196,10 @@ def _js_to_json(s):
 
 
 def load_lists():
+    js_path = os.path.join(DATA, "lists.json")
+    if os.path.exists(js_path):
+        with open(js_path, encoding="utf-8") as f:
+            return json.load(f)
     src = read("lists.html")
     m = re.search(r"const LISTS = (\[[\s\S]*?\n\]);", src)
     return json.loads(_js_to_json(m.group(1)))

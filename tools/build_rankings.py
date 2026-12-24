@@ -66,7 +66,17 @@ GROUPS = [("console", "By console"), ("topic", "By series and topic"), ("hardwar
           ("year", "By year"), ("tiers", "Tier lists"), ("h2h", "Head-to-heads")]
 
 CSS = """  .jump{margin:30px 0 0;border:2px solid var(--line);border-radius:2px;background:var(--bg2);padding:14px 18px}
-  .jump p{margin:0 0 10px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim)}
+  .jump p{margin:0 0 10px;font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--dim)}
+  .crosscut,.focusbar{margin:28px 0 0;padding:16px 18px;background:var(--bg2);border:1px solid var(--line);border-radius:2px}
+  .crosscut h2,.focusbar h2{margin:0 0 8px;font-family:"Righteous",sans-serif;font-size:16px;font-weight:400}
+  .crosscut .lead,.focusbar p{margin:0 0 10px;color:var(--dim);font-size:14px}
+  .crosscut a,.focusbar a{color:#d5d8e2}
+  #cc{display:flex;flex-wrap:wrap;gap:8px}
+  #cc a{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14px}
+  .focusbar{display:flex;justify-content:space-between;gap:12px;align-items:center}
+  .focusbar[hidden],.crosscut[hidden]{display:none}
+  .rk.dim{opacity:.38}
+  #focusClear{min-height:40px;padding:0 12px;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer}
   .jump ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 18px}
   .jump li a{font-size:14px;color:var(--text);text-decoration:none;border-bottom:1px solid transparent}
   .jump li a:hover{border-bottom-color:var(--hot)}
@@ -470,10 +480,85 @@ def build():
     h.append(rankings_links_html())
     h.append(nav("/rankings.html"))
     h.append("</header>\n\n")
+    h.append('<section class="crosscut" id="crosscut" hidden>\n  <h2>Games that keep showing up</h2>\n  <p class="lead">Ranked on more than one list.</p>\n  <div id="cc"></div>\n</section>\n')
+    h.append('<div class="focusbar" id="focusbar" hidden>\n  <div><h2 id="focusName"></h2><p id="focusSub"></p></div>\n  <button type="button" id="focusClear">Show all rankings</button>\n</div>\n\n')
     h.append('<nav class="jump" aria-label="Jump to a list">\n<p>JUMP TO</p>\n<ul>\n' + "\n".join(jump) + "\n</ul>\n</nav>\n\n")
     h.extend(body)
     h.append('<p class="note">The most overrated games are on the <a href="/overrated.html" style="color:inherit">Overrated</a> page.</p>\n\n</div>\n')
     h.append(FOOT_JS)
+    h.append("""<script>
+(function () {
+  function gameName() {
+    var h = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+    if (h.indexOf("game=") === 0) return h.slice(5);
+    return "";
+  }
+  function articles() {
+    return Array.prototype.slice.call(document.querySelectorAll("article.rk"));
+  }
+  function mentions(article, name) {
+    var want = name.toLowerCase();
+    var links = article.querySelectorAll('a[href^="/game/"]');
+    for (var i = 0; i < links.length; i++) {
+      if ((links[i].textContent || "").toLowerCase() === want) return true;
+    }
+    return (article.textContent || "").toLowerCase().indexOf(want) !== -1;
+  }
+  function applyFocus() {
+    var name = gameName();
+    var bar = document.getElementById("focusbar");
+    var list = articles();
+    list.forEach(function (a) { a.classList.remove("dim"); });
+    if (!name) {
+      if (bar) bar.hidden = true;
+      return;
+    }
+    var hits = list.filter(function (a) { return mentions(a, name); });
+    list.forEach(function (a) { if (hits.indexOf(a) === -1) a.classList.add("dim"); });
+    if (bar) {
+      bar.hidden = false;
+      document.getElementById("focusName").textContent = name;
+      document.getElementById("focusSub").textContent = hits.length
+        ? ("On " + hits.length + " ranking" + (hits.length === 1 ? "" : "s") + " on this page.")
+        : "No ranking on this page names that game.";
+    }
+    if (hits[0]) hits[0].scrollIntoView({ block: "start" });
+  }
+  function buildCrosscut() {
+    var counts = {};
+    articles().forEach(function (article) {
+      var seen = {};
+      article.querySelectorAll('a[href^="/game/"]').forEach(function (a) {
+        var title = (a.textContent || "").trim();
+        if (!title || seen[title]) return;
+        seen[title] = true;
+        counts[title] = (counts[title] || 0) + 1;
+      });
+    });
+    var rows = Object.keys(counts).filter(function (t) { return counts[t] > 1; })
+      .sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); })
+      .slice(0, 24);
+    var box = document.getElementById("cc");
+    var wrap = document.getElementById("crosscut");
+    if (!box || !wrap || !rows.length) return;
+    box.innerHTML = rows.map(function (t) {
+      return '<a href="#game=' + encodeURIComponent(t) + '">' + t.replace(/[&<>]/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c];
+      }) + " · " + counts[t] + "</a>";
+    }).join("");
+    wrap.hidden = false;
+  }
+  var clear = document.getElementById("focusClear");
+  if (clear) clear.addEventListener("click", function () {
+    history.replaceState(null, "", location.pathname + location.search);
+    applyFocus();
+  });
+  addEventListener("hashchange", applyFocus);
+  buildCrosscut();
+  applyFocus();
+})();
+</script>
+""")
     with open(os.path.join(sd.ROOT, "rankings.html"), "w", encoding="utf-8") as f:
         f.write("".join(h))
     from build_overrated import add_to_sitemap

@@ -609,7 +609,13 @@ def sync_home_strip(revs):
 
 
 def sync_lists(revs):
-    """REVIEWS in lists.html: [number, title, score], for the score badges on lists."""
+    """Score badges used to live on lists.html. Rankings is the canonical hub now."""
+    p = os.path.join(sd.ROOT, "lists.html")
+    if not os.path.exists(p):
+        return
+    src = open(p, encoding="utf-8").read()
+    if "const REVIEWS = [" not in src:
+        return
     rows = [f'[{r["n"]},{json.dumps(r["title"], ensure_ascii=False)},{fmt_score(r["score"]) or "null"}]' for r in revs]
     lines, cur = [], []
     for x in rows:
@@ -619,8 +625,6 @@ def sync_lists(revs):
     if cur:
         lines.append(" " + ",".join(cur))
     new = "const REVIEWS = [\n" + ",\n".join(lines) + "\n];"
-    p = os.path.join(sd.ROOT, "lists.html")
-    src = open(p, encoding="utf-8").read()
     src2 = re.sub(r"const REVIEWS = \[\n[\s\S]*?\n\];", lambda m: new, src, count=1)
     if src2 != src:
         open(p, "w", encoding="utf-8").write(src2)

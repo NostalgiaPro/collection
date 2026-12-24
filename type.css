@@ -58,10 +58,10 @@ h1, .o1 h1, .ht-a .o1-hero h1 {
   line-height: 1.2 !important;
   font-weight: 400 !important;
 }
-.btn, .o1 .btn { font-size: 13px !important; }
+.btn, .o1 .btn { font-size: 14px !important; }
 .npmerch-btn, .npsub button, .mrB-buy { font-size: 15px !important; }
 .ht-donbtn, .hp-news-cta { font-size: 14px !important; }
-.ht-tmbtn b, .ht-tmpanel button b { font-size: 11px !important; }
+.ht-tmbtn b, .ht-tmpanel button b { font-size: 12px !important; }
 .npmerch-items .pr, .mr .pr, .pr { font-size: 12px !important; letter-spacing: 0.04em !important; }
 
 /* Labels that were 9–12px Silkscreen with wide tracking */
@@ -71,19 +71,20 @@ h1, .o1 h1, .ht-a .o1-hero h1 {
   letter-spacing: 0.08em !important;
   font-weight: 400 !important;
 }
-.ht-ck, .npmerch-k, .npss-k, .o1-lbl, .lv-plat h3, .mrB-tabs label { font-size: 13px !important; }
+.ht-ck, .npmerch-k, .npss-k, .o1-lbl, .lv-plat h3, .mrB-tabs label { font-size: 14px !important; }
 .hp-qhint, .ytnote, .lv-all, .lv-k, .barlabel, .crumb, .mrB-pair figcaption { font-size: 12px !important; }
 .mrB-neon { font-size: 13px !important; letter-spacing: 0.08em !important; }
 .sysname { font-size: 14px !important; }
-.facts b, .links a, .mentions em, .ranks em { font-size: 13px !important; }
+.facts b, .links a, .mentions em, .ranks em { font-size: 14px !important; }
 
 /* Game and console page chrome */
 .mentions em, .ranks em, .pick h3 em {
-  font-size: 13px !important;
+  font-size: 12px !important;
   letter-spacing: 0.04em !important;
   line-height: 1.3 !important;
 }
 .ranks .rx, .short p { font-size: 12px !important; letter-spacing: 0.06em !important; }
+.short p, .watch p, .take-meta { font-size: 14px !important; }
 
 /* Search stays Titillium and keeps its existing large size. */
 #q { font-weight: 600 !important; }
@@ -92,7 +93,7 @@ h1, .o1 h1, .ht-a .o1-hero h1 {
 .brand { font-size: 13px !important; line-height: 1.3 !important; letter-spacing: 0.03em !important; }
 .group-h { font-size: 15px !important; letter-spacing: 0.06em !important; }
 .plate .cnt { font-size: 13px !important; }
-.obj.slabbed::after { font-size: 10px !important; line-height: 14px !important; }
+.obj.slabbed::after { font-size: 12px !important; line-height: 14px !important; }
 .tape { font-size: 14px !important; letter-spacing: 0.08em !important; }
 
 /* Progress badge injected by np-progress.js */
@@ -109,8 +110,28 @@ h1, .o1 h1, .ht-a .o1-hero h1 {
 .tb-num { font-family: "Righteous", sans-serif !important; font-size: 40px !important; line-height: 0.9 !important; }
 .otd-year { font-size: 22px !important; line-height: 1.1 !important; letter-spacing: 0.02em !important; font-weight: 400 !important; }
 .tb-sys, .otd-cat { font-size: 12px !important; letter-spacing: 0.04em !important; font-weight: 700 !important; }
-.todaybar .lbl { font-size: 11px !important; letter-spacing: 0.06em !important; }
-.todaybar a.more { font-size: 13px !important; letter-spacing: 0.06em !important; }
+.todaybar .lbl { font-size: 12px !important; letter-spacing: 0.06em !important; }
+.todaybar a.more { font-size: 14px !important; letter-spacing: 0.06em !important; }
 @media (min-width: 960px) {
   .todaybar:not(.otdbar) .tb-num { font-size: 44px !important; }
 }
+
+/* Readability floor: body copy 14px, badges/pills/meta 12px, readable links. */
+body { font-size: 16px; }
+::placeholder { color: #a7adbb !important; }
+.np-badge, .np-pills a, .np-group, .np-drawer h2, .np-cover-fallback,
+.mag-kicker, .mag-badge, .mag-score, .gm-kicker a, .gm-badge, .gm-facts b,
+.barlabel, .crumb, .navbtn, .hundo, .hp-news-tag, .hp-news-label,
+.todaybar .lbl, .tb-sys, .otd-cat {
+  font-size: 12px !important;
+}
+.mag-card-body span, .mag-card-body em, .mag-shelf-grid span, .mag-merch-rail b,
+.gm-related-rail span, .hub-grid span, .hub-stats span, .hub-rail b,
+.tl-grid span, .tl-pick .tl-copy span, .note, footer, footer p,
+.standfirst, .why, .famous {
+  font-size: 14px !important;
+}
+.mag-more, footer a, .why a, .crumb a, .take-meta a, .xpost .meta a {
+  color: #d5d8e2 !important;
+}
+a:not([class]):not(.np-brand) { color: #d5d8e2; }

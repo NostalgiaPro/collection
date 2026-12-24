@@ -4,15 +4,16 @@
     python3 tools/build_game_pages.py
 
 Reads everything from the site itself (the shelf, beaten and no-ending
-lists in index.html, tools/data/reviews.json, lists.html) and RC's X posts in
+lists in index.html, tools/data/reviews.json, tools/data/lists.json) and RC's X posts in
 tools/data/x_posts.json. Publisher, developer, players, co-op and region come
 from tools/data/game_facts.json, and release dates missing from index.html
 come from tools/data/released_fills.json (both joined in sitedata.py). Safe
 to run again any time: it rewrites every page, deletes pages for games no
-longer on the shelf, and refreshes the console and A-to-Z section of
-sitemap.xml. Individual /game/ pages are noindex, follow and are not
-listed. Run it after changing the shelf, ticking games beaten, adding a
-list, or adding posts."""
+longer on the shelf, and refreshes the console, A-to-Z, and indexable game
+section of sitemap.xml. A /game/ page is indexable when RC's take, review,
+or other editorial text is at least 75 words; thinner pages stay
+noindex, follow and stay out of the sitemap. Run it after changing the
+shelf, ticking games beaten, adding a list, or adding posts."""
 import csv, json, os, re, sys
 from datetime import date
 
@@ -35,27 +36,27 @@ REDIRECTS = {
 
 COND = {"cib": "Complete in box", "cib+": "Complete in box", "loose": "Loose", "sealed": "Sealed"}
 
-CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.08em;margin:30px 0 0}
+CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.08em;margin:30px 0 0}
   .crumb a{color:var(--dim);text-decoration:none}
   .crumb a:hover{color:var(--hot)}
   .game{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:28px;margin:18px 0 0;align-items:start}
   .photo{width:100%;border:2px solid var(--line);border-radius:2px;background:#0a0c11;display:block;cursor:zoom-in}
   .nophoto{
     aspect-ratio:3/4;border:2px dashed var(--line);border-radius:2px;display:flex;align-items:center;
-    justify-content:center;font-family:"Righteous",sans-serif;font-size:10px;color:var(--dim);text-align:center;padding:14px;
+    justify-content:center;font-family:"Righteous",sans-serif;font-size:12px;color:var(--dim);text-align:center;padding:14px;
   }
   .sysname{display:inline-block;font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;
     color:var(--ink);background:var(--c);padding:5px 10px;border-radius:2px;margin:0 0 16px;text-decoration:none}
   .facts{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
   .facts li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
-  .facts b{flex:0 0 120px;font-family:"Righteous",sans-serif;font-weight:400;font-size:10px;
+  .facts b{flex:0 0 120px;font-family:"Righteous",sans-serif;font-weight:400;font-size:12px;
     letter-spacing:.08em;color:var(--dim);padding-top:4px}
   .facts .yes{color:#3fbf6a}
   .hundo{display:inline-block;vertical-align:2px;margin-left:8px;font-style:normal;
-    font-family:"Righteous",sans-serif;font-size:9px;line-height:1;letter-spacing:.03em;
+    font-family:"Righteous",sans-serif;font-size:12px;line-height:1;letter-spacing:.03em;
     padding:3px 4px 2px;border:1px solid #f2c94c;border-radius:2px;background:#f2c94c;color:#14110a}
   .links{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
-  .links a{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;border:1px solid var(--line);
+  .links a{font-family:"Righteous",sans-serif;font-size:14px;letter-spacing:.05em;border:1px solid var(--line);
     border-radius:2px;padding:6px 10px;color:var(--dim);text-decoration:none}
   .links a:hover{border-color:var(--hot);color:var(--hot)}
   .mentions{margin:0;padding:0;list-style:none}
@@ -63,14 +64,14 @@ CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spaci
     border-radius:2px;margin:0 0 7px;font-size:15px}
   .mentions a{color:inherit;text-decoration:none}
   .mentions a:hover{color:var(--hot)}
-  .mentions em{font-style:normal;font-family:"Righteous",sans-serif;font-size:11px;color:var(--hot);margin-right:10px}
+  .mentions em{font-style:normal;font-family:"Righteous",sans-serif;font-size:12px;color:var(--hot);margin-right:10px}
   .ranks{margin:0;padding:0;list-style:none}
   .ranks li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:9px 12px;background:var(--bg2);
     border:1px solid var(--line);border-left:4px solid var(--hot);border-radius:2px;margin:0 0 7px;font-size:15px}
-  .ranks em{font-style:normal;font-family:"Righteous",sans-serif;font-size:11px;color:var(--hot)}
+  .ranks em{font-style:normal;font-family:"Righteous",sans-serif;font-size:12px;color:var(--hot)}
   .ranks .rt{flex:1 1 220px;color:inherit;text-decoration:none}
   .ranks .rt:hover{color:var(--hot)}
-  .ranks .rx{font-family:"Righteous",sans-serif;font-size:9px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
+  .ranks .rx{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
     border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .ranks .rx:hover{border-color:var(--hot);color:var(--hot)}
   .short{max-width:360px}
@@ -79,21 +80,21 @@ CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spaci
   .watch{max-width:640px}
   .watch .frame{aspect-ratio:16/9}
   .short iframe,.watch iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .short p,.watch p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em}
+  .short p,.watch p{margin:8px 0 0;font-family:"Righteous",sans-serif;font-size:14px;letter-spacing:.05em}
   .short p a,.watch p a{color:var(--dim)}
   .short p a:hover,.watch p a:hover{color:var(--hot)}
   h2.barlabel{font-weight:400}
   h2.barlabel.tight{margin-top:18px}
   blockquote.take{margin:0 0 8px;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);
     border-left:4px solid var(--hot);border-radius:2px;white-space:pre-line;font-size:15.5px}
-  .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim)}
+  .take-meta{margin:0 0 16px;font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;color:var(--dim)}
   .take-meta a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line)}
   .take-meta a:hover{color:var(--hot);border-color:var(--hot)}
   .lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(6,7,11,.92)}
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
-  footer{margin:56px 0 0;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:13.5px}
-  footer a{color:var(--dim)}
+  footer{margin:56px 0 0;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+  footer a{color:#d5d8e2}
   .photo{height:auto}
   @media (max-width:640px){ .game{grid-template-columns:1fr} .photo,.nophoto{max-width:300px} }
 """
@@ -101,7 +102,7 @@ CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spaci
 # Only on pages that read as a review, so the other game pages stay as they are.
 # On a phone the "Played on original hardware" line sits under the game name.
 REVIEW_CSS = """  @media (max-width:640px){
-    h1 .played{display:block;margin-top:6px;font-size:.78em;letter-spacing:.04em;line-height:1.35}
+    h1 .played{display:block;margin-top:6px;font-size:14px;letter-spacing:.04em;line-height:1.35}
   }
 """
 
@@ -141,9 +142,13 @@ YT_JS = """<script>
 # Preview and test trees. A robots meta of exactly "noindex", and never a sitemap URL.
 TEST_DIR = re.compile(r"(?:^|/)(?:[^/]*-test|preview)(?:/|$)")
 ROBOTS_META = '<meta name="robots" content="noindex">'
-# Shelf copies stay live and linked. They are thin pages (title, console,
-# condition), so they are not indexed and they are left out of the sitemap.
+# Thin shelf copies stay live and linked, but they are not indexed.
+# Pages with at least INDEX_WORD_MIN words of RC take/review/editorial text
+# are indexable and listed in sitemap.xml.
 GAME_ROBOTS = '<meta name="robots" content="noindex, follow">'
+GAME_ROBOTS_INDEX = '<meta name="robots" content="index, follow">'
+INDEX_WORD_MIN = 75
+WORD_RE = re.compile(r"[A-Za-z0-9']+")
 
 
 VIDEO_DATES = os.path.join(sd.DATA, "video_dates.json")
@@ -441,6 +446,35 @@ def quotes_for(g, row, takes, review_rec):
     return out
 
 
+def editorial_words(quotes, review_rec, hold=False):
+    """Word count of RC's take, review, and ranking-reason text."""
+    if hold:
+        return 0
+    texts = []
+    seen = set()
+
+    def add(text):
+        text = (text or "").strip()
+        key = re.sub(r"\s+", " ", text.lower())
+        if text and key not in seen:
+            seen.add(key)
+            texts.append(text)
+
+    for q in quotes or []:
+        add(q.get("text"))
+    if review_rec:
+        add(review_rec.get("text"))
+    return len(WORD_RE.findall(" ".join(texts)))
+
+
+def game_is_indexable(quotes, review_rec, hold=False):
+    return editorial_words(quotes, review_rec, hold) >= INDEX_WORD_MIN
+
+
+def game_robots(quotes, review_rec, hold=False):
+    return GAME_ROBOTS_INDEX if game_is_indexable(quotes, review_rec, hold) else GAME_ROBOTS
+
+
 def page_title(g, year, video, quotes, score, reviewish=False):
     brand = " | The Nostalgia Pro"
     name = f"{g['title']} ({g['system']})"
@@ -495,8 +529,8 @@ def structured_data(g, path, photo, desc, video, quotes, score, review_rec):
     if isinstance(g.get("players"), int):
         game["numberOfPlayers"] = {"@type": "QuantitativeValue", "maxValue": g["players"]}
     graph = [game]
-    # Game pages are intentionally noindexed and use a click-to-play facade (not a
-    # video watch page), so omit VideoObject JSON-LD to avoid GSC video-indexing errors.
+    # Game pages use a click-to-play facade (not a video watch page), so omit
+    # VideoObject JSON-LD to avoid GSC video-indexing errors.
     if score:
         rev = {"@type": "Review", "author": {"@type": "Person", "name": "RC"},
                "publisher": {"@type": "Organization", "name": "The Nostalgia Pro"},
@@ -819,8 +853,11 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     # GitHub Pages load this checkout's CSS/JS instead of the live site.
     if score:
         h[0] = h[0].replace('property="og:type" content="website"', 'property="og:type" content="article"', 1)
+    robots = game_robots(quotes, review_rec, pack["hold"])
     if 'name="robots"' not in h[0]:
-        h[0] = h[0].replace("<head>\n", "<head>\n" + GAME_ROBOTS + "\n", 1)
+        h[0] = h[0].replace("<head>\n", "<head>\n" + robots + "\n", 1)
+    else:
+        h[0] = re.sub(r'<meta name="robots" content="[^"]*">', robots, h[0], count=1)
     h[0] = h[0].replace("</head>\n", structured_data(g, path, photo, desc, video, quotes, score, review_rec) + "</head>\n", 1)
     h.append(f'<body>\n' + BODY_JS + '<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
     h.append(nav(collapse=True))
@@ -869,7 +906,7 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     if photo:
         wh = image_size(photo)
         dims = f' width="{wh[0]}" height="{wh[1]}"' if wh else ""
-        h.append(f'<img class="photo" src="{esc(photo)}"{dims} alt="{esc(alt)}" fetchpriority="high">')
+        h.append(f'<img class="photo" src="{esc(photo)}"{dims} alt="{esc(alt)}" fetchpriority="high" decoding="async">')
     else:
         h.append('<div class="nophoto">No photo yet</div>')
     h.append('</div>\n')
@@ -934,7 +971,7 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         h.append('\n<h2 class="barlabel">ON MY LISTS</h2>\n<ul class="mentions">\n')
         for lt, pos, label in mentions:
             lab = (f"No. {label}" if label.isdigit() else f"{label} tier" if len(label) == 1 else label)
-            h.append(f'  <li><a href="/lists.html#game={_q(g["title"])}"><em>{esc(lab)}</em>{esc(lt)}</a></li>\n')
+            h.append(f'  <li><a href="/rankings.html#game={_q(g["title"])}"><em>{esc(lab)}</em>{esc(lt)}</a></li>\n')
         h.append('</ul>\n')
     if posts:
         h.append('\n<h2 class="barlabel">WHAT I\'VE POSTED ABOUT IT ON X</h2>\n')
@@ -959,8 +996,8 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
                 break
     h.append('<section class="gm-related">\n  <h2>Related Games</h2>\n  <div class="gm-related-rail">\n')
     for x in picked[:6]:
-        ph = sd.photo_for(x["slug"])
-        img = (f'<img src="{esc(ph)}" alt="" loading="lazy">' if ph
+        ph = sd.thumb_for(sd.photo_for(x["slug"]))
+        img = (f'<img src="{esc(ph)}" alt="" loading="lazy" decoding="async" width="240" height="320">' if ph
                else '<div class="nopic">No photo yet</div>')
         h.append(f'    <a href="/game/{esc(x["slug"])}.html">{img}<span>{esc(x["title"])}</span></a>\n')
     h.append('  </div>\n</section>\n')
@@ -1041,14 +1078,13 @@ def existing_lastmods():
 
 
 def write_sitemap(entries):
-    """Rewrite the console and A-to-Z section between the game-pages markers.
-    Individual /game/ URLs are dropped: those pages are noindex, follow.
-    lastmod is a real content date when the caller has one, otherwise the
-    date already in the sitemap. changefreq and priority are left off.
-    The urlset declares the image and video namespaces (review pages use them).
-    Test and preview URLs are dropped even if a caller passes one."""
+    """Rewrite the console, A-to-Z, and indexable game section between the
+    game-pages markers. Thin /game/ pages stay out. lastmod is a real content
+    date when the caller has one, otherwise the date already in the sitemap.
+    changefreq and priority are left off. The urlset declares the image and
+    video namespaces (review pages use them). Test and preview URLs are
+    dropped even if a caller passes one."""
     entries = [e for e in entries if not TEST_DIR.search(e["path"].lstrip("/"))]
-    entries = [e for e in entries if not e["path"].startswith("/game/")]
     p = os.path.join(sd.ROOT, "sitemap.xml")
     src = open(p, encoding="utf-8").read()
     src = re.sub(r"\n?" + re.escape(SITEMAP_START) + r"[\s\S]*?" + re.escape(SITEMAP_END) + r"\n?", "\n", src)
@@ -1239,14 +1275,61 @@ def ensure_test_noindex():
     return changed
 
 
-def assert_sitemap(games):
-    """Individual /game/ pages stay out (they are noindex, follow).
+REQUIRED_SITEMAP = [
+    "/", "/index.html", "/timeline.html", "/shelf.html", "/time-machine.html",
+    "/consoles.html", "/rankings.html", "/reviews.html", "/stats.html",
+    "/movies.html", "/tv.html", "/music.html", "/comics.html",
+]
+
+
+def page_is_noindex(path):
+    rel = path.lstrip("/")
+    if path in ("/", ""):
+        rel = "index.html"
+    disk = os.path.join(sd.ROOT, rel)
+    if not os.path.isfile(disk):
+        return False
+    html = open(disk, encoding="utf-8").read()
+    return bool(re.search(r'<meta\s+name="robots"\s+content="[^"]*noindex', html, re.I))
+
+
+def ensure_core_sitemap():
+    """Keep the required hub URLs in sitemap.xml and drop redirected lists.html."""
+    p = os.path.join(sd.ROOT, "sitemap.xml")
+    src = open(p, encoding="utf-8").read()
+    src = re.sub(
+        r"\s*<url>\s*<loc>https://thenostalgiapro.com/lists\.html</loc>[\s\S]*?</url>",
+        "",
+        src,
+        count=1,
+    )
+    today = date.today().isoformat()
+    for path in REQUIRED_SITEMAP:
+        loc = cfg.SITE_URL + (path if path != "/" else "/")
+        if f"<loc>{loc}</loc>" in src:
+            continue
+        block = (
+            "  <url>\n"
+            f"    <loc>{loc}</loc>\n"
+            f"    <lastmod>{today}</lastmod>\n"
+            "    <changefreq>weekly</changefreq>\n"
+            "    <priority>0.7</priority>\n"
+            "  </url>\n"
+        )
+        src = src.replace("</urlset>", block + "</urlset>", 1)
+    src = re.sub(r"\n{3,}", "\n\n", src)
+    open(p, "w", encoding="utf-8").write(src)
+
+
+def assert_sitemap(games, packs=None):
+    """Indexable /game/ pages stay in. Thin and redirected pages stay out.
     Test and preview URLs stay out. Console pages and /games/ stay in.
-    Redirect stubs stay out. `games` is the shelf the pages were built from."""
+    `games` is the shelf the pages were built from."""
     src = open(os.path.join(sd.ROOT, "sitemap.xml"), encoding="utf-8").read()
     locs = re.findall(r"<loc>([^<]+)</loc>", src)
     bad = []
     game_locs = []
+    noindex_locs = []
     for u in locs:
         path = u.replace(cfg.SITE_URL, "", 1)
         if not path.startswith("/"):
@@ -1254,21 +1337,41 @@ def assert_sitemap(games):
         if TEST_DIR.search(path.lstrip("/")):
             bad.append(u)
         if path.startswith("/game/"):
-            game_locs.append(u)
+            game_locs.append(path)
+            html_path = os.path.join(sd.ROOT, path.lstrip("/"))
+            if os.path.isfile(html_path):
+                html = open(html_path, encoding="utf-8").read()
+                if "noindex" in html.split("</head>", 1)[0]:
+                    noindex_locs.append(u)
+        elif page_is_noindex(path if path != "/" else "/index.html"):
+            noindex_locs.append(u)
     if bad:
         sys.exit("test or preview URL in sitemap.xml:\n" + "\n".join(bad[:20]))
-    if game_locs:
-        sys.exit(f"{len(game_locs)} game pages still in sitemap.xml, e.g. {game_locs[:5]}")
+    if noindex_locs:
+        sys.exit("noindex URL in sitemap.xml:\n" + "\n".join(noindex_locs[:20]))
     if cfg.SITE_URL + "/games/" not in locs:
         sys.exit("/games/ missing from sitemap.xml")
-    thin = []
-    for u in locs:
-        path = u.replace(cfg.SITE_URL, "", 1)
-        if path in ("/shelf.html", "/stats.html", "/anniversaries.html",
-                    "/tonight.html", "/streaks.html") or path.startswith("/card/"):
-            thin.append(u)
-    if thin:
-        sys.exit("thin utility URL in sitemap.xml:\n" + "\n".join(thin[:20]))
+    if cfg.SITE_URL + "/lists.html" in locs:
+        sys.exit("redirected lists.html is still in sitemap.xml")
+    missing = []
+    for path in REQUIRED_SITEMAP:
+        loc = cfg.SITE_URL + (path if path != "/" else "/")
+        if loc not in locs:
+            missing.append(path)
+    if missing:
+        sys.exit("required URL missing from sitemap.xml: " + ", ".join(missing))
+    if packs:
+        want = []
+        for g in games:
+            pack = packs[g["slug"]]
+            if game_is_indexable(pack["quotes"], pack["review_rec"], pack["hold"]):
+                want.append("/game/" + g["slug"] + ".html")
+        missing_games = [p for p in want if p not in game_locs]
+        extra_games = [p for p in game_locs if p not in want]
+        if missing_games:
+            sys.exit("indexable game missing from sitemap.xml, e.g. " + ", ".join(missing_games[:5]))
+        if extra_games:
+            sys.exit("thin or redirected game still in sitemap.xml, e.g. " + ", ".join(extra_games[:5]))
     if not games:
         sys.exit("sitemap check ran with no shelf games")
 
@@ -1279,8 +1382,10 @@ def check_pages(games, packs):
     bad = []
     for g in games:
         html = open(os.path.join(OUT, g["slug"] + ".html"), encoding="utf-8").read()
-        if '<meta name="robots" content="noindex, follow">' not in html:
-            bad.append(f"{g['slug']} missing noindex, follow")
+        pack = packs[g["slug"]]
+        want_robots = game_robots(pack["quotes"], pack["review_rec"], pack["hold"])
+        if want_robots not in html:
+            bad.append(f"{g['slug']} missing {want_robots}")
         c = (g.get("cond") or "").strip().lower()
         title = re.search(r"<title>(.*?)</title>", html).group(1)
         alt = re.search(r'class="photo"[^>]*alt="([^"]*)"', html)
@@ -1292,7 +1397,6 @@ def check_pages(games, packs):
                     bad.append(f"{g['slug']} {label}: {text}")
         if re.search(r'href="/#' + re.escape(g["system_id"]) + r'"', html):
             bad.append(f"{g['slug']} still links to /#{g['system_id']}")
-        pack = packs[g["slug"]]
         reviewish = bool(pack["video"] or pack["quotes"]) and not pack["hold"]
         h1 = re.search(r"<h1>(.*?)</h1>", html, re.S)
         h1 = re.sub(r"<[^>]+>", "", h1.group(1)) if h1 else ""
@@ -1426,7 +1530,8 @@ def main():
         dates = content_dates(video, quotes, rec if pack["score"] else None, pack["score"])
         lastmod = pick_lastmod(dates, prior.get(path))
         by_system_dates.setdefault(g["system_id"], []).append(lastmod)
-        # Thin shelf pages stay linked from the site and out of the sitemap.
+        if game_is_indexable(pack["quotes"], pack["review_rec"], pack["hold"]):
+            entries.append({"path": path, "lastmod": lastmod})
         game_lastmods.append(lastmod)
     for old, new in REDIRECTS.items():
         name = old + ".html"
@@ -1451,13 +1556,16 @@ def main():
     entries.append({"path": "/games/", "lastmod": max(game_dates) if game_dates else prior.get("/games/")})
     entries.sort(key=lambda e: e["path"])
     write_sitemap(entries)
+    ensure_core_sitemap()
     check_pages(games, packs)
     noindex_n = ensure_test_noindex()
-    assert_sitemap(games)
+    assert_sitemap(games, packs)
     reviewish_n = sum(1 for g in games if (packs[g["slug"]]["video"] or packs[g["slug"]]["quotes"]) and not packs[g["slug"]]["hold"])
     print(f"{reviewish_n} review-style pages (a verbatim take and/or a matched video)")
     print(f"{noindex_n} test or preview pages set to noindex")
-    print(f"{len(games)} game pages are noindex, follow and omitted from the sitemap")
+    indexable_n = sum(1 for g in games if game_is_indexable(packs[g["slug"]]["quotes"], packs[g["slug"]]["review_rec"], packs[g["slug"]]["hold"]))
+    print(f"{indexable_n} game pages are indexable (>= {INDEX_WORD_MIN} words of RC editorial text)")
+    print(f"{len(games) - indexable_n} thin game pages stay noindex, follow and omitted from the sitemap")
     print(f"{len(games)} game pages, {sum(1 for g in games if posts.get(g['slug']) and not packs[g['slug']]['hold'])} with X posts, "
           f"{sum(1 for g in games if mentions.get(g['slug']))} on lists, {stats['reviews']} with Review markup, "
           f"{sum(1 for g in games if sd.photo_for(g['slug']))} with photos, "
