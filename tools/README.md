@@ -468,6 +468,21 @@ always newest first, so it needs no updating. Shorts count as uploads too.
   "Get the Android app" links. `APP_STORE_URL` is the live App Store
   listing beside it. Leave that empty to show "coming soon" instead.
 
+## `build_search_index.py` and `apply_site_header.py`: sticky header
+
+```
+python3 tools/build_search_index.py
+python3 tools/apply_site_header.py
+```
+
+`build_search_index.py` writes `data/search-index.json` for the site-wide
+Content Router search and Random Game pool. `apply_site_header.py` adds
+`css/site-header.css` and `js/site-header.js` to every public page and
+strips the old shop bar and 18-button nav grids. `pagekit.py` already
+emits the same header assets, so regenerating game, console, review, and
+best pages keeps the unified header. Re-run both after a shelf or review
+change.
+
 ## `arcade_seo.py`: crawlable notes on the arcade and `/play/`
 
 ```

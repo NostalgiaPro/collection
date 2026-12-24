@@ -1,0 +1,456 @@
+/* Unified sticky header, Content Router search, and Random Game.
+   Loaded on every public page. Tokens follow the site palette. */
+
+:root {
+  --np-head-h: 64px;
+  --np-head-bg: #0c0e14;
+  --np-head-line: #2a2f3d;
+  --np-head-text: #eceae2;
+  --np-head-dim: #9aa0ae;
+  --np-head-hot: #ff4b3e;
+  --np-head-panel: #141824;
+}
+
+body.np-has-head {
+  padding-top: 0;
+}
+
+.np-sitehead {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 0 !important;
+  background: var(--np-head-bg);
+  color: var(--np-head-text);
+  border-bottom: 1px solid var(--np-head-line);
+  box-shadow: 0 1px 0 rgba(255, 75, 62, 0.28);
+  font-family: "Titillium Web", system-ui, sans-serif;
+}
+
+.np-sitehead-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: var(--np-head-h);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 8px 16px;
+}
+
+.np-brand {
+  display: flex;
+  align-items: center;
+  flex: none;
+  line-height: 0;
+  text-decoration: none;
+}
+.np-brand img {
+  display: block;
+  width: min(148px, 38vw);
+  height: auto;
+}
+
+.np-nav {
+  display: none;
+  align-items: center;
+  gap: 2px;
+  margin-left: 8px;
+}
+.np-nav a,
+.np-drop > button {
+  appearance: none;
+  background: none;
+  border: 0;
+  color: var(--np-head-text);
+  font: 600 13px/1 "Titillium Web", system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 10px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.np-nav a:hover,
+.np-drop > button:hover,
+.np-nav a[aria-current="page"],
+.np-drop.is-open > button {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.np-drop {
+  position: relative;
+}
+.np-drop-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 196px;
+  padding: 8px;
+  background: var(--np-head-panel);
+  border: 1px solid var(--np-head-line);
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  z-index: 20;
+}
+.np-drop.is-open .np-drop-menu {
+  display: grid;
+  gap: 2px;
+}
+.np-drop-menu a {
+  display: block;
+  padding: 9px 10px;
+  border-radius: 4px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.np-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.np-search-desk {
+  display: none;
+  position: relative;
+  width: min(280px, 28vw);
+}
+.np-hero-search {
+  position: relative;
+  width: min(640px, 100%);
+  margin: 22px auto 0;
+  text-align: left;
+}
+.np-hero-search-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+.np-hero-search input {
+  width: 100%;
+  height: 56px;
+  padding: 0 18px 0 48px;
+  border: 2px solid rgba(246, 225, 198, 0.55);
+  border-radius: 10px;
+  background: rgba(9, 11, 16, 0.92) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%23F6E1C6' stroke-width='2'><circle cx='8' cy='8' r='5.5'/><path d='M12.5 12.5l4 4'/></svg>") 16px 50% no-repeat;
+  color: #fff;
+  font: 600 17px/1.2 "Titillium Web", system-ui, sans-serif;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+}
+.np-hero-search input::placeholder {
+  color: #cbb89a;
+  font-weight: 500;
+}
+.np-hero-search input:focus {
+  outline: 2px solid var(--np-head-hot);
+  outline-offset: 2px;
+}
+.np-hero-search .np-results {
+  margin-top: 10px;
+  padding: 8px;
+  background: rgba(10, 12, 18, 0.96);
+  border: 1px solid var(--np-head-line);
+  border-radius: 10px;
+  max-height: min(52vh, 480px);
+  overflow: auto;
+}
+.np-hero-search .np-results[hidden] {
+  display: none;
+}
+
+.np-search-desk input,
+.np-search-overlay input {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px 0 36px;
+  border: 1px solid var(--np-head-line);
+  border-radius: 8px;
+  background: #090b10 url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%239aa0ae' stroke-width='2'><circle cx='7' cy='7' r='5'/><path d='M11 11l4 4'/></svg>") 12px 50% no-repeat;
+  color: var(--np-head-text);
+  font: 15px/1.2 "Titillium Web", system-ui, sans-serif;
+}
+.np-search-desk input:focus,
+.np-search-overlay input:focus {
+  outline: 2px solid var(--np-head-hot);
+  outline-offset: 1px;
+}
+
+.np-iconbtn,
+.np-random,
+.np-burger,
+.np-search-launch {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--np-head-line);
+  border-radius: 8px;
+  background: #12151e;
+  color: var(--np-head-text);
+  cursor: pointer;
+  font: 600 12px/1 "Titillium Web", system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.np-random {
+  border-color: rgba(255, 75, 62, 0.55);
+  color: #fff;
+}
+.np-random:hover,
+.np-iconbtn:hover,
+.np-burger:hover,
+.np-search-launch:hover {
+  border-color: var(--np-head-hot);
+}
+.np-random-label { display: none; }
+.np-search-launch { display: inline-flex; }
+.np-burger { display: inline-flex; }
+
+.np-search-panel {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  background: var(--np-head-bg);
+  border-bottom: 1px solid var(--np-head-line);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+  max-height: min(72vh, 640px);
+  overflow: auto;
+}
+.np-sitehead.is-searching .np-search-panel {
+  display: block;
+}
+.np-search-panel-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 8px 16px 16px;
+}
+
+.np-search-overlay {
+  display: none;
+}
+.np-sitehead.is-searching .np-search-overlay {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: #0a0c12;
+  padding: 10px 12px 16px;
+}
+.np-search-overlay-top {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.np-search-overlay-top input {
+  flex: 1;
+}
+.np-search-close {
+  flex: none;
+}
+
+.np-results {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+.np-hit {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  padding: 8px;
+  border: 1px solid var(--np-head-line);
+  border-radius: 8px;
+  background: #10131b;
+  color: inherit;
+  text-decoration: none;
+}
+.np-hit-game {
+  grid-template-columns: minmax(0, 1fr);
+}
+.np-hit-main {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  color: inherit;
+  text-decoration: none;
+}
+.np-hit:hover,
+.np-hit:focus-visible {
+  border-color: var(--np-head-hot);
+}
+.np-hit img,
+.np-cover-fallback {
+  width: 48px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 3px;
+  background: #1a1e29;
+  display: block;
+}
+.np-cover-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--np-head-dim);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.np-hit-title {
+  margin: 0 !important;
+  font: 700 15px/1.25 "Titillium Web", system-ui, sans-serif !important;
+  color: #fff !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+.np-hit-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 5px;
+}
+.np-badge {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  flex: none;
+  height: 20px;
+  min-height: 20px;
+  max-height: 20px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: #1c2230;
+  color: var(--np-head-dim);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 20px;
+  white-space: nowrap;
+}
+.np-badge-score { color: #ffd27a; }
+.np-badge-rank { color: #9fd0ff; }
+.np-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  padding-left: 58px;
+}
+.np-pills a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 8px;
+  border: 1px solid var(--np-head-line);
+  border-radius: 999px;
+  color: var(--np-head-text);
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.np-pills a:hover {
+  border-color: var(--np-head-hot);
+  color: #fff;
+}
+.np-empty,
+.np-group {
+  margin: 8px 0 0;
+  color: var(--np-head-dim);
+  font-size: 13px;
+}
+.np-group {
+  margin-top: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+.np-drawer {
+  display: none;
+}
+.np-sitehead.is-menu .np-drawer {
+  display: block;
+  position: fixed;
+  inset: var(--np-head-h) 0 0 0;
+  z-index: 1100;
+  background: #0a0c12;
+  overflow: auto;
+  padding: 12px 16px 32px;
+}
+.np-drawer h2 {
+  margin: 16px 0 8px;
+  font: 700 11px/1 "Titillium Web", sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--np-head-dim);
+}
+.np-drawer a,
+.np-drawer button.np-random-drawer {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  border-bottom: 1px solid var(--np-head-line);
+  background: none;
+  color: var(--np-head-text);
+  text-decoration: none;
+  font: 600 16px/1.2 "Titillium Web", sans-serif;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* Duplicate chrome from the old site. The unified header replaces it. */
+body.np-has-head .navmenu,
+body.np-has-head .navtoggle,
+body.np-has-head .shopbar,
+body.np-has-head .shopmenu,
+body.np-has-head header.shophead,
+body.np-has-head .wrap > header > .wordmark,
+body.np-has-head .wrap > header > p.wordmark {
+  display: none !important;
+}
+body.np-has-head .wrap > header {
+  padding-top: 22px;
+}
+
+@media (min-width: 900px) {
+  .np-nav { display: flex; }
+  .np-search-desk { display: block; }
+  .np-search-launch,
+  .np-burger { display: none; }
+  .np-random-label { display: inline; }
+  .np-sitehead.is-searching .np-search-overlay { display: none; }
+  .np-sitehead.is-menu .np-drawer { display: none; }
+}
+
+@media (max-width: 899px) {
+  .np-sitehead.is-searching .np-search-panel { display: none; }
+  .np-brand img { width: min(132px, 42vw); }
+  .np-hero-search input {
+    height: 50px;
+    padding-left: 42px;
+    font-size: 14px;
+  }
+}

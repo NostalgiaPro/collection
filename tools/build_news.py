@@ -308,16 +308,16 @@ def render(data):
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <link rel="stylesheet" href="/news.css">
+<link rel="stylesheet" href="/css/site-header.css">
 <link rel="preconnect" href="https://www.youtube-nocookie.com">
 <script src="/theme.js"></script>
-<script src="/site-chrome.js" defer></script>
 %s
 </head>
 <body>
 <script src="/eras.js"></script>
+<script src="/js/site-header.js"></script>
 <div class="wrap news-wrap">
 <header>
-  <p class="wordmark"><a href="/"><img src="/images/np-script.webp" width="1800" height="748" alt="The Nostalgia Pro"></a></p>
   <p class="news-kicker">The Nostalgia Pro</p>
   <h1>Gaming News</h1>
   <p class="standfirst">%s</p>
