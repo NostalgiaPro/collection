@@ -6921,6 +6921,30 @@
       "site_title": "NHL '94",
       "ge_title": "NHL '94",
       "ge_platform_id": 18
+    },
+    {
+      "uuid": "01a2a5a1-3ea0-743e-86e9-eb27dee6bc99",
+      "item_id": 161901,
+      "site_system": "Sega Genesis",
+      "site_title": "John Madden Football '93 [Limited 1st Round Edition]",
+      "ge_title": "John Madden Football '93",
+      "ge_platform_id": 18
+    },
+    {
+      "uuid": "01a2a5a1-3e9d-7179-bfa5-5b20a92fedde",
+      "item_id": 634,
+      "site_system": "Sega Genesis",
+      "site_title": "NHL 95",
+      "ge_title": "NHL 95",
+      "ge_platform_id": 18
+    },
+    {
+      "uuid": "01a2a5a1-e8b6-76d4-990e-5754ff8a9224",
+      "item_id": 1267,
+      "site_system": "SNES",
+      "site_title": "Legend of Zelda: A Link to the Past",
+      "ge_title": "Legend of Zelda: A Link to the Past",
+      "ge_platform_id": 6
     }
   ],
   "uuids": [
@@ -7788,7 +7812,10 @@
     "01a25990-61e3-7674-8e68-6c835e964be3",
     "01a27c61-8673-7413-8b8e-57be62406bea",
     "01a29c03-fa18-751c-a95d-442882907aaa",
-    "01a29c04-3f85-7313-8169-c83cbd3a59a3"
+    "01a29c04-3f85-7313-8169-c83cbd3a59a3",
+    "01a2a5a1-3e9d-7179-bfa5-5b20a92fedde",
+    "01a2a5a1-3ea0-743e-86e9-eb27dee6bc99",
+    "01a2a5a1-e8b6-76d4-990e-5754ff8a9224"
   ],
   "item_ids": [
     37,
@@ -7883,6 +7910,7 @@
     625,
     631,
     632,
+    634,
     637,
     639,
     647,
@@ -7940,6 +7968,7 @@
     1254,
     1257,
     1266,
+    1267,
     1272,
     1275,
     1276,
@@ -8634,6 +8663,7 @@
     158242,
     158659,
     160839,
+    161901,
     165230,
     166760,
     167412,
