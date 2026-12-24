@@ -61,7 +61,8 @@
     if (src){
       var img = el("img");
       img.alt = ""; img.loading = "lazy"; img.decoding = "async"; img.referrerPolicy = "no-referrer";
-      if (opts.short){ img.width = 360; img.height = 640; }
+      if (opts.short || opts.tall){ img.width = 360; img.height = 640; }
+      else { img.width = 1280; img.height = 720; }
       img.onload = function(){ frameThumb(img, th); };
       img.onerror = function(){
         var next = alts.shift();
@@ -69,11 +70,9 @@
       };
       img.src = src;
       th.appendChild(img);
-      if (opts.short){
-        var play = el("span", "lv-play");
-        play.setAttribute("aria-hidden", "true");
-        th.appendChild(play);
-      }
+      var play = el("span", "lv-play");
+      play.setAttribute("aria-hidden", "true");
+      th.appendChild(play);
     } else {
       nopic();
     }
@@ -104,6 +103,6 @@
     fill(ys, list.filter(function(v){ return v && v.kind === "short"; }), function(v){
       return card(v, ys, { k: day(v.published), label: "YouTube Short", short: true });
     });
-    fill(tt, d.tiktok, function(v){ return card(v, tt, { label: "TikTok" }); });
+    fill(tt, d.tiktok, function(v){ return card(v, tt, { label: "TikTok", tall: true }); });
   }).catch(function(){});
 })();

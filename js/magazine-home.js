@@ -35,7 +35,7 @@
 
   function card(opts) {
     var img = opts.img
-      ? '<img src="' + esc(opts.img) + '" alt="" loading="lazy" decoding="async">'
+      ? '<img src="' + esc(opts.img) + '" alt="" loading="lazy" decoding="async" width="240" height="320">'
       : '<span class="mag-ph"></span>';
     var score = opts.score ? '<span class="mag-score">' + esc(opts.score) + "</span>" : "";
     return (
