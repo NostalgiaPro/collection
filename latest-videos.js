@@ -36,21 +36,44 @@
     var h = row.parentNode.querySelector(".lv-ico");
     return h ? h.cloneNode(true) : el("span");
   }
+  function shortSources(v){
+    var id = String(v.id || "").replace(/[^\w-]/g, "");
+    var src = id ? "https://i.ytimg.com/vi/" + id + "/oar2.jpg" : safe(v.thumb);
+    var alts = [];
+    if (id) alts.push("https://i.ytimg.com/vi/" + id + "/frame0.jpg");
+    if (safe(v.thumb_alt)) alts.push(safe(v.thumb_alt));
+    else if (id) alts.push("https://i.ytimg.com/vi/" + id + "/hqdefault.jpg");
+    return { src: src, alts: alts };
+  }
+  function frameThumb(img, th){
+    if (!img.naturalWidth || !img.naturalHeight) return;
+    th.classList.toggle("lv-land", img.naturalWidth > img.naturalHeight);
+  }
   function card(v, row, opts){
     var href = safe(v.url), title = String(v.title || "").trim();
     if (!href || !title) return null;
     var c = el("a", "lv-card");
     c.href = href; c.target = "_blank"; c.rel = "noopener";
-    var th = el("span", "lv-th"), src = safe(v.thumb), alt = safe(v.thumb_alt);
+    var th = el("span", "lv-th");
+    var pack = opts.short ? shortSources(v) : { src: safe(v.thumb), alts: safe(v.thumb_alt) ? [safe(v.thumb_alt)] : [] };
+    var src = pack.src, alts = pack.alts.slice();
     function nopic(){ th.textContent = ""; th.className = "lv-th lv-nopic"; th.appendChild(mark(row)); }
     if (src){
       var img = el("img");
       img.alt = ""; img.loading = "lazy"; img.decoding = "async"; img.referrerPolicy = "no-referrer";
+      if (opts.short){ img.width = 360; img.height = 640; }
+      img.onload = function(){ frameThumb(img, th); };
       img.onerror = function(){
-        if (alt && img.src !== alt){ img.src = alt; alt = ""; } else { nopic(); }
+        var next = alts.shift();
+        if (next && img.src !== next){ img.src = next; } else { nopic(); }
       };
       img.src = src;
       th.appendChild(img);
+      if (opts.short){
+        var play = el("span", "lv-play");
+        play.setAttribute("aria-hidden", "true");
+        th.appendChild(play);
+      }
     } else {
       nopic();
     }
@@ -79,7 +102,7 @@
       return card(v, yv, { k: day(v.published), label: "YouTube video" });
     });
     fill(ys, list.filter(function(v){ return v && v.kind === "short"; }), function(v){
-      return card(v, ys, { k: day(v.published), label: "YouTube Short" });
+      return card(v, ys, { k: day(v.published), label: "YouTube Short", short: true });
     });
     fill(tt, d.tiktok, function(v){ return card(v, tt, { label: "TikTok" }); });
   }).catch(function(){});

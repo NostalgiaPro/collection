@@ -128,6 +128,10 @@
 .np-magazine .lv{margin:34px 0 0}
 .np-magazine .lv-row{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
 .np-magazine .lv-row > *{scroll-snap-align:start;flex:0 0 auto}
+.np-magazine .lv-row.lv-tall > .lv-card{flex:0 0 160px;width:160px;max-width:160px}
+@media (min-width:880px){
+  .np-magazine .lv-row.lv-tall > .lv-card{flex-basis:196px;width:196px;max-width:196px}
+}
 
 .np-legacy{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
