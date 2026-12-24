@@ -100,7 +100,7 @@
     return list.map(function(l){ return '<a href="' + l[1] + '">' + esc(l[0]) + "</a>"; }).join("");
   }
   var NAV = {
-    games:  [["Virtual shelf", "/shelf.html"], ["Consoles", "/consoles.html"], ["The gaps", "/gaps.html"], ["The numbers", "/stats.html"], ["Digital", "/digital.html"]],
+    games:  [["Full Shelf", "/index.html#results"], ["Consoles", "/consoles.html"], ["The gaps", "/gaps.html"], ["The numbers", "/stats.html"], ["Digital", "/digital.html"]],
     words:  [["Reviews", "/reviews.html"], ["Rankings", "/rankings.html"], ["Overrated", "/overrated.html"]],
     play:   [["Which came first?", "/first.html"], ["Shelf vs. Mine", "/match.html"], ["Arcade", "/arcade/"]],
     other:  [["Movies", "/movies.html"], ["TV", "/tv.html"], ["Music", "/music.html"], ["Board games", "/boardgames.html"], ["Comics & Books", "/comics.html"], ["On this day", "/onthisday.html"]]
@@ -117,7 +117,7 @@
       "+------------------------------+</pre>" +
       '<p class="e84-sr">The Nostalgia Pro BBS</p>' +
       '<div class="e84-menu" role="navigation" aria-label="Main menu"><p>MAIN MENU</p><ul>' +
-      [["S", "Virtual shelf", "/shelf.html"], ["R", "Reviews", "/reviews.html"],
+      [["S", "Full Shelf", "/index.html#results"], ["R", "Reviews", "/reviews.html"],
        ["L", "Rankings", "/rankings.html"], ["A", "Arcade", "/arcade/"], ["M", "Music, movies, TV", "/music.html"]]
         .map(function(m){ return '<li><a href="' + m[2] + '"><b>[' + m[0] + "]</b> " + esc(m[1]) + "</a></li>"; }).join("") +
       '</ul><p class="e84-prompt">COMMAND?<span class="e84-cur" aria-hidden="true"></span></p></div>';

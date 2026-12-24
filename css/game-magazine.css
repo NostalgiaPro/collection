@@ -21,13 +21,22 @@
 .gm-review h2,.gm-collect h2,.gm-related h2{
   font-family:"Righteous",sans-serif;font-weight:400;font-size:20px;margin:0 0 10px;
 }
-.gm-pills{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
-.gm-pills a,.gm-pills button{
-  display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:999px;
+.gm-pills{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0 0}
+.gm-pills a,.gm-pills button,.gm-pills .np-challenge-launch{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:40px;height:40px;padding:0 14px;margin:0;border-radius:999px;
   border:1px solid var(--line);color:var(--text);text-decoration:none;background:var(--panel);
-  font-family:"Righteous",sans-serif;font-size:12px;cursor:pointer;
+  font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.03em;
+  white-space:nowrap;cursor:pointer;line-height:1;
 }
-.gm-pills a:hover,.gm-pills button:hover{border-color:var(--hot);color:var(--hot)}
+.gm-pills a:hover,.gm-pills button:hover,.gm-pills .np-challenge-launch:hover{
+  border-color:var(--hot);color:var(--hot);background:var(--panel);
+}
+.gm-pills a.gm-pill-hot{
+  background:var(--hot);border-color:var(--hot);color:#12070a;
+}
+.gm-pills a.gm-pill-hot:hover{color:#12070a;background:#ff6a60;border-color:#ff6a60}
+.gm-pills .np-game-compare{display:contents}
 .gm-facts{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .gm-facts li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
 .gm-facts b{

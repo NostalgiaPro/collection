@@ -178,6 +178,12 @@ def thumb_for(path):
     if not path:
         return path
     rel = path[1:] if path.startswith("/") else path
+    # Always prefer a real photo over a leftover placeholder path.
+    if "/placeholders/" in rel.replace("\\", "/"):
+        stem = os.path.splitext(os.path.basename(rel))[0]
+        real = photo_for(stem)
+        if real and "/placeholders/" not in real:
+            rel = real[1:] if real.startswith("/") else real
     base = os.path.basename(rel)
     stem, _ext = os.path.splitext(base)
     thumb = os.path.join("images", "thumbs", stem + ".webp")

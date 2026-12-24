@@ -422,12 +422,13 @@ body.np-has-head {
 }
 
 .np-game-compare{
-  display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;
+  display:contents;
 }
 .np-game-compare a{
-  display:inline-flex;align-items:center;min-height:40px;padding:0 12px;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:40px;height:40px;padding:0 14px;margin:0;
   border:1px solid #2c3040;border-radius:999px;color:#eceae2;text-decoration:none;
-  font-family:"Righteous",sans-serif;font-size:12px;
+  font-family:"Righteous",sans-serif;font-size:12px;white-space:nowrap;line-height:1;
 }
 .np-game-compare a:hover{border-color:#ff4b3e;color:#ff4b3e}
 

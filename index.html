@@ -47,8 +47,8 @@
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/latest-videos.css?v=249">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=253">
-<link rel="stylesheet" href="/css/magazine.css?v=254">
+<link rel="stylesheet" href="/css/site-header.css?v=255">
+<link rel="stylesheet" href="/css/magazine.css?v=255">
 <link rel="stylesheet" href="/css/play.css?v=253">
 <link rel="stylesheet" href="/css/mystery.css?v=253">
 <style>
@@ -1075,6 +1075,8 @@ body.y1996 .mrB-wall{background:#c0c0c0;border:2px outset #fff;box-shadow:none;b
 
 /* ---------- 4. Collection chrome: the searchable shelf ---------- */
 .hp-shelfsign{margin:40px 0 14px}
+.hp-fullshelf{margin:40px 0 0;scroll-margin-top:78px}
+.hp-fullshelf #results,.hp-fullshelf #viewtoggle,.hp-fullshelf #rail{scroll-margin-top:78px}
 .viewrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0;padding:0}
 .toggle{display:flex;border:2px solid var(--line);border-radius:6px;overflow:hidden;background:var(--hp-well)}
 .toggle button{
@@ -1284,7 +1286,6 @@ footer p a{color:var(--text)}
 @media (max-width:560px){
   header{padding-top:28px}
   h1{line-height:1.7}
-  .sysflag{display:none}
   .cond{display:none}
   .shelfhead h2{font-size:20px}
   #results .shelfgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px}
@@ -1675,7 +1676,7 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 </script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<link rel="stylesheet" href="/css/home-pop.css?v=254">
+<link rel="stylesheet" href="/css/home-pop.css?v=255">
 <style>
 /* Shop look: keep the memorial quieter than the cream-and-red signs. merch.css
    paints every h2 as uppercase Graduate; the name stays in mixed case. */
@@ -1744,7 +1745,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
 </head>
 <body class="np-magazine">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=253"></script>
+<script src="/js/site-header.js?v=255"></script>
 <div class="wrap ht ht-a hp">
 <section class="shophero" aria-label="The Nostalgia Pro: real games, honest reviews, and Today's Mystery Cart">
     <div class="o1-strip" aria-hidden="true">
@@ -1796,7 +1797,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
         <div class="np-hero-ctas">
           <a class="np-cta-hot" href="#mysteryCart">Play Today's Mystery Cart</a>
           <a class="np-cta-ghost" href="/arcade.html">Play Free Arcade</a>
-          <a class="np-cta-ghost" href="/shelf.html">Browse the Shelf</a>
+          <a class="np-cta-ghost" href="#results">Browse the Shelf</a>
           <a class="np-cta-ghost" href="/reviews.html">Read Reviews</a>
         </div>
         <p class="np-hero-stats">870 GAMES · 24 CONSOLES · 71 REVIEWS · 27 ARCADE GAMES</p>
@@ -1971,7 +1972,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     <section class="mag-rail-wrap" aria-labelledby="magAddH">
       <div class="mag-head">
         <h2 id="magAddH">Recently Added</h2>
-        <a class="mag-more" href="/shelf.html">See all -&gt;</a>
+        <a class="mag-more" href="#recently-added">See all -&gt;</a>
       </div>
       <div class="mag-rail" id="magAddedRail"></div>
     </section>
@@ -2037,19 +2038,37 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     <section class="mag-shelf" aria-labelledby="theshelf">
       <div class="mag-head">
         <h2 id="theshelf">The shelf, one console at a time</h2>
-        <a class="mag-more" href="/shelf.html">Browse Full 870-Game Shelf -&gt;</a>
+        <a class="mag-more" href="#results">Browse Full 870-Game Shelf -&gt;</a>
       </div>
       <div class="mag-tabs" id="magShelfTabs" role="tablist" aria-label="Consoles"></div>
       <div class="mag-shelf-grid" id="magShelfGrid"></div>
     </section>
 
+    <section class="hp-fullshelf" id="full-shelf" aria-labelledby="hpShelfH">
+      <span id="recently-added" hidden></span>
+      <div class="hp-sign hp-shelfsign"><h2 class="ht-sh" id="hpShelfH">The full 870-game shelf</h2></div>
+      <div class="viewrow">
+        <div class="toggle" id="viewtoggle" role="group" aria-label="Sort by">
+          <button type="button" data-view="system" aria-pressed="true">By system</button>
+          <button type="button" data-view="franchise" aria-pressed="false">By series</button>
+          <button type="button" data-view="genre" aria-pressed="false">By genre</button>
+          <button type="button" data-view="year" aria-pressed="false">By year</button>
+          <button type="button" data-view="added" aria-pressed="false">Recently added</button>
+        </div>
+        <div class="toggle" id="yearorder" role="group" aria-label="Year order" hidden>
+          <button type="button" data-order="newest" aria-pressed="true">Newest</button>
+          <button type="button" data-order="oldest" aria-pressed="false">Oldest</button>
+        </div>
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="cols">
+        <nav aria-label="Jump the shelf"><ul id="rail"></ul></nav>
+        <main id="results"></main>
+      </div>
+    </section>
 
   <div class="np-legacy" hidden aria-hidden="true">
     <div class="scores" id="scores"></div>
-    <div class="filters" id="filters"></div>
-    <div class="toggle" id="viewtoggle"><button type="button" data-view="system" aria-pressed="true">By system</button></div>
-    <ul id="rail"></ul>
-    <main id="results"></main>
     <div id="consoleChips"></div>
     <div class="hp-band hp-dates" id="hpDates">
       <h2 class="hp-dates-when" id="hpDatesWhen"></h2>
@@ -3812,7 +3831,83 @@ const genres = [];
   }
 }
 
-const groups = () => view === "system" ? systems : view === "genre" ? genres : series;
+function yearOf(g){
+  const r = RELEASED[nkey(g.title) + "|" + g.system];
+  return r && r[2] ? r[2] : 0;
+}
+let yearOrder = "newest";
+function yearGroups(){
+  const byYear = new Map();
+  const unknown = [];
+  for (const g of all) {
+    const y = yearOf(g);
+    if (!y) { unknown.push(g); continue; }
+    if (!byYear.has(y)) byYear.set(y, []);
+    byYear.get(y).push(g);
+  }
+  const years = [...byYear.keys()].sort((a,b) => yearOrder === "oldest" ? a - b : b - a);
+  const out = years.map(y => {
+    const gs = byYear.get(y).slice().sort((a,b) =>
+      (sysIndex.get(a.system) - sysIndex.get(b.system)) || a.title.localeCompare(b.title));
+    const pal = COLORS[gs[0].system] || FALLBACK;
+    return { name: String(y), id: "y-" + y, games: gs, color: pal[0], ink: pal[1], showSys: true };
+  });
+  if (unknown.length) {
+    unknown.sort((a,b) => (sysIndex.get(a.system) - sysIndex.get(b.system)) || a.title.localeCompare(b.title));
+    out.push({ name: "Year unknown", id: "y-unknown", games: unknown,
+               color: "#7b8294", ink: "#0b0d12", showSys: true });
+  }
+  return out;
+}
+
+let addedRecent = [];
+function gameFromSlug(s){
+  return all.find(g => slug(g) === s) || null;
+}
+function addedGroups(){
+  const recent = [];
+  const seen = new Set();
+  for (const g of addedRecent) {
+    if (!g || seen.has(g)) continue;
+    recent.push(g); seen.add(g);
+  }
+  if (!recent.length) {
+    for (const g of all.slice(-12).reverse()) {
+      recent.push(g); seen.add(g);
+    }
+  }
+  const rest = all.filter(g => !seen.has(g)).slice().reverse();
+  const groupsOut = [];
+  if (recent.length)
+    groupsOut.push({ name: "Recently added", id: "recently-added", games: recent,
+                     color: "#ff4b3e", ink: "#12070a", showSys: true });
+  if (rest.length)
+    groupsOut.push({ name: "Earlier on the shelf", id: "earlier-added", games: rest,
+                     color: "#7b8294", ink: "#0b0d12", showSys: true });
+  return groupsOut;
+}
+fetch("/data/new-this-week.json").then(r => r.ok ? r.json() : null).then(news => {
+  if (!news || !news.items) return;
+  const next = [];
+  const seen = new Set();
+  for (const it of news.items) {
+    const href = String(it.url || "");
+    if (!href.startsWith("/game/")) continue;
+    const g = gameFromSlug(href.replace(/^\/game\//, "").replace(/\.html$/, ""));
+    if (!g || seen.has(g)) continue;
+    next.push(g); seen.add(g);
+  }
+  if (!next.length) return;
+  addedRecent = next;
+  if (view === "added") { drawRail(); render(); }
+}).catch(() => {});
+
+const groups = () =>
+  view === "system" ? systems :
+  view === "genre" ? genres :
+  view === "year" ? yearGroups() :
+  view === "added" ? addedGroups() :
+  series;
 
 /* Photos: images/<slug>.webp first, then a .jpg straight off the phone,
    then a stand-in cover from images/placeholders/ (see credits.html).
@@ -4182,15 +4277,32 @@ function showView(next){
   view = next;
   document.querySelectorAll("#viewtoggle button")
     .forEach(x => x.setAttribute("aria-pressed", x.dataset.view === view));
+  const order = document.getElementById("yearorder");
+  if (order) order.hidden = view !== "year";
 }
-/* #nes (and the series / genre ids) still open that row, including links from other pages. */
+function scrollShelf(id){
+  const target = (id && document.getElementById(id)) ||
+    document.getElementById("hpShelfH") ||
+    document.getElementById("results");
+  if (target) target.scrollIntoView({behavior:"smooth", block:"start"});
+}
+/* #nes (and the series / genre / year ids) still open that row, including links from other pages. */
 function applyHash(){
   const id = decodeURIComponent((location.hash || "").replace(/^#/, ""));
   if (!id) return false;
+  if (id === "results" || id === "viewtoggle" || id === "full-shelf" || id === "theshelf" || id === "hpShelfH") {
+    return "scroll";
+  }
+  if (id === "recently-added" || id === "added" || id === "earlier-added") {
+    if (view !== "added") showView("added");
+    selectedId = id === "earlier-added" ? "earlier-added" : "recently-added";
+    return true;
+  }
   let next = null;
   if (systems.some(s => s.id === id)) next = "system";
   else if (series.some(s => s.id === id)) next = "franchise";
   else if (genres.some(s => s.id === id)) next = "genre";
+  else if (id === "y-unknown" || /^y-\d{4}$/.test(id)) next = "year";
   else return false;
   if (view !== next) showView(next);
   selectedId = id;
@@ -4198,11 +4310,14 @@ function applyHash(){
 }
 function onShelfHash(){
   const prev = view + ":" + selectedId;
-  if (!applyHash()) return;
-  if (view + ":" + selectedId === prev) return;
-  render();
-  const head = document.getElementById("hpShelfH");
-  if (head) head.scrollIntoView({block:"start"});
+  const hit = applyHash();
+  if (!hit) return;
+  if (hit !== "scroll" && view + ":" + selectedId === prev) {
+    scrollShelf(selectedId);
+    return;
+  }
+  if (hit !== "scroll") render();
+  scrollShelf(hit === "scroll" ? "hpShelfH" : selectedId);
 }
 window.addEventListener("hashchange", onShelfHash);
 window.addEventListener("popstate", onShelfHash);
@@ -4236,9 +4351,11 @@ document.getElementById("rail").addEventListener("click", e => {
   if (!a) return;
   e.preventDefault();
   const id = decodeURIComponent(a.getAttribute("href").slice(1));
-  if (!groups().some(s => s.id === id) || id === selectedId) return;
+  if (!groups().some(s => s.id === id)) return;
   selectedId = id;
+  collapsed.delete(id);
   render();
+  scrollShelf(id);
 });
 
 const results = document.getElementById("results");
@@ -4254,19 +4371,40 @@ function matches(g) {
   return true;
 }
 
+const collapsed = new Set();
+
+function toggleShelf(head){
+  const sec = head.closest("section.shelf");
+  if (!sec || query) return;
+  const shut = sec.classList.toggle("shut");
+  head.setAttribute("aria-expanded", String(!shut));
+  if (shut) collapsed.add(sec.id); else collapsed.delete(sec.id);
+}
+
 function render() {
-  if (document.body.classList.contains("np-magazine")) { if (results) results.innerHTML = ""; return; }
-  const s = ensureSelected();
   drawRail();
-  const hits = s ? s.games.filter(matches) : [];
-  results.innerHTML = hits.length
-    ? `<div class="shelfgrid" id="${s.id}" style="--c:${s.color}" aria-label="${esc(s.name)}">` +
-      hits.map(g =>
-        `<a class="tile" href="${gamePage(g)}">` +
-        `<span class="ph"><img alt="" loading="lazy" decoding="async" ${shotAttrs(slug(g))}></span>` +
-        `<span class="gt">${esc(g.title)}</span></a>`
-      ).join("") + `</div>`
-    : `<p class="empty">Nothing on the shelf matches that.</p>`;
+  const html = groups().map(s => {
+    const hits = s.games.filter(matches);
+    if (!hits.length) return "";
+    const shut = !query && collapsed.has(s.id);
+    return `<section class="shelf${shut?" shut":""}" id="${s.id}" style="--c:${s.color};--ink:${s.ink}">
+      <div class="shelfhead" role="button" tabindex="0" aria-expanded="${!shut}">
+        <h2><span class="caret">\u25be</span> ${esc(s.name)}</h2>
+        <p>${hits.length} of ${s.games.length}</p></div>
+      <ol class="games">${hits.map(g =>
+        `<li data-slug="${slug(g)}" data-beatkey="${esc(g.title.toLowerCase())}"${s.showSys ? ` style="--c:${g.color}"` : ""}>` +
+        `<img class="shot" loading="lazy" ${shotAttrs(slug(g))} alt="${esc(g.title)}">` +
+        `<i class="mark ${g.cls}"></i>` +
+        `<i class="beat${isBeaten(g) ? " on" : isEndless(g) ? " endless" : ""}"></i>` +
+        (isCompleted(g) ? `<i class="hundo" title="100% complete">100%</i>` : "") +
+        `<span class="title"><a href="${gamePage(g)}">${esc(g.title)}</a></span>` +
+        (s.showSys ? `<span class="sysflag">${esc(g.system)}</span>` : "") +
+        (videoFor(g) ? `<a class="play" href="${videoFor(g)}" target="_blank" rel="noopener" title="ASMR short on YouTube">&#9654;</a>` : "") +
+        `<span class="cond">${esc(g.cond)}</span></li>`
+      ).join("")}</ol>
+    </section>`;
+  }).join("");
+  results.innerHTML = html || `<p class="empty">Nothing on the shelf matches that.</p>`;
   drawScores();
   updateVerdict();
 }
@@ -4355,7 +4493,28 @@ document.getElementById("viewtoggle").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b || b.dataset.view === view) return;
   showView(b.dataset.view);
   selectedId = null;
+  collapsed.clear();
   render();
+});
+const yearOrderEl = document.getElementById("yearorder");
+if (yearOrderEl) yearOrderEl.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.dataset.order === yearOrder) return;
+  yearOrder = b.dataset.order;
+  yearOrderEl.querySelectorAll("button")
+    .forEach(x => x.setAttribute("aria-pressed", x.dataset.order === yearOrder));
+  selectedId = null;
+  render();
+});
+results.addEventListener("click", e => {
+  const head = e.target.closest(".shelfhead");
+  if (head) toggleShelf(head);
+});
+results.addEventListener("keydown", e => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  const head = e.target.closest(".shelfhead");
+  if (!head) return;
+  e.preventDefault();
+  toggleShelf(head);
 });
 
 const lb = document.getElementById("lightbox");
@@ -4547,8 +4706,7 @@ drawRail();
 drawConsoleChips();
 render();
 if (openedFromHash) {
-  const head = document.getElementById("hpShelfH");
-  if (head) head.scrollIntoView({block:"start"});
+  scrollShelf(openedFromHash === "scroll" ? "hpShelfH" : selectedId);
 }
 
 /* Browse by console is a disclosure on a phone and a plain heading on desktop. */
@@ -4739,7 +4897,7 @@ if ("serviceWorker" in navigator)
 })();
 </script>
 <script src="/growth.js" data-rate="visit"></script>
-<script src="/js/magazine-home.js?v=254"></script>
+<script src="/js/magazine-home.js?v=255"></script>
 <script src="/js/mystery-cart.js?v=253"></script>
 <script src="/home.js"></script>
 </body>

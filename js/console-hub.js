@@ -31,11 +31,20 @@
     });
     var sort = sortEl ? sortEl.value : "title";
     rows.sort(function (a, b) {
-      if (sort === "year") {
-        return (+a.getAttribute("data-year") || 0) - (+b.getAttribute("data-year") || 0) ||
-          a.getAttribute("data-title").localeCompare(b.getAttribute("data-title"));
+      var yearA = +a.getAttribute("data-year") || 0;
+      var yearB = +b.getAttribute("data-year") || 0;
+      var titleCmp = a.getAttribute("data-title").localeCompare(b.getAttribute("data-title"));
+      if (sort === "year-desc") {
+        if (!yearA && yearB) return 1;
+        if (yearA && !yearB) return -1;
+        return yearB - yearA || titleCmp;
       }
-      return a.getAttribute("data-title").localeCompare(b.getAttribute("data-title"));
+      if (sort === "year" || sort === "year-asc") {
+        if (!yearA && yearB) return 1;
+        if (yearA && !yearB) return -1;
+        return yearA - yearB || titleCmp;
+      }
+      return titleCmp;
     });
     rows.forEach(function (a) { grid.appendChild(a); });
   }

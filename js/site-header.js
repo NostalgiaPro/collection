@@ -90,7 +90,7 @@
           "</a>" +
           '<nav class="np-nav" aria-label="Primary">' +
             drop("Games", [
-              ["Full Shelf", "shelf.html"],
+              ["Full Shelf", "index.html#results"],
               ["Consoles", "consoles.html"],
               ["Best Games", "best/index.html"],
               ["Timeline", "timeline.html"],
@@ -134,7 +134,7 @@
         "</div>" +
         '<div class="np-drawer" id="npDrawer">' +
           "<h2>Games</h2>" +
-          link("Full Shelf", "shelf.html") +
+          link("Full Shelf", "index.html#results") +
           link("Consoles", "consoles.html") +
           link("Best Games", "best/index.html") +
           link("Timeline", "timeline.html") +
@@ -212,12 +212,14 @@
     if (!m || document.getElementById("npGameCompare")) return;
     if (/Redirect/i.test(document.title || "")) return;
     var slug = m[1];
+    var pills = document.querySelector(".gm-pills");
+    if (pills && pills.querySelector('a[href*="compare.html"]')) return;
     var bar = document.createElement("p");
     bar.id = "npGameCompare";
     bar.className = "np-game-compare";
     bar.innerHTML = '<a href="' + href("compare.html?a=" + encodeURIComponent(slug)) + '">Compare this game</a>' +
       '<a href="' + href("wars.html") + '">Console Wars</a>';
-    var host = document.querySelector(".gm-pills") || document.querySelector(".wrap header") || document.querySelector(".wrap");
+    var host = pills || document.querySelector(".wrap header") || document.querySelector(".wrap");
     if (host) host.appendChild(bar);
   }
 
