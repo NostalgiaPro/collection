@@ -1,4 +1,4 @@
-/* Reviews magazine hub: search, console, score, and sort. */
+/* Reviews magazine hub: search, system select, score, and sort. */
 (function () {
   "use strict";
   var grid = document.getElementById("reviewGrid");
@@ -7,6 +7,7 @@
   var empty = document.getElementById("empty");
   var countEl = document.getElementById("shownCount");
   var find = document.getElementById("find");
+  var sysSelect = document.getElementById("sysSelect");
   var sys = "all";
   var score = "all";
   var sort = "new";
@@ -23,6 +24,25 @@
     if (score === "4") return v === 4;
     if (score === "low") return v <= 3.5;
     return true;
+  }
+
+  function fillSystems() {
+    if (!sysSelect) return;
+    var tally = {};
+    cards.forEach(function (card) {
+      (card.dataset.sys || "").split("|").forEach(function (name) {
+        name = name.trim();
+        if (!name) return;
+        tally[name] = (tally[name] || 0) + 1;
+      });
+    });
+    var names = Object.keys(tally).sort(function (a, b) {
+      return tally[b] - tally[a] || a.localeCompare(b);
+    });
+    sysSelect.innerHTML = '<option value="all">All systems (' + cards.length + ")</option>" +
+      names.map(function (name) {
+        return '<option value="' + name.replace(/"/g, "&quot;") + '">' + name + " (" + tally[name] + ")</option>";
+      }).join("");
   }
 
   function draw() {
@@ -59,8 +79,10 @@
     });
   }
 
+  fillSystems();
   bindPills("sysChips", "data-sys", function (v) { sys = v; });
   bindPills("scoreChips", "data-score", function (v) { score = v; });
+  if (sysSelect) sysSelect.addEventListener("change", function () { sys = sysSelect.value; draw(); });
   var sortEl = document.getElementById("sortReviews");
   if (sortEl) sortEl.addEventListener("change", function () { sort = sortEl.value; draw(); });
   if (find) find.addEventListener("input", function () { q = fold(find.value); draw(); });
@@ -73,6 +95,7 @@
     if (card.hidden) {
       sys = "all"; score = "all"; q = "";
       if (find) find.value = "";
+      if (sysSelect) sysSelect.value = "all";
       document.querySelectorAll("#sysChips button, #scoreChips button").forEach(function (b) {
         var on = (b.getAttribute("data-sys") === "all") || (b.getAttribute("data-score") === "all");
         if (b.hasAttribute("data-sys") || b.hasAttribute("data-score")) b.setAttribute("aria-pressed", on ? "true" : "false");

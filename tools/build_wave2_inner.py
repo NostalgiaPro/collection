@@ -11,7 +11,7 @@ import unicodedata
 from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = "264"
+V = "266"
 
 HEAD_COMMON = """<!DOCTYPE html>
 <html lang="en">
@@ -381,9 +381,9 @@ def build_reviews():
         slug = CONSOLE_SLUG.get((latest.get("systems") or [""])[0])
         if slug:
             latest_links.append(f'<a href="/console/{slug}.html">Open the console hub</a>')
-    sys_pills = [f'<button type="button" data-sys="all" aria-pressed="true">All</button>']
+    sys_options = [f'<option value="all">All systems ({len(revs)})</option>']
     for s in order:
-        sys_pills.append(f'<button type="button" data-sys="{escape(s)}" aria-pressed="false">{escape(s)}</button>')
+        sys_options.append(f'<option value="{escape(s)}">{escape(s)} ({tally[s]})</option>')
 
     ld = {
         "@context": "https://schema.org",
@@ -414,7 +414,10 @@ def build_reviews():
 </header>
 
 <div class="np-spot np-spot-flagship">
-  <a href="{latest_href}"><img src="{latest_img}" alt="{escape(latest["title"])}" width="600" height="799" decoding="async" fetchpriority="high"></a>
+  <a class="np-spot-frame" href="{latest_href}">
+    <img class="np-spot-blur" src="{latest_img}" alt="" aria-hidden="true" width="600" height="799" decoding="async">
+    <img class="np-spot-photo" src="{latest_img}" alt="{escape(latest["title"])}" width="600" height="799" decoding="async" fetchpriority="high">
+  </a>
   <div class="np-spot-copy">
     <p class="np-kicker">Featured review</p>
     <div class="np-meta"><span class="np-badge">No. {latest["n"]}</span><span class="np-score np-score-hero">{fmt_score(latest["score"])} / 5</span><span class="np-plat">{escape(" / ".join(latest["systems"]))}</span></div>
@@ -426,18 +429,18 @@ def build_reviews():
   </div>
 </div>
 
-<div class="np-toolbar">
-  <div>
+<div class="np-toolbar np-toolbar-compact">
+  <div class="np-tool-search">
     <label for="find">Search</label>
     <input id="find" type="search" placeholder="Search reviews instantly" autocomplete="off" spellcheck="false">
   </div>
   <div>
-    <p class="np-barlabel">System</p>
-    <div class="np-pills" id="sysChips">
-    {"".join(sys_pills)}
-    </div>
+    <label for="sysSelect">System</label>
+    <select id="sysSelect">
+    {"".join(sys_options)}
+    </select>
   </div>
-  <div>
+  <div class="np-tool-score">
     <p class="np-barlabel">Score</p>
     <div class="np-pills" id="scoreChips">
       <button type="button" data-score="all" aria-pressed="true">All</button>
@@ -451,9 +454,8 @@ def build_reviews():
     <label for="sortReviews">Sort</label>
     <select id="sortReviews">
       <option value="new">Newest</option>
-      <option value="high">Highest rated</option>
-      <option value="low">Lowest Score</option>
-      <option value="az">A–Z</option>
+      <option value="high">Highest Rated</option>
+      <option value="az">A-Z</option>
     </select>
   </div>
 </div>

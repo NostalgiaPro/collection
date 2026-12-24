@@ -42,9 +42,9 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=264">
-<link rel="stylesheet" href="/css/inner-pages.css?v=264">
-<link rel="stylesheet" href="/css/collection-browser.css?v=264">
+<link rel="stylesheet" href="/css/site-header.css?v=266">
+<link rel="stylesheet" href="/css/inner-pages.css?v=266">
+<link rel="stylesheet" href="/css/collection-browser.css?v=266">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -71,7 +71,7 @@
 </head>
 <body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=264"></script>
+<script src="/js/site-header.js?v=266"></script>
 <div class="wrap">
 <header>
   <p class="np-kicker">Physical collection</p>
@@ -163,28 +163,39 @@
 </div>
 
 <div class="np-modal" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
-  <div class="np-modal-card">
+  <div class="np-modal-card np-dossier">
     <div class="np-modal-photo">
-      <img id="modalPhoto" alt="">
+      <button type="button" class="np-photo-zoom" id="photoZoom" aria-label="Zoom photo">
+        <img id="modalPhoto" alt="">
+      </button>
       <div class="np-side-toggle" id="sideToggle" hidden>
         <button type="button" data-side="front" aria-pressed="true">Front</button>
         <button type="button" data-side="back" aria-pressed="false">Back</button>
       </div>
+      <p class="np-photo-hint">Click the photo to zoom</p>
     </div>
     <div class="np-modal-copy">
-      <p class="np-kicker">Shelf copy</p>
+      <p class="np-kicker">Collector dossier</p>
       <h2 id="modalTitle"></h2>
       <div id="modalMeta"></div>
-      <div class="np-modal-actions" id="modalActions"></div>
-      <div class="np-modal-actions">
+      <div id="modalRank" class="np-dossier-rank"></div>
+      <div id="modalPieces" class="np-piece-row"></div>
+      <div id="modalReview" class="np-review-excerpt" hidden></div>
+      <div id="modalRelated" class="np-related"></div>
+      <div class="np-modal-bar">
+        <a id="openGamePage" href="/games.html">Open game page</a>
         <button type="button" class="np-copy-link" id="copyLink">Copy Link</button>
         <button type="button" class="np-modal-close" id="modalClose">Close</button>
       </div>
     </div>
   </div>
 </div>
+<div class="np-lightbox" id="photoLightbox" hidden>
+  <img id="lightboxPhoto" alt="">
+  <p>Click anywhere to close</p>
+</div>
 
-<script src="/js/games-browser.js?v=264"></script>
+<script src="/js/games-browser.js?v=266"></script>
 <script>
 if ("serviceWorker" in navigator)
   addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));

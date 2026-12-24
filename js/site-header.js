@@ -330,13 +330,6 @@
       }
       if (e.key === "/" && !typing) {
         e.preventDefault();
-        var hero = heroField();
-        if (hero && window.matchMedia("(min-width:900px)").matches) {
-          hero.focus();
-          hero.select();
-          if (hero.value.trim()) runSearch(hero.value);
-          return;
-        }
         openSearch("");
         return;
       }

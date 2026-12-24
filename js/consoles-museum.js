@@ -94,7 +94,12 @@
     data.games.forEach(function (g) {
       var sys = data.systems[g.s];
       if (!sys) return;
-      byShelf[sys.n].games.push({ cls: condCls(g.c) });
+      byShelf[sys.n].games.push({
+        cls: condCls(g.c),
+        t: g.d || g.t,
+        k: g.k,
+        i: g.i
+      });
     });
     cards = OWNED.map(function (hw) {
       var s = byShelf[hw.shelf] || { games: [], color: COLORS[hw.shelf] || "#7b8294" };
@@ -135,7 +140,8 @@
       return {
         el: el, name: hw.name, shelf: hw.shelf, gen: hw.gen, year: hw.year, n: n,
         cib: cib, loose: loose, tier: hw.tier || "", photo: hw.photo, href: href,
-        slug: hw.slug, best: hw.best || "", note: hw.note || ""
+        slug: hw.slug, best: hw.best || "", note: hw.note || "",
+        games: s.games.slice(), part: s.games.filter(function (g) { return g.cls === "part"; }).length
       };
     });
     grid.innerHTML = "";
@@ -179,6 +185,11 @@
     for (var i = 0; i < cards.length; i++) if (cards[i].slug === slug) return cards[i];
     return null;
   }
+  function photoOf(g) {
+    var src = g.i ? "/" + String(g.i).replace(/^\//, "") : "/images/" + g.k + ".webp";
+    if (src.indexOf("/placeholders/") !== -1) src = "/images/" + g.k + ".webp";
+    return src;
+  }
   function openItem(slug, push) {
     var card = cardBySlug(slug);
     if (!card || !modal) return;
@@ -191,11 +202,37 @@
       '<div class="np-meta"><span class="np-plat">' + (GEN_LABEL[card.gen] || card.gen) + "</span>" +
       (card.year ? '<span class="np-badge">' + card.year + "</span>" : "") +
       '<span class="np-badge">' + card.n + " games</span>" +
-      '<span class="np-cond cib">' + card.cib + " complete</span></div>" +
+      (card.tier ? '<span class="np-tier ' + card.tier.toLowerCase() + '">Tier ' + card.tier + "</span>" : "") +
+      "</div>" +
       (card.note ? "<p>" + card.note + "</p>" : "");
-    document.getElementById("modalActions").innerHTML =
-      '<a href="' + card.href + '">Open console hub</a>' +
-      (card.best ? '<a href="' + card.best + '">Best list</a>' : "");
+    var rank = document.getElementById("modalRank");
+    if (rank) {
+      rank.innerHTML = '<p class="np-barlabel">Shelf mix</p><div class="np-meta">' +
+        '<span class="np-cond cib">' + card.cib + " complete</span>" +
+        '<span class="np-cond part">' + (card.part || 0) + " missing a piece</span>" +
+        '<span class="np-cond loose">' + card.loose + " loose</span></div>";
+    }
+    var pieces = document.getElementById("modalPieces");
+    if (pieces) {
+      pieces.innerHTML = '<p class="np-barlabel">Collection view</p><p class="np-note">Open the console hub for every photographed copy on this system.</p>';
+    }
+    var related = document.getElementById("modalRelated");
+    if (related) {
+      var rows = (card.games || []).slice(0, 4);
+      related.innerHTML = rows.length
+        ? '<p class="np-barlabel">From this system</p><div class="np-related-strip">' +
+          rows.map(function (g) {
+            return '<a class="np-related-card" href="/game/' + g.k + '.html">' +
+              '<img src="' + photoOf(g) + '" alt="' + g.t + '" width="96" height="128" loading="lazy" decoding="async">' +
+              "<span>" + g.t + "</span></a>";
+          }).join("") + "</div>"
+        : "";
+    }
+    var hub = document.getElementById("openGamePage");
+    if (hub) {
+      hub.href = card.href;
+      hub.textContent = "Open console hub";
+    }
     modal.classList.add("on");
     modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
@@ -206,8 +243,25 @@
       if (location.hash !== next) history.replaceState(null, "", next);
     }
   }
+  function closeLightbox() {
+    var lightbox = document.getElementById("photoLightbox");
+    if (!lightbox) return;
+    lightbox.hidden = true;
+    lightbox.classList.remove("on");
+  }
+  function openLightbox() {
+    var lightbox = document.getElementById("photoLightbox");
+    var photo = document.getElementById("modalPhoto");
+    var shot = document.getElementById("lightboxPhoto");
+    if (!lightbox || !photo || !shot) return;
+    shot.src = photo.src;
+    shot.alt = photo.alt;
+    lightbox.hidden = false;
+    lightbox.classList.add("on");
+  }
   function closeItem() {
     if (!modal) return;
+    closeLightbox();
     modal.classList.remove("on");
     modal.setAttribute("aria-hidden", "true");
     document.body.style.overflow = "";
@@ -236,7 +290,13 @@
     copyBtn.textContent = "Link copied";
     setTimeout(function () { copyBtn.textContent = "Copy Link"; }, 1400);
   });
+  var zoomBtn = document.getElementById("photoZoom");
+  if (zoomBtn) zoomBtn.addEventListener("click", openLightbox);
+  var lightbox = document.getElementById("photoLightbox");
+  if (lightbox) lightbox.addEventListener("click", closeLightbox);
   document.addEventListener("keydown", function (e) {
+    var box = document.getElementById("photoLightbox");
+    if (box && !box.hidden && e.key === "Escape") { e.preventDefault(); closeLightbox(); return; }
     if (!modal || !modal.classList.contains("on")) return;
     if (e.key === "Escape") { e.preventDefault(); closeItem(); }
   });

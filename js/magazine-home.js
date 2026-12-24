@@ -164,7 +164,7 @@
       return card({ href: b.href, title: b.name, meta: n + " games on the shelf", img: b.img, cls: "console" });
     }).join(""));
 
-    fillRail("magReviewRail", latest.slice(0, 12).map(function (r) {
+    fillRail("magReviewRail", latest.filter(function (r) { return r.n !== 74; }).slice(0, 12).map(function (r) {
       var primary = reviewImage(r, reviewsByN);
       var fallback = shelfFallback(r, games);
       return card({

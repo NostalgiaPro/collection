@@ -1,13 +1,21 @@
-/* Premier games collection browser: filters, sort, view toggle, detail modal. */
+/* Premier games collection browser: filters, sort, view toggle, collector dossier. */
 (function () {
   "use strict";
   var grid = document.getElementById("gameGrid");
   if (!grid) return;
 
-  var SYS_SHORT = {};
+  var DISC = {
+    "PlayStation 1": 1, "PlayStation 2": 1, "PlayStation 3": 1, "PlayStation 4": 1,
+    "PSP": 1, "Xbox": 1, "Xbox 360": 1, "Xbox One": 1, "Xbox Series X/S": 1,
+    "GameCube": 1, "Wii": 1, "Sega Dreamcast": 1, "Sega Saturn": 1, "PC": 1
+  };
+
   var items = [];
   var imageIndex = {};
   var reviewsByN = {};
+  var blurbsBySlug = {};
+  var rankBySlug = {};
+  var top3BySlug = {};
   var q = "";
   var sys = "all";
   var cond = "all";
@@ -17,6 +25,7 @@
   var view = "grid";
   var active = null;
   var lastFocus = null;
+  var photoSide = "front";
 
   var find = document.getElementById("find");
   var countEl = document.getElementById("shownCount");
@@ -25,9 +34,16 @@
   var modalPhoto = document.getElementById("modalPhoto");
   var modalTitle = document.getElementById("modalTitle");
   var modalMeta = document.getElementById("modalMeta");
-  var modalActions = document.getElementById("modalActions");
+  var modalRank = document.getElementById("modalRank");
+  var modalPieces = document.getElementById("modalPieces");
+  var modalReview = document.getElementById("modalReview");
+  var modalRelated = document.getElementById("modalRelated");
+  var openGamePage = document.getElementById("openGamePage");
   var sideToggle = document.getElementById("sideToggle");
   var copyBtn = document.getElementById("copyLink");
+  var photoZoom = document.getElementById("photoZoom");
+  var lightbox = document.getElementById("photoLightbox");
+  var lightboxPhoto = document.getElementById("lightboxPhoto");
 
   function fold(s) {
     return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
@@ -72,6 +88,40 @@
     if (!g.rv) return "";
     var row = reviewsByN[g.rv];
     return (row && (row.href || row.h)) || ("/reviews.html#r-" + g.rv);
+  }
+  function mediaWord(sysName) {
+    return DISC[sysName] ? "Disc" : "Cart";
+  }
+  function piecesOf(g) {
+    var raw = String(g.c || "").toLowerCase();
+    var media = mediaWord(g.sys);
+    var box = false, manual = false, cart = false;
+    if (raw === "cib" || raw === "cib+" || raw === "sealed") {
+      box = manual = cart = true;
+    } else if (raw === "missing manual") {
+      box = cart = true;
+    } else if (raw === "missing box") {
+      manual = cart = true;
+    } else if (raw === "missing game") {
+      box = manual = true;
+    } else if (raw === "manual only") {
+      manual = true;
+    } else if (raw === "owned") {
+      cart = true;
+    } else {
+      cart = true;
+    }
+    return [
+      { key: "Box", on: box },
+      { key: "Manual", on: manual },
+      { key: media, on: cart }
+    ];
+  }
+  function excerptText(text) {
+    var t = String(text || "").replace(/\s+/g, " ").trim();
+    t = t.replace(/^[^(]+?\([^)]+\)\s*/, "");
+    if (t.length > 220) t = t.slice(0, 217) + "...";
+    return t;
   }
 
   function matches(g) {
@@ -127,14 +177,89 @@
 
   function setPhoto(g, side) {
     var back = backOf(g);
-    var src = side === "back" && back ? back : photoOf(g);
+    photoSide = side === "back" && back ? "back" : "front";
+    var src = photoSide === "back" ? back : photoOf(g);
     modalPhoto.src = src;
-    modalPhoto.alt = g.t + (side === "back" ? ", back" : "");
+    modalPhoto.alt = g.t + (photoSide === "back" ? ", back" : "");
     if (sideToggle) {
       sideToggle.hidden = !back;
       sideToggle.querySelectorAll("button").forEach(function (b) {
-        b.setAttribute("aria-pressed", b.getAttribute("data-side") === side ? "true" : "false");
+        b.setAttribute("aria-pressed", b.getAttribute("data-side") === photoSide ? "true" : "false");
       });
+    }
+  }
+
+  function relatedOf(g) {
+    return items.filter(function (row) {
+      return row.sys === g.sys && row.k !== g.k;
+    }).slice(0, 4);
+  }
+
+  function fillDossier(g) {
+    modalTitle.textContent = g.t;
+    modalMeta.innerHTML =
+      '<div class="np-meta"><span class="np-plat">' + esc(g.sys) + "</span>" +
+      '<span class="np-cond ' + g.cls + '">' + condLabel(g.cls) + "</span>" +
+      (g.y ? '<span class="np-badge">' + g.y + "</span>" : "") +
+      (g.b ? '<span class="np-badge">Beaten</span>' : "") +
+      "</div>";
+
+    var rankBits = [];
+    if (g.sc != null && g.sc !== "") rankBits.push('<span class="np-score">' + esc(String(g.sc)) + " / 5</span>");
+    if (g.rk) rankBits.push('<span class="np-badge">' + esc(g.rk) + "</span>");
+    var top = top3BySlug[g.k];
+    if (top) rankBits.push('<span class="np-badge">Top 3 of ' + esc(String(top.year)) + " · #" + top.rank + "</span>");
+    if (modalRank) {
+      modalRank.innerHTML = rankBits.length
+        ? '<p class="np-barlabel">RC rating and ranking</p><div class="np-meta">' + rankBits.join("") + "</div>"
+        : "";
+    }
+
+    if (modalPieces) {
+      modalPieces.innerHTML = '<p class="np-barlabel">Condition</p><div class="np-piece-list">' +
+        piecesOf(g).map(function (p) {
+          return '<span class="np-piece' + (p.on ? " is-on" : "") + '"><i></i>' + esc(p.key) + (p.on ? " present" : " missing") + "</span>";
+        }).join("") + "</div>";
+    }
+
+    var rh = reviewHref(g);
+    var blurb = blurbsBySlug[g.k];
+    if (modalReview) {
+      if (rh) {
+        var score = (blurb && blurb.score != null) ? blurb.score : g.sc;
+        var text = excerptText((blurb && blurb.blurb) || "");
+        modalReview.hidden = false;
+        modalReview.innerHTML =
+          '<p class="np-barlabel">Review excerpt</p>' +
+          (score != null ? '<p class="np-review-score">' + esc(String(score)) + " / 5</p>" : "") +
+          (text ? "<p>" + esc(text) + "</p>" : "<p>RC reviewed this copy. Open the full review for the complete write-up.</p>") +
+          '<a class="np-review-link" href="' + esc(rh) + '">Read the full review</a>';
+      } else {
+        modalReview.hidden = true;
+        modalReview.innerHTML = "";
+      }
+    }
+
+    if (modalRelated) {
+      var related = relatedOf(g);
+      modalRelated.innerHTML = related.length
+        ? '<p class="np-barlabel">More from this system</p><div class="np-related-strip">' +
+          related.map(function (row) {
+            return '<button type="button" class="np-related-card" data-slug="' + esc(row.k) + '">' +
+              '<img src="' + esc(photoOf(row)) + '" alt="' + esc(row.t) + '" width="96" height="128" loading="lazy" decoding="async">' +
+              "<span>" + esc(row.t) + "</span></button>";
+          }).join("") + "</div>"
+        : "";
+    }
+
+    if (openGamePage) {
+      if (g.p) {
+        openGamePage.hidden = false;
+        openGamePage.href = "/game/" + g.k + ".html";
+        openGamePage.textContent = "Open game page";
+      } else {
+        openGamePage.hidden = true;
+      }
     }
   }
 
@@ -143,17 +268,7 @@
     if (!g || !modal) return;
     active = g;
     lastFocus = document.activeElement;
-    modalTitle.textContent = g.t;
-    modalMeta.innerHTML =
-      '<div class="np-meta"><span class="np-plat">' + esc(g.sys) + "</span>" +
-      '<span class="np-cond ' + g.cls + '">' + condLabel(g.cls) + "</span>" +
-      (g.y ? '<span class="np-badge">' + g.y + "</span>" : "") +
-      "</div>";
-    var actions = [];
-    if (g.p) actions.push('<a href="/game/' + esc(g.k) + '.html">Open game page</a>');
-    var rh = reviewHref(g);
-    if (rh) actions.push('<a href="' + rh + '">Read RC\'s review</a>');
-    modalActions.innerHTML = actions.join("");
+    fillDossier(g);
     setPhoto(g, "front");
     modal.classList.add("on");
     modal.setAttribute("aria-hidden", "false");
@@ -166,8 +281,23 @@
     }
   }
 
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.hidden = true;
+    lightbox.classList.remove("on");
+    document.body.style.overflow = modal && modal.classList.contains("on") ? "hidden" : "";
+  }
+  function openLightbox() {
+    if (!lightbox || !modalPhoto || !modalPhoto.src) return;
+    lightboxPhoto.src = modalPhoto.src;
+    lightboxPhoto.alt = modalPhoto.alt;
+    lightbox.hidden = false;
+    lightbox.classList.add("on");
+  }
+
   function closeItem() {
     if (!modal) return;
+    closeLightbox();
     modal.classList.remove("on");
     modal.setAttribute("aria-hidden", "true");
     document.body.style.overflow = "";
@@ -222,14 +352,28 @@
   Promise.all([
     fetch("/data/shelf-games.json").then(function (r) { return r.json(); }),
     fetch("/data/image-index.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
-    fetch("/data/reviews-index.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+    fetch("/data/reviews-index.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
+    fetch("/data/search-index.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+    fetch("/data/review-blurbs.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+    fetch("/data/timeline-top3.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
   ]).then(function (pack) {
     var data = pack[0];
     (pack[1] || []).forEach(function (p) { imageIndex[p] = 1; });
     (pack[2] || []).forEach(function (r) { reviewsByN[r.n] = r; });
+    var searchGames = (pack[3] && pack[3].games) || [];
+    searchGames.forEach(function (g) { rankBySlug[g.k] = g; });
+    var blurbs = (pack[4] && pack[4].games) || {};
+    Object.keys(blurbs).forEach(function (k) { blurbsBySlug[k] = blurbs[k]; });
+    var years = (pack[5] && pack[5].years) || {};
+    Object.keys(years).forEach(function (year) {
+      (years[year] || []).forEach(function (row) {
+        if (row && row.slug) top3BySlug[row.slug] = { year: year, rank: row.rank };
+      });
+    });
     fillSystems(data.systems || []);
     items = (data.games || []).map(function (g) {
       var sysName = (data.systems[g.s] && data.systems[g.s].n) || "";
+      var extra = rankBySlug[g.k] || {};
       return {
         t: g.d || g.t,
         k: g.k,
@@ -240,7 +384,10 @@
         sys: sysName,
         decade: decadeOf(g.y),
         rv: g.rv,
-        p: g.p
+        p: g.p,
+        b: g.b,
+        sc: extra.sc,
+        rk: extra.rk
       };
     });
     draw();
@@ -277,6 +424,11 @@
   if (modal) {
     modal.addEventListener("click", function (e) {
       if (e.target === modal) closeItem();
+      var rel = e.target.closest(".np-related-card");
+      if (rel) {
+        e.preventDefault();
+        openItem(rel.getAttribute("data-slug"));
+      }
     });
   }
   var closeBtn = document.getElementById("modalClose");
@@ -289,7 +441,14 @@
       setPhoto(active, b.getAttribute("data-side"));
     });
   }
+  if (photoZoom) photoZoom.addEventListener("click", openLightbox);
+  if (lightbox) lightbox.addEventListener("click", closeLightbox);
   document.addEventListener("keydown", function (e) {
+    if (lightbox && !lightbox.hidden && e.key === "Escape") {
+      e.preventDefault();
+      closeLightbox();
+      return;
+    }
     if (!modal || !modal.classList.contains("on")) return;
     if (e.key === "Escape") {
       e.preventDefault();
