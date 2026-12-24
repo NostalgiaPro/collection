@@ -124,13 +124,27 @@ def media_index():
         if not page:
             continue
         title = row.get("t") or ""
-        items.append({
+        fmt = row.get("f") or ""
+        item = {
             "t": title,
             "k": kind,
-            "f": row.get("f") or "",
+            "f": fmt,
             "h": page + "?q=" + urllib.parse.quote(title),
-        })
+        }
+        photo = media_photo(title, fmt)
+        if photo:
+            item["i"] = photo
+        items.append(item)
     return items
+
+
+def media_photo(title, fmt):
+    raw = (title + ("-" + fmt if fmt else "")).lower()
+    raw = re.sub(r"[^a-z0-9]+", "-", raw).strip("-")
+    for rel in ("images/%s.webp" % raw, "images/thumbs/%s.webp" % raw):
+        if os.path.exists(os.path.join(ROOT, rel)):
+            return rel
+    return ""
 
 
 OWNED_PHOTOS = {
@@ -249,6 +263,10 @@ def reviews_by_slug(revs):
         shelf_rows = r.get("shelf") or []
         if shelf_rows and shelf_rows[0].get("slug"):
             cards[-1]["i"] = "images/thumbs/%s.webp" % shelf_rows[0]["slug"]
+        elif r.get("image") and r["image"].get("src"):
+            cards[-1]["i"] = r["image"]["src"]
+        if r.get("youtube_url"):
+            cards[-1]["yt"] = r["youtube_url"]
         for s in r.get("shelf") or []:
             slug = s.get("slug")
             if slug:

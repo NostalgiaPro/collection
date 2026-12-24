@@ -126,6 +126,7 @@
           '<nav class="np-nav" aria-label="Primary">' +
             drop("Games", [
               ["Full Shelf", "index.html#results"],
+              ["Collection Browser", "games.html"],
               ["Consoles", "consoles.html"],
               ["Best Games", "best/index.html"],
               ["Timeline", "timeline.html"],
@@ -133,7 +134,6 @@
               ["Console Wars", "wars.html"],
               ["Compare Games", "compare.html"],
               ["Shelf Trivia", "trivia.html"],
-              ["Mystery Cart", "mystery.html"],
               ["Stats", "stats.html"]
             ]) +
             '<a href="' + href("arcade.html") + '">Arcade</a>' +
@@ -173,6 +173,7 @@
         '<div class="np-drawer" id="npDrawer">' +
           "<h2>Games</h2>" +
           link("Full Shelf", "index.html#results") +
+          link("Collection Browser", "games.html") +
           link("Consoles", "consoles.html") +
           link("Best Games", "best/index.html") +
           link("Timeline", "timeline.html") +
@@ -180,11 +181,9 @@
           link("Console Wars", "wars.html") +
           link("Compare Games", "compare.html") +
           link("Shelf Trivia", "trivia.html") +
-          link("Mystery Cart", "mystery.html") +
           link("Stats", "stats.html") +
           "<h2>Play</h2>" +
           link("Free Arcade", "arcade.html") +
-          link("Today's Mystery Cart", "mystery.html") +
           link("Shelf Trivia", "trivia.html") +
           "<h2>Reviews</h2>" +
           link("Honest and Unpopular Reviews", "reviews.html") +
@@ -331,6 +330,13 @@
       }
       if (e.key === "/" && !typing) {
         e.preventDefault();
+        var hero = heroField();
+        if (hero && window.matchMedia("(min-width:900px)").matches) {
+          hero.focus();
+          hero.select();
+          if (hero.value.trim()) runSearch(hero.value);
+          return;
+        }
         openSearch("");
         return;
       }
@@ -399,7 +405,7 @@
     var q = field.value.trim();
     if (q) runSearch(q);
     else if (!keepIfEmpty) {
-      setResults('<p class="np-empty">Type a game, console, review, or arcade cabinet.</p>');
+      setResults('<p class="np-empty">Type a game, console, movie, review, or arcade cabinet.</p>');
     } else {
       showDrop(true);
     }
@@ -430,16 +436,18 @@
     if (deskBox) deskBox.innerHTML = html;
     if (panelBox) panelBox.innerHTML = html;
     if (mobBox) mobBox.innerHTML = html;
+    var heroActive = heroField() && (document.activeElement === heroField() || (hero && !hero.hidden && heroField().value.trim()));
     if (hero) {
       hero.innerHTML = html;
-      hero.hidden = false;
+      hero.hidden = !html;
     }
     bindHits(deskBox);
     bindHits(panelBox);
     bindHits(mobBox);
     if (hero) bindHits(hero);
     collectHits();
-    showDrop(true);
+    if (!heroActive) showDrop(true);
+    else showDrop(false);
   }
 
   function runSearch(raw) {
@@ -542,8 +550,8 @@
   function condBadge(cd) {
     var c = String(cd || "").toLowerCase();
     if (!c) return "";
-    if (c === "cib" || c === "cib+" || c === "sealed") return c === "sealed" ? "Sealed" : "CIB";
-    if (c.indexOf("missing") === 0 || c === "partial" || c === "manual only") return "Partial";
+    if (c === "cib" || c === "cib+" || c === "sealed") return c === "sealed" ? "Sealed" : "Complete";
+    if (c.indexOf("missing") === 0 || c === "partial" || c === "manual only") return "Missing Piece";
     return "Loose";
   }
 
@@ -566,7 +574,11 @@
       return { a: a, n: Math.max(scoreMatch(a.t, q), scoreMatch(a.k, q), scoreMatch(a.kind, q)) };
     }).filter(function (x) { return x.n; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 4);
 
-    if (!games.length && !consoles.length && !reviews.length && !arcade.length) {
+    var movies = (idx.media || []).filter(function (m) { return m.k === "film"; }).map(function (m) {
+      return { m: m, n: Math.max(scoreMatch(m.t, q), scoreMatch(m.f, q), scoreMatch("movie " + m.t, q)) };
+    }).filter(function (x) { return x.n; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 4);
+
+    if (!games.length && !consoles.length && !reviews.length && !arcade.length && !movies.length) {
       return '<p class="np-empty">No matches for “' + esc(q) + '”.</p>';
     }
 
@@ -594,6 +606,18 @@
           esc(r.t) + '</p><div class="np-hit-meta">' +
           (r.sc != null ? '<span class="np-badge np-badge-score">' + esc(r.sc) + "/5</span>" : "") +
           (r.sys ? '<span class="np-badge">' + esc(r.sys) + "</span>" : "") +
+          "</div></div></a>";
+      }).join("");
+    }
+    if (movies.length) {
+      html += '<p class="np-group">Movies</p>' + movies.map(function (x) {
+        var m = x.m;
+        var cover = m.i
+          ? '<img src="' + href(m.i) + '" alt="" width="48" height="64" loading="lazy">'
+          : '<span class="np-cover-fallback">MOV</span>';
+        return '<a class="np-hit" href="' + href(m.h) + '">' + cover + '<div><p class="np-hit-title">' +
+          esc(m.t) + '</p><div class="np-hit-meta"><span class="np-badge">Movie</span>' +
+          (m.f ? '<span class="np-badge">' + esc(m.f) + "</span>" : "") +
           "</div></div></a>";
       }).join("");
     }

@@ -50,7 +50,12 @@
   var countEl = document.getElementById("shownCount");
   var cards = [];
   var gen = "all";
-  var sort = "games";
+  var sort = "az";
+  var view = "grid";
+  var query = "";
+  var active = null;
+  var lastFocus = null;
+  var modal = document.getElementById("itemModal");
 
   function condCls(c) {
     c = String(c || "unknown").toLowerCase();
@@ -68,10 +73,13 @@
       return ta - tb || b.n - a.n;
     });
     if (sort === "year") rows.sort(function (a, b) { return (a.year || 9999) - (b.year || 9999) || a.name.localeCompare(b.name); });
-    if (sort === "az") rows.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    if (sort === "az" || sort === "system") rows.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    grid.classList.toggle("is-list", view === "list");
     var shown = 0;
+    var q = query.toLowerCase();
     rows.forEach(function (card) {
       var on = gen === "all" || card.gen === gen;
+      if (on && q) on = (card.name + " " + card.shelf).toLowerCase().indexOf(q) > -1;
       card.el.hidden = !on;
       if (on) shown++;
       grid.appendChild(card.el);
@@ -109,8 +117,9 @@
       var el = document.createElement("article");
       el.className = "np-card console np-focus-" + hw.slug;
       el.style.setProperty("--c", color);
+      el.dataset.slug = hw.slug;
       el.innerHTML =
-        '<a href="' + href + '">' + shot + "</a>" +
+        '<button type="button" class="np-inspect" data-slug="' + hw.slug + '" aria-haspopup="dialog">' + shot + "</button>" +
         '<div class="np-card-body">' +
           '<div class="np-meta">' + tier + '<span class="np-plat">' + (GEN_LABEL[hw.gen] || hw.gen) + "</span></div>" +
           '<h2 class="np-title">' + hw.name + "</h2>" +
@@ -121,9 +130,13 @@
             "<div><b>" + cib + "</b><span>complete</span></div>" +
             "<div><b>" + loose + "</b><span>loose</span></div>" +
           "</div>" +
-          '<div class="np-console-actions"><a href="' + href + '">Console hub</a>' + best + "</div>" +
+          '<div class="np-console-actions"><button type="button" class="np-inspect" data-slug="' + hw.slug + '">Inspect</button><a href="' + href + '">Console hub</a>' + best + "</div>" +
         "</div>";
-      return { el: el, name: hw.name, gen: hw.gen, year: hw.year, n: n, tier: hw.tier || "" };
+      return {
+        el: el, name: hw.name, shelf: hw.shelf, gen: hw.gen, year: hw.year, n: n,
+        cib: cib, loose: loose, tier: hw.tier || "", photo: hw.photo, href: href,
+        slug: hw.slug, best: hw.best || "", note: hw.note || ""
+      };
     });
     grid.innerHTML = "";
     cards.forEach(function (c) { grid.appendChild(c.el); });
@@ -143,12 +156,99 @@
     });
   }
   var sortEl = document.getElementById("sortConsoles");
-  if (sortEl) sortEl.addEventListener("change", function () { sort = sortEl.value; apply(); });
+  if (sortEl) {
+    sort = sortEl.value || "az";
+    sortEl.addEventListener("change", function () { sort = sortEl.value; apply(); });
+  }
+  var findEl = document.getElementById("findConsole");
+  if (findEl) findEl.addEventListener("input", function () { query = findEl.value.trim(); apply(); });
+  var viewRoot = document.getElementById("consoleViewToggle");
+  if (viewRoot) {
+    viewRoot.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      view = b.getAttribute("data-view");
+      viewRoot.querySelectorAll("button").forEach(function (c) {
+        c.setAttribute("aria-pressed", c === b ? "true" : "false");
+      });
+      apply();
+    });
+  }
+
+  function cardBySlug(slug) {
+    for (var i = 0; i < cards.length; i++) if (cards[i].slug === slug) return cards[i];
+    return null;
+  }
+  function openItem(slug, push) {
+    var card = cardBySlug(slug);
+    if (!card || !modal) return;
+    active = card;
+    lastFocus = document.activeElement;
+    document.getElementById("modalTitle").textContent = card.name;
+    document.getElementById("modalPhoto").src = card.photo;
+    document.getElementById("modalPhoto").alt = card.name;
+    document.getElementById("modalMeta").innerHTML =
+      '<div class="np-meta"><span class="np-plat">' + (GEN_LABEL[card.gen] || card.gen) + "</span>" +
+      (card.year ? '<span class="np-badge">' + card.year + "</span>" : "") +
+      '<span class="np-badge">' + card.n + " games</span>" +
+      '<span class="np-cond cib">' + card.cib + " complete</span></div>" +
+      (card.note ? "<p>" + card.note + "</p>" : "");
+    document.getElementById("modalActions").innerHTML =
+      '<a href="' + card.href + '">Open console hub</a>' +
+      (card.best ? '<a href="' + card.best + '">Best list</a>' : "");
+    modal.classList.add("on");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    var closeBtn = document.getElementById("modalClose");
+    if (closeBtn) closeBtn.focus();
+    if (push !== false) {
+      var next = "#item=" + encodeURIComponent(card.slug);
+      if (location.hash !== next) history.replaceState(null, "", next);
+    }
+  }
+  function closeItem() {
+    if (!modal) return;
+    modal.classList.remove("on");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    active = null;
+    if (location.hash.indexOf("#item=") === 0) history.replaceState(null, "", location.pathname + location.search);
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  function hashOpen() {
+    var m = location.hash.match(/^#item=([^&]+)/);
+    if (m) openItem(decodeURIComponent(m[1]), false);
+  }
+  grid.addEventListener("click", function (e) {
+    var btn = e.target.closest(".np-inspect");
+    if (!btn) return;
+    e.preventDefault();
+    openItem(btn.getAttribute("data-slug"));
+  });
+  if (modal) modal.addEventListener("click", function (e) { if (e.target === modal) closeItem(); });
+  var closeBtn = document.getElementById("modalClose");
+  if (closeBtn) closeBtn.addEventListener("click", closeItem);
+  var copyBtn = document.getElementById("copyLink");
+  if (copyBtn) copyBtn.addEventListener("click", function () {
+    if (!active) return;
+    var url = location.origin + location.pathname + "#item=" + encodeURIComponent(active.slug);
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url);
+    copyBtn.textContent = "Link copied";
+    setTimeout(function () { copyBtn.textContent = "Copy Link"; }, 1400);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (!modal || !modal.classList.contains("on")) return;
+    if (e.key === "Escape") { e.preventDefault(); closeItem(); }
+  });
+  addEventListener("hashchange", hashOpen);
 
   fetch("/data/shelf-games.json").then(function (r) {
     if (!r.ok) throw new Error("shelf-games.json " + r.status);
     return r.json();
-  }).then(render).catch(function () {
+  }).then(function (data) {
+    render(data);
+    hashOpen();
+  }).catch(function () {
     grid.innerHTML = '<p class="np-note">The console list needs JavaScript and <a href="/data/shelf-games.json">the shelf data</a>. The collection is <b data-count="games">' + FALLBACK_GAMES + "</b> games.</p>";
   });
 })();

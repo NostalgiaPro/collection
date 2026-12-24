@@ -11,7 +11,7 @@ import unicodedata
 from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = "258"
+V = "264"
 
 HEAD_COMMON = """<!DOCTYPE html>
 <html lang="en">
@@ -272,6 +272,7 @@ def page_head(title, desc, url, extra=""):
         + '<link rel="stylesheet" href="/type.css">\n'
         + f'<link rel="stylesheet" href="/css/site-header.css?v={V}">\n'
         + f'<link rel="stylesheet" href="/css/inner-pages.css?v={V}">\n'
+        + f'<link rel="stylesheet" href="/css/live.css?v=261">\n'
         + '<script src="/theme.js"></script>\n'
         + BASE_STYLE
         + extra
@@ -367,6 +368,19 @@ def build_reviews():
         slug = sh.get("slug")
         if slug and os.path.exists(os.path.join(ROOT, "game", slug + ".html")):
             latest_game = "/game/" + slug + ".html"
+    latest_links = [f'<a href="{latest_href}">Read the full review</a>']
+    if latest.get("substack_url"):
+        latest_links.append(f'<a href="{escape(latest["substack_url"])}" target="_blank" rel="noopener">Read on Substack</a>')
+    if latest.get("url"):
+        latest_links.append(f'<a href="{escape(latest["url"])}" target="_blank" rel="noopener">Read on X</a>')
+    if latest.get("youtube_url"):
+        latest_links.append(f'<a href="{escape(latest["youtube_url"])}" target="_blank" rel="noopener">Watch gameplay</a>')
+    if latest_game:
+        latest_links.append(f'<a href="{latest_game}">Open the game page</a>')
+    elif latest.get("kind") == "console":
+        slug = CONSOLE_SLUG.get((latest.get("systems") or [""])[0])
+        if slug:
+            latest_links.append(f'<a href="/console/{slug}.html">Open the console hub</a>')
     sys_pills = [f'<button type="button" data-sys="all" aria-pressed="true">All</button>']
     for s in order:
         sys_pills.append(f'<button type="button" data-sys="{escape(s)}" aria-pressed="false">{escape(s)}</button>')
@@ -390,7 +404,7 @@ def build_reviews():
     html += f"""<header>
   <p class="np-kicker">Honest &amp; Unpopular Reviews</p>
   <h1>The review magazine</h1>
-  <p class="np-standfirst">Every review I've posted, newest first. Scores are out of five. Filter by system or score, search a title, or sort the stack.</p>
+  <p class="np-standfirst">Every review I've posted, newest first. Scores are out of five. Search a title, filter by score or hardware, or sort newest and highest rated.</p>
   <div class="np-kpis">
     <div class="np-kpi"><b>{len(revs)}</b><span>Reviews</span></div>
     <div class="np-kpi"><b>{len(order)}</b><span>Systems</span></div>
@@ -399,16 +413,15 @@ def build_reviews():
   </div>
 </header>
 
-<div class="np-spot">
-  <a href="{latest_href}"><img src="{latest_img}" alt="{escape(latest["title"])}" width="600" height="797" decoding="async" fetchpriority="high"></a>
+<div class="np-spot np-spot-flagship">
+  <a href="{latest_href}"><img src="{latest_img}" alt="{escape(latest["title"])}" width="600" height="799" decoding="async" fetchpriority="high"></a>
   <div class="np-spot-copy">
-    <p class="np-kicker">Featured latest review</p>
-    <div class="np-meta"><span class="np-badge">No. {latest["n"]}</span><span class="np-score">{fmt_score(latest["score"])}/5</span><span class="np-plat">{escape(" / ".join(latest["systems"]))}</span></div>
+    <p class="np-kicker">Featured review</p>
+    <div class="np-meta"><span class="np-badge">No. {latest["n"]}</span><span class="np-score np-score-hero">{fmt_score(latest["score"])} / 5</span><span class="np-plat">{escape(" / ".join(latest["systems"]))}</span></div>
     <h2>{escape(latest["title"])}</h2>
     <p>{escape(latest_excerpt)}</p>
     <div class="np-spot-actions">
-      <a href="{latest_href}">Read the full review</a>
-      {f'<a href="{latest_game}">Open the game page</a>' if latest_game else ""}
+      {"".join(latest_links)}
     </div>
   </div>
 </div>
@@ -416,7 +429,7 @@ def build_reviews():
 <div class="np-toolbar">
   <div>
     <label for="find">Search</label>
-    <input id="find" type="search" placeholder="Search by title" autocomplete="off" spellcheck="false">
+    <input id="find" type="search" placeholder="Search reviews instantly" autocomplete="off" spellcheck="false">
   </div>
   <div>
     <p class="np-barlabel">System</p>
@@ -438,7 +451,7 @@ def build_reviews():
     <label for="sortReviews">Sort</label>
     <select id="sortReviews">
       <option value="new">Newest</option>
-      <option value="high">Highest Score</option>
+      <option value="high">Highest rated</option>
       <option value="low">Lowest Score</option>
       <option value="az">A–Z</option>
     </select>
@@ -451,6 +464,8 @@ def build_reviews():
 <p class="np-note">Each card opens the full review, copied from my post. Scores are out of five.</p>
 {FOOT}</div>
 <script src="/js/reviews-hub.js?v={V}"></script>
+<script src="/js/live-api.js?v=261"></script>
+<script src="/js/live-votes.js?v=261"></script>
 {TAIL_JS}"""
     write("reviews.html", html)
     write("data/reviews-index.json", json.dumps(index, ensure_ascii=False, indent=2) + "\n")
@@ -540,7 +555,7 @@ def build_stats():
     <div class="np-kpi"><b>177</b><span>Loose</span></div>
     <div class="np-kpi"><b>24</b><span>Owned Consoles</span></div>
     <div class="np-kpi"><b>245</b><span>Movies</span></div>
-    <div class="np-kpi"><b>71</b><span>Total Reviews</span></div>
+    <div class="np-kpi"><b>72</b><span>Total Reviews</span></div>
   </div>
 </header>
 

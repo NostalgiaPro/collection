@@ -47,10 +47,9 @@
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/latest-videos.css?v=249">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=263">
-<link rel="stylesheet" href="/css/magazine.css?v=255">
+<link rel="stylesheet" href="/css/site-header.css?v=265">
+<link rel="stylesheet" href="/css/magazine.css?v=264">
 <link rel="stylesheet" href="/css/play.css?v=260">
-<link rel="stylesheet" href="/css/mystery.css?v=253">
 <link rel="stylesheet" href="/css/live.css?v=262">
 <link rel="stylesheet" href="/css/shelf.css?v=262">
 <link rel="stylesheet" href="/css/home-index.css?v=262">
@@ -94,14 +93,14 @@
 </script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<link rel="stylesheet" href="/css/home-pop.css?v=259">
+<link rel="stylesheet" href="/css/home-pop.css?v=265">
 
 </head>
 <body class="np-magazine">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=263"></script>
+<script src="/js/site-header.js?v=265"></script>
 <div class="wrap ht ht-a hp">
-<section class="shophero" aria-label="The Nostalgia Pro: real games, honest reviews, and Today's Mystery Cart">
+<section class="shophero" aria-label="The Nostalgia Pro: real games, honest reviews, and free arcade">
     <div class="o1-strip" aria-hidden="true">
       <div class="o1-track">
         <img src="/images/strip/super-mario-bros-3-nes.webp" alt="" width="120" height="160" decoding="async" fetchpriority="high">
@@ -146,62 +145,53 @@
     <div class="np-hero-split">
       <div class="np-hero-copy">
         <p class="np-hero-kicker">The Nostalgia Pro</p>
-        <h1>Real carts. Honest scores. A new mystery every day.</h1>
-        <p class="standfirst"><b id="gamecount">870</b> physical games across 30 systems · 24 consoles owned · 71 honest reviews · 27 free arcade games</p>
+        <h1>Real games. Honest scores. Free arcade.</h1>
+        <p class="standfirst"><b id="gamecount">870</b> physical games across 30 systems · 24 consoles owned · 72 honest reviews · 27 free arcade games</p>
         <div class="np-hero-ctas">
-          <a class="np-cta-hot" href="#mysteryCart">Play Today's Mystery Cart</a>
-          <a class="np-cta-ghost" href="/arcade.html">Play Free Arcade</a>
-          <a class="np-cta-ghost" href="#results">Browse the Shelf</a>
+          <a class="np-cta-hot" href="/arcade.html">Play Free Arcade</a>
+          <a class="np-cta-ghost" href="/games.html">Browse the Shelf</a>
           <a class="np-cta-ghost" href="/reviews.html">Read Reviews</a>
         </div>
-        <p class="np-hero-stats">870 GAMES · 30 SYSTEMS · 24 CONSOLES OWNED · 71 REVIEWS · 27 ARCADE GAMES</p>
+        <div class="np-hero-search">
+          <label class="np-hero-search-label" for="npHeroSearch">Search the collection</label>
+          <input id="npHeroSearch" type="search" placeholder="Search games, consoles, movies. Press /" autocomplete="off" spellcheck="false" aria-label="Search games, consoles, and movies" aria-autocomplete="list" aria-controls="npResultsHero">
+          <div class="np-results np-hero-results" id="npResultsHero" hidden></div>
+        </div>
+        <p class="np-hero-stats">870 GAMES · 30 SYSTEMS · 24 CONSOLES OWNED · 72 REVIEWS · 27 ARCADE GAMES</p>
         <div id="verdict" role="status" aria-live="polite"></div>
       </div>
-      <div class="np-hero-game" id="mysteryCart" data-mystery-cart data-compact="true"></div>
+      <aside class="np-hero-review" aria-label="Featured latest review">
+        <a class="np-hero-review-photo" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">
+          <img src="/images/reviews/74-retro-fighters-brawler64-pro-controller.webp" alt="Retro Fighters Brawler64 Pro Controller, RC's photo from the review" width="600" height="799" decoding="async" fetchpriority="high">
+        </a>
+        <div class="np-hero-review-copy">
+          <p class="np-hero-kicker">Featured review · No. 74</p>
+          <h2>Retro Fighters Brawler64 Pro Controller</h2>
+          <p class="np-hero-review-score">4.5 / 5</p>
+          <p>Retro Fighters sent this 3rd party Nintendo 64 controller over for me to review. This will be my long term N64 controller going forward.</p>
+          <div class="np-hero-review-actions">
+            <a class="np-cta-hot" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">Read the review</a>
+            <a class="np-cta-ghost" href="https://nostalgiapro.substack.com/p/honest-and-unpopular-reviews-no-74" target="_blank" rel="noopener">Substack</a>
+            <a class="np-cta-ghost" href="https://x.com/NostalgiaPro/status/2136217247740055641" target="_blank" rel="noopener">X</a>
+            <a class="np-cta-ghost" href="https://youtu.be/JmTZEbmclXQ" target="_blank" rel="noopener">Watch gameplay</a>
+          </div>
+        </div>
+      </aside>
     </div>
   </section>
 
-    <section class="np-pulse" id="npPulse" aria-live="polite">
-      <div class="np-pulse-head"><h2>Happening Now</h2><span>Live community pulse</span></div>
-      <div class="np-pulse-grid">
-        <a href="/mystery.html"><b>Mystery Cart</b><span>Today's Mystery Cart is waiting for the first solve.</span><em>Today's puzzle</em></a>
-        <a href="/arcade.html"><b>Arcade #1</b><span>No arcade high score posted yet today.</span><em>Today's high score</em></a>
-        <a href="/trivia.html"><b>Trivia #1</b><span>Today's trivia board is open.</span><em>Daily photo trivia</em></a>
-        <a href="/overrated.html"><b>Hottest debate</b><span>No heated debate yet. Cast the first vote.</span><em>Community votes</em></a>
-      </div>
-    </section>
-
-    <section class="hp-memoriam" aria-labelledby="hpMemoriamH">
-      <p class="hp-memoriam-k">In memoriam</p>
-      <h2 class="hp-memoriam-name" id="hpMemoriamH">Clint Eastwood</h2>
-      <p class="hp-memoriam-dates"><time datetime="1930-05-31">May 31, 1930</time> — <time datetime="2026-12-22">December 22, 2026</time></p>
-      <hr class="hp-memoriam-rule">
-      <div class="hp-memoriam-body">
-        <figure class="hp-memoriam-game">
-          <a href="/game/dirty-harry-nes.html">
-            <img src="/images/thumbs/dirty-harry-nes.webp" width="360" height="478" alt="Dirty Harry, my complete-in-box NES copy" loading="lazy" decoding="async">
-          </a>
-          <figcaption><a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES)</figcaption>
-        </figure>
-        <div class="hp-memoriam-copy">
-          <p class="hp-memoriam-text">The icon passed away on December 22, 2026, at age 96, at his ranch in Carmel, California. Across seven decades as an actor and director, his films included <cite>The Good, the Bad and the Ugly</cite>, <cite>Dirty Harry</cite>, <cite>Unforgiven</cite>, and <cite>Million Dollar Baby</cite>.</p>
-          <p class="hp-memoriam-shelf">Shelf: <a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES) · <a href="/movies.html?q=Unforgiven">Unforgiven</a> · <a href="/movies.html?q=Gran%20Torino">Gran Torino</a> · <a href="/movies.html?q=In%20the%20Line%20of%20Fire">In the Line of Fire</a></p>
-        </div>
-      </div>
-    </section>
-
     <section class="mag-spot" aria-label="Editorial spotlight">
       <article class="mag-spot-main" id="magSpotReview">
-        <img src="/images/reviews/73-star-fox.webp" alt="" width="360" height="478" decoding="async">
+        <img src="/images/reviews/74-retro-fighters-brawler64-pro-controller.webp" alt="Retro Fighters Brawler64 Pro Controller, RC's photo from the review" width="360" height="478" decoding="async">
         <div class="mag-spot-copy">
           <p class="mag-kicker">Honest &amp; Unpopular Review</p>
-          <h2>Star Fox</h2>
-          <p class="mag-spot-excerpt">DO A BARREL ROLL! I bought this game right after my Zelda edition Switch 2 showed up and I played for about 30 minutes or so. My immediate thoughts were “wow!” and “impressive.” But then Ocarina of Time showed up and I put Star Fox on hold.</p>
+          <h2>Retro Fighters Brawler64 Pro Controller</h2>
+          <p class="mag-spot-excerpt">Retro Fighters sent this 3rd party Nintendo 64 controller over for me to review, and let me start off by saying that this controller is a massive upgrade over the original N64 controller.</p>
           <div class="mag-spot-meta">
-            <span class="mag-badge">No. 73</span>
+            <span class="mag-badge">No. 74</span>
             <span class="mag-score">4.5 / 5</span>
           </div>
-          <a class="mag-spot-cta" href="/reviews/no-73-star-fox.html">Read Full Review →</a>
+          <a class="mag-spot-cta" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">Read Full Review</a>
         </div>
       </article>
       <div class="mag-spot-side" id="magSpotSide">
@@ -223,6 +213,35 @@
             <span class="mag-spot-cta">See the List →</span>
           </div>
         </a>
+      </div>
+    </section>
+
+    <section class="np-pulse" id="npPulse" aria-live="polite">
+      <div class="np-pulse-head"><h2>Happening Now</h2><span>Live community pulse</span></div>
+      <div class="np-pulse-grid">
+        <a href="/reviews.html"><b>Latest review</b><span>Honest and Unpopular Reviews No. 74 is up.</span><em>4.5 / 5</em></a>
+        <a href="/arcade.html"><b>Arcade #1</b><span>No arcade high score posted yet today.</span><em>Today's high score</em></a>
+        <a href="/trivia.html"><b>Trivia #1</b><span>Today's trivia board is open.</span><em>Daily photo trivia</em></a>
+        <a href="/overrated.html"><b>Hottest debate</b><span>No heated debate yet. Cast the first vote.</span><em>Community votes</em></a>
+      </div>
+    </section>
+
+    <section class="hp-memoriam" aria-labelledby="hpMemoriamH">
+      <p class="hp-memoriam-k">In memoriam</p>
+      <h2 class="hp-memoriam-name" id="hpMemoriamH">Clint Eastwood</h2>
+      <p class="hp-memoriam-dates"><time datetime="1930-05-31">May 31, 1930</time> to <time datetime="2026-12-22">December 22, 2026</time></p>
+      <hr class="hp-memoriam-rule">
+      <div class="hp-memoriam-body">
+        <figure class="hp-memoriam-game">
+          <a href="/game/dirty-harry-nes.html">
+            <img src="/images/thumbs/dirty-harry-nes.webp" width="360" height="478" alt="Dirty Harry, my complete-in-box NES copy" loading="lazy" decoding="async">
+          </a>
+          <figcaption><a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES)</figcaption>
+        </figure>
+        <div class="hp-memoriam-copy">
+          <p class="hp-memoriam-text">The icon passed away on December 22, 2026, at age 96, at his ranch in Carmel, California. Across seven decades as an actor and director, his films included <cite>The Good, the Bad and the Ugly</cite>, <cite>Dirty Harry</cite>, <cite>Unforgiven</cite>, and <cite>Million Dollar Baby</cite>.</p>
+          <p class="hp-memoriam-shelf">Shelf: <a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES) · <a href="/movies.html?q=Unforgiven">Unforgiven</a> · <a href="/movies.html?q=Gran%20Torino">Gran Torino</a> · <a href="/movies.html?q=In%20the%20Line%20of%20Fire">In the Line of Fire</a></p>
+        </div>
       </div>
     </section>
 
@@ -377,7 +396,6 @@
         <h2 id="magArcadeH">Free 3D Browser Arcade</h2>
         <p>Original Nostalgia Pro arcade games. No ads, no login, no download.</p>
         <a class="mag-btn" href="/arcade.html">Play the arcade</a>
-        <a class="mag-btn ghost" href="/mystery.html" style="margin-left:8px">Mystery Cart</a>
         <a class="mag-btn ghost" href="/trivia.html" style="margin-left:8px">Shelf Trivia</a>
         <a class="mag-btn ghost" href="/play/" style="margin-left:8px">Try the free demo</a>
       </div>
@@ -402,7 +420,7 @@
     <section class="mag-shelf" aria-labelledby="theshelf">
       <div class="mag-head">
         <h2 id="theshelf">The shelf, one console at a time</h2>
-        <a class="mag-more" href="#results">Browse Full 870-Game Shelf -&gt;</a>
+        <a class="mag-more" href="/games.html">Browse Full 870-Game Shelf -&gt;</a>
       </div>
       <div class="mag-tabs" id="magShelfTabs" role="tablist" aria-label="Consoles"></div>
       <div class="mag-shelf-grid" id="magShelfGrid"></div>
@@ -680,11 +698,10 @@ if ("serviceWorker" in navigator)
 })();
 </script>
 <script src="/growth.js" data-rate="visit"></script>
-<script src="/js/magazine-home.js?v=255"></script>
+<script src="/js/magazine-home.js?v=264"></script>
 <script src="/js/x-match-card.js?v=260"></script>
 <script src="/js/live-api.js?v=262"></script>
-<script src="/js/mystery-cart.js?v=261"></script>
-<script src="/js/home-pulse.js?v=262"></script>
+<script src="/js/home-pulse.js?v=265"></script>
 <script src="/js/my-shelf.js?v=262"></script>
 <script src="/home.js"></script>
 </body>

@@ -27,13 +27,6 @@
     var host = document.getElementById("npPulse");
     if (!host) return;
     pulse = pulse || {};
-    var mystery = pulse.mystery || {};
-    var plays = num(mystery.plays);
-    var wins = num(mystery.wins);
-    var rate = mystery.solveRate;
-    var rateText = plays
-      ? (isFinite(Number(rate)) ? Number(rate) : Math.round(wins * 1000 / plays) / 10) + "% solve rate · " + plays + " plays"
-      : "Today's Mystery Cart is waiting for the first solve.";
     var arcade = pulse.arcadeTop;
     var arcadeText = arcade && arcade.tag
       ? text(arcade.tag, "Player") + " · " + num(arcade.score) + (arcade.game ? " · " + arcade.game : "")
@@ -49,7 +42,7 @@
     host.innerHTML =
       '<div class="np-pulse-head"><h2>Happening Now</h2><span>Live community pulse</span></div>' +
       '<div class="np-pulse-grid">' +
-        '<a href="/mystery.html"><b>Mystery Cart</b><span>' + rateText + "</span><em>Today's puzzle</em></a>" +
+        '<a href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html"><b>Latest review</b><span>Retro Fighters Brawler64 Pro Controller · 4.5 / 5</span><em>Honest and Unpopular Reviews</em></a>' +
         '<a href="/arcade.html"><b>Arcade #1</b><span>' + arcadeText + "</span><em>Today's high score</em></a>" +
         '<a href="/trivia.html"><b>Trivia #1</b><span>' + triviaText + "</span><em>Daily photo trivia</em></a>" +
         '<a href="' + debateHref(debate) + '"><b>Hottest debate</b><span>' + debateText + "</span><em>Community votes</em></a>" +

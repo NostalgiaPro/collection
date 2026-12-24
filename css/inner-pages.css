@@ -165,6 +165,31 @@
   line-height:1.15;
 }
 .np-spot-copy p{margin:0;color:var(--dim);font-size:15px;line-height:1.45}
+.np-score-hero{
+  display:inline-flex;
+  align-items:center;
+  min-height:28px;
+  padding:0 10px;
+  border-radius:999px;
+  background:var(--hot);
+  color:#12070a;
+  font-family:"Righteous",sans-serif;
+  font-size:14px;
+  letter-spacing:.04em;
+}
+.np-spot-flagship{
+  box-shadow:0 18px 40px rgba(0,0,0,.28);
+}
+.np-spot-flagship img{
+  max-height:280px;
+}
+.np-card{
+  transition:transform .16s ease, border-color .16s ease, box-shadow .16s ease;
+}
+.np-card:hover{
+  transform:translateY(-2px);
+  box-shadow:0 14px 28px rgba(0,0,0,.28);
+}
 .np-spot-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
 .np-spot-actions a,.np-card-actions a,.np-console-actions a{
   display:inline-flex;
@@ -532,6 +557,7 @@
   .np-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
   .np-spot{grid-template-columns:minmax(0,280px) minmax(0,1fr);align-items:center}
   .np-spot img{aspect-ratio:auto;height:auto;max-height:420px;object-fit:contain}
+  .np-spot-flagship img{max-height:260px}
   .np-chart-row{grid-template-columns:minmax(0,180px) minmax(0,1fr) 48px}
 }
 @media (min-width:1040px){
