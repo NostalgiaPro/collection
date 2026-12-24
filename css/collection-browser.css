@@ -322,6 +322,7 @@
   color:var(--hot);
 }
 .np-side-toggle{display:flex;gap:8px;margin:10px 0 0}
+.np-side-toggle[hidden]{display:none !important}
 .np-cond{
   display:inline-flex;
   align-items:center;
