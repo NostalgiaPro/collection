@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-24T01:38:51Z",
+  "generated": "2026-12-24T02:44:04Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster",
+      "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-24T01:55:00Z",
+      "excerpt": "Link's live-action debut. Alongside the first trailer for The Legend of Zelda movie this week, Nintendo and Sony have also shared the first promotional poster.",
+      "also": [],
+      "shelf": [],
+      "game": "ICYMI: Here's A Look At The Legend Of Zelda",
+      "trailer": null
+    },
+    {
+      "headline": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
+      "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+      "outlet": "IGN",
+      "published": "2026-12-24T01:35:01Z",
+      "excerpt": "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.",
+      "also": [],
+      "shelf": [],
+      "game": "LEGO Racers Just Got New Tracks",
+      "trailer": null
+    },
     {
       "headline": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
       "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
@@ -354,38 +376,6 @@
       "shelf": [],
       "game": "Euro / American Truck Simulator",
       "trailer": null
-    },
-    {
-      "headline": "Metro 2039: Meet Hunter Fuhrer, the Big Bad of the Upcoming FPS Sequel – IGN First",
-      "url": "https://www.ign.com/articles/metro-2039-meet-hunter-fuhrer-the-big-bad-of-the-upcoming-fps-sequel-ign-first",
-      "outlet": "IGN",
-      "published": "2026-12-23T15:00:00Z",
-      "excerpt": "One of the more alarming developments in Metro 2039’s story is the extremely dark (if perhaps not entirely unsurprising) heelturn from series veteran Hunter.",
-      "also": [],
-      "shelf": [],
-      "game": "Metro 2039",
-      "trailer": {
-        "id": "9yy3Q15WVZ8",
-        "title": "METRO 2039 | The Game Awards Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
-      }
-    },
-    {
-      "headline": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC",
-      "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
-      "outlet": "Push Square",
-      "published": "2026-12-23T15:00:00Z",
-      "excerpt": "Capcom has opened pre-orders for Resident Evil Requiem’s expansion pack Echoes of Spencer , launching 19th March on PS5. And alongside the new story itself, it’s selling an Anniversary Kit for existing owners which includes a bunch of new content, including a Babymetal outfit for Grace.",
-      "also": [],
-      "shelf": [],
-      "game": "Resident Evil Requiem",
-      "trailer": {
-        "id": "xeo2IFcpOlU",
-        "title": "Resident Evil Requiem - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=xeo2IFcpOlU"
-      }
     }
   ]
 }
