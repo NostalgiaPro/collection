@@ -304,13 +304,9 @@ def build_page(sysinfo, games, thread, matcher):
              + (f'<span><b>{year}</b> era / year</span>' if year else "")
              + "</div>")
     if BEST_SLUG.get(name):
-        h.append(f'<p class="standfirst"><a href="/best/{BEST_SLUG[name]}.html">{esc(name)} best games</a></p>')
+        h.append(f'<p class="standfirst"><a class="hub-best" href="/best/{BEST_SLUG[name]}.html">{esc(name)} best games</a></p>')
         h.append('<button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button>')
     h.append("</div></div>\n")
-    from build_best import console_best_block
-    block = console_best_block(name)
-    if block:
-        h.append(block)
     h.append("</header>\n")
     h.append(best_strip(name))
     h.append(review_strip(name, games))

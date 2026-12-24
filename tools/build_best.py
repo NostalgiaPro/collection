@@ -231,6 +231,13 @@ def patch_existing_pages():
     _upsert(rankings, rankings_links_html(), anchor, before=False)
     for c in CONSOLES:
         path = os.path.join(sd.ROOT, "console", c["console_id"] + ".html")
+        src = open(path, encoding="utf-8").read()
+        # Console hubs already link the ranking from the hero and the Best Games strip.
+        if 'class="hub-banner"' in src:
+            cleaned = MARKER.sub("", src)
+            if cleaned != src:
+                open(path, "w", encoding="utf-8").write(cleaned)
+            continue
         _upsert(path, console_best_block(c["system"]), "</header>", before=True)
 
 

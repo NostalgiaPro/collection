@@ -1,12 +1,12 @@
 .np-challenge-launch{
   display:inline-flex;align-items:center;justify-content:center;min-height:44px;
   margin:16px 0 0;padding:0 16px;border-radius:6px;border:2px solid var(--hot);
-  background:var(--hot);color:#12070a;cursor:pointer;
+  background:var(--hot);color:#fff;cursor:pointer;
   font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;
 }
 .np-cc-back{
-  position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;
-  padding:18px;background:rgba(6,7,11,.82);
+  position:fixed;inset:0;z-index:2000;display:none;align-items:flex-start;justify-content:center;
+  padding:136px 18px 28px;background:rgba(6,7,11,.82);overflow:auto;
 }
 .np-cc-back.on{display:flex}
 .np-cc{
@@ -43,5 +43,12 @@
   display:flex;align-items:center;justify-content:space-between;gap:8px;
   padding:8px 10px;border:1px solid #2c3040;border-radius:6px;background:#171a23;
 }
-.np-cc-mine button{min-width:36px;min-height:32px;cursor:pointer}
+.np-cc-mine button{
+  min-width:52px;min-height:32px;padding:0 10px;cursor:pointer;
+  border:1px solid #2c3040;border-radius:6px;background:#1d2029;color:#eceae2;
+  font-family:"Righteous",sans-serif;font-size:12px;
+}
+.np-cc-mine button:hover,.np-cc-mine button:focus-visible{
+  border-color:#ff4b3e;color:#fff;
+}
 .np-cc-close{float:right;background:none;border:0;color:#8e93a2;cursor:pointer;font-size:14px}

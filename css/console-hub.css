@@ -4,6 +4,14 @@
 }
 .hub-banner img{width:100%;height:auto;display:block;object-fit:contain;max-height:160px}
 .hub-banner h1{margin:0;color:var(--c,var(--hot))}
+.hub-banner a.hub-best{
+  display:inline-flex;align-items:center;min-height:36px;margin:12px 0 0;padding:0 12px;
+  border:1px solid #ffd23f;border-radius:999px;color:#ffd23f;text-decoration:none;
+  font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.04em;
+}
+.hub-banner a.hub-best:hover,.hub-banner a.hub-best:focus-visible{
+  background:#ffd23f;color:#14110a;
+}
 .hub-stats{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
 .hub-stats span{
   padding:6px 10px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--dim);

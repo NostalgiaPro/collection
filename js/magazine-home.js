@@ -67,10 +67,10 @@
 
     var latest = (index.reviews || []).slice().sort(function (a, b) { return b.n - a.n; });
     var featured = latest[0];
-    var featGame = featured && games.filter(function (g) { return g.t === featured.t || (g.rv && g.rv === featured.h); })[0];
-    if (!featGame && featured) {
-      featGame = games.filter(function (g) { return g.rv === featured.h; })[0];
-    }
+    var featGame = featured && (
+      games.filter(function (g) { return g.rv && g.rv === featured.h; })[0] ||
+      games.filter(function (g) { return g.t === featured.t && g.s === featured.sys; })[0]
+    );
     var spot = $("magSpotReview");
     if (spot && featured) {
       var img = featGame ? cover(featGame) : "";

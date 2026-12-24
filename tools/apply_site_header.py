@@ -55,6 +55,8 @@ HOME_SEARCH_INPUT_RE = re.compile(
 
 
 def skip(rel):
+    if rel == "best/n64.html":
+        return True
     if SKIP_DIR.search(rel):
         return True
     if rel.startswith("arcade/") and rel != "arcade/index.html" and not rel.startswith("arcade/trophies"):
