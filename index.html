@@ -354,7 +354,8 @@ a.ht-soc:visited{color:var(--text)}
 
 /* --- The counter: search, verdict, scoreboard. Full width of the column, same edges as the game card. --- */
 .hp-counter{max-width:none;width:100%;min-width:0;margin:56px auto 0}
-.searchbar,.o1 .searchbar{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;row-gap:24px;max-width:none;margin:0}
+.searchbar,.o1 .searchbar{display:flex;justify-content:center;align-items:center;max-width:none;margin:0}
+.o1 .searchbar #whatnext{width:min(360px,100%)}
 #q{
   grid-column:1 / -1;width:100%;min-width:0;scroll-margin-top:90px;
   background:var(--hp-well);color:var(--text);
@@ -1329,12 +1330,9 @@ footer p a{color:var(--text)}
   .hp-shelfsign{margin-top:48px}
 }
 @media (min-width:700px){
-  .searchbar,.o1 .searchbar{grid-template-columns:minmax(0,1fr) auto auto;column-gap:24px;row-gap:28px}
+  .searchbar,.o1 .searchbar{display:flex;justify-content:center}
   .btn,.o1 .btn{padding:18px 24px 16px;min-height:60px}
   .o1 .searchbar .btn{font-size:16px !important}
-  #q{grid-column:1;grid-row:1}
-  #lucky{grid-column:2;grid-row:1}
-  #whatnext{grid-column:3;grid-row:1}
   .ht-acts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
   .hp-qhint{grid-row:2;margin-top:0}
   .hp-mscores .score span,.o1 .hp-mscores .score span{font-size:10px;letter-spacing:.08em}

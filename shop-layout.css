@@ -99,18 +99,12 @@ body:not(.npskin):not(.y1996) .shopbar .ht-soc{
   max-width:40em;margin:12px auto 0;color:#F6E1C6;font-size:18px;
 }
 body:not(.npskin):not(.y1996) .shophero .searchbar{
-  display:grid !important;grid-template-columns:1fr 1fr !important;gap:12px;
-  max-width:720px;margin:22px auto 0;text-align:left;
+  display:flex !important;justify-content:center;align-items:center;
+  max-width:720px;margin:22px auto 0;text-align:center;
 }
-body:not(.npskin):not(.y1996) .shophero #q,
-body:not(.npskin):not(.y1996) .shophero #lucky,
-body:not(.npskin):not(.y1996) .shophero #whatnext,
-body:not(.npskin):not(.y1996) .shophero .hp-qhint{
+body:not(.npskin):not(.y1996) .shophero #whatnext{
+  width:min(360px,100%);
   grid-column:auto !important;grid-row:auto !important;
-}
-body:not(.npskin):not(.y1996) .shophero #q,
-body:not(.npskin):not(.y1996) .shophero .hp-qhint{
-  grid-column:1 / -1 !important;width:100%;
 }
 .shophero #verdict{max-width:680px;margin:14px auto 0;text-align:left}
 
@@ -236,7 +230,8 @@ body:not(.npskin):not(.y1996) .lv-plat h3{
   .shoptiles{grid-template-columns:1fr 1fr}
   .shophero{min-height:0}
   .shophero-copy{padding:28px 16px 24px}
-  body:not(.npskin):not(.y1996) .shophero .searchbar{grid-template-columns:1fr !important}
+  body:not(.npskin):not(.y1996) .shophero .searchbar{display:flex !important}
+  body:not(.npskin):not(.y1996) .shophero #whatnext{width:100%}
   .shophero .btn{min-height:48px}
 }
 @media (max-width:420px){
