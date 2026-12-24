@@ -1,7 +1,154 @@
 {
-  "generated": "2026-12-23T19:14:43Z",
+  "generated": "2026-12-24T01:38:51Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-24T00:55:00Z",
+      "excerpt": "Cosmic Shake & Battle for Bikini Bottom resurface. Two of SpongeBob's Switch games will be resurfacing on the Switch 2 in 2027 .",
+      "also": [],
+      "shelf": [],
+      "game": "SpongeBob SquarePants Games On Switch 2",
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
+      "outlet": "Push Square",
+      "published": "2026-12-24T00:30:00Z",
+      "excerpt": "Burn this shhh down.",
+      "also": [
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video"
+        }
+      ],
+      "shelf": [],
+      "game": "GTA 6",
+      "trailer": null
+    },
+    {
+      "headline": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
+      "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
+      "outlet": "Push Square",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": "Not-so incredible. There’s much to criticise about our impending digital future , but one thing that really grinds my gears is sudden delistings.",
+      "also": [],
+      "shelf": [],
+      "game": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
+      "trailer": null
+    },
+    {
+      "headline": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+      "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+      "outlet": "IGN",
+      "published": "2026-12-23T23:15:34Z",
+      "excerpt": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
+      "also": [],
+      "shelf": [],
+      "game": "So... Is the Franchise Actually Failing?",
+      "trailer": null
+    },
+    {
+      "headline": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
+      "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
+      "outlet": "IGN",
+      "published": "2026-12-23T22:49:53Z",
+      "excerpt": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "outlet": "Eurogamer",
+      "published": "2026-12-23T20:58:00Z",
+      "excerpt": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs.",
+      "also": [],
+      "shelf": [],
+      "game": "Final Fantasy 7",
+      "trailer": {
+        "id": "T5qF29xPdNY",
+        "title": "FINAL FANTASY VII REVELATION Trailer #4 | The Battle for the Planet",
+        "channel": "スクウェア・エニックス",
+        "url": "https://www.youtube.com/watch?v=T5qF29xPdNY"
+      }
+    },
+    {
+      "headline": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
+      "url": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
+      "outlet": "IGN",
+      "published": "2026-12-23T20:56:22Z",
+      "excerpt": "Even though Blizzard has delayed World of Warcraft Midnight's final season, the best guilds in the world are actively preparing for the Race to World First. Ahead of the season start, Team Liquid's raid leader has described how the team is using AI to prepare for the next raid.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
+      "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
+      "outlet": "IGN",
+      "published": "2026-12-23T20:45:25Z",
+      "excerpt": "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-and-true fan-favorite like Chris or Leon.",
+      "also": [],
+      "shelf": [],
+      "game": "Spencer",
+      "trailer": null
+    },
+    {
+      "headline": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+      "url": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+      "outlet": "Polygon",
+      "published": "2026-12-23T20:39:12Z",
+      "excerpt": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
+      "also": [],
+      "shelf": [],
+      "game": "The Lord of the Rings",
+      "trailer": null
+    },
+    {
+      "headline": "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
+      "url": "https://www.polygon.com/cairn-original-prototype/",
+      "outlet": "Polygon",
+      "published": "2026-12-23T20:30:17Z",
+      "excerpt": "The Game Bakers know how lucky they are to have made Cairn on their own terms.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Game of the Year: Best PS5 Indie Game of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-23T20:00:00Z",
+      "excerpt": "Give it up for the little guys. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
+      "also": [],
+      "shelf": [],
+      "game": "Game of the Year: Best PS5 Indie Game of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Silver Palace Quick Review",
+      "url": "https://www.ign.com/articles/silver-palace-quick-review",
+      "outlet": "IGN",
+      "published": "2026-12-23T19:00:00Z",
+      "excerpt": "Though the detective work is light, Silver Palace's lovely Victorian-inspired open world elevates familiar action RPG and gacha mechanics.",
+      "also": [],
+      "shelf": [],
+      "game": "Silver Palace Quick",
+      "trailer": null
+    },
     {
       "headline": "BioShock Creator Gives His Thoughts On The Future Of Xbox Series X|S & PS5",
       "url": "https://www.purexbox.com/news/2026/12/bioshock-creator-gives-his-thoughts-on-the-future-of-xbox-series-xs-and-ps5",
@@ -43,7 +190,7 @@
       }
     },
     {
-      "headline": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It \"Has to Blow People Away\"",
+      "headline": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It 'Has to Blow People Away'",
       "url": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
       "outlet": "IGN",
       "published": "2026-12-23T18:17:30Z",
@@ -95,28 +242,6 @@
       "trailer": null
     },
     {
-      "headline": "Netflix’s Sci-Fi Blockbuster Officially Returns With Massive Time Skip in Season 2 Trailer",
-      "url": "https://www.polygon.com/3-body-problem-season-2-full-trailer/",
-      "outlet": "Polygon",
-      "published": "2026-12-23T17:41:03Z",
-      "excerpt": "3 Body Problem got its first full trailer for season 2, teasing the scope of the Netflix series.",
-      "also": [],
-      "shelf": [],
-      "game": "Netflix",
-      "trailer": null
-    },
-    {
-      "headline": "13 Biggest Canceled Live-Service Games in 2026",
-      "url": "https://www.polygon.com/live-service-games-canceled-in-2026/",
-      "outlet": "Polygon",
-      "published": "2026-12-23T17:00:19Z",
-      "excerpt": "Publishers pulled the plug on dozens of live-service games in 2026, like Highguard and Anthem.",
-      "also": [],
-      "shelf": [],
-      "game": "13 Biggest Canceled Live-Service Games in 2026",
-      "trailer": null
-    },
-    {
       "headline": "'Thank You for Your Admirable Patience': Truck Simulator Devs Give Update on PS5 Ports",
       "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
       "outlet": "Push Square",
@@ -139,7 +264,7 @@
       "trailer": null
     },
     {
-      "headline": "Path of Exile 2 Patch Notes Published Early and Immediately Pulled, but It Seems Like They Fix One of the Game's Most Annoying Bugs",
+      "headline": "Massive Path of Exile 2 Patch Fixes One of the Game's Most Annoying Bugs",
       "url": "https://www.ign.com/articles/path-of-exile-2-patch-notes-published-early-and-immediately-pulled-but-it-seems-like-they-fix-one-of-the-games-most-annoying-bugs",
       "outlet": "IGN",
       "published": "2026-12-23T16:55:05Z",
@@ -184,28 +309,6 @@
       ],
       "shelf": [],
       "game": "Star Wars: Knights of the Old Republic Remake Dev Would",
-      "trailer": null
-    },
-    {
-      "headline": "What free games are on Epic Games Store today (Dec. 23)?",
-      "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
-      "outlet": "Polygon",
-      "published": "2026-12-23T16:15:38Z",
-      "excerpt": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
-      "also": [],
-      "shelf": [],
-      "game": "free games",
-      "trailer": null
-    },
-    {
-      "headline": "Final Fantasy Producer Says Modern Action RPGs Have an Accessibility Problem",
-      "url": "https://www.polygon.com/final-fantasy-resonance-action-rpg-accessibility/",
-      "outlet": "Polygon",
-      "published": "2026-12-23T16:00:19Z",
-      "excerpt": "Keisuke Nakashima tells Polygon why Resonance swerves away from the action-forward combat of games like FF16 and the FF7 remake trilogy.",
-      "also": [],
-      "shelf": [],
-      "game": null,
       "trailer": null
     },
     {
@@ -262,10 +365,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "QAbuVZlaBqk",
-        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk"
+        "id": "9yy3Q15WVZ8",
+        "title": "METRO 2039 | The Game Awards Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
       }
     },
     {
@@ -283,104 +386,6 @@
         "channel": "PlayStation",
         "url": "https://www.youtube.com/watch?v=xeo2IFcpOlU"
       }
-    },
-    {
-      "headline": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
-      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-      "outlet": "Eurogamer",
-      "published": "2026-12-23T14:10:20Z",
-      "excerpt": "Félix \"xQc\" Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Three New Features Were Particular Highlights At Xbox HQ This Year",
-      "url": "https://www.purexbox.com/news/2026/12/three-new-features-were-particular-highlights-at-xbox-hq-this-year",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-23T14:10:00Z",
-      "excerpt": "\"There are really three things the team loved the most\". Yesterday, we covered the latest episode of the official Xbox podcast and how Jason Beaumont (VP of Xbox Experiences) had been hyping up new console features for 2027 , and he also had some interesting things to say while recapping this year's features.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Sonic Racing: CrossWorlds Kicks Off 2027 with the Evangelion DLC Pack",
-      "url": "https://www.pushsquare.com/news/2026/12/sonic-racing-crossworlds-kicks-off-2027-with-the-evangelion-dlc-pack",
-      "outlet": "Push Square",
-      "published": "2026-12-23T14:00:00Z",
-      "excerpt": "Mustn't run away. SEGA's mashup kart racer Sonic Racing: CrossWorlds is keeping the ball rolling as its second season continues.",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month"
-        }
-      ],
-      "shelf": [],
-      "game": "CrossWorlds Kicks Off 2027",
-      "trailer": null
-    },
-    {
-      "headline": "\"Limitations Breed Creativity\" - Eiji Aonuma On Why Zelda: Majora's Mask Positively Influenced His Later Work",
-      "url": "https://www.nintendolife.com/news/2026/12/limitations-breed-creativity-eiji-aonuma-on-why-zelda-majoras-mask-positively-influenced-his-later-work",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-23T13:45:00Z",
-      "excerpt": "Miyamoto gave him a year to make it. In a new interview with COURRiER Japon (thanks, Automaton ), Eiji Aonuma has spoken about the development of The Legend of Zelda: Majora's Mask for the N64 and the impact it had on his later career.",
-      "also": [],
-      "shelf": [],
-      "game": "The Legend of Zelda: Majora's Mask",
-      "trailer": {
-        "id": "fTv_p5hEu0A",
-        "title": "The Legend of Zelda: Majora’s Mask Trailer - Nintendo 64 - Nintendo Switch Online",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=fTv_p5hEu0A"
-      }
-    },
-    {
-      "headline": "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone",
-      "url": "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai",
-      "outlet": "IGN",
-      "published": "2026-12-23T13:00:34Z",
-      "excerpt": "Yesterday, IGN spoke to the 25-year-old solo developer who saw their game cloned by Félix \"xQc\" Lengyel during a livestream. The streamer has since responded, hitting out at the developer's complaint.",
-      "also": [],
-      "shelf": [],
-      "game": "Streamer xQc",
-      "trailer": null
-    },
-    {
-      "headline": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake",
-      "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-23T13:00:00Z",
-      "excerpt": "Twilight zone.",
-      "also": [],
-      "shelf": [],
-      "game": "I Need A Different Zelda Remake",
-      "trailer": null
-    },
-    {
-      "headline": "Cliff Bleszinski Compares Developers Using AI to Hollywood and Ozempic",
-      "url": "https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
-      "outlet": "IGN",
-      "published": "2026-12-23T12:54:50Z",
-      "excerpt": "Cliff Bleszinski, best known for working on the Gears of War series during his time with Epic Games, has commented on the use of generative AI in game development, insisting everyone's using it in secret.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Level-5's Inazuma Eleven Remake Has Been Delayed",
-      "url": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-23T12:30:00Z",
-      "excerpt": "Not making its 2026 window? What a surprise!",
-      "also": [],
-      "shelf": [],
-      "game": "Level-5",
-      "trailer": null
     }
   ]
 }
