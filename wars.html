@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- np-head -->
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
+<link rel="preload" href="/fonts/TitilliumWeb-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/count.js" defer></script>
+<!-- /np-head -->
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#15161B">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="description" content="Console Wars from my real shelf: 16-bit, 32/64-bit, 6th-gen, 7th-gen, and handheld matchups, plus any two of the 24 consoles I own.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Nostalgia Pro">
+<meta property="og:title" content="Console Wars | The Nostalgia Pro">
+<meta property="og:description" content="Head-to-head console matchups powered by the 870 games I own, complete-in-box counts, review averages, and my console tiers.">
+<meta property="og:url" content="https://thenostalgiapro.com/wars.html">
+<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@NostalgiaPro">
+<meta name="twitter:title" content="Console Wars | The Nostalgia Pro">
+<meta name="twitter:description" content="Head-to-head console matchups powered by the 870 games I own, complete-in-box counts, review averages, and my console tiers.">
+<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
+<link rel="canonical" href="https://thenostalgiapro.com/wars.html">
+<title>Console Wars | The Nostalgia Pro</title>
+<link rel="stylesheet" href="/fonts/site.css">
+<link rel="stylesheet" href="/retro.css">
+<link rel="stylesheet" href="/themes.css">
+<link rel="stylesheet" href="/eras.css">
+<link rel="stylesheet" href="/growth.css">
+<link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css?v=251">
+<link rel="stylesheet" href="/css/inner-pages.css?v=251">
+<link rel="stylesheet" href="/css/play.css?v=251">
+<script src="/theme.js"></script>
+<style>
+  :root{ --bg:#101219; --bg2:#171a23; --panel:#1d2029; --text:#eceae2; --dim:#8e93a2; --line:#2c3040; --hot:#ff4b3e; }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Titillium Web",system-ui,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px)}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px 90px}
+</style>
+<link rel="stylesheet" href="/merch.css">
+<link rel="stylesheet" href="/shop-layout.css">
+</head>
+<body class="np-inner np-play">
+<script src="/eras.js"></script>
+<script src="/js/site-header.js?v=251"></script>
+<div class="wrap">
+<header>
+  <p class="np-kicker">Generation matchups</p>
+  <h1>Console Wars</h1>
+  <p class="np-standfirst">Classic generation battles from the 24 consoles I own. Every number is a real shelf count, a real complete-in-box share, a real review average, and my December 23 console tiers.</p>
+  <div class="np-play-links">
+    <a href="/compare.html">Game vs. Game</a>
+    <a href="/rankings.html#challenge-tiers">Challenge my tiers</a>
+    <a href="/consoles.html">All 24 consoles</a>
+  </div>
+</header>
+<div class="np-toolbar">
+  <div>
+    <p class="np-barlabel">Pick a war</p>
+    <div class="np-pills" id="warPills">
+      <button type="button" data-war="16-bit" aria-pressed="true">16-Bit War</button>
+      <button type="button" data-war="32-64" aria-pressed="false">32/64-Bit War</button>
+      <button type="button" data-war="6th" aria-pressed="false">6th-Gen War</button>
+      <button type="button" data-war="7th" aria-pressed="false">7th-Gen War</button>
+      <button type="button" data-war="handheld" aria-pressed="false">Handheld War</button>
+      <button type="button" data-war="custom" aria-pressed="false">Custom Matchup</button>
+    </div>
+  </div>
+  <div class="np-war-picks">
+    <div>
+      <label class="np-barlabel" for="pickA">Console A</label>
+      <select id="pickA"></select>
+    </div>
+    <div>
+      <label class="np-barlabel" for="pickB">Console B</label>
+      <select id="pickB"></select>
+    </div>
+  </div>
+  <button type="button" class="np-play-btn hot" id="customWar">Pit these two</button>
+</div>
+<p class="np-kicker" id="warTitle" style="margin-top:22px">16-Bit War</p>
+<p class="np-standfirst" id="warBlurb">SNES vs. Genesis, using the copies on my shelf.</p>
+<div class="np-war-grid two" id="warGrid"><p class="np-note">Loading the shelf.</p></div>
+<div class="np-card-stage">
+  <p class="np-barlabel">Share matchup card</p>
+  <canvas id="xCard" width="1200" height="675" hidden></canvas>
+  <img id="xPreview" alt="Console Wars matchup card preview" width="1200" height="675">
+  <div class="np-play-links">
+    <button type="button" class="np-play-btn hot" id="downloadCard">Share Matchup Card (1200×675 PNG)</button>
+  </div>
+</div>
+<p class="np-note">Game Boy, PSP, Sega Master System, Intellivision, Game &amp; Watch, and Arcade1Up copies stay on the shelf, but that hardware is not in this owned-console list. Review averages use my Honest and Unpopular game reviews on each system. A dash means I have not scored a game on that console yet.</p>
+<footer>
+  <div class="elsewhere">
+    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
+    <a href="https://club.com/nostalgiapro" target="_blank" rel="me noopener">Club</a>
+    <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
+    <a class="applink" data-np-applink hidden href="https://play.google.com/store/apps/details?id=com.thenostalgiapro.shelf" target="_blank" rel="noopener">Get the Android app</a>
+    <a class="applink" data-np-applink hidden href="https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360" target="_blank" rel="noopener">Get the iOS app</a>
+    <a href="/">The shelf</a>
+    <a href="/wars.html">Console Wars</a>
+    <a href="/compare.html">Compare</a>
+    <a href="/reviews.html">Reviews</a>
+    <a href="/consoles.html">Consoles</a>
+    <a href="/rankings.html">Rankings</a>
+    <a href="/stats.html">Stats</a>
+    <a href="/movies.html">Movies</a>
+    <a href="/tv.html">TV</a>
+    <a href="/music.html">Music</a>
+    <a href="/news/">News</a>
+    <a href="/media.html">Partnerships</a>
+  </div>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
+</footer>
+</div>
+<script src="/js/play-data.js?v=251"></script>
+<script src="/js/x-match-card.js?v=251"></script>
+<script src="/js/wars.js?v=251"></script>
+<script>
+if ("serviceWorker" in navigator)
+  addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
+</script>
+<script>
+(function(){
+  var b = document.createElement("button");
+  b.id = "totop";
+  b.type = "button";
+  b.setAttribute("aria-label", "Back to top");
+  b.innerHTML = "&#9650;";
+  b.addEventListener("click", function(){ window.scrollTo({ top: 0, behavior: "smooth" }); });
+  document.body.appendChild(b);
+  function check(){ b.classList.toggle("on", window.scrollY > 600); }
+  addEventListener("scroll", check, { passive: true });
+  check();
+})();
+</script>
+<script src="/growth.js"></script>
+</body>
+</html>

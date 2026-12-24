@@ -42,8 +42,9 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=250">
-<link rel="stylesheet" href="/css/inner-pages.css?v=250">
+<link rel="stylesheet" href="/css/site-header.css?v=251">
+<link rel="stylesheet" href="/css/inner-pages.css?v=251">
+<link rel="stylesheet" href="/css/play.css?v=251">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -70,12 +71,17 @@
 </head>
 <body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=250"></script>
+<script src="/js/site-header.js?v=251"></script>
 <div class="wrap">
 <header>
   <p class="np-kicker">Owned hardware museum</p>
   <h1>The consoles</h1>
   <p class="np-standfirst">Every console on my shelf: 24 systems I own, what I have for each one, and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> game shelf list as the rest of the site (<a href="/data/shelf-games.json">shelf-games.json</a>).</p>
+  <div class="np-play-links">
+    <a class="hot" href="/wars.html">Console Wars</a>
+    <a href="/compare.html">Game vs. Game</a>
+    <a href="/rankings.html#challenge-tiers">Challenge my tiers</a>
+  </div>
 </header>
 <div class="np-legend">
   <span><i style="background:#3fbf6a"></i>Complete in box</span>
@@ -124,6 +130,8 @@
     <a href="/">The shelf</a>
     <a href="/reviews.html">Reviews</a>
     <a href="/consoles.html">Consoles</a>
+    <a href="/wars.html">Console Wars</a>
+    <a href="/compare.html">Compare</a>
     <a href="/stats.html">Stats</a>
     <a href="/movies.html">Movies</a>
     <a href="/tv.html">TV</a>
@@ -134,7 +142,7 @@
   <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
 </footer>
 </div>
-<script src="/js/consoles-museum.js?v=250"></script>
+<script src="/js/consoles-museum.js?v=251"></script>
 <script>
 if ("serviceWorker" in navigator)
   addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));

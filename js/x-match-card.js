@@ -1,0 +1,200 @@
+/* 1200x675 X cards for console wars, game compare, and tier lists. */
+(function (root) {
+  "use strict";
+
+  var W = 1200, H = 675;
+
+  function loadImage(src) {
+    return new Promise(function (resolve) {
+      if (!src) return resolve(null);
+      var img = new Image();
+      img.onload = function () { resolve(img); };
+      img.onerror = function () { resolve(null); };
+      img.src = src;
+    });
+  }
+
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function wrap(ctx, text, x, y, max, lineH, maxLines) {
+    var words = String(text || "").split(/\s+/);
+    var line = "", lines = [];
+    words.forEach(function (w) {
+      var test = line ? line + " " + w : w;
+      if (ctx.measureText(test).width > max && line) {
+        lines.push(line);
+        line = w;
+      } else line = test;
+    });
+    if (line) lines.push(line);
+    lines.slice(0, maxLines || 2).forEach(function (ln, i) {
+      ctx.fillText(ln, x, y + i * lineH);
+    });
+  }
+
+  function drawCover(ctx, img, x, y, w, h) {
+    ctx.fillStyle = "#0a0c11";
+    ctx.fillRect(x, y, w, h);
+    if (!img) return;
+    var ir = img.width / img.height, r = w / h;
+    var dw = w, dh = h, dx = x, dy = y;
+    if (ir > r) { dh = h; dw = h * ir; dx = x - (dw - w) / 2; }
+    else { dw = w; dh = w / ir; dy = y - (dh - h) / 2; }
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(x, y, w, h);
+    ctx.clip();
+    ctx.drawImage(img, dx, dy, dw, dh);
+    ctx.restore();
+  }
+
+  function frame(ctx, kicker, title) {
+    ctx.fillStyle = "#0c0e14";
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#151821";
+    roundRect(ctx, 24, 24, W - 48, H - 48, 18);
+    ctx.fill();
+    ctx.strokeStyle = "#ff4b3e";
+    ctx.lineWidth = 3;
+    roundRect(ctx, 24, 24, W - 48, H - 48, 18);
+    ctx.stroke();
+    ctx.fillStyle = "#ff4b3e";
+    ctx.font = "700 18px 'Titillium Web', sans-serif";
+    ctx.fillText("THE NOSTALGIA PRO", 56, 68);
+    ctx.fillStyle = "#eceae2";
+    ctx.font = "400 34px Righteous, sans-serif";
+    ctx.fillText(title, 56, 110);
+    ctx.fillStyle = "#8e93a2";
+    ctx.font = "600 16px 'Titillium Web', sans-serif";
+    ctx.fillText(kicker, 56, 136);
+    ctx.fillText("thenostalgiapro.com  ·  @NostalgiaPro", 56, H - 46);
+  }
+
+  function readyFonts() {
+    if (document.fonts && document.fonts.ready) return document.fonts.ready;
+    return Promise.resolve();
+  }
+
+  function paintCanvas(canvas) {
+    canvas.width = W;
+    canvas.height = H;
+    return canvas.getContext("2d");
+  }
+
+  function drawWars(canvas, payload) {
+    var ctx = paintCanvas(canvas);
+    var sides = payload.sides || [];
+    return readyFonts().then(function () {
+      frame(ctx, payload.kicker || "Console Wars · real shelf counts", payload.title || "Console Wars");
+      var n = Math.max(sides.length, 1);
+      var gap = 16;
+      var left = 56;
+      var top = 156;
+      var avail = W - 112;
+      var cw = (avail - gap * (n - 1)) / n;
+      return Promise.all(sides.map(function (s) { return loadImage(s.photo); })).then(function (imgs) {
+        sides.forEach(function (s, i) {
+          var x = left + i * (cw + gap);
+          drawCover(ctx, imgs[i], x, top, cw, 168);
+          ctx.fillStyle = "#f2c94c";
+          ctx.font = "400 18px Righteous, sans-serif";
+          ctx.fillText(s.tier || "", x, top + 196);
+          ctx.fillStyle = "#eceae2";
+          ctx.font = "600 20px 'Titillium Web', sans-serif";
+          wrap(ctx, s.name, x, top + 222, cw, 24, 2);
+          ctx.fillStyle = "#8e93a2";
+          ctx.font = "600 15px 'Titillium Web', sans-serif";
+          ctx.fillText(s.games + " games · " + s.cibPct + "% CIB", x, top + 278);
+          ctx.fillText(s.reviews ? (s.reviews + " reviews · " + s.avg + "/5") : "No game reviews yet", x, top + 300);
+        });
+        canvas.setAttribute("data-ready", "1");
+        return canvas;
+      });
+    });
+  }
+
+  function drawCompare(canvas, payload) {
+    var ctx = paintCanvas(canvas);
+    var a = payload.a, b = payload.b;
+    return readyFonts().then(function () {
+      frame(ctx, "Head-to-head · games I actually own", payload.title || "Game vs. Game");
+      return Promise.all([loadImage(a.cover), loadImage(b.cover)]).then(function (imgs) {
+        function side(g, img, x) {
+          drawCover(ctx, img, x, 160, 210, 280);
+          ctx.fillStyle = "#eceae2";
+          ctx.font = "600 22px 'Titillium Web', sans-serif";
+          wrap(ctx, g.t, x + 230, 190, 280, 26, 3);
+          ctx.fillStyle = "#8e93a2";
+          ctx.font = "600 16px 'Titillium Web', sans-serif";
+          ctx.fillText((g.s || "") + (g.y ? " · " + g.y : ""), x + 230, 280);
+          ctx.fillText(g.cond || "", x + 230, 306);
+          ctx.fillStyle = "#ff4b3e";
+          ctx.font = "400 28px Righteous, sans-serif";
+          ctx.fillText(g.score != null ? g.score + "/5" : "Unreviewed", x + 230, 350);
+        }
+        side(a, imgs[0], 56);
+        ctx.fillStyle = "#ff4b3e";
+        ctx.font = "400 28px Righteous, sans-serif";
+        ctx.fillText("VS", 575, 310);
+        side(b, imgs[1], 640);
+        canvas.setAttribute("data-ready", "1");
+        return canvas;
+      });
+    });
+  }
+
+  function drawTiers(canvas, payload) {
+    var ctx = paintCanvas(canvas);
+    var rows = payload.rows || [];
+    return readyFonts().then(function () {
+      frame(ctx, payload.kicker || "Challenge RC's console tiers", payload.title || "My Console Tiers");
+      var y = 156;
+      rows.forEach(function (row) {
+        ctx.fillStyle = row.color || "#2c3040";
+        roundRect(ctx, 56, y, 54, 70, 8);
+        ctx.fill();
+        ctx.fillStyle = "#12070a";
+        ctx.font = "400 26px Righteous, sans-serif";
+        ctx.fillText(row.tier, 70, y + 44);
+        ctx.fillStyle = "#eceae2";
+        ctx.font = "600 16px 'Titillium Web', sans-serif";
+        wrap(ctx, (row.names || []).join("  ·  "), 126, y + 30, 1000, 20, 2);
+        y += 78;
+      });
+      ctx.fillStyle = "#8e93a2";
+      ctx.font = "600 16px 'Titillium Web', sans-serif";
+      ctx.fillText(payload.match || "", 56, H - 72);
+      canvas.setAttribute("data-ready", "1");
+      return canvas;
+    });
+  }
+
+  function download(canvas, name) {
+    var a = document.createElement("a");
+    a.download = name || "nostalgia-pro-card.png";
+    a.href = canvas.toDataURL("image/png");
+    a.click();
+  }
+
+  function preview(canvas, img) {
+    if (img) img.src = canvas.toDataURL("image/png");
+  }
+
+  root.NPCard = {
+    W: W,
+    H: H,
+    drawWars: drawWars,
+    drawCompare: drawCompare,
+    drawTiers: drawTiers,
+    download: download,
+    preview: preview
+  };
+})(window);

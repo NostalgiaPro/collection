@@ -1,15 +1,19 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v250";
+const CACHE = "nostalgiapro-v251";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
   "/", "/index.html",
   "/consoles.html", "/rankings.html", "/reviews.html", "/timeline.html",
   "/shelf.html", "/stats.html", "/time-machine.html",
-  "/css/site-header.css", "/css/site-header.css?v=250", "/js/site-header.js", "/js/site-header.js?v=250",
-  "/css/magazine.css", "/css/magazine.css?v=249", "/js/magazine-home.js", "/js/magazine-home.js?v=249",
-  "/css/inner-pages.css?v=250", "/js/reviews-hub.js?v=250", "/js/consoles-museum.js?v=250",
+  "/wars.html", "/compare.html",
+  "/css/site-header.css", "/css/site-header.css?v=251", "/js/site-header.js", "/js/site-header.js?v=251",
+  "/css/magazine.css", "/css/magazine.css?v=251", "/js/magazine-home.js", "/js/magazine-home.js?v=251",
+  "/css/inner-pages.css?v=251", "/css/play.css?v=251",
+  "/js/reviews-hub.js?v=250", "/js/consoles-museum.js?v=251",
   "/js/stats-dashboard.js?v=250", "/js/media-shelf.js?v=250",
+  "/js/play-data.js?v=251", "/js/x-match-card.js?v=251", "/js/wars.js?v=251",
+  "/js/compare.js?v=251", "/js/tier-maker.js?v=251",
   "/css/timeline.css", "/js/timeline.js",
   "/css/console-hub.css", "/js/console-hub.js",
   "/css/game-magazine.css", "/css/challenge-card.css", "/js/challenge-card.js",
@@ -25,7 +29,7 @@ const PRECACHE = [
   "/count.js", "/favicon.ico", "/site-chrome.js",
   "/images/np-script.webp",
   "/data/shelf-games.json", "/data/search-index.json", "/data/timeline-top3.json",
-  "/data/themes.json"
+  "/data/themes.json", "/data/review-blurbs.json"
 ];
 
 self.addEventListener("install", e => {

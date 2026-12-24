@@ -1,0 +1,873 @@
+{
+  "games": {
+    "adventure-island-nes": {
+      "n": 1,
+      "title": "Adventure Island",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-1-adventure-island.html",
+      "blurb": "Adventure Island (NES) Adventure Island, the game that's a rip-off of Wonder Boy (Sega). Same gameplay, same opening level, just a new character slapped on. But here's the...",
+      "date": "2026-06-27"
+    },
+    "adventures-of-dino-riki-nes": {
+      "n": 2,
+      "title": "Adventures of Dino Riki",
+      "score": 1.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-2-adventures-of-dino-riki.html",
+      "blurb": "Adventures of Dino Riki (NES) I lasted about five minutes with this one before it made me want to throw the controller. The overhead perspective makes it nearly impossible to...",
+      "date": "2026-06-28"
+    },
+    "adventures-of-gilligan-s-island-nes": {
+      "n": 3,
+      "title": "The Adventures of Gilligan's Island",
+      "score": 1.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-3-the-adventures-of-gilligan-s-island.html",
+      "blurb": "The Adventures of Gilligan's Island (NES) I didn't last long with this one. You control the Skipper while Gilligan follows you around, except his AI is a disaster. He wanders...",
+      "date": "2026-06-29"
+    },
+    "batman-the-video-game-nes": {
+      "n": 4,
+      "title": "Batman: The Video Game",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-4-batman-the-video-game.html",
+      "blurb": "Batman: The Video Game (NES) This is one of the best licensed games of the entire 8-bit era. It's a hard game, but it's a genuinely entertaining one. The gameplay is top notch,...",
+      "date": "2026-06-30"
+    },
+    "legend-of-zelda-nes": {
+      "n": 5,
+      "title": "The Legend of Zelda",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-5-the-legend-of-zelda.html",
+      "blurb": "The Legend of Zelda (NES) This game invented an entire genre and is heralded as one of the greatest games of all time. The opening hours are slow, and the game gives you almost...",
+      "date": "2026-07-01"
+    },
+    "mega-man-2-nes": {
+      "n": 6,
+      "title": "Mega Man 2",
+      "score": 3.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-6-mega-man-2.html",
+      "blurb": "Mega Man 2 (NES) This is the crown jewel of the series for most people and I understand why. The soundtrack is one of the best on the console and the robot master lineup is...",
+      "date": "2026-07-02"
+    },
+    "r-c-pro-am-nes": {
+      "n": 7,
+      "title": "R.C. Pro-Am",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-7-r-c-pro-am.html",
+      "blurb": "R.C. Pro-Am (NES) Most people remember this one fondly and then leave it out of every serious racing conversation. I think that's a mistake. This is a top 5 racing game of all...",
+      "date": "2026-07-13"
+    },
+    "bill-ted-s-excellent-video-game-adventure-nes": {
+      "n": 8,
+      "title": "Bill & Ted's Excellent Video Game Adventure",
+      "score": 1.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-8-bill-ted-s-excellent-video-game-adventure.html",
+      "blurb": "Bill & Ted's Excellent Video Game Adventure (NES) This is one of the worst games on the NES. You bounce around time zones grabbing items and there's no logic to any of it. No...",
+      "date": "2026-07-14"
+    },
+    "predator-nes": {
+      "n": 9,
+      "title": "Predator",
+      "score": 1.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-9-predator.html",
+      "blurb": "Predator (NES) The only unpopular thing about this review is that I am even bothering to talk about it, because everyone already agrees this is one of the worst games of all...",
+      "date": "2026-07-15"
+    },
+    "super-mario-world-2-yoshi-s-island-snes": {
+      "n": 10,
+      "title": "Super Mario World 2: Yoshi's Island",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-10-super-mario-world-2-yoshi-s-island.html",
+      "blurb": "Super Mario World 2: Yoshi's Island (SNES) This game never should have been called Super Mario World 2. Nintendo put Mario's name on it because Mario sells, and thirty years...",
+      "date": "2026-08-02"
+    },
+    "legend-of-zelda-ocarina-of-time-nintendo-64": {
+      "n": 11,
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html",
+      "blurb": "The Legend of Zelda: Ocarina of Time (N64) I'm just going to say it: This is the most overrated game ever made. It's a good game. I replayed it recently, start to finish, as an...",
+      "date": "2026-08-04"
+    },
+    "super-mario-kart-snes": {
+      "n": 12,
+      "title": "Super Mario Kart",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-12-super-mario-kart.html",
+      "blurb": "Super Mario Kart (SNES) Mario Kart peaked in 1992. You press start and you're racing. No opening movie, no tutorial, no drivers to unlock, no menu asking what kind of...",
+      "date": "2026-08-05"
+    },
+    "metroid-prime-gamecube": {
+      "n": 13,
+      "title": "Metroid Prime",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "GameCube"
+      ],
+      "href": "/reviews/no-13-metroid-prime.html",
+      "blurb": "Metroid Prime (GameCube) I was a PS1 only guy until I bought a GameCube in 2003. I'd been playing MLB 2001 and Syphon Filter. This was one of the first games I put in the new...",
+      "date": "2026-08-06"
+    },
+    "mvp-baseball-2005-gamecube": {
+      "n": 14,
+      "title": "MVP Baseball 2005",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "GameCube"
+      ],
+      "href": "/reviews/no-14-mvp-baseball-2005.html",
+      "blurb": "MVP Baseball 2005 (GameCube) Nothing released since has been better, and that includes every game The Show has put out. Barry Bonds hit career homerun number 756 nineteen years...",
+      "date": "2026-08-07"
+    },
+    "final-fantasy-vii-playstation-1": {
+      "n": 15,
+      "title": "Final Fantasy VII",
+      "score": 3.0,
+      "kind": "game",
+      "systems": [
+        "PlayStation 1"
+      ],
+      "href": "/reviews/no-15-final-fantasy-vii.html",
+      "blurb": "Final Fantasy VII (PS1) I've played Final Fantasy VII, I've played the remake, and both times I came away thinking the same thing. This game bored me. Midgar is the best part...",
+      "date": "2026-08-08"
+    },
+    "zelda-ii-the-adventure-of-link-nes": {
+      "n": 16,
+      "title": "Zelda II: The Adventure of Link",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-16-zelda-ii-the-adventure-of-link.html",
+      "blurb": "Zelda II: The Adventure of Link (NES) The Adventure of Link is a better game than Ocarina of Time. There. I said it. Nintendo took their brand new franchise and threw out the...",
+      "date": "2026-08-10"
+    },
+    "wave-race-64-nintendo-64": {
+      "n": 17,
+      "title": "Wave Race 64",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-17-wave-race-64.html",
+      "blurb": "Wave Race 64 (Nintendo 64) Most people have Zelda: Ocarina of Time, Super Mario 64, or even Star Fox as their best N64 game ever made. I don't. It's Wave Race 64. I scored...",
+      "date": "2026-08-11"
+    },
+    "super-mario-64-nintendo-64": {
+      "n": 18,
+      "title": "Super Mario 64",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-18-super-mario-64.html",
+      "blurb": "Super Mario 64 (Nintendo 64) The most important game that launched the N64 and it did not age well. Before the game even started you could grab Mario's face and stretch it all...",
+      "date": "2026-08-12"
+    },
+    "super-mario-world-snes": {
+      "n": 19,
+      "title": "Super Mario World",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-19-super-mario-world.html",
+      "blurb": "Super Mario World (SNES) For a lot of us this is the game that came in the box with the console. Ours showed up in 1993, and my mom and I sat there and played it the same way...",
+      "date": "2026-08-13"
+    },
+    "mega-man-legends-playstation-1": {
+      "n": 20,
+      "title": "Mega Man Legends",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "PlayStation 1"
+      ],
+      "href": "/reviews/no-20-mega-man-legends.html",
+      "blurb": "Mega Man Legends (PS1) I came to PlayStation late. In 2001 I cashed my first paycheck from KFC and rode my bike down to Kmart and bought a PS1. Mega Man Legends came home with...",
+      "date": "2026-08-14"
+    },
+    "gran-turismo-playstation-1": {
+      "n": 21,
+      "title": "Gran Turismo",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "PlayStation 1"
+      ],
+      "href": "/reviews/no-21-gran-turismo.html",
+      "blurb": "Gran Turismo (PS1) I own every Gran Turismo except GT4. The series peaked with the first one and never got back there. Coming off the N64, my racing games were Mario Kart,...",
+      "date": "2026-08-17"
+    },
+    "captain-america-and-the-avengers-snes": {
+      "n": 22,
+      "title": "Captain America and the Avengers",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-22-captain-america-and-the-avengers.html",
+      "blurb": "Captain America and the Avengers (SNES) Most of the games I played as a kid were never mine, they were Blockbuster's. I grabbed this game off the shelf only because of the box...",
+      "date": "2026-08-20"
+    },
+    "mario-kart-64-nintendo-64": {
+      "n": 23,
+      "title": "Mario Kart 64",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-23-mario-kart-64.html",
+      "blurb": "Mario Kart 64 (N64) This was the multiplayer game we switched to when we needed a break from GoldenEye on weekend sleepovers in the late 90s. Mario Kart 64 is a fun game. It's...",
+      "date": "2026-08-21"
+    },
+    "paperboy-nes": {
+      "n": 24,
+      "title": "Paperboy",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-24-paperboy.html",
+      "blurb": "Paperboy (NES) I have a real love/hate relationship with this game. It's one of the most nostalgic games I own and I rage quit almost every time I play it. We never owned it...",
+      "date": "2026-08-23"
+    },
+    "galaga-demons-of-death-nes": {
+      "n": 25,
+      "title": "Galaga: Demons of Death",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-25-galaga-demons-of-death.html",
+      "blurb": "Galaga: Demons of Death (NES) There are arcade games everybody agrees you can't get the same experience out of at home. Galaga is the exception. The NES version is better than...",
+      "date": "2026-08-24"
+    },
+    "goldeneye-007-nintendo-64": {
+      "n": 26,
+      "title": "GoldenEye 007",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-26-goldeneye-007.html",
+      "blurb": "GoldenEye 007 (N64) GoldenEye came out in North America 29 years ago today. Growing up, kids from the neighborhood would come over on a Saturday and we'd spend the whole day on...",
+      "date": "2026-08-25"
+    },
+    "popeye-nes": {
+      "n": 27,
+      "title": "Popeye",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-27-popeye.html",
+      "blurb": "Popeye (NES) Donkey Kong is the most overrated arcade game Nintendo ever made, and the proof is sitting right next to it. Both games are the same three pieces. Platforms, a...",
+      "date": "2026-08-26"
+    },
+    "gun-xbox": {
+      "n": 28,
+      "title": "Gun",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "Xbox"
+      ],
+      "href": "/reviews/no-28-gun.html",
+      "blurb": "Gun (Xbox) Every so often a game comes out five years too early and gets buried for it. Gun was one of the first games I played on my Xbox that wasn't Halo or Madden. It was a...",
+      "date": "2026-08-27"
+    },
+    "metal-gear-solid-greatest-hits-playstation-1": {
+      "n": 29,
+      "title": "Metal Gear Solid",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "PlayStation 1"
+      ],
+      "href": "/reviews/no-29-metal-gear-solid.html",
+      "blurb": "Metal Gear Solid (PlayStation) Some of the best games I've ever played, I found by accident. I didn't get around to Metal Gear Solid until 2002. There was a Fry's Electronics...",
+      "date": "2026-08-28"
+    },
+    "killer-instinct-snes": {
+      "n": 30,
+      "title": "Killer Instinct",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-30-killer-instinct.html",
+      "blurb": "Killer Instinct (SNES) Killer Instinct came out on the Super Nintendo 31 years ago today. When it came to fighting games on the Super Nintendo, we were a Street Fighter II...",
+      "date": "2026-08-30"
+    },
+    "star-fox-adventures-gamecube": {
+      "n": 32,
+      "title": "Star Fox Adventures",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "GameCube"
+      ],
+      "href": "/reviews/no-32-star-fox-adventures.html",
+      "blurb": "Star Fox Adventures (GameCube) Every long running series has one game the fans decided doesn't count. Star Fox Adventures is that game, and it's my favorite one in the series....",
+      "date": "2026-09-01"
+    },
+    "star-wars-episode-i-racer-nintendo-64": {
+      "n": 33,
+      "title": "Star Wars Episode I: Racer",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-33-star-wars-episode-i-racer.html",
+      "blurb": "Star Wars Episode I: Racer (N64) Everybody likes to talk trash about The Phantom Menace. I'm not one of them. I liked the movie. My brother borrowed this game from a friend of...",
+      "date": "2026-09-02"
+    },
+    "metal-gear-solid-4-guns-of-the-patriots-playstation-3": {
+      "n": 34,
+      "title": "Metal Gear Solid 4: Guns of the Patriots",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "PlayStation 3"
+      ],
+      "href": "/reviews/no-34-metal-gear-solid-4-guns-of-the-patriots.html",
+      "blurb": "Metal Gear Solid 4: Guns of the Patriots (PS3) Most series never get an ending. They just stop, or they get rebooted five years later. This one ends. Twenty years of story,...",
+      "date": "2026-09-03"
+    },
+    "007-tomorrow-never-dies-playstation-1": {
+      "n": 35,
+      "title": "007 Tomorrow Never Dies",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "PlayStation 1"
+      ],
+      "href": "/reviews/no-35-007-tomorrow-never-dies.html",
+      "blurb": "007 Tomorrow Never Dies (PS1) The best Bond game I played this year came out in 1999, GoldenEye excluded. Two years after GoldenEye, this one showed up to a fight it had no...",
+      "date": "2026-09-04"
+    },
+    "tetris-game-boy": {
+      "n": 36,
+      "title": "Tetris",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "Game Boy"
+      ],
+      "href": "/reviews/no-36-tetris.html",
+      "blurb": "Tetris (Game Boy) Most games have a point where you're finished with them. You beat it, or you've seen everything in it, and that's the end of the time you spend with that...",
+      "date": "2026-09-05"
+    },
+    "x-men-legends-xbox": {
+      "n": 37,
+      "title": "X-Men Legends",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Xbox"
+      ],
+      "href": "/reviews/no-37-x-men-legends.html",
+      "blurb": "X-Men Legends (Xbox) X-Men Legends came out in 2004 and I didn't get to it until early 2006, when it was marked down at Walmart for being old. I worked there then, so the...",
+      "date": "2026-09-06"
+    },
+    "x-men-origins-wolverine-xbox-360": {
+      "n": 38,
+      "title": "X-Men Origins: Wolverine",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Xbox 360",
+        "PlayStation 3"
+      ],
+      "href": "/reviews/no-38-x-men-origins-wolverine.html",
+      "blurb": "X-Men Origins: Wolverine (Xbox 360/PS3) By the 2000s, movie tie-in games were starting to die down. Not every movie was getting a game release like the 80s and 90s produced....",
+      "date": "2026-09-07"
+    },
+    "x-men-origins-wolverine-uncaged-edition-playstation-3": {
+      "n": 38,
+      "title": "X-Men Origins: Wolverine",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Xbox 360",
+        "PlayStation 3"
+      ],
+      "href": "/reviews/no-38-x-men-origins-wolverine.html",
+      "blurb": "X-Men Origins: Wolverine (Xbox 360/PS3) By the 2000s, movie tie-in games were starting to die down. Not every movie was getting a game release like the 80s and 90s produced....",
+      "date": "2026-09-07"
+    },
+    "legend-of-zelda-majora-s-mask-collector-s-edition-nintendo-64": {
+      "n": 39,
+      "title": "The Legend of Zelda: Majora's Mask",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-39-the-legend-of-zelda-majora-s-mask.html",
+      "blurb": "The Legend of Zelda: Majora's Mask (N64) Nintendo released the trailer today for the Ocarina of Time remake. I already preordered the 40th Anniversary Zelda Switch 2 console...",
+      "date": "2026-09-08"
+    },
+    "halo-reach-with-recon-helmet-dlc-xbox-360": {
+      "n": 41,
+      "title": "Halo: Reach",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Xbox 360"
+      ],
+      "href": "/reviews/no-41-halo-reach.html",
+      "blurb": "Halo: Reach (Xbox 360) Remember Reach My all time favorite Halo game released 16 years ago today. Most of us have bought a console for one specific game at some point, with the...",
+      "date": "2026-09-14"
+    },
+    "halo-reach-limited-edition-xbox-360": {
+      "n": 41,
+      "title": "Halo: Reach",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Xbox 360"
+      ],
+      "href": "/reviews/no-41-halo-reach.html",
+      "blurb": "Halo: Reach (Xbox 360) Remember Reach My all time favorite Halo game released 16 years ago today. Most of us have bought a console for one specific game at some point, with the...",
+      "date": "2026-09-14"
+    },
+    "diddy-kong-racing-nintendo-64": {
+      "n": 42,
+      "title": "Diddy Kong Racing",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-42-diddy-kong-racing.html",
+      "blurb": "Diddy Kong Racing (N64) Everybody has a game from a console they owned that they somehow never got around to until years later. For me, that game is Diddy Kong Racing on the...",
+      "date": "2026-09-15"
+    },
+    "perfect-dark-nintendo-64": {
+      "n": 43,
+      "title": "Perfect Dark",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-43-perfect-dark.html",
+      "blurb": "Perfect Dark (N64) There's always one major game that shows up at the end of a console's life, after everybody has already started looking at whatever is coming next. Pick the...",
+      "date": "2026-09-16"
+    },
+    "streets-of-rage-2-sega-genesis": {
+      "n": 44,
+      "title": "Streets of Rage 2",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "Sega Genesis"
+      ],
+      "href": "/reviews/no-44-streets-of-rage-2.html",
+      "blurb": "Streets of Rage 2 (Sega Genesis) Going back to the early to mid 1990s, the most popular games seem to be beat 'em ups. These games were everywhere and on every system. Most of...",
+      "date": "2026-09-17"
+    },
+    "star-fox-snes": {
+      "n": 45,
+      "title": "Star Fox",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-45-star-fox.html",
+      "blurb": "Star Fox (Super Nintendo) Just about every game on the Super Nintendo looked like it was a Super Nintendo game. That changed in 1993 when Star Fox showed up. This was the first...",
+      "date": "2026-09-18"
+    },
+    "halo-combat-evolved-xbox": {
+      "n": 46,
+      "title": "Halo: Combat Evolved",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "Xbox"
+      ],
+      "href": "/reviews/no-46-halo-combat-evolved.html",
+      "blurb": "Halo: Combat Evolved (Xbox) Have you ever played a game out of order or watched a sequel to a movie before seeing the original? That's what I did with Halo. Halo 2 was my...",
+      "date": "2026-09-21"
+    },
+    "mario-kart-double-dash-gamecube": {
+      "n": 47,
+      "title": "Mario Kart: Double Dash!!",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "GameCube"
+      ],
+      "href": "/reviews/no-47-mario-kart-double-dash.html",
+      "blurb": "Mario Kart: Double Dash!! (GameCube) Still to this day most people say Mario Kart 64 is the best Mario Kart game ever made. Those people are incorrect. It’s only nostalgia...",
+      "date": "2026-09-22"
+    },
+    "super-mario-bros-2-nes": {
+      "n": 48,
+      "title": "Super Mario Bros. 2",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-48-super-mario-bros-2.html",
+      "blurb": "Super Mario Bros. 2 (NES) One of my earliest memories is my parents taking me to Toys \"R\" Us to buy a game for Christmas in 1988. I picked out Super Mario Bros. 2 (honestly, my...",
+      "date": "2026-09-23"
+    },
+    "batman-returns-snes": {
+      "n": 49,
+      "title": "Batman Returns",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-49-batman-returns.html",
+      "blurb": "Batman Returns (SNES) Nobody ever brings up this game when they talk about great Batman games. Konami made an absolute banger here, and it's constantly overlooked and never...",
+      "date": "2026-09-24"
+    },
+    "street-fighter-ii-turbo-snes": {
+      "n": 50,
+      "title": "Street Fighter II Turbo",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-50-street-fighter-ii-turbo.html",
+      "blurb": "Street Fighter II Turbo (SNES) Everyone who played Street Fighter II as a kid had that one character they picked every single time. Mine was Ryu. I rented Street Fighter II...",
+      "date": "2026-09-25"
+    },
+    "pilotwings-64-nintendo-64": {
+      "n": 51,
+      "title": "Pilotwings 64",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-51-pilotwings-64.html",
+      "blurb": "Pilotwings 64 (N64) When people talk about the Nintendo 64 launch, Super Mario 64 is usually the only game that comes up. Pilotwings 64 came out right alongside it 30 years ago...",
+      "date": "2026-09-26"
+    },
+    "gears-of-war-xbox-360": {
+      "n": 52,
+      "title": "Gears of War",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "Xbox 360"
+      ],
+      "href": "/reviews/no-52-gears-of-war.html",
+      "blurb": "Gears of War (Xbox 360) There's always that one game you wrote off for years without ever giving it a chance. Admittedly, for me that was Gears of War. I figured it was a...",
+      "date": "2026-09-28"
+    },
+    "contra-nes": {
+      "n": 54,
+      "title": "Contra",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "NES"
+      ],
+      "href": "/reviews/no-54-contra.html",
+      "blurb": "Contra (NES) Up, Up, Down, Down, Left, Right, Left, Right, B, A, Start. If you had an NES growing up, you know that code. Put it in on the title screen and Contra gives you 30...",
+      "date": "2026-09-30"
+    },
+    "fable-ii-xbox-360": {
+      "n": 55,
+      "title": "Fable II",
+      "score": 3.5,
+      "kind": "game",
+      "systems": [
+        "Xbox 360"
+      ],
+      "href": "/reviews/no-55-fable-ii.html",
+      "blurb": "Fable II (Xbox 360) I completed Fable II today. I almost quit this game very early on. This might be the slowest start to any game I've ever played. The first 30 minutes were...",
+      "date": "2026-10-04"
+    },
+    "teenage-mutant-ninja-turtles-tournament-fighters-snes": {
+      "n": 56,
+      "title": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-56-teenage-mutant-ninja-turtles-tournament-fighters.html",
+      "blurb": "Teenage Mutant Ninja Turtles: Tournament Fighters (SNES) After Street Fighter II took off, every major franchise in the 90s wanted its own fighting game. Justice League got...",
+      "date": "2026-10-05"
+    },
+    "michael-jordan-chaos-in-the-windy-city-snes": {
+      "n": 57,
+      "title": "Michael Jordan: Chaos in the Windy City",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-57-michael-jordan-chaos-in-the-windy-city.html",
+      "blurb": "Michael Jordan: Chaos in the Windy City (SNES) Back in the 90s it felt like every famous athlete got a video game, whether it made sense or not. I was all in on Michael Jordan...",
+      "date": "2026-10-06"
+    },
+    "epic-mickey-rebrushed-xbox-one": {
+      "n": 58,
+      "title": "Disney Epic Mickey: Rebrushed",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "Xbox One"
+      ],
+      "href": "/reviews/no-58-disney-epic-mickey-rebrushed.html",
+      "blurb": "Disney Epic Mickey: Rebrushed (Xbox) I completed Epic Mickey: Rebrushed yesterday. The game came out in 2024, and most critics gave it a 7 or an 8. It’s sitting in the mid 70s...",
+      "date": "2026-10-08"
+    },
+    "max-payne-3-xbox-360": {
+      "n": 59,
+      "title": "Max Payne 3",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Xbox 360"
+      ],
+      "href": "/reviews/no-59-max-payne-3.html",
+      "blurb": "Max Payne 3 (Xbox 360) Ask most people for Rockstar’s best game and it’s GTA V or Red Dead Redemption 2. I just played Max Payne 3 and I’m picking this one over anything...",
+      "date": "2026-10-25"
+    },
+    "halo-2-xbox": {
+      "n": 62,
+      "title": "Halo 2",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "Xbox"
+      ],
+      "href": "/reviews/no-62-halo-2.html",
+      "blurb": "Halo 2 (Xbox) The game that sold me on an Xbox before I owned one. Most of us can name the one game that sold us on a console. Mine is Halo 2, and I didn’t even own an Xbox the...",
+      "date": "2026-11-09"
+    },
+    "legend-of-zelda-ocarina-of-time-nintendo-switch-2": {
+      "n": 64,
+      "title": "Legend of Zelda: Ocarina of Time",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "Nintendo Switch 2"
+      ],
+      "href": "/reviews/no-64-legend-of-zelda-ocarina-of-time.html",
+      "blurb": "The Legend of Zelda: Ocarina of Time (Switch 2) Back in August, No. 11 in this series was the original Ocarina of Time on the N64. I called it wildly overrated and gave it a 4...",
+      "date": "2026-11-19"
+    },
+    "lego-batman-legacy-of-the-dark-knight-xbox-series-x-s": {
+      "n": 65,
+      "title": "LEGO Batman: Legacy of the Dark Knight",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "Xbox Series X/S"
+      ],
+      "href": "/reviews/no-65-lego-batman-legacy-of-the-dark-knight.html",
+      "blurb": "Lego Batman: Legacy of the Dark Knight I finished this last night and holy smokes was this an absolute gem of a game. A lot of people earlier this year had crowned Pragmata the...",
+      "date": "2026-12-01"
+    },
+    "resident-evil-requiem-xbox-series-x-s": {
+      "n": 66,
+      "title": "Resident Evil Requiem",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Xbox Series X/S"
+      ],
+      "href": "/reviews/no-66-resident-evil-requiem.html",
+      "blurb": "Resident Evil Requiem (XBOX Series X) Full transparency upfront: I've never been a fan of RE games. I've tried playing a few Resident Evil games over the decades, and they're...",
+      "date": "2026-12-06"
+    },
+    "clive-barker-s-hellraiser-revival-xbox-series-x-s": {
+      "n": 67,
+      "title": "Clive Barker's Hellraiser: Revival",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "Xbox Series X/S"
+      ],
+      "href": "/reviews/no-67-clive-barker-s-hellraiser-revival.html",
+      "blurb": "Clive Barker's Hellraiser Revival (XBOX Series X) I'm just going to say it: this is the most effed up game I've ever played. The amount of gore, torture, gruesome acts in this...",
+      "date": "2026-12-08"
+    },
+    "007-first-light-xbox-series-x-s": {
+      "n": 69,
+      "title": "007 First Light",
+      "score": 3.5,
+      "kind": "game",
+      "systems": [
+        "Xbox Series X/S"
+      ],
+      "href": "/reviews/no-69-007-first-light.html",
+      "blurb": "007 First Light (XBOX Series X) This is the most overrated game of 2026. I had high hopes for this game when it released earlier this year. I even picked it up the day it came...",
+      "date": "2026-12-11"
+    },
+    "star-wars-galactic-racer-xbox-series-x-s": {
+      "n": 70,
+      "title": "Star Wars: Galactic Racer",
+      "score": 3.0,
+      "kind": "game",
+      "systems": [
+        "Xbox Series X/S"
+      ],
+      "href": "/reviews/no-70-star-wars-galactic-racer.html",
+      "blurb": "Star Wars Galactic Racer (XBOX Series X) Do you like games that force you to grind for upgrades? If you do, this game is perfect for you. After about 10 hours played, I’m...",
+      "date": "2026-12-12"
+    },
+    "gears-of-war-e-day-xbox-series-x-s": {
+      "n": 71,
+      "title": "Gears of War: E-Day",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Xbox Series X/S"
+      ],
+      "href": "/reviews/no-71-gears-of-war-e-day.html",
+      "blurb": "Gears of War: E-Day (XBOX Series X) This is the best Gears campaign ever made. Hands down. It’s easily one of the best sci-fi military shooters ever made. The franchise was on...",
+      "date": "2026-12-15"
+    },
+    "donkey-kong-bananza-nintendo-switch-2": {
+      "n": 72,
+      "title": "Donkey Kong Bananza",
+      "score": 4.0,
+      "kind": "game",
+      "systems": [
+        "Nintendo Switch 2"
+      ],
+      "href": "/reviews/no-72-donkey-kong-bananza.html",
+      "blurb": "Donkey Kong Bananza (Nintendo Switch 2) Holy difficulty spike! I felt like I was cheesing through the whole entire game until the very end when all of a sudden the game got...",
+      "date": "2026-12-19"
+    },
+    "star-fox-nintendo-switch-2": {
+      "n": 73,
+      "title": "Star Fox",
+      "score": 4.5,
+      "kind": "game",
+      "systems": [
+        "Nintendo Switch 2"
+      ],
+      "href": "/reviews/no-73-star-fox.html",
+      "blurb": "Star Fox (Nintendo Switch 2) DO A BARREL ROLL! I bought this game right after my Zelda edition Switch 2 showed up and I played for about 30 minutes or so. My immediate thoughts...",
+      "date": "2026-12-19"
+    }
+  },
+  "consoles": {
+    "Sega Dreamcast": {
+      "n": 31,
+      "title": "Sega Dreamcast",
+      "score": 5.0,
+      "kind": "console",
+      "systems": [
+        "Sega Dreamcast"
+      ],
+      "href": "/reviews/no-31-sega-dreamcast.html",
+      "blurb": "Sega Dreamcast Every generation has one console people call ahead of its time, and it's usually a nice way of saying it lost. The Dreamcast launched September 9, 1999 and Sega...",
+      "date": "2026-08-31"
+    },
+    "PlayStation 1": {
+      "n": 40,
+      "title": "Sony PlayStation",
+      "score": 4.0,
+      "kind": "console",
+      "systems": [
+        "PlayStation 1"
+      ],
+      "href": "/reviews/no-40-sony-playstation.html",
+      "blurb": "Sony PlayStation Growing up back in the 80s and 90s, we never got to pick the consoles we played. It was our parents, usually. So whatever ended up under the TV, that's what we...",
+      "date": "2026-09-09"
+    },
+    "Nintendo 64": {
+      "n": 53,
+      "title": "Nintendo 64",
+      "score": 4.5,
+      "kind": "console",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-53-nintendo-64.html",
+      "blurb": "Nintendo 64 Everybody says Sony won the 90s. If you're only counting consoles sold, sure, the PlayStation outsold the N64 3-to-1, but the N64 dominated pop culture. It's hard...",
+      "date": "2026-09-29"
+    },
+    "PlayStation 2": {
+      "n": 60,
+      "title": "Sony PlayStation 2",
+      "score": 4.5,
+      "kind": "console",
+      "systems": [
+        "PlayStation 2"
+      ],
+      "href": "/reviews/no-60-sony-playstation-2.html",
+      "blurb": "Sony PlayStation 2 The best selling console of all time is only the second best console ever made. Sony sold over 160 million of them, more than any other console ever made. It...",
+      "date": "2026-10-26"
+    }
+  },
+  "count": 71
+}
