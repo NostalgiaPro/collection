@@ -342,11 +342,30 @@
   function fillSystems(systems) {
     var root = document.getElementById("sysChips");
     if (!root) return;
-    var html = '<button type="button" data-sys="all" aria-pressed="true">All</button>';
+    var tally = {};
+    items.forEach(function (g) { tally[g.sys] = (tally[g.sys] || 0) + 1; });
+    var html = '<button type="button" data-sys="all" aria-pressed="true">All · ' + items.length + "</button>";
     systems.forEach(function (s) {
-      html += '<button type="button" data-sys="' + esc(s.n) + '" aria-pressed="false">' + esc(s.n) + "</button>";
+      html += '<button type="button" data-sys="' + esc(s.n) + '" aria-pressed="false">' + esc(s.n) + " · " + (tally[s.n] || 0) + "</button>";
     });
     root.innerHTML = html;
+  }
+
+  function applyQuery() {
+    var params = new URLSearchParams(location.search);
+    var wanted = params.get("system");
+    var findQ = params.get("q");
+    if (findQ && find) {
+      find.value = findQ;
+      q = fold(findQ);
+    }
+    if (!wanted) return;
+    sys = wanted;
+    var root = document.getElementById("sysChips");
+    if (!root) return;
+    root.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-sys") === wanted ? "true" : "false");
+    });
   }
 
   Promise.all([
@@ -370,7 +389,6 @@
         if (row && row.slug) top3BySlug[row.slug] = { year: year, rank: row.rank };
       });
     });
-    fillSystems(data.systems || []);
     items = (data.games || []).map(function (g) {
       var sysName = (data.systems[g.s] && data.systems[g.s].n) || "";
       var extra = rankBySlug[g.k] || {};
@@ -390,6 +408,8 @@
         rk: extra.rk
       };
     });
+    fillSystems(data.systems || []);
+    applyQuery();
     draw();
     hashOpen();
   }).catch(function () {

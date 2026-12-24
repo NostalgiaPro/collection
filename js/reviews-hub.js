@@ -1,4 +1,4 @@
-/* Reviews magazine hub: search, system select, score, and sort. */
+/* Reviews magazine hub: editorial tabs, score spread, search, and links. */
 (function () {
   "use strict";
   var grid = document.getElementById("reviewGrid");
@@ -11,7 +11,13 @@
   var sys = "all";
   var score = "all";
   var sort = "new";
+  var tab = "all";
   var q = "";
+  var links = {};
+  var HARDWARE = { "31": 1, "40": 1, "53": 1, "60": 1, "74": 1 };
+  cards.forEach(function (card) {
+    if (HARDWARE[card.dataset.n]) card.dataset.kind = "console";
+  });
 
   function fold(s) {
     return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -23,6 +29,14 @@
     if (score === "4.5") return v === 4.5;
     if (score === "4") return v === 4;
     if (score === "low") return v <= 3.5;
+    return true;
+  }
+
+  function tabOk(card) {
+    var v = +card.dataset.v;
+    if (tab === "fame") return v >= 4.5;
+    if (tab === "shame") return v <= 3;
+    if (tab === "hardware") return card.dataset.kind === "console";
     return true;
   }
 
@@ -45,6 +59,42 @@
       }).join("");
   }
 
+  function paintDist() {
+    var root = document.getElementById("scoreDist");
+    if (!root) return;
+    var buckets = { "5": 0, "4.5": 0, "4": 0, "3.5": 0, "3": 0, "low": 0 };
+    cards.forEach(function (card) {
+      var v = +card.dataset.v;
+      if (v === 5) buckets["5"]++;
+      else if (v === 4.5) buckets["4.5"]++;
+      else if (v === 4) buckets["4"]++;
+      else if (v === 3.5) buckets["3.5"]++;
+      else if (v === 3) buckets["3"]++;
+      else buckets.low++;
+    });
+    var max = Math.max.apply(null, Object.keys(buckets).map(function (k) { return buckets[k]; })) || 1;
+    var labels = [["5", "5 / 5"], ["4.5", "4.5"], ["4", "4"], ["3.5", "3.5"], ["3", "3"], ["low", "Under 3"]];
+    root.innerHTML = labels.map(function (row) {
+      var n = buckets[row[0]];
+      return '<div class="pr-dist-row"><b>' + row[1] + '</b><div class="pr-dist-track"><i style="width:' + (n / max * 100) + '%"></i></div><span>' + n + "</span></div>";
+    }).join("");
+  }
+
+  function paintLinks() {
+    cards.forEach(function (card) {
+      var n = card.dataset.n;
+      var row = links[n];
+      var actions = card.querySelector(".np-card-actions");
+      if (!actions || !row) return;
+      var extra = "";
+      if (row.url) extra += '<a href="' + row.url + '" target="_blank" rel="noopener">X</a>';
+      if (row.substack_url) extra += '<a href="' + row.substack_url + '" target="_blank" rel="noopener">Substack</a>';
+      if (row.youtube_url) extra += '<a href="' + row.youtube_url + '" target="_blank" rel="noopener">YouTube</a>';
+      if (extra && actions.innerHTML.indexOf(">X<") === -1) actions.insertAdjacentHTML("beforeend", extra);
+      if (row.kind) card.dataset.kind = row.kind;
+    });
+  }
+
   function draw() {
     var rows = cards.slice();
     if (sort === "new") rows.sort(function (a, b) { return (b.dataset.t || "").localeCompare(a.dataset.t || ""); });
@@ -56,6 +106,7 @@
       var systems = (card.dataset.sys || "").split("|");
       var on = sys === "all" || systems.indexOf(sys) > -1;
       if (on) on = scoreOk(+card.dataset.v);
+      if (on) on = tabOk(card);
       if (on && q) on = fold(card.dataset.k + " " + card.dataset.n + " " + card.dataset.sys).indexOf(q) > -1;
       card.hidden = !on;
       if (on) shown++;
@@ -80,6 +131,7 @@
   }
 
   fillSystems();
+  paintDist();
   bindPills("sysChips", "data-sys", function (v) { sys = v; });
   bindPills("scoreChips", "data-score", function (v) { score = v; });
   if (sysSelect) sysSelect.addEventListener("change", function () { sys = sysSelect.value; draw(); });
@@ -87,13 +139,26 @@
   if (sortEl) sortEl.addEventListener("change", function () { sort = sortEl.value; draw(); });
   if (find) find.addEventListener("input", function () { q = fold(find.value); draw(); });
 
+  var tabRoot = document.getElementById("reviewTabs");
+  if (tabRoot) {
+    tabRoot.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-tab]");
+      if (!b) return;
+      tab = b.getAttribute("data-tab");
+      tabRoot.querySelectorAll("button").forEach(function (c) {
+        c.setAttribute("aria-selected", c === b ? "true" : "false");
+      });
+      draw();
+    });
+  }
+
   function hash() {
     var m = location.hash.match(/^#r-(\d+)$/);
     if (!m) return;
     var card = document.getElementById("r-" + m[1]);
     if (!card) return;
     if (card.hidden) {
-      sys = "all"; score = "all"; q = "";
+      sys = "all"; score = "all"; q = ""; tab = "all";
       if (find) find.value = "";
       if (sysSelect) sysSelect.value = "all";
       document.querySelectorAll("#sysChips button, #scoreChips button").forEach(function (b) {
@@ -105,6 +170,14 @@
     card.scrollIntoView();
   }
   addEventListener("hashchange", hash);
-  draw();
-  hash();
+
+  fetch("/tools/data/reviews.json").then(function (r) { return r.ok ? r.json() : []; }).then(function (rows) {
+    (rows || []).forEach(function (r) { links[r.n] = r; });
+    paintLinks();
+    draw();
+    hash();
+  }).catch(function () {
+    draw();
+    hash();
+  });
 })();

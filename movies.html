@@ -3,187 +3,88 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- np-head -->
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
-<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
-<link rel="preload" href="/fonts/TitilliumWeb-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/count.js" defer></script>
-<!-- /np-head -->
-<link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#15161B">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Every film on my shelf on VHS, DVD, Blu-ray and 4K Ultra HD.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="The Nostalgia Pro">
-<meta property="og:title" content="The Nostalgia Pro | Movies">
-<meta property="og:description" content="Every film on my shelf on VHS, DVD, Blu-ray and 4K Ultra HD.">
+<meta name="description" content="Every film on the shelf on VHS, DVD, Blu-ray and 4K Ultra HD.">
+<meta property="og:title" content="Physical Media Shelf | The Nostalgia Pro">
 <meta property="og:url" content="https://thenostalgiapro.com/movies.html">
 <meta property="og:image" content="https://thenostalgiapro.com/og-image.png?v=870">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Nostalgia Pro: 870 games on the shelf">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="The Nostalgia Pro | Movies">
-<meta name="twitter:description" content="Every film on my shelf on VHS, DVD, Blu-ray and 4K Ultra HD.">
-<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <link rel="canonical" href="https://thenostalgiapro.com/movies.html">
-<title>The Nostalgia Pro | Movies</title>
+<title>Physical Media Shelf | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
-<link rel="stylesheet" href="/retro.css">
-<link rel="stylesheet" href="/themes.css">
-<link rel="stylesheet" href="/eras.css">
-<link rel="stylesheet" href="/growth.css">
-<link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=263">
-<link rel="stylesheet" href="/css/inner-pages.css?v=263">
+<link rel="stylesheet" href="/css/site-header.css?v=267">
+<link rel="stylesheet" href="/css/inner-pages.css?v=266">
+<link rel="stylesheet" href="/css/collection-browser.css?v=266">
+<link rel="stylesheet" href="/css/premier.css?v=267">
 <script src="/theme.js"></script>
-<style>
-  :root{
-    --bg:#101219; --bg2:#171a23; --panel:#1d2029;
-    --text:#eceae2; --dim:#8e93a2; --line:#2c3040; --hot:#ff4b3e;
-  }
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  body{
-    background:var(--bg);color:var(--text);
-    font-family:"Titillium Web",system-ui,sans-serif;font-size:16px;line-height:1.5;
-    -webkit-font-smoothing:antialiased;
-  }
-  body::before{
-    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-    background:
-      radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
-      repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
-  }
-  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px 90px}
-</style>
-<link rel="stylesheet" href="/merch.css">
-<link rel="stylesheet" href="/shop-layout.css">
 </head>
-<body class="np-inner">
-<script src="/eras.js"></script>
-<script src="/js/site-header.js?v=263"></script>
-<div class="wrap">
-<header>
-  <p class="np-kicker">Movie shelf</p>
-  <h1>Movies</h1>
-  <p class="np-standfirst">Every film on my shelf on VHS, DVD, Blu-ray and 4K Ultra HD. <b id="mediaTotal">245</b> movies on the shelf.</p>
-</header>
-<div class="np-toolbar">
-  <div>
-    <label for="q">Search</label>
-    <input id="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false" aria-label="Search">
-  </div>
-  <div>
-    <label for="formatFilter">Format</label>
-    <select id="formatFilter"><option value="all">All formats</option><option value="VHS">VHS</option><option value="LaserDisc">LaserDisc</option><option value="DVD">DVD</option><option value="Blu-ray">Blu-ray</option><option value="4K Ultra HD">4K Ultra HD</option></select>
-  </div>
-  <div>
-    <label for="sortMedia">Sort</label>
-    <select id="sortMedia">
-      <option value="az">A–Z</option>
-      <option value="za">Z–A</option>
+<body class="np-premier np-inner">
+<script src="/js/site-header.js?v=267"></script>
+<div class="pr-shell">
+  <header style="padding:28px 0 8px">
+    <p class="pr-kicker">Criterion-style cinema catalog</p>
+    <h1 class="pr-display" style="font-size:clamp(2.4rem,5vw,4.2rem)">The physical media shelf.</h1>
+    <p class="pr-lead">Every film on the shelf on VHS, DVD, Blu-ray and 4K Ultra HD. <b id="mediaTotal">245</b> movies on the shelf.</p>
+  </header>
+  <div class="pr-film-feature" id="filmFeature"></div>
+  <div class="pr-filters">
+    <input id="q" type="search" placeholder="Search films" autocomplete="off" spellcheck="false" aria-label="Search films">
+    <select id="formatFilter" aria-label="Format">
+      <option value="all">All formats</option>
+      <option value="VHS">VHS</option>
+      <option value="LaserDisc">LaserDisc</option>
+      <option value="DVD">DVD</option>
+      <option value="Blu-ray">Blu-ray</option>
+      <option value="4K Ultra HD">4K Ultra HD</option>
+    </select>
+    <select id="decadeFilter" aria-label="Decade">
+      <option value="all">All decades</option>
+      <option value="1930">1930s</option>
+      <option value="1940">1940s</option>
+      <option value="1950">1950s</option>
+      <option value="1970">1970s</option>
+      <option value="1980">1980s</option>
+      <option value="1990">1990s</option>
+      <option value="2000">2000s</option>
+      <option value="2010">2010s</option>
+      <option value="2020">2020s</option>
+      <option value="unknown">Year unknown</option>
+    </select>
+    <select id="sortMedia" aria-label="Sort films">
+      <option value="az">A-Z</option>
+      <option value="za">Z-A</option>
       <option value="year">Year</option>
       <option value="format">Format</option>
     </select>
   </div>
-  <div>
-    <p class="np-barlabel">A–Z</p>
-    <div class="np-pills" id="azChips">
-    <button type="button" data-az="all" aria-pressed="true">All</button>
-    <button type="button" data-az="A" aria-pressed="false">A</button>
-    <button type="button" data-az="B" aria-pressed="false">B</button>
-    <button type="button" data-az="C" aria-pressed="false">C</button>
-    <button type="button" data-az="D" aria-pressed="false">D</button>
-    <button type="button" data-az="E" aria-pressed="false">E</button>
-    <button type="button" data-az="F" aria-pressed="false">F</button>
-    <button type="button" data-az="G" aria-pressed="false">G</button>
-    <button type="button" data-az="H" aria-pressed="false">H</button>
-    <button type="button" data-az="I" aria-pressed="false">I</button>
-    <button type="button" data-az="J" aria-pressed="false">J</button>
-    <button type="button" data-az="K" aria-pressed="false">K</button>
-    <button type="button" data-az="L" aria-pressed="false">L</button>
-    <button type="button" data-az="M" aria-pressed="false">M</button>
-    <button type="button" data-az="N" aria-pressed="false">N</button>
-    <button type="button" data-az="O" aria-pressed="false">O</button>
-    <button type="button" data-az="P" aria-pressed="false">P</button>
-    <button type="button" data-az="Q" aria-pressed="false">Q</button>
-    <button type="button" data-az="R" aria-pressed="false">R</button>
-    <button type="button" data-az="S" aria-pressed="false">S</button>
-    <button type="button" data-az="T" aria-pressed="false">T</button>
-    <button type="button" data-az="U" aria-pressed="false">U</button>
-    <button type="button" data-az="V" aria-pressed="false">V</button>
-    <button type="button" data-az="W" aria-pressed="false">W</button>
-    <button type="button" data-az="X" aria-pressed="false">X</button>
-    <button type="button" data-az="Y" aria-pressed="false">Y</button>
-    <button type="button" data-az="Z" aria-pressed="false">Z</button>
-    <button type="button" data-az="#" aria-pressed="false">#</button>
+  <p class="np-countline" id="shownCount">245 movies</p>
+  <div class="pr-shelf" id="mediaGrid"></div>
+  <p class="np-empty" id="empty" hidden>Nothing matches that.</p>
+  <p class="np-note">Covers that have not been photographed yet are stand-ins (<a href="/credits.html">image credits</a>).</p>
+  <footer class="pr-footer">
+    <div class="pr-foot-links">
+      <a href="/">Home</a><a href="/games.html">Games</a><a href="/about.html">About</a>
+    </div>
+  </footer>
+</div>
+<div class="np-modal" id="filmModal" role="dialog" aria-modal="true" aria-labelledby="filmTitle" aria-hidden="true">
+  <div class="np-modal-card np-dossier">
+    <div class="np-modal-photo"><img id="filmPhoto" alt="" src="/images/the-matrix-4k-ultra-hd.webp"></div>
+    <div class="np-modal-copy">
+      <p class="pr-kicker">Poster dossier</p>
+      <h2 id="filmTitle"></h2>
+      <div id="filmMeta"></div>
+      <div class="np-modal-bar"><button type="button" class="np-modal-close" id="filmClose">Close</button></div>
     </div>
   </div>
-</div>
-<p class="np-countline" id="shownCount">245 movies</p>
-<div class="np-grid" id="mediaGrid"></div>
-<p class="np-empty" id="empty" hidden>Nothing matches that.</p>
-<div class="np-lightbox" id="lightbox" role="dialog" aria-label="Cover">
-  
-  <img alt="" hidden>
-</div>
-<p class="np-note">Covers I haven't photographed yet are stand-ins (<a href="credits.html">image credits</a>).</p>
-<footer>
-  <div class="elsewhere">
-    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
-    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
-    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
-    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
-    <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
-    <a href="https://club.com/nostalgiapro" target="_blank" rel="me noopener">Club</a>
-    <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
-    <a class="applink" data-np-applink hidden href="https://play.google.com/store/apps/details?id=com.thenostalgiapro.shelf" target="_blank" rel="noopener">Get the Android app</a>
-    <a class="applink" data-np-applink hidden href="https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360" target="_blank" rel="noopener">Get the iOS app</a>
-    <a href="/">The shelf</a>
-    <a href="/reviews.html">Reviews</a>
-    <a href="/consoles.html">Consoles</a>
-    <a href="/stats.html">Stats</a>
-    <a href="/movies.html">Movies</a>
-    <a href="/tv.html">TV</a>
-    <a href="/music.html">Music</a>
-    <a href="/news/">News</a>
-    <a href="/media.html">Partnerships</a>
-  </div>
-  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
-</footer>
 </div>
 <script>
 window.NP_MEDIA = {kind:"movies", wiki:"film", items:[{"t": "61*", "f": "VHS", "y": 2001, "img": "/images/61-vhs.webp"}, {"t": "All Star Cartoons", "f": "VHS", "y": null, "img": "/images/all-star-cartoons-vhs.webp"}, {"t": "An American Tail", "f": "VHS", "y": 1986, "img": "/images/an-american-tail-vhs.webp"}, {"t": "Angels in the Outfield", "f": "VHS", "y": 1994, "img": "/images/angels-in-the-outfield-vhs.webp"}, {"t": "Animal Bloopers", "f": "VHS", "y": null, "img": "/images/animal-bloopers-vhs.webp"}, {"t": "Animaniacs: The Warners Escape", "f": "VHS", "y": null, "img": "/images/animaniacs-the-warners-escape-vhs.webp"}, {"t": "Backdraft", "f": "VHS", "y": 1991, "img": "/images/backdraft-vhs.webp"}, {"t": "Batman", "f": "VHS", "y": 1989, "img": "/images/batman-vhs.webp"}, {"t": "Batman Returns", "f": "VHS", "y": 1992, "img": "/images/batman-returns-vhs.webp"}, {"t": "Batman Forever", "f": "VHS", "y": 1995, "img": "/images/batman-forever-vhs.webp"}, {"t": "Batman & Robin", "f": "VHS", "y": 1997, "img": "/images/batman-robin-vhs.webp"}, {"t": "Blue Chips", "f": "VHS", "y": 1994, "img": "/images/blue-chips-vhs.webp"}, {"t": "Blues Brothers 2000", "f": "VHS", "y": 1998, "img": "/images/blues-brothers-2000-vhs.webp"}, {"t": "Bugs & Daffy: Wartime Cartoons", "f": "VHS", "y": null, "img": "/images/bugs-daffy-wartime-cartoons-vhs.webp"}, {"t": "Bull Durham", "f": "VHS", "y": 1988, "img": "/images/bull-durham-vhs.webp"}, {"t": "Captain America Volume I", "f": "VHS", "y": null, "img": "/images/captain-america-volume-i-vhs.webp"}, {"t": "A Christmas Carol", "f": "VHS", "y": null, "img": "/images/a-christmas-carol-vhs.webp"}, {"t": "Christmas Vacation", "f": "VHS", "y": 1989, "img": "/images/christmas-vacation-vhs.webp"}, {"t": "City Slickers", "f": "VHS", "y": 1991, "img": "/images/city-slickers-vhs.webp"}, {"t": "City Slickers II", "f": "VHS", "y": 1994, "img": "/images/city-slickers-ii-vhs.webp"}, {"t": "The Client", "f": "VHS", "y": 1994, "img": "/images/the-client-vhs.webp"}, {"t": "Comedy Series: Abbott & Costello / The 3 Stooges", "f": "VHS", "y": null, "img": "/images/comedy-series-abbott-costello-the-3-stooges-vhs.webp"}, {"t": "Coyote Ugly", "f": "VHS", "y": 2000, "img": "/images/coyote-ugly-vhs.webp"}, {"t": "\"Crocodile\" Dundee", "f": "VHS", "y": 1986, "img": "/images/crocodile-dundee-vhs.webp"}, {"t": "Cyborg", "f": "VHS", "y": 1989, "img": "/images/cyborg-vhs.webp"}, {"t": "Daredevil Ducks", "f": "VHS", "y": 1988, "img": "/images/daredevil-ducks-vhs.webp"}, {"t": "The Dark Crystal", "f": "VHS", "y": 1982, "img": "/images/the-dark-crystal-vhs.webp"}, {"t": "Demolition Man", "f": "VHS", "y": 1993, "img": "/images/demolition-man-vhs.webp"}, {"t": "Denver, the Last Dinosaur: Oh, Boy!", "f": "VHS", "y": null, "img": "/images/denver-the-last-dinosaur-oh-boy-vhs.webp"}, {"t": "Denver, the Last Dinosaur: Monster Maze & School Daze", "f": "VHS", "y": null, "img": "/images/denver-the-last-dinosaur-monster-maze-school-daze-vhs.webp"}, {"t": "Denver, the Last Dinosaur: Lions, Tigers & Dinos", "f": "VHS", "y": null, "img": "/images/denver-the-last-dinosaur-lions-tigers-dinos-vhs.webp"}, {"t": "Dick Tracy", "f": "VHS", "y": 1990, "img": "/images/dick-tracy-vhs.webp"}, {"t": "Die Hard", "f": "VHS", "y": 1988, "img": "/images/die-hard-vhs.webp"}, {"t": "Die Hard 2: Die Harder", "f": "VHS", "y": 1990, "img": "/images/die-hard-2-die-harder-vhs.webp"}, {"t": "Die Hard with a Vengeance", "f": "VHS", "y": 1995, "img": "/images/die-hard-with-a-vengeance-vhs.webp"}, {"t": "DuckTales", "f": "VHS", "y": null, "img": "/images/ducktales-vhs.webp"}, {"t": "Dusty Baker on Hitting", "f": "VHS", "y": null, "img": "/images/dusty-baker-on-hitting-vhs.webp"}, {"t": "E.T. the Extra-Terrestrial", "f": "VHS", "y": 1982, "img": "/images/e-t-the-extra-terrestrial-vhs.webp"}, {"t": "Eraser", "f": "VHS", "y": 1996, "img": "/images/eraser-vhs.webp"}, {"t": "The Fan", "f": "VHS", "y": 1996, "img": "/images/the-fan-vhs.webp"}, {"t": "Felix the Cat Vol. 1", "f": "VHS", "y": 1989, "img": "/images/felix-the-cat-vol-1-vhs.webp"}, {"t": "Field of Dreams", "f": "VHS", "y": 1989, "img": "/images/field-of-dreams-vhs.webp"}, {"t": "The Flintstones", "f": "VHS", "y": 1994, "img": "/images/the-flintstones-vhs.webp"}, {"t": "Foghorn Leghorn and Friends", "f": "VHS", "y": null, "img": "/images/foghorn-leghorn-and-friends-vhs.webp"}, {"t": "Football: Crash, Bangs & Bloopers", "f": "VHS", "y": null, "img": "/images/football-crash-bangs-bloopers-vhs.webp"}, {"t": "For Love of the Game", "f": "VHS", "y": 1999, "img": "/images/for-love-of-the-game-vhs.webp"}, {"t": "The Fox and the Hound", "f": "VHS", "y": 1981, "img": "/images/the-fox-and-the-hound-vhs.webp"}, {"t": "The Fugitive", "f": "VHS", "y": 1993, "img": "/images/the-fugitive-vhs.webp"}, {"t": "Gladiator", "f": "VHS", "y": 2000, "img": "/images/gladiator-vhs.webp"}, {"t": "GoldenEye", "f": "VHS", "y": 1995, "img": "/images/goldeneye-vhs.webp"}, {"t": "Gone with the Wind", "f": "VHS", "y": 1939, "img": "/images/placeholders/gone-with-the-wind-vhs.webp"}, {"t": "Highlander", "f": "VHS", "y": 1986, "img": "/images/highlander-vhs.webp"}, {"t": "Highlander 2: The Renegade Version", "f": "VHS", "y": 1991, "img": "/images/highlander-2-the-renegade-version-vhs.webp"}, {"t": "Honey, I Shrunk the Kids", "f": "VHS", "y": 1989, "img": "/images/honey-i-shrunk-the-kids-vhs.webp"}, {"t": "Hoosiers", "f": "VHS", "y": 1986, "img": "/images/hoosiers-vhs.webp"}, {"t": "Hot Shots!", "f": "VHS", "y": 1991, "img": "/images/hot-shots-vhs.webp"}, {"t": "In the Army Now", "f": "VHS", "y": 1994, "img": "/images/in-the-army-now-vhs.webp"}, {"t": "Independence Day", "f": "VHS", "y": 1996, "img": "/images/independence-day-vhs.webp"}, {"t": "Indiana Jones and the Last Crusade", "f": "VHS", "y": 1989, "img": "/images/indiana-jones-and-the-last-crusade-vhs.webp"}, {"t": "The Jetsons Meet the Flintstones", "f": "VHS", "y": 1987, "img": "/images/the-jetsons-meet-the-flintstones-vhs.webp"}, {"t": "Jumanji", "f": "VHS", "y": 1995, "img": "/images/jumanji-vhs.webp"}, {"t": "Jurassic Park", "f": "VHS", "y": 1993, "img": "/images/jurassic-park-vhs.webp"}, {"t": "Jury Duty", "f": "VHS", "y": 1995, "img": "/images/jury-duty-vhs.webp"}, {"t": "Justice League: Justice on Trial", "f": "VHS", "y": null, "img": "/images/justice-league-justice-on-trial-vhs.webp"}, {"t": "Last Action Hero", "f": "VHS", "y": 1993, "img": "/images/last-action-hero-vhs.webp"}, {"t": "A League of Their Own", "f": "VHS", "y": 1992, "img": "/images/a-league-of-their-own-vhs.webp"}, {"t": "Led Zeppelin: The Song Remains the Same", "f": "VHS", "y": 1976, "img": "/images/led-zeppelin-the-song-remains-the-same-vhs.webp"}, {"t": "The Legend of Grimace Island", "f": "VHS", "y": null, "img": "/images/the-legend-of-grimace-island-vhs.webp"}, {"t": "The Lost World: Jurassic Park", "f": "VHS", "y": 1997, "img": "/images/the-lost-world-jurassic-park-vhs.webp"}, {"t": "Major League", "f": "VHS", "y": 1989, "img": "/images/major-league-vhs.webp"}, {"t": "Major League II", "f": "VHS", "y": 1994, "img": "/images/major-league-ii-vhs.webp"}, {"t": "Masters of the Universe", "f": "VHS", "y": 1987, "img": "/images/masters-of-the-universe-vhs.webp"}, {"t": "Michael Jordan: Come Fly with Me", "f": "VHS", "y": 1989, "img": "/images/michael-jordan-come-fly-with-me-vhs.webp"}, {"t": "Mighty Mouse (3-G Productions)", "f": "VHS", "y": null, "img": "/images/mighty-mouse-3-g-productions-vhs.webp"}, {"t": "Mr. Holland's Opus", "f": "VHS", "y": 1995, "img": "/images/mr-holland-s-opus-vhs.webp"}, {"t": "Mrs. Doubtfire", "f": "VHS", "y": 1993, "img": "/images/mrs-doubtfire-vhs.webp"}, {"t": "The Muppet Christmas Carol", "f": "VHS", "y": 1992, "img": "/images/placeholders/the-muppet-christmas-carol-vhs.webp"}, {"t": "Navy Seals", "f": "VHS", "y": 1990, "img": "/images/navy-seals-vhs.webp"}, {"t": "The NeverEnding Story", "f": "VHS", "y": 1984, "img": "/images/placeholders/the-neverending-story-vhs.webp"}, {"t": "Not Without My Daughter", "f": "VHS", "y": 1991, "img": "/images/not-without-my-daughter-vhs.webp"}, {"t": "Patch Adams", "f": "VHS", "y": 1998, "img": "/images/patch-adams-vhs.webp"}, {"t": "Philadelphia", "f": "VHS", "y": 1993, "img": "/images/philadelphia-vhs.webp"}, {"t": "The Princess Bride", "f": "VHS", "y": 1987, "img": "/images/placeholders/the-princess-bride-vhs.webp"}, {"t": "The Replacements", "f": "VHS", "y": 2000, "img": "/images/the-replacements-vhs.webp"}, {"t": "Robin Hood", "f": "VHS", "y": 1973, "img": "/images/placeholders/robin-hood-vhs.webp"}, {"t": "Robin Hood: Prince of Thieves", "f": "VHS", "y": 1991, "img": "/images/robin-hood-prince-of-thieves-vhs.webp"}, {"t": "RoboCop", "f": "VHS", "y": 1987, "img": "/images/robocop-vhs.webp"}, {"t": "The Rock", "f": "VHS", "y": 1996, "img": "/images/the-rock-vhs.webp"}, {"t": "The Rudolph, Frosty & Friends Sing Along", "f": "VHS", "y": null, "img": "/images/the-rudolph-frosty-friends-sing-along-vhs.webp"}, {"t": "Rush Hour", "f": "VHS", "y": 1998, "img": "/images/rush-hour-vhs.webp"}, {"t": "The Santa Clause", "f": "VHS", "y": 1994, "img": "/images/the-santa-clause-vhs.webp"}, {"t": "Sister Act", "f": "VHS", "y": 1992, "img": "/images/sister-act-vhs.webp"}, {"t": "Son in Law", "f": "VHS", "y": 1993, "img": "/images/son-in-law-vhs.webp"}, {"t": "Space Jam", "f": "VHS", "y": 1996, "img": "/images/placeholders/space-jam-vhs.webp"}, {"t": "Speed", "f": "VHS", "y": 1994, "img": "/images/speed-vhs.webp"}, {"t": "Spider-Man: The Ultimate Villain Showdown", "f": "VHS", "y": 2002, "img": "/images/spider-man-the-ultimate-villain-showdown-vhs.webp"}, {"t": "Star Trek III: The Search for Spock", "f": "VHS", "y": 1984, "img": "/images/star-trek-iii-the-search-for-spock-vhs.webp"}, {"t": "Star Trek VI: The Undiscovered Country", "f": "VHS", "y": 1991, "img": "/images/star-trek-vi-the-undiscovered-country-vhs.webp"}, {"t": "Star Trek: Generations", "f": "VHS", "y": 1994, "img": "/images/placeholders/star-trek-generations-vhs.webp"}, {"t": "Starship Troopers", "f": "VHS", "y": 1997, "img": "/images/starship-troopers-vhs.webp"}, {"t": "Super Duper Sports Bloopers", "f": "VHS", "y": null, "img": "/images/super-duper-sports-bloopers-vhs.webp"}, {"t": "Superman: The Cartoons", "f": "VHS", "y": null, "img": "/images/superman-the-cartoons-vhs.webp"}, {"t": "Superman Vol. I", "f": "VHS", "y": null, "img": "/images/placeholders/superman-vol-i-vhs.webp"}, {"t": "Sports Illustrated: 1995 San Francisco 49ers Video Yearbook", "f": "VHS", "y": null, "img": "/images/sports-illustrated-1995-san-francisco-49ers-video-yearbook-vhs.webp"}, {"t": "The Terminator", "f": "VHS", "y": 1984, "img": "/images/the-terminator-vhs.webp"}, {"t": "Terminator 2: Judgment Day", "f": "VHS", "y": 1991, "img": "/images/terminator-2-judgment-day-vhs.webp"}, {"t": "Three Amigos!", "f": "VHS", "y": 1986, "img": "/images/three-amigos-vhs.webp"}, {"t": "Titanic", "f": "VHS", "y": 1997, "img": "/images/titanic-vhs.webp"}, {"t": "Tombstone", "f": "VHS", "y": 1993, "img": "/images/tombstone-vhs.webp"}, {"t": "007: Tomorrow Never Dies", "f": "VHS", "y": 1997, "img": "/images/007-tomorrow-never-dies-vhs.webp"}, {"t": "Total Recall", "f": "VHS", "y": 1990, "img": "/images/total-recall-vhs.webp"}, {"t": "Tremors", "f": "VHS", "y": 1990, "img": "/images/tremors-vhs.webp"}, {"t": "True Lies", "f": "VHS", "y": 1994, "img": "/images/true-lies-vhs.webp"}, {"t": "Unforgiven", "f": "VHS", "y": 1992, "img": "/images/unforgiven-vhs.webp"}, {"t": "Wayne's World", "f": "VHS", "y": 1992, "img": "/images/wayne-s-world-vhs.webp"}, {"t": "What About Bob?", "f": "VHS", "y": 1991, "img": "/images/what-about-bob-vhs.webp"}, {"t": "White Christmas", "f": "VHS", "y": 1954, "img": "/images/white-christmas-vhs.webp"}, {"t": "Who Framed Roger Rabbit", "f": "VHS", "y": 1988, "img": "/images/who-framed-roger-rabbit-vhs.webp"}, {"t": "The Wizard of Oz", "f": "VHS", "y": 1939, "img": "/images/the-wizard-of-oz-vhs.webp"}, {"t": "Woody Woodpecker and His Friends", "f": "VHS", "y": null, "img": "/images/woody-woodpecker-and-his-friends-vhs.webp"}, {"t": "007: The World Is Not Enough", "f": "VHS", "y": 1999, "img": "/images/007-the-world-is-not-enough-vhs.webp"}, {"t": "The X-Files", "f": "VHS", "y": null, "img": "/images/the-x-files-vhs.webp"}, {"t": "X-Men: Pryde of the X-Men", "f": "VHS", "y": null, "img": "/images/x-men-pryde-of-the-x-men-vhs.webp"}, {"t": "Jack Hanna's Favorites: The Greatest Hits Collection", "f": "VHS", "y": null, "img": "/images/jack-hanna-s-favorites-the-greatest-hits-collection-vhs.webp"}, {"t": "Star Wars Trilogy", "f": "VHS", "y": null, "img": "/images/star-wars-trilogy-vhs.webp"}, {"t": "Star Wars Trilogy Special Edition", "f": "VHS", "y": null, "img": "/images/star-wars-trilogy-special-edition-vhs.webp"}, {"t": "Terminator 2: Judgment Day", "f": "LaserDisc", "y": 1991, "img": "/images/terminator-2-judgment-day-laserdisc.webp"}, {"t": "Major League Baseball: Memorable Moments", "f": "VHS", "y": null, "img": "/images/major-league-baseball-memorable-moments-vhs.webp"}, {"t": "Bob Uecker's Wacky Moments in Sports", "f": "VHS", "y": null, "img": "/images/bob-uecker-s-wacky-moments-in-sports-vhs.webp"}, {"t": "Batman Beyond: Spellbound", "f": "VHS", "y": null, "img": "/images/batman-beyond-spellbound-vhs.webp"}, {"t": "San Diego Chargers: 2002 We Will Win", "f": "VHS", "y": null, "img": "/images/san-diego-chargers-2002-we-will-win-vhs.webp"}, {"t": "I Shook Up the World: Clay vs Liston 1964", "f": "VHS", "y": null, "img": "/images/i-shook-up-the-world-clay-vs-liston-1964-vhs.webp"}, {"t": "Rumble in the Jungle: Ali vs Foreman 1974", "f": "VHS", "y": null, "img": "/images/rumble-in-the-jungle-ali-vs-foreman-1974-vhs.webp"}, {"t": "The Blues Brothers", "f": "VHS", "y": 1980, "img": "/images/the-blues-brothers-vhs.webp"}, {"t": "50 of the Greatest Cartoons", "f": "VHS", "y": null, "img": "/images/50-of-the-greatest-cartoons-vhs.webp"}, {"t": "Alvin and the Chipmunks Go to the Movies: Funny, We Shrunk the Adults", "f": "VHS", "y": null, "img": "/images/alvin-and-the-chipmunks-go-to-the-movies-funny-we-shrunk-the-adults-vhs.webp"}, {"t": "\"Crocodile\" Dundee II", "f": "VHS", "y": null, "img": "/images/crocodile-dundee-ii-vhs.webp"}, {"t": "ThunderCats: Return to Thundera", "f": "VHS", "y": null, "img": "/images/thundercats-return-to-thundera-vhs.webp"}, {"t": "ThunderCats: The Wolfrat", "f": "VHS", "y": null, "img": "/images/thundercats-the-wolfrat-vhs.webp"}, {"t": "The Beverly Hillbillies", "f": "VHS", "y": null, "img": "/images/the-beverly-hillbillies-vhs.webp"}, {"t": "Rudy", "f": "VHS", "y": null, "img": "/images/rudy-vhs.webp"}, {"t": "007: Thunderball", "f": "VHS", "y": null, "img": "/images/007-thunderball-vhs.webp"}, {"t": "Rocky: Commemorative 20th Anniversary Gift Set", "f": "VHS", "y": null, "img": "/images/rocky-commemorative-20th-anniversary-gift-set-vhs.webp"}, {"t": "Lethal Weapon 4", "f": "VHS", "y": null, "img": "/images/lethal-weapon-4-vhs.webp"}, {"t": "Lethal Weapon 3: Director's Cut", "f": "VHS", "y": null, "img": "/images/lethal-weapon-3-director-s-cut-vhs.webp"}, {"t": "Lethal Weapon 2: Director's Cut", "f": "VHS", "y": null, "img": "/images/lethal-weapon-2-director-s-cut-vhs.webp"}, {"t": "Lethal Weapon: Director's Cut", "f": "VHS", "y": null, "img": "/images/lethal-weapon-director-s-cut-vhs.webp"}, {"t": "Dogma", "f": "DVD", "y": 1999, "img": "/images/dogma-dvd.webp"}, {"t": "It's a Wonderful Life", "f": "DVD", "y": 1946, "img": "/images/it-s-a-wonderful-life-dvd.webp"}, {"t": "Miracle on 34th Street", "f": "DVD", "y": 1947, "img": "/images/miracle-on-34th-street-dvd.webp"}, {"t": "National Lampoon's Christmas Vacation", "f": "DVD", "y": 1989, "img": "/images/national-lampoon-s-christmas-vacation-dvd.webp"}, {"t": "White Christmas", "f": "DVD", "y": 1954, "img": "/images/white-christmas-dvd.webp"}, {"t": "My Sister's Keeper", "f": "DVD", "y": null, "img": "/images/my-sister-s-keeper-dvd.webp"}, {"t": "Mr. & Mrs. Smith", "f": "DVD", "y": null, "img": "/images/mr-mrs-smith-dvd.webp"}, {"t": "The Manchurian Candidate", "f": "DVD", "y": null, "img": "/images/the-manchurian-candidate-dvd.webp"}, {"t": "Unbreakable", "f": "DVD", "y": null, "img": "/images/unbreakable-dvd.webp"}, {"t": "The Adventures of Indiana Jones: The Complete DVD Movie Collection", "f": "DVD", "y": null, "img": "/images/the-adventures-of-indiana-jones-the-complete-dvd-movie-collection-dvd.webp"}, {"t": "Highlander: The Final Dimension", "f": "VHS", "y": 1994, "img": "/images/highlander-the-final-dimension-vhs.webp"}, {"t": "Hercules in the Underworld", "f": "VHS", "y": 1994, "img": "/images/hercules-in-the-underworld-vhs.webp"}, {"t": "Superman (3-G Productions)", "f": "VHS", "y": null, "img": "/images/superman-3-g-productions-vhs.webp"}, {"t": "National Treasure", "f": "DVD", "y": 2004, "img": "/images/national-treasure-dvd.webp"}, {"t": "Medicine Man", "f": "DVD", "y": 1992, "img": "/images/medicine-man-dvd.webp"}, {"t": "Major League", "f": "DVD", "y": 1989, "img": "/images/major-league-dvd.webp"}, {"t": "Mad Max Beyond Thunderdome", "f": "DVD", "y": 1985, "img": "/images/mad-max-beyond-thunderdome-dvd.webp"}, {"t": "Mad Max", "f": "DVD", "y": 1979, "img": "/images/mad-max-dvd.webp"}, {"t": "Lethal Weapon 3", "f": "DVD", "y": 1992, "img": "/images/lethal-weapon-3-dvd.webp"}, {"t": "Lethal Weapon 2", "f": "DVD", "y": 1989, "img": "/images/lethal-weapon-2-dvd.webp"}, {"t": "Jurassic Park", "f": "DVD", "y": 1993, "img": "/images/jurassic-park-dvd.webp"}, {"t": "We Own the Night", "f": "DVD", "y": 2007, "img": "/images/we-own-the-night-dvd.webp"}, {"t": "Eraser", "f": "DVD", "y": 1996, "img": "/images/eraser-dvd.webp"}, {"t": "Die Another Day", "f": "DVD", "y": 2002, "img": "/images/die-another-day-dvd.webp"}, {"t": "Deadpool", "f": "Blu-ray", "y": 2016, "img": "/images/deadpool-blu-ray.webp"}, {"t": "The Dark Knight", "f": "DVD", "y": 2008, "img": "/images/the-dark-knight-dvd.webp"}, {"t": "Cutthroat Island", "f": "DVD", "y": 1995, "img": "/images/cutthroat-island-dvd.webp"}, {"t": "Classic Cartoon Favorites: Superman / Popeye / Casper", "f": "DVD", "y": null, "img": "/images/classic-cartoon-favorites-superman-popeye-casper-dvd.webp"}, {"t": "Beverly Hills Cop Triple Feature", "f": "DVD", "y": null, "img": "/images/beverly-hills-cop-triple-feature-dvd.webp"}, {"t": "Batman: Gotham Knight", "f": "DVD", "y": 2008, "img": "/images/batman-gotham-knight-dvd.webp"}, {"t": "Batman & Mr. Freeze: SubZero / Batman: Mask of the Phantasm", "f": "DVD", "y": null, "img": "/images/batman-mr-freeze-subzero-batman-mask-of-the-phantasm-dvd.webp"}, {"t": "4 Film Favorites: Batman Collection", "f": "DVD", "y": null, "img": "/images/4-film-favorites-batman-collection-dvd.webp"}, {"t": "American Gangster", "f": "DVD", "y": 2007, "img": "/images/american-gangster-dvd.webp"}, {"t": "Airplane!", "f": "DVD", "y": 1980, "img": "/images/airplane-dvd.webp"}, {"t": "Triple Feature: 15 Minutes / Frequency / Thirteen Days", "f": "DVD", "y": null, "img": "/images/triple-feature-15-minutes-frequency-thirteen-days-dvd.webp"}, {"t": "The Naked Gun Movie Trilogy & Police Squad!: The Complete Series", "f": "DVD", "y": 2018, "img": "/images/the-naked-gun-movie-trilogy-police-squad-the-complete-series-dvd.webp"}, {"t": "The Naked Gun DVD Gift Set", "f": "DVD", "y": null, "img": "/images/the-naked-gun-dvd-gift-set-dvd.webp"}, {"t": "Police Academy: The Complete Collection", "f": "DVD", "y": null, "img": "/images/police-academy-the-complete-collection-dvd.webp"}, {"t": "The Prestige", "f": "DVD", "y": 2006, "img": "/images/the-prestige-dvd.webp"}, {"t": "Rambo", "f": "DVD", "y": 2008, "img": "/images/rambo-dvd.webp"}, {"t": "Resident Evil: Extinction", "f": "DVD", "y": 2007, "img": "/images/resident-evil-extinction-dvd.webp"}, {"t": "Team America: World Police", "f": "DVD", "y": 2004, "img": "/images/team-america-world-police-dvd.webp"}, {"t": "QuickFix: Total Cardio Kick", "f": "DVD", "y": null, "img": "/images/quickfix-total-cardio-kick-dvd.webp"}, {"t": "Ultimate Jordan", "f": "DVD", "y": null, "img": "/images/ultimate-jordan-dvd.webp"}, {"t": "National Lampoon's Van Wilder", "f": "DVD", "y": 2002, "img": "/images/national-lampoon-s-van-wilder-dvd.webp"}, {"t": "Home Alone 3-Film Collection", "f": "DVD", "y": null, "img": "/images/home-alone-3-film-collection-dvd.webp"}, {"t": "Detroit Rock City", "f": "DVD", "y": 1999, "img": "/images/detroit-rock-city-dvd.webp"}, {"t": "Live Free or Die Hard", "f": "DVD", "y": 2007, "img": "/images/live-free-or-die-hard-dvd.webp"}, {"t": "Jurassic Park Adventure Pack", "f": "DVD", "y": null, "img": "/images/jurassic-park-adventure-pack-dvd.webp"}, {"t": "Jim Henson's Fantasy Film Collection: The Dark Crystal / Labyrinth / MirrorMask", "f": "DVD", "y": null, "img": "/images/jim-henson-s-fantasy-film-collection-the-dark-crystal-labyrinth-mirrormask-dvd.webp"}, {"t": "Smokey and the Bandit: The 7-Movie Outlaw Collection", "f": "DVD", "y": null, "img": "/images/smokey-and-the-bandit-the-7-movie-outlaw-collection-dvd.webp"}, {"t": "Johnny Mnemonic", "f": "DVD", "y": 1995, "img": "/images/johnny-mnemonic-dvd.webp"}, {"t": "Double Feature: Air Force One / In the Line of Fire", "f": "DVD", "y": null, "img": "/images/double-feature-air-force-one-in-the-line-of-fire-dvd.webp"}, {"t": "Tom Hanks Comedy Favorites Collection: The Money Pit / The 'Burbs / Dragnet", "f": "DVD", "y": null, "img": "/images/tom-hanks-comedy-favorites-collection-the-money-pit-the-burbs-dragnet-dvd.webp"}, {"t": "Master and Commander: The Far Side of the World", "f": "DVD", "y": 2003, "img": "/images/master-and-commander-the-far-side-of-the-world-dvd.webp"}, {"t": "GoldenEye", "f": "DVD", "y": 1995, "img": "/images/goldeneye-dvd.webp"}, {"t": "The NBA's 100 Greatest Plays", "f": "DVD", "y": null, "img": "/images/the-nba-s-100-greatest-plays-dvd.webp"}, {"t": "A Beautiful Mind", "f": "DVD", "y": 2001, "img": "/images/a-beautiful-mind-dvd.webp"}, {"t": "The Patriot", "f": "DVD", "y": 2000, "img": "/images/the-patriot-dvd.webp"}, {"t": "Necessary Evil: Super-Villains of DC Comics", "f": "DVD", "y": 2013, "img": "/images/necessary-evil-super-villains-of-dc-comics-dvd.webp"}, {"t": "Gran Torino", "f": "DVD", "y": 2008, "img": "/images/gran-torino-dvd.webp"}, {"t": "4 Film Favorites: Batman Collection", "f": "Blu-ray", "y": null, "img": "/images/4-film-favorites-batman-collection-blu-ray.webp"}, {"t": "Batman Begins", "f": "Blu-ray", "y": 2005, "img": "/images/batman-begins-blu-ray.webp"}, {"t": "Batman vs. Teenage Mutant Ninja Turtles", "f": "Blu-ray", "y": 2019, "img": "/images/batman-vs-teenage-mutant-ninja-turtles-blu-ray.webp"}, {"t": "Blue Chips", "f": "Blu-ray", "y": 1994, "img": "/images/blue-chips-blu-ray.webp"}, {"t": "Casino Royale", "f": "Blu-ray", "y": 2006, "img": "/images/casino-royale-blu-ray.webp"}, {"t": "The Dark Knight", "f": "Blu-ray", "y": 2008, "img": "/images/the-dark-knight-blu-ray.webp"}, {"t": "The Dark Knight Rises", "f": "Blu-ray", "y": 2012, "img": "/images/the-dark-knight-rises-blu-ray.webp"}, {"t": "Deadpool & Wolverine", "f": "Blu-ray", "y": 2024, "img": "/images/deadpool-wolverine-blu-ray.webp"}, {"t": "The Dream Team", "f": "Blu-ray", "y": 1989, "img": "/images/the-dream-team-blu-ray.webp"}, {"t": "The Expendables 2", "f": "Blu-ray", "y": 2012, "img": "/images/the-expendables-2-blu-ray.webp"}, {"t": "Groundhog Day", "f": "4K Ultra HD", "y": 1993, "img": "/images/groundhog-day-4k-ultra-hd.webp"}, {"t": "Judge Dredd", "f": "Blu-ray", "y": 1995, "img": "/images/judge-dredd-blu-ray.webp"}, {"t": "Quantum of Solace", "f": "Blu-ray", "y": 2008, "img": "/images/quantum-of-solace-blu-ray.webp"}, {"t": "Planes, Trains and Automobiles", "f": "4K Ultra HD", "y": 1987, "img": "/images/planes-trains-and-automobiles-4k-ultra-hd.webp"}, {"t": "Stop! Or My Mom Will Shoot", "f": "Blu-ray", "y": 1992, "img": "/images/stop-or-my-mom-will-shoot-blu-ray.webp"}, {"t": "Street Fighter", "f": "Blu-ray", "y": 1994, "img": "/images/street-fighter-blu-ray.webp"}, {"t": "Teenage Mutant Ninja Turtles: 25th Anniversary Collection", "f": "Blu-ray", "y": null, "img": "/images/teenage-mutant-ninja-turtles-25th-anniversary-collection-blu-ray.webp"}, {"t": "X-Men: First Class", "f": "Blu-ray", "y": 2011, "img": "/images/x-men-first-class-blu-ray.webp"}, {"t": "Dazed and Confused", "f": "Blu-ray", "y": 1993, "img": "/images/dazed-and-confused-blu-ray.webp"}, {"t": "Now You See Me 1 & 2", "f": "Blu-ray", "y": null, "img": "/images/now-you-see-me-1-2-blu-ray.webp"}, {"t": "Scooby-Doo", "f": "Blu-ray", "y": 2002, "img": "/images/scooby-doo-blu-ray.webp"}, {"t": "Castle Cartoons: Superman", "f": "VHS", "y": 1987, "img": "/images/castle-cartoons-superman-vhs.webp"}, {"t": "World Series Champions 2014: San Francisco Giants", "f": "DVD", "y": 2014, "img": "/images/world-series-champions-2014-san-francisco-giants-dvd.webp", "s": true}, {"t": "It's a Wonderful Life", "f": "4K Ultra HD", "y": 1946, "img": "/images/it-s-a-wonderful-life-4k-ultra-hd.webp"}, {"t": "White Christmas", "f": "4K Ultra HD", "y": 1954, "img": "/images/white-christmas-4k-ultra-hd.webp"}, {"t": "Batman: Knightfall - Part 1", "f": "DVD", "y": 2026, "img": "/images/batman-knightfall-part-1-dvd.webp", "s": true}, {"t": "Friday the 13th 8-Movie Collection", "f": "Blu-ray", "y": null, "img": "/images/friday-the-13th-8-movie-collection-blu-ray.webp", "s": true}, {"t": "Rocky Heavyweight Collection", "f": "Blu-ray", "y": null, "img": "/images/rocky-heavyweight-collection-blu-ray.webp", "s": true}, {"t": "National Lampoon's Christmas Vacation", "f": "4K Ultra HD", "y": 1989, "img": "/images/national-lampoon-s-christmas-vacation-4k-ultra-hd.webp", "s": true}, {"t": "The Matrix", "f": "4K Ultra HD", "y": 1999, "img": "/images/the-matrix-4k-ultra-hd.webp", "s": true}, {"t": "The Super Mario Galaxy Movie", "f": "4K Ultra HD", "y": 2026, "img": "/images/the-super-mario-galaxy-movie-4k-ultra-hd.webp", "s": true}, {"t": "Terminator 2: Judgment Day", "f": "4K Ultra HD", "y": 1991, "img": "/images/terminator-2-judgment-day-4k-ultra-hd.webp", "s": true}, {"t": "Batman: The Movie", "f": "DVD", "y": 1966, "img": "/images/batman-the-movie-dvd.webp"}, {"t": "The Daniel Craig 5-Film Collection", "f": "4K Ultra HD", "y": null, "img": "/images/the-daniel-craig-5-film-collection-4k-ultra-hd.webp", "s": true}, {"t": "Planes, Trains and Automobiles [Steelbook]", "f": "4K Ultra HD", "y": 1987, "img": "/images/planes-trains-and-automobiles-steelbook-4k-ultra-hd.webp", "s": true}, {"t": "The Bourne Complete Collection", "f": "Blu-ray", "y": null, "img": "/images/the-bourne-complete-collection-blu-ray.webp", "s": true}, {"t": "We Were Soldiers", "f": "4K Ultra HD", "y": 2002, "img": "/images/we-were-soldiers-4k-ultra-hd.webp"}]};
 </script>
-<script src="/js/media-shelf.js?v=263"></script>
+<script src="/js/media-shelf.js?v=267"></script>
 <script>
 if ("serviceWorker" in navigator)
-  addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
-</script>
-<script>
-(function(){
-  var b = document.createElement("button");
-  b.id = "totop";
-  b.type = "button";
-  b.setAttribute("aria-label", "Back to top");
-  b.innerHTML = "&#9650;";
-  b.addEventListener("click", function(){
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  });
-  document.body.appendChild(b);
-  function check(){ b.classList.toggle("on", window.scrollY > 600); }
-  addEventListener("scroll", check, { passive: true });
-  check();
-})();
+  addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
 </script>
 <script src="/growth.js"></script>
 </body>

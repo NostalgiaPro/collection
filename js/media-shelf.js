@@ -1,20 +1,20 @@
-/* Shared movie / TV / music magazine shelf. */
+/* Criterion-style physical media shelf with format, decade, and poster dossier. */
 (function () {
   "use strict";
   var grid = document.getElementById("mediaGrid");
   if (!grid || !window.NP_MEDIA) return;
   var items = window.NP_MEDIA.items || [];
   var kind = window.NP_MEDIA.kind || "films";
-  var wikiKind = window.NP_MEDIA.wiki || "film";
   var qEl = document.getElementById("q");
   var formatEl = document.getElementById("formatFilter");
+  var decadeEl = document.getElementById("decadeFilter");
   var sortEl = document.getElementById("sortMedia");
-  var azRoot = document.getElementById("azChips");
   var empty = document.getElementById("empty");
   var countEl = document.getElementById("shownCount");
   var format = "all";
-  var letter = "all";
+  var decade = "all";
   var query = "";
+  var active = null;
 
   function fold(s) {
     return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -24,18 +24,15 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
     });
   }
-  function wiki(t) {
-    return "https://en.wikipedia.org/w/index.php?search=" + encodeURIComponent(t + " " + wikiKind);
-  }
-  function letterOf(t) {
-    var ch = fold(t).replace(/^[^a-z0-9]+/, "").charAt(0).toUpperCase();
-    return /[A-Z]/.test(ch) ? ch : "#";
+  function decadeOf(y) {
+    if (!y) return "unknown";
+    return String(Math.floor(y / 10) * 10);
   }
 
-  function draw() {
+  function filtered() {
     var rows = items.filter(function (x) {
       if (format !== "all" && x.f !== format) return false;
-      if (letter !== "all" && letterOf(x.t) !== letter) return false;
+      if (decade !== "all" && decadeOf(x.y) !== decade) return false;
       if (query && fold(x.t).indexOf(query) === -1) return false;
       return true;
     });
@@ -46,41 +43,70 @@
       if (sort === "format") return a.f.localeCompare(b.f) || a.t.localeCompare(b.t);
       return a.t.localeCompare(b.t);
     });
-    grid.innerHTML = rows.map(function (x) {
-      var standin = !!(x.img && x.img.indexOf("/placeholders/") !== -1);
+    return rows;
+  }
+
+  function draw() {
+    var rows = filtered();
+    grid.innerHTML = rows.map(function (x, i) {
       var shot = x.img
-        ? '<img class="shot" src="' + x.img + '" alt="' + esc(x.t) + '" width="240" height="360" loading="lazy" decoding="async"' +
-          (x.back ? ' data-back="' + esc(x.back) + '"' : "") + ">"
+        ? '<img src="' + esc(x.img) + '" alt="' + esc(x.t) + '" width="240" height="360" loading="lazy" decoding="async">'
         : '<div class="np-ph">' + esc(x.f) + "</div>";
-      return '<article class="np-card media' + (kind === "albums" ? " music" : "") + (standin ? " is-standin" : "") + '">' +
+      return '<button type="button" class="pr-poster" data-i="' + i + '" data-title="' + esc(x.t) + '">' +
         shot +
-        (standin ? '<span class="np-standin-badge">Stand-in</span>' : "") +
-        '<div class="np-card-body">' +
-          '<div class="np-meta"><span class="np-plat">' + esc(x.f) + "</span>" +
-          (x.s ? '<span class="np-badge">Sealed</span>' : "") +
-          (x.y ? '<span class="np-badge">' + x.y + "</span>" : "") +
-          "</div>" +
-          '<h2 class="np-title"><a href="' + wiki(x.t) + '" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">' + esc(x.t) + "</a></h2>" +
-        "</div></article>";
+        '<span class="pr-format">' + esc(x.f) + "</span>" +
+        "<h2>" + esc(x.t) + "</h2>" +
+        (x.y ? "<span>" + x.y + "</span>" : "") +
+        "</button>";
     }).join("");
+    grid._rows = rows;
     if (empty) empty.hidden = rows.length > 0;
     if (countEl) countEl.textContent = rows.length + " of " + items.length + " " + kind;
   }
 
+  function openDossier(item) {
+    var modal = document.getElementById("filmModal");
+    if (!modal || !item) return;
+    active = item;
+    document.getElementById("filmTitle").textContent = item.t;
+    document.getElementById("filmPhoto").src = item.img || "";
+    document.getElementById("filmPhoto").alt = item.t;
+    document.getElementById("filmMeta").innerHTML =
+      '<span class="pr-format">' + esc(item.f) + "</span>" +
+      (item.y ? '<span class="np-badge">' + item.y + "</span>" : "") +
+      (item.s ? '<span class="np-badge">Sealed</span>' : "");
+    modal.classList.add("on");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+  function closeDossier() {
+    var modal = document.getElementById("filmModal");
+    if (!modal) return;
+    modal.classList.remove("on");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    active = null;
+  }
+
+  function paintFeature() {
+    var feature = document.getElementById("filmFeature");
+    if (!feature) return;
+    var pick = items.filter(function (x) { return x.t === "The Matrix" && x.img && x.img.indexOf("placeholders") === -1; })[0] ||
+      items.filter(function (x) { return x.f === "4K Ultra HD" && x.img && x.img.indexOf("placeholders") === -1; })[0] ||
+      items[0];
+    if (!pick) return;
+    feature.innerHTML = '<img src="' + esc(pick.img) + '" alt="' + esc(pick.t) + '" width="280" height="420" decoding="async">' +
+      "<div><p class=\"pr-kicker\">Featured from the cinema shelf</p><h2 class=\"pr-display\" style=\"font-size:clamp(2rem,4vw,3.2rem)\">" + esc(pick.t) + "</h2>" +
+      "<p class=\"pr-lead\">" + esc(pick.f) + (pick.y ? " · " + pick.y : "") + ". Photographed from the physical collection.</p>" +
+      '<p style="margin-top:16px"><button type="button" class="pr-btn" id="filmFeatureOpen">Open dossier</button></p></div>';
+    var btn = document.getElementById("filmFeatureOpen");
+    if (btn) btn.addEventListener("click", function () { openDossier(pick); });
+  }
+
   if (qEl) qEl.addEventListener("input", function () { query = fold(qEl.value.trim()); draw(); });
   if (formatEl) formatEl.addEventListener("change", function () { format = formatEl.value; draw(); });
+  if (decadeEl) decadeEl.addEventListener("change", function () { decade = decadeEl.value; draw(); });
   if (sortEl) sortEl.addEventListener("change", draw);
-  if (azRoot) {
-    azRoot.addEventListener("click", function (e) {
-      var b = e.target.closest("button");
-      if (!b) return;
-      letter = b.getAttribute("data-az");
-      azRoot.querySelectorAll("button").forEach(function (c) {
-        c.setAttribute("aria-pressed", c === b ? "true" : "false");
-      });
-      draw();
-    });
-  }
 
   var params = new URLSearchParams(location.search);
   if (params.get("q") && qEl) {
@@ -88,40 +114,22 @@
     query = fold(qEl.value.trim());
   }
 
-  var lb = document.getElementById("lightbox");
-  if (lb) {
-    var sides = lb.querySelector(".sides");
-    var lbFront = "", lbBack = "";
-    function showSide(side) {
-      var img = lb.querySelector("img");
-      var back = side === "back" && lbBack;
-      img.src = back ? lbBack : lbFront;
-      if (sides) {
-        sides.querySelectorAll("button").forEach(function (b) {
-          b.setAttribute("aria-pressed", String((b.dataset.side === "back") === !!back));
-        });
-      }
-    }
-    function openShot(shot) {
-      lbFront = shot.src;
-      lbBack = shot.dataset.back || "";
-      if (sides) sides.hidden = !lbBack;
-      showSide("front");
-      lb.classList.add("on");
-    }
-    document.addEventListener("click", function (e) {
-      var sideBtn = e.target.closest(".sides button");
-      if (sideBtn) { showSide(sideBtn.dataset.side); return; }
-      var shot = e.target.closest(".shot");
-      if (shot) { openShot(shot); return; }
-      if (e.target.closest(".np-lightbox")) lb.classList.remove("on");
-    });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") lb.classList.remove("on");
-    });
-  }
+  grid.addEventListener("click", function (e) {
+    var btn = e.target.closest(".pr-poster");
+    if (!btn) return;
+    var rows = grid._rows || [];
+    openDossier(rows[+btn.getAttribute("data-i")]);
+  });
+  var modal = document.getElementById("filmModal");
+  if (modal) modal.addEventListener("click", function (e) { if (e.target === modal) closeDossier(); });
+  var closeBtn = document.getElementById("filmClose");
+  if (closeBtn) closeBtn.addEventListener("click", closeDossier);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeDossier();
+  });
 
   var totalEl = document.getElementById("mediaTotal");
   if (totalEl) totalEl.textContent = items.length;
+  paintFeature();
   draw();
 })();

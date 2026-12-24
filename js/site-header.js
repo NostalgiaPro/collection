@@ -67,6 +67,13 @@
       link.href = href("css/flagship.css?v=260");
       document.head.appendChild(link);
     }
+    if (!document.getElementById("npPremierCSS") && !document.querySelector('link[href*="css/premier.css"]')) {
+      var premier = document.createElement("link");
+      premier.id = "npPremierCSS";
+      premier.rel = "stylesheet";
+      premier.href = href("css/premier.css?v=267");
+      document.head.appendChild(premier);
+    }
     if (!document.getElementById("npShelfCSS") && !document.querySelector('link[href*="css/shelf.css"]')) {
       var shelf = document.createElement("link");
       shelf.id = "npShelfCSS";
@@ -124,27 +131,25 @@
             '<img src="' + href("images/np-script.webp") + '" width="400" height="166" alt="The Nostalgia Pro" decoding="async" fetchpriority="high">' +
           "</a>" +
           '<nav class="np-nav" aria-label="Primary">' +
-            drop("Games", [
-              ["Full Shelf", "index.html#results"],
-              ["Collection Browser", "games.html"],
-              ["Consoles", "consoles.html"],
+            '<a href="' + href("games.html") + '">Games</a>' +
+            '<a href="' + href("consoles.html") + '">Consoles</a>' +
+            '<a href="' + href("reviews.html") + '">Reviews</a>' +
+            '<a href="' + href("movies.html") + '">Movies</a>' +
+            '<a href="' + href("arcade.html") + '">Arcade</a>' +
+            '<a href="' + href("about.html") + '">About</a>' +
+            drop("More", [
               ["Best Games", "best/index.html"],
               ["Timeline", "timeline.html"],
               ["Rankings", "rankings.html"],
               ["Console Wars", "wars.html"],
               ["Compare Games", "compare.html"],
               ["Shelf Trivia", "trivia.html"],
-              ["Stats", "stats.html"]
-            ]) +
-            '<a href="' + href("arcade.html") + '">Arcade</a>' +
-            '<a href="' + href("reviews.html") + '">Reviews</a>' +
-            drop("Media", [
-              ["Movies", "movies.html"],
+              ["Stats", "stats.html"],
               ["TV", "tv.html"],
               ["Music", "music.html"],
-              ["Comics", "comics.html"]
+              ["Comics", "comics.html"],
+              ["Store", STORE]
             ]) +
-            '<a href="' + STORE + '" target="_blank" rel="noopener">Store</a>' +
           "</nav>" +
           '<div class="np-actions">' +
             '<div class="np-search-desk">' +
@@ -172,9 +177,9 @@
         "</div>" +
         '<div class="np-drawer" id="npDrawer">' +
           "<h2>Games</h2>" +
-          link("Full Shelf", "index.html#results") +
-          link("Collection Browser", "games.html") +
+          link("Collection Vault", "games.html") +
           link("Consoles", "consoles.html") +
+          link("About", "about.html") +
           link("Best Games", "best/index.html") +
           link("Timeline", "timeline.html") +
           link("Rankings", "rankings.html") +

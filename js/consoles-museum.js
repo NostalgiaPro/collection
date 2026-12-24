@@ -1,96 +1,83 @@
-/* Owned hardware museum. Counts come from data/shelf-games.json. */
+/* Interactive Hardware Museum and Official Tier List.
+   Counts come from data/shelf-games.json. Photos are RC's real shots. */
 (function () {
   "use strict";
+  var P = window.NPPremier;
   var FALLBACK_GAMES = 870;
-  var COLORS = {
-    "NES": "#d3d0c8", "Famicom": "#d1553f", "SNES": "#8f6fd6", "Nintendo 64": "#3fa65b",
-    "GameCube": "#6f68c9", "Game Boy Color": "#3fb8b0", "Nintendo DS": "#5aa2e0",
-    "Nintendo 3DS": "#e0466f", "Wii": "#7fd4f5", "Nintendo Switch": "#f0413f",
-    "Nintendo Switch 2": "#ff3c5f", "PlayStation 1": "#a9b0c4", "PlayStation 2": "#3b6fd4",
-    "PlayStation 3": "#c9a94a", "PlayStation 4": "#2b8ce0", "Xbox": "#8ec63f",
-    "Xbox 360": "#5fbf3a", "Xbox One": "#3aa832", "Xbox Series X/S": "#2ed15a",
-    "Sega Genesis": "#e04a3c", "Sega Dreamcast": "#f2793f", "Sega Saturn": "#4a63c9",
-    "Atari 7800+": "#e07a35", "PC": "#9aa3b5"
-  };
-  /* Owned hardware only. Game Boy, PSP, Master System, Intellivision,
-     Game & Watch and Arcade1Up stay off this list.
-     Photos are RC's real /images/*-console.webp shots. Stock thumbs stay unused. */
-  var OWNED = [
-    { name: "Nintendo Entertainment System", shelf: "NES", photo: "/images/nintendo-entertainment-system-console.webp", gen: "8-bit", year: 1985, slug: "nes", best: "/best/nes-games.html", tier: "A" },
-    { name: "Famicom", shelf: "Famicom", photo: "/images/famicom-console.webp", gen: "8-bit", year: 1983, slug: "famicom", tier: "A" },
-    { name: "Super Nintendo", shelf: "SNES", photo: "/images/super-nintendo-console.webp", gen: "16-bit", year: 1991, slug: "snes", best: "/best/snes-games.html", tier: "S" },
-    { name: "Nintendo 64", shelf: "Nintendo 64", photo: "/images/nintendo-64-console.webp", gen: "32-64", year: 1996, slug: "nintendo-64", best: "/best/n64-games.html", tier: "B" },
-    { name: "Nintendo GameCube", shelf: "GameCube", photo: "/images/nintendo-gamecube-console.webp", gen: "6th", year: 2001, slug: "gamecube", best: "/best/gamecube-games.html", tier: "B" },
-    { name: "Game Boy Color", shelf: "Game Boy Color", photo: "/images/legend-of-zelda-oracle-of-seasons-game-boy-color.webp", gen: "handheld", year: 1998, slug: "game-boy-color", tier: "A" },
-    { name: "Nintendo DS", shelf: "Nintendo DS", photo: "/images/nintendo-ds-console.webp", gen: "handheld", year: 2004, slug: "nintendo-ds", tier: "B" },
-    { name: "Nintendo 3DS", shelf: "Nintendo 3DS", photo: "/images/legend-of-zelda-a-link-between-worlds-nintendo-3ds.webp", gen: "handheld", year: 2011, slug: "nintendo-3ds", tier: "A" },
-    { name: "Nintendo Wii", shelf: "Wii", photo: "/images/nintendo-wii-console.webp", gen: "7th", year: 2006, slug: "wii", tier: "B" },
-    { name: "Nintendo Switch", shelf: "Nintendo Switch", photo: "/images/legend-of-zelda-breath-of-the-wild-nintendo-switch.webp", gen: "modern", year: 2017, slug: "nintendo-switch", tier: "A" },
-    { name: "Nintendo Switch 2", shelf: "Nintendo Switch 2", photo: "/images/legend-of-zelda-ocarina-of-time-nintendo-switch-2.webp", gen: "modern", year: 2025, slug: "nintendo-switch-2", tier: "A" },
-    { name: "Sony PlayStation", shelf: "PlayStation 1", photo: "/images/sony-playstation-console.webp", gen: "32-64", year: 1995, slug: "playstation-1", best: "/best/ps1-games.html", tier: "A" },
-    { name: "PlayStation 2", shelf: "PlayStation 2", photo: "/images/playstation-2-console.webp", gen: "6th", year: 2000, slug: "playstation-2", tier: "S" },
-    { name: "PlayStation 3", shelf: "PlayStation 3", photo: "/images/playstation-3-console.webp", gen: "7th", year: 2006, slug: "playstation-3", tier: "A" },
-    { name: "PlayStation 4", shelf: "PlayStation 4", photo: "/images/playstation-4-console.webp", gen: "modern", year: 2013, slug: "playstation-4", tier: "C" },
-    { name: "Xbox", shelf: "Xbox", photo: "/images/xbox-console.webp", gen: "6th", year: 2001, slug: "xbox", best: "/best/original-xbox-games.html", tier: "A" },
-    { name: "Xbox 360", shelf: "Xbox 360", photo: "/images/xbox-360-console.webp", gen: "7th", year: 2005, slug: "xbox-360", best: "/best/xbox-360-games.html", tier: "S" },
-    { name: "Xbox One", shelf: "Xbox One", photo: "/images/xbox-one-x-console.webp", gen: "modern", year: 2013, slug: "xbox-one", note: "Xbox One X hardware", tier: "A", tierLabel: "A · One X" },
-    { name: "Xbox Series X|S", shelf: "Xbox Series X/S", photo: "/images/xbox-series-x-console.webp", gen: "modern", year: 2020, slug: "xbox-series-x-s", note: "Series X and Series S hardware", tier: "A", tierLabel: "X: A · S: B" },
-    { name: "Sega Genesis", shelf: "Sega Genesis", photo: "/images/sega-genesis-console.webp", gen: "16-bit", year: 1989, slug: "sega-genesis", best: "/best/sega-genesis-games.html", tier: "A" },
-    { name: "Sega Dreamcast", shelf: "Sega Dreamcast", photo: "/images/sega-dreamcast-console.webp", gen: "6th", year: 1999, slug: "sega-dreamcast", tier: "S" },
-    { name: "Sega Saturn", shelf: "Sega Saturn", photo: "/images/sega-saturn-console.webp", gen: "32-64", year: 1995, slug: "sega-saturn", tier: "B" },
-    { name: "Atari 7800+", shelf: "Atari 7800+", photo: "/images/atari-7800-console.webp", gen: "8-bit", year: 2024, slug: "atari-7800-", tier: "C" },
-    { name: "PC", shelf: "PC", photo: "/images/battlefield-2-pc.webp", gen: "modern", year: 0, slug: "pc" }
-  ];
-  var TIER_RANK = { S: 0, A: 1, B: 2, C: 3 };
+  var OWNED = (P && P.CONSOLES) || [];
   var TINT = { cib: "#3fbf6a", part: "#c9c34a", loose: "#6b7185" };
   var GEN_LABEL = { "8-bit": "8-Bit", "16-bit": "16-Bit", "32-64": "32/64-Bit", "6th": "6th Gen", "7th": "7th Gen", modern: "Modern", handheld: "Handhelds" };
 
-  var grid = document.getElementById("grid");
+  var gallery = document.getElementById("museumGallery");
+  var tiers = document.getElementById("tierGallery");
   var empty = document.getElementById("empty");
   var countEl = document.getElementById("shownCount");
   var cards = [];
-  var gen = "all";
-  var sort = "az";
-  var view = "grid";
+  var reviews = [];
+  var mode = "museum";
   var query = "";
   var active = null;
   var lastFocus = null;
   var modal = document.getElementById("itemModal");
 
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
   function condCls(c) {
-    c = String(c || "unknown").toLowerCase();
-    if (c === "cib" || c === "cib+" || c === "sealed") return "cib";
-    if (c.indexOf("missing") === 0 || c === "partial" || c === "manual only") return "part";
-    return "loose";
+    return P && P.condCls ? P.condCls(c) : "loose";
   }
 
   function apply() {
-    var rows = cards.slice();
-    if (sort === "games") rows.sort(function (a, b) { return b.n - a.n || a.name.localeCompare(b.name); });
-    if (sort === "tier") rows.sort(function (a, b) {
-      var ta = a.tier ? TIER_RANK[a.tier] : 9;
-      var tb = b.tier ? TIER_RANK[b.tier] : 9;
-      return ta - tb || b.n - a.n;
-    });
-    if (sort === "year") rows.sort(function (a, b) { return (a.year || 9999) - (b.year || 9999) || a.name.localeCompare(b.name); });
-    if (sort === "az" || sort === "system") rows.sort(function (a, b) { return a.name.localeCompare(b.name); });
-    grid.classList.toggle("is-list", view === "list");
-    var shown = 0;
     var q = query.toLowerCase();
-    rows.forEach(function (card) {
-      var on = gen === "all" || card.gen === gen;
-      if (on && q) on = (card.name + " " + card.shelf).toLowerCase().indexOf(q) > -1;
-      card.el.hidden = !on;
+    var shown = 0;
+    cards.forEach(function (card) {
+      var on = !q || (card.name + " " + card.shelf + " " + card.maker).toLowerCase().indexOf(q) > -1;
+      if (card.el) card.el.hidden = !on;
       if (on) shown++;
-      grid.appendChild(card.el);
     });
+    if (gallery) gallery.hidden = mode !== "museum";
+    if (tiers) tiers.hidden = mode !== "tiers";
     if (empty) empty.hidden = shown > 0;
     if (countEl) countEl.textContent = shown + " console" + (shown === 1 ? "" : "s");
   }
 
+  function plateHTML(card) {
+    var n = card.n;
+    var seg = n ? ["cib", "part", "loose"].map(function (k) {
+      var c = card[k] || 0;
+      return c ? '<i style="width:' + (c / n * 100) + "%;background:" + TINT[k] + '"></i>' : "";
+    }).join("") : "";
+    var tier = card.tier ? '<span class="pr-tier ' + card.tier.toLowerCase() + '">' + card.tier + "</span>" : "";
+    return '<button type="button" class="pr-plate np-inspect" data-slug="' + esc(card.slug) + '">' +
+      '<img src="' + esc(card.photo) + '" alt="' + esc(card.name) + ', photographed hardware" width="480" height="640" loading="lazy" decoding="async">' +
+      '<div class="pr-plate-copy"><div class="pr-hw-meta">' + tier + "<span>" + esc(card.maker) + "</span><span>" + esc(GEN_LABEL[card.gen] || card.gen) + "</span></div>" +
+      "<h2>" + esc(card.name) + "</h2>" +
+      (card.note ? "<p>" + esc(card.note) + "</p>" : "") +
+      '<div class="pr-bar">' + seg + "</div>" +
+      '<div class="pr-plate-nums"><span>' + n + " games</span><span>" + card.cib + " complete</span><span>" + Math.round(n ? card.cib / n * 100 : 0) + "% CIB</span></div>" +
+      "</div></button>";
+  }
+
+  function paintTiers() {
+    if (!tiers || !P) return;
+    tiers.innerHTML = ["S", "A", "B", "C"].map(function (tier) {
+      var photos = (P.TIER_LIST[tier] || []).map(function (name) {
+        var hw = P.consoleByShort(name);
+        if (!hw) return "";
+        return '<a href="#item=' + encodeURIComponent(hw.slug) + '" class="np-inspect" data-slug="' + esc(hw.slug) + '">' +
+          '<img src="' + esc(hw.photo) + '" alt="' + esc(hw.name || name) + '" width="92" height="92" loading="lazy" decoding="async">' +
+          "<span>" + esc(name) + "</span></a>";
+      }).join("");
+      return '<div class="pr-tier-row"><h3>' + tier + '</h3><div class="pr-tier-photos">' + photos + "</div></div>";
+    }).join("");
+  }
+
   function render(data) {
     var byShelf = {};
-    data.systems.forEach(function (s) { byShelf[s.n] = { name: s.n, color: s.c, games: [] }; });
+    data.systems.forEach(function (s) { byShelf[s.n] = { games: [] }; });
     data.games.forEach(function (g) {
       var sys = data.systems[g.s];
       if (!sys) return;
@@ -102,94 +89,55 @@
       });
     });
     cards = OWNED.map(function (hw) {
-      var s = byShelf[hw.shelf] || { games: [], color: COLORS[hw.shelf] || "#7b8294" };
+      var s = byShelf[hw.shelf] || { games: [] };
       var n = s.games.length;
-      var cib = s.games.filter(function (g) { return g.cls === "cib"; }).length;
-      var loose = s.games.filter(function (g) { return g.cls === "loose"; }).length;
-      var color = s.color || COLORS[hw.shelf] || "#7b8294";
-      var href = "/console/" + hw.slug + ".html";
-      var seg = n ? ["cib", "part", "loose"].map(function (k) {
-        var c = s.games.filter(function (g) { return g.cls === k; }).length;
-        return c ? '<i style="width:' + (c / n * 100) + '%;background:' + TINT[k] + '"></i>' : "";
-      }).join("") : "";
-      var shot = hw.photo
-        ? '<img class="np-focus-' + hw.slug + '" src="' + hw.photo + '" alt="' + hw.name + '" width="753" height="1000" loading="lazy" decoding="async">'
-        : '<div class="np-hw-missing" aria-hidden="true">' + hw.name + "</div>";
-      var tier = hw.tier
-        ? '<span class="np-tier ' + hw.tier.toLowerCase() + '">' + (hw.tierLabel || ("Tier " + hw.tier)) + "</span>"
-        : "";
-      var best = hw.best ? '<a href="' + hw.best + '">Best list</a>' : "";
-      var el = document.createElement("article");
-      el.className = "np-card console np-focus-" + hw.slug;
-      el.style.setProperty("--c", color);
-      el.dataset.slug = hw.slug;
-      el.innerHTML =
-        '<button type="button" class="np-inspect" data-slug="' + hw.slug + '" aria-haspopup="dialog">' + shot + "</button>" +
-        '<div class="np-card-body">' +
-          '<div class="np-meta">' + tier + '<span class="np-plat">' + (GEN_LABEL[hw.gen] || hw.gen) + "</span></div>" +
-          '<h2 class="np-title">' + hw.name + "</h2>" +
-          (hw.note ? '<p>' + hw.note + "</p>" : "") +
-          '<div class="np-bar">' + seg + "</div>" +
-          '<div class="np-nums">' +
-            "<div><b>" + n + "</b><span>games</span></div>" +
-            "<div><b>" + cib + "</b><span>complete</span></div>" +
-            "<div><b>" + loose + "</b><span>loose</span></div>" +
-          "</div>" +
-          '<div class="np-console-actions"><button type="button" class="np-inspect" data-slug="' + hw.slug + '">Inspect</button><a href="' + href + '">Console hub</a>' + best + "</div>" +
-        "</div>";
       return {
-        el: el, name: hw.name, shelf: hw.shelf, gen: hw.gen, year: hw.year, n: n,
-        cib: cib, loose: loose, tier: hw.tier || "", photo: hw.photo, href: href,
-        slug: hw.slug, best: hw.best || "", note: hw.note || "",
-        games: s.games.slice(), part: s.games.filter(function (g) { return g.cls === "part"; }).length
+        name: hw.name,
+        short: hw.short,
+        shelf: hw.shelf,
+        gen: hw.gen,
+        year: hw.year,
+        maker: hw.maker,
+        n: n,
+        cib: s.games.filter(function (g) { return g.cls === "cib"; }).length,
+        part: s.games.filter(function (g) { return g.cls === "part"; }).length,
+        loose: s.games.filter(function (g) { return g.cls === "loose"; }).length,
+        tier: hw.tier || "",
+        photo: hw.photo,
+        href: "/console/" + hw.slug + ".html",
+        slug: hw.slug,
+        note: hw.note || hw.photoNote || "",
+        games: s.games.slice()
       };
     });
-    grid.innerHTML = "";
-    cards.forEach(function (c) { grid.appendChild(c.el); });
+    if (gallery) {
+      gallery.innerHTML = cards.map(plateHTML).join("");
+      cards.forEach(function (card) {
+        card.el = gallery.querySelector('[data-slug="' + card.slug + '"]');
+      });
+    }
+    paintTiers();
     apply();
-  }
-
-  var pills = document.getElementById("genChips");
-  if (pills) {
-    pills.addEventListener("click", function (e) {
-      var b = e.target.closest("button");
-      if (!b) return;
-      gen = b.getAttribute("data-gen");
-      pills.querySelectorAll("button").forEach(function (c) {
-        c.setAttribute("aria-pressed", c === b ? "true" : "false");
-      });
-      apply();
-    });
-  }
-  var sortEl = document.getElementById("sortConsoles");
-  if (sortEl) {
-    sort = sortEl.value || "az";
-    sortEl.addEventListener("change", function () { sort = sortEl.value; apply(); });
-  }
-  var findEl = document.getElementById("findConsole");
-  if (findEl) findEl.addEventListener("input", function () { query = findEl.value.trim(); apply(); });
-  var viewRoot = document.getElementById("consoleViewToggle");
-  if (viewRoot) {
-    viewRoot.addEventListener("click", function (e) {
-      var b = e.target.closest("button");
-      if (!b) return;
-      view = b.getAttribute("data-view");
-      viewRoot.querySelectorAll("button").forEach(function (c) {
-        c.setAttribute("aria-pressed", c === b ? "true" : "false");
-      });
-      apply();
-    });
   }
 
   function cardBySlug(slug) {
     for (var i = 0; i < cards.length; i++) if (cards[i].slug === slug) return cards[i];
     return null;
   }
+
   function photoOf(g) {
     var src = g.i ? "/" + String(g.i).replace(/^\//, "") : "/images/" + g.k + ".webp";
     if (src.indexOf("/placeholders/") !== -1) src = "/images/" + g.k + ".webp";
     return src;
   }
+
+  function reviewsFor(card) {
+    return reviews.filter(function (r) {
+      var systems = r.systems || [];
+      return systems.indexOf(card.shelf) > -1 || systems.indexOf(card.short) > -1 || (r.title === card.name);
+    });
+  }
+
   function openItem(slug, push) {
     var card = cardBySlug(slug);
     if (!card || !modal) return;
@@ -199,39 +147,45 @@
     document.getElementById("modalPhoto").src = card.photo;
     document.getElementById("modalPhoto").alt = card.name;
     document.getElementById("modalMeta").innerHTML =
-      '<div class="np-meta"><span class="np-plat">' + (GEN_LABEL[card.gen] || card.gen) + "</span>" +
-      (card.year ? '<span class="np-badge">' + card.year + "</span>" : "") +
-      '<span class="np-badge">' + card.n + " games</span>" +
-      (card.tier ? '<span class="np-tier ' + card.tier.toLowerCase() + '">Tier ' + card.tier + "</span>" : "") +
-      "</div>" +
-      (card.note ? "<p>" + card.note + "</p>" : "");
+      '<div class="pr-hw-meta">' +
+      (card.tier ? '<span class="pr-tier ' + card.tier.toLowerCase() + '">' + card.tier + "</span>" : "") +
+      "<span>" + esc(card.maker) + "</span>" +
+      "<span>" + esc(GEN_LABEL[card.gen] || card.gen) + "</span>" +
+      (card.year ? "<span>" + card.year + "</span>" : "") +
+      "<span>" + card.n + " games</span></div>" +
+      (card.note ? "<p>" + esc(card.note) + "</p>" : "");
     var rank = document.getElementById("modalRank");
     if (rank) {
-      rank.innerHTML = '<p class="np-barlabel">Shelf mix</p><div class="np-meta">' +
-        '<span class="np-cond cib">' + card.cib + " complete</span>" +
-        '<span class="np-cond part">' + (card.part || 0) + " missing a piece</span>" +
-        '<span class="np-cond loose">' + card.loose + " loose</span></div>";
+      rank.innerHTML = '<p class="pr-kicker">Owned game breakdown</p><div class="pr-plate-nums">' +
+        "<span>" + card.cib + " complete</span>" +
+        "<span>" + card.part + " missing a piece</span>" +
+        "<span>" + card.loose + " loose</span></div>";
     }
     var pieces = document.getElementById("modalPieces");
     if (pieces) {
-      pieces.innerHTML = '<p class="np-barlabel">Collection view</p><p class="np-note">Open the console hub for every photographed copy on this system.</p>';
+      var sysReviews = reviewsFor(card);
+      pieces.innerHTML = sysReviews.length
+        ? '<p class="pr-kicker">Reviews for this system</p>' + sysReviews.map(function (r) {
+          return '<p><a href="' + esc(r.href) + '">No. ' + r.n + ": " + esc(r.title) + "</a> · " + r.score + " / 5</p>";
+        }).join("")
+        : '<p class="np-note">No Honest and Unpopular Review is posted for this system yet.</p>';
     }
     var related = document.getElementById("modalRelated");
     if (related) {
-      var rows = (card.games || []).slice(0, 4);
+      var rows = (card.games || []).slice(0, 6);
       related.innerHTML = rows.length
-        ? '<p class="np-barlabel">From this system</p><div class="np-related-strip">' +
+        ? '<p class="pr-kicker">From this system</p><div class="np-related-strip">' +
           rows.map(function (g) {
             return '<a class="np-related-card" href="/game/' + g.k + '.html">' +
-              '<img src="' + photoOf(g) + '" alt="' + g.t + '" width="96" height="128" loading="lazy" decoding="async">' +
-              "<span>" + g.t + "</span></a>";
+              '<img src="' + photoOf(g) + '" alt="' + esc(g.t) + '" width="96" height="128" loading="lazy" decoding="async">' +
+              "<span>" + esc(g.t) + "</span></a>";
           }).join("") + "</div>"
         : "";
     }
     var hub = document.getElementById("openGamePage");
     if (hub) {
-      hub.href = card.href;
-      hub.textContent = "Open console hub";
+      hub.href = "/games.html?system=" + encodeURIComponent(card.shelf);
+      hub.textContent = "Browse owned games";
     }
     modal.classList.add("on");
     modal.setAttribute("aria-hidden", "false");
@@ -243,6 +197,7 @@
       if (location.hash !== next) history.replaceState(null, "", next);
     }
   }
+
   function closeLightbox() {
     var lightbox = document.getElementById("photoLightbox");
     if (!lightbox) return;
@@ -273,7 +228,23 @@
     var m = location.hash.match(/^#item=([^&]+)/);
     if (m) openItem(decodeURIComponent(m[1]), false);
   }
-  grid.addEventListener("click", function (e) {
+
+  var modeRoot = document.getElementById("consoleMode");
+  if (modeRoot) {
+    modeRoot.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-mode]");
+      if (!b) return;
+      mode = b.getAttribute("data-mode");
+      modeRoot.querySelectorAll("button").forEach(function (c) {
+        c.setAttribute("aria-pressed", c === b ? "true" : "false");
+      });
+      apply();
+    });
+  }
+  var findEl = document.getElementById("findConsole");
+  if (findEl) findEl.addEventListener("input", function () { query = findEl.value.trim(); apply(); });
+
+  document.addEventListener("click", function (e) {
     var btn = e.target.closest(".np-inspect");
     if (!btn) return;
     e.preventDefault();
@@ -302,13 +273,17 @@
   });
   addEventListener("hashchange", hashOpen);
 
-  fetch("/data/shelf-games.json").then(function (r) {
-    if (!r.ok) throw new Error("shelf-games.json " + r.status);
-    return r.json();
-  }).then(function (data) {
-    render(data);
+  Promise.all([
+    fetch("/data/shelf-games.json").then(function (r) {
+      if (!r.ok) throw new Error("shelf-games.json " + r.status);
+      return r.json();
+    }),
+    fetch("/data/reviews-index.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+  ]).then(function (pack) {
+    reviews = pack[1] || [];
+    render(pack[0]);
     hashOpen();
   }).catch(function () {
-    grid.innerHTML = '<p class="np-note">The console list needs JavaScript and <a href="/data/shelf-games.json">the shelf data</a>. The collection is <b data-count="games">' + FALLBACK_GAMES + "</b> games.</p>";
+    if (gallery) gallery.innerHTML = '<p class="np-note">The console list needs JavaScript and <a href="/data/shelf-games.json">the shelf data</a>. The collection is <b data-count="games">' + FALLBACK_GAMES + "</b> games.</p>";
   });
 })();

@@ -1,17 +1,18 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v266";
+const CACHE = "nostalgiapro-v267";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
   "/", "/index.html",
-  "/consoles.html", "/games.html", "/rankings.html", "/reviews.html", "/timeline.html",
+  "/consoles.html", "/games.html", "/movies.html", "/about.html", "/rankings.html", "/reviews.html", "/timeline.html",
   "/shelf.html", "/stats.html", "/time-machine.html",
   "/wars.html", "/compare.html", "/arcade.html", "/trivia.html",
   "/css/flagship.css", "/css/flagship.css?v=260", "/css/site-header.css", "/css/site-header.css?v=266", "/js/site-header.js", "/js/site-header.js?v=266",
   "/css/magazine.css", "/css/magazine.css?v=266", "/js/magazine-home.js", "/js/magazine-home.js?v=266",
   "/css/inner-pages.css?v=266", "/css/play.css?v=260", "/css/home-pop.css?v=266",
-  "/css/collection-browser.css?v=266", "/js/games-browser.js?v=266",
-  "/js/reviews-hub.js?v=266", "/js/consoles-museum.js?v=266", "/js/home-flagship.js?v=266",
+  "/css/collection-browser.css?v=266", "/js/games-browser.js?v=267",
+  "/css/premier.css?v=267", "/js/premier-data.js?v=267", "/js/premier-home.js?v=267",
+  "/js/reviews-hub.js?v=267", "/js/consoles-museum.js?v=267", "/js/home-flagship.js?v=266",
   "/js/stats-dashboard.js?v=263", "/js/media-shelf.js?v=263", "/js/collection-shelf.js?v=263",
   "/data/image-index.json",
   "/js/play-data.js?v=256", "/js/x-match-card.js?v=260", "/js/wars.js?v=261",

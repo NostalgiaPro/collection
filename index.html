@@ -1,721 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- The Nostalgia Pro homepage.
-     No base tag. Every asset, link, and data URL is root-absolute; same-page links stay as #hashes. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- np-head -->
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
 <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=3">
 <link rel="preload" href="/fonts/TitilliumWeb-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Righteous-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/count.js" defer></script>
-<!-- /np-head -->
-<meta name="description" content="I'm RC, the Nostalgia Pro. Search all 870 physical games I own across 30 systems, from NES and SNES to N64 and PlayStation. I own 24 consoles. See what's on my shelf, what shape it's in, and if I've beaten it.">
+<meta name="description" content="The Nostalgia Pro: RC's photographed vault of 870 physical games, 24 owned consoles, Honest and Unpopular Reviews, and a free arcade.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
 <meta property="og:title" content="The Nostalgia Pro | RC's Game Collection, 870 Games">
-<meta property="og:description" content="I'm RC, the Nostalgia Pro. Search all 870 physical games I own across 30 systems, from NES and SNES to N64 and PlayStation. I own 24 consoles. See what's on my shelf, what shape it's in, and if I've beaten it.">
+<meta property="og:description" content="A photographed vault of 870 physical games, 24 owned consoles, honest reviews, and a free arcade.">
 <meta property="og:url" content="https://thenostalgiapro.com/">
 <meta property="og:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Nostalgia Pro: 870 games on the shelf">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@NostalgiaPro">
-<meta name="twitter:title" content="The Nostalgia Pro | RC's Game Collection, 870 Games">
-<meta name="twitter:description" content="I'm RC, the Nostalgia Pro. Search all 870 physical games I own across 30 systems, from NES and SNES to N64 and PlayStation. I own 24 consoles. See what's on my shelf, what shape it's in, and if I've beaten it.">
-<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <link rel="canonical" href="https://thenostalgiapro.com/">
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#15161B">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#090a0d">
 <title>The Nostalgia Pro | RC's Game Collection, 870 Games</title>
 <link rel="stylesheet" href="/fonts/site.css">
-<link rel="stylesheet" href="/retro.css">
-<link rel="stylesheet" href="/themes.css">
-<link rel="stylesheet" href="/eras.css">
-<link rel="stylesheet" href="/growth.css">
-<!-- /home.css is not linked here on purpose: the block below replaces it (and the old inline block) for this page. -->
+<link rel="stylesheet" href="/css/site-header.css?v=267">
+<link rel="stylesheet" href="/css/premier.css?v=267">
 <script src="/theme.js"></script>
-<link rel="stylesheet" href="/latest-videos.css?v=249">
-<link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=266">
-<link rel="stylesheet" href="/css/magazine.css?v=266">
-<link rel="stylesheet" href="/css/play.css?v=260">
-<link rel="stylesheet" href="/css/live.css?v=262">
-<link rel="stylesheet" href="/css/shelf.css?v=262">
-<link rel="stylesheet" href="/css/home-index.css?v=262">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://thenostalgiapro.com/#website",
-      "name": "The Nostalgia Pro",
-      "url": "https://thenostalgiapro.com/",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": {
-          "@type": "EntryPoint",
-          "urlTemplate": "https://thenostalgiapro.com/?find={search_term_string}"
-        },
-        "query-input": "required name=search_term_string"
-      }
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://thenostalgiapro.com/#org",
-      "name": "The Nostalgia Pro",
-      "url": "https://thenostalgiapro.com/",
-      "logo": "https://thenostalgiapro.com/icon-512.png",
-      "sameAs": [
-        "https://x.com/NostalgiaPro",
-        "https://www.youtube.com/@TheNostalgiaPro",
-        "https://nostalgiapro.substack.com/",
-        "https://thenostalgiapro.itch.io",
-        "https://www.tiktok.com/@rc.the.nostalgia.pro",
-        "https://www.instagram.com/thenostalgiapro/",
-        "https://club.com/nostalgiapro",
-        "https://shop.thenostalgiapro.com/"
-      ]
-    }
-  ]
-}
-</script>
-<link rel="stylesheet" href="/merch.css">
-<link rel="stylesheet" href="/shop-layout.css">
-<link rel="stylesheet" href="/css/home-pop.css?v=266">
-
 </head>
-<body class="np-magazine">
-<script src="/eras.js"></script>
-<script src="/js/site-header.js?v=266"></script>
-<div class="wrap ht ht-a hp">
-<section class="shophero" aria-label="The Nostalgia Pro: real games, honest reviews, and free arcade">
-    <div class="o1-strip" aria-hidden="true">
-      <div class="o1-track">
-        <img src="/images/strip/super-mario-bros-3-nes.webp" alt="" width="120" height="160" decoding="async" fetchpriority="high">
-        <img src="/images/strip/legend-of-zelda-nes.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/sonic-the-hedgehog-2-not-for-resale-sega-genesis.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/goldeneye-007-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/final-fantasy-vii-playstation-1.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/halo-combat-evolved-xbox.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/metal-gear-solid-greatest-hits-playstation-1.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/super-smash-bros-melee-gamecube.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/contra-nes.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/mario-kart-64-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/star-fox-snes.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/metroid-dread-nintendo-switch.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/sonic-adventure-sega-dreamcast.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/PXL_20260913_075733809.RAW-01.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/PXL_20260510_035237573.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/PXL_20260913_071256130.RAW-01.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/legend-of-zelda-ocarina-of-time-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/super-mario-64-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/super-mario-bros-3-nes.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/legend-of-zelda-nes.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/sonic-the-hedgehog-2-not-for-resale-sega-genesis.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/goldeneye-007-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/final-fantasy-vii-playstation-1.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/halo-combat-evolved-xbox.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/metal-gear-solid-greatest-hits-playstation-1.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/super-smash-bros-melee-gamecube.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/contra-nes.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/mario-kart-64-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/star-fox-snes.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/metroid-dread-nintendo-switch.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/sonic-adventure-sega-dreamcast.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/PXL_20260913_075733809.RAW-01.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/PXL_20260510_035237573.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/PXL_20260913_071256130.RAW-01.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/legend-of-zelda-ocarina-of-time-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
-        <img src="/images/strip/super-mario-64-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
+<body class="np-premier np-magazine">
+<script src="/js/site-header.js?v=267"></script>
+<div class="pr-shell">
+  <section class="pr-mast" aria-label="Lead feature">
+    <div class="pr-mast-copy">
+      <p class="pr-kicker">The Nostalgia Pro</p>
+      <h1 class="pr-display">The photographed vault.</h1>
+      <p class="pr-lead">Real hardware, real carts, and Honest and Unpopular Reviews from a physical collection. Search games, consoles, movies, reviews, and the free arcade.</p>
+      <form class="pr-search" id="prHomeSearch" role="search">
+        <input id="prHomeFind" type="search" placeholder="Search the collection" autocomplete="off" spellcheck="false" aria-label="Search games, consoles, movies, reviews, and arcade">
+        <button class="pr-btn" type="submit">Search</button>
+      </form>
+      <div class="pr-metrics" aria-label="Collection totals">
+        <div><b id="gamecount">870</b><span>Games</span></div>
+        <div><b>646</b><span>Complete</span></div>
+        <div><b>24</b><span>Consoles</span></div>
+        <div><b>72</b><span>Reviews</span></div>
+        <div><b>27</b><span>Arcade</span></div>
       </div>
     </div>
-    <div class="shophero-shade" aria-hidden="true"></div>
-    <div class="np-hero-split">
-      <div class="np-hero-copy">
-        <p class="np-hero-kicker">The Nostalgia Pro</p>
-        <h1>Real games. Honest scores. Free arcade.</h1>
-        <p class="standfirst">A photographed vault of physical games, owned hardware, and honest reviews. Press / to search the collection.</p>
-        <div class="np-hero-ctas">
-          <a class="np-cta-hot" href="/arcade.html">Play Free Arcade</a>
-          <a class="np-cta-ghost" href="/games.html">Browse the Shelf</a>
-          <a class="np-cta-ghost" href="/reviews.html">Read Reviews</a>
+    <article class="pr-lead-feature">
+      <a href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">
+        <img src="/images/reviews/74-retro-fighters-brawler64-pro-controller.webp" alt="Retro Fighters Brawler64 Pro Controller, photographed for Review No. 74" width="600" height="799" decoding="async" fetchpriority="high">
+      </a>
+      <div class="pr-lead-shade" aria-hidden="true"></div>
+      <div class="pr-lead-copy">
+        <p class="pr-kicker">Lead feature · Review No. 74</p>
+        <h2>Retro Fighters Brawler64 Pro</h2>
+        <p class="pr-score">4.5 / 5</p>
+        <p>The long-term Nintendo 64 controller, reviewed from the photographed hardware.</p>
+        <div class="pr-lead-actions">
+          <a class="pr-btn" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">Read the review</a>
+          <a class="pr-btn-ghost" href="https://youtu.be/JmTZEbmclXQ" target="_blank" rel="noopener">Watch gameplay</a>
         </div>
-        <div class="np-hero-counters" aria-label="Collection totals">
-          <div><b id="gamecount">870</b><span>Games</span></div>
-          <div><b>30</b><span>Systems</span></div>
-          <div><b>24</b><span>Consoles owned</span></div>
-          <div><b>72</b><span>Reviews</span></div>
-          <div><b>27</b><span>Arcade games</span></div>
-        </div>
-        <div id="verdict" role="status" aria-live="polite"></div>
       </div>
-      <aside class="np-hero-review" aria-label="Featured latest review">
-        <a class="np-hero-review-photo" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">
-          <img src="/images/reviews/74-retro-fighters-brawler64-pro-controller.webp" alt="Retro Fighters Brawler64 Pro Controller, RC's photo from the review" width="600" height="799" decoding="async" fetchpriority="high">
-        </a>
-        <div class="np-hero-review-copy">
-          <p class="np-hero-kicker">Featured review · No. 74</p>
-          <h2>Retro Fighters Brawler64 Pro Controller</h2>
-          <p class="np-hero-review-score">4.5 / 5</p>
-          <p>Retro Fighters sent this 3rd party Nintendo 64 controller over for me to review. This will be my long term N64 controller going forward.</p>
-          <div class="np-hero-review-actions">
-            <a class="np-cta-hot" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">Read the review</a>
-            <a class="np-cta-ghost" href="https://nostalgiapro.substack.com/p/honest-and-unpopular-reviews-no-74" target="_blank" rel="noopener">Substack</a>
-            <a class="np-cta-ghost" href="https://x.com/NostalgiaPro/status/2136217247740055641" target="_blank" rel="noopener">X</a>
-            <a class="np-cta-ghost" href="https://youtu.be/JmTZEbmclXQ" target="_blank" rel="noopener">Watch gameplay</a>
-          </div>
-        </div>
-      </aside>
+    </article>
+  </section>
+
+  <section class="pr-section" id="hardware" aria-labelledby="museumH">
+    <div class="pr-section-head">
+      <div>
+        <p class="pr-kicker">Hardware Museum</p>
+        <h2 id="museumH">Owned consoles, photographed</h2>
+      </div>
+      <a class="pr-more" href="/consoles.html">Open the museum</a>
+    </div>
+    <div class="pr-museum-rail" id="prMuseumRail"></div>
+  </section>
+
+  <section class="pr-section" id="rankings" aria-labelledby="rankH">
+    <div class="pr-section-head">
+      <div>
+        <p class="pr-kicker">Flagship rankings</p>
+        <h2 id="rankH">Tiers, exclusives, Hall of Fame</h2>
+      </div>
+    </div>
+    <div class="pr-tabs" id="prRankTabs" role="tablist">
+      <button type="button" data-panel="tiers" aria-selected="true">Official Console Tier List</button>
+      <button type="button" data-panel="n64" aria-selected="false">Top 11 N64 Exclusives</button>
+      <button type="button" data-panel="hall" aria-selected="false">Hall of Fame</button>
+    </div>
+    <div data-rank-panel="tiers" id="prTierBoard" class="pr-tier-board"></div>
+    <div data-rank-panel="n64" id="prN64List" class="pr-rank-list" hidden></div>
+    <div data-rank-panel="hall" id="prHall" class="pr-hof" hidden></div>
+  </section>
+
+  <section class="pr-section" id="theater" aria-labelledby="theaterH">
+    <div class="pr-section-head">
+      <div>
+        <p class="pr-kicker">YouTube Theater</p>
+        <h2 id="theaterH">Watch from the channel</h2>
+      </div>
+      <a class="pr-more" href="https://www.youtube.com/@TheNostalgiaPro" target="_blank" rel="noopener">Open YouTube</a>
+    </div>
+    <div class="pr-theater">
+      <div class="pr-stage" id="prStage"></div>
+      <div class="pr-playlist" id="prPlaylist"></div>
     </div>
   </section>
 
-    <section class="np-latest-desk" aria-labelledby="npLatestH">
-      <div class="mag-head">
-        <h2 id="npLatestH">Latest reviews</h2>
-        <a class="mag-more" href="/reviews.html">All reviews -&gt;</a>
+  <section class="pr-section" id="latest-reviews" aria-labelledby="spreadH">
+    <div class="pr-section-head">
+      <div>
+        <p class="pr-kicker">Honest and Unpopular Reviews</p>
+        <h2 id="spreadH">The latest magazine spread</h2>
       </div>
-      <div class="np-latest-grid" id="npLatestReviews">
-        <a class="np-latest-card" href="/reviews/no-73-star-fox.html">
-          <img src="/images/reviews/73-star-fox.webp" alt="Star Fox, RC's photographed copy from the review" width="360" height="478" decoding="async">
-          <div>
-            <p class="mag-kicker">No. 73 · 4.5 / 5</p>
-            <h3>Star Fox</h3>
-            <p>Nintendo Switch 2</p>
-          </div>
-        </a>
-        <a class="np-latest-card" href="/reviews/no-72-donkey-kong-bananza.html">
-          <img src="/images/reviews/72-donkey-kong-bananza.webp" alt="Donkey Kong Bananza, RC's photographed copy from the review" width="360" height="478" decoding="async">
-          <div>
-            <p class="mag-kicker">No. 72 · 4 / 5</p>
-            <h3>Donkey Kong Bananza</h3>
-            <p>Nintendo Switch 2</p>
-          </div>
-        </a>
-        <a class="np-latest-card" href="/reviews/no-71-gears-of-war-e-day.html">
-          <img src="/images/reviews/71-gears-of-war-e-day.webp" alt="Gears of War: E-Day, RC's photographed copy from the review" width="360" height="478" decoding="async">
-          <div>
-            <p class="mag-kicker">No. 71 · 4.5 / 5</p>
-            <h3>Gears of War: E-Day</h3>
-            <p>Xbox Series X/S</p>
-          </div>
-        </a>
-        <a class="np-latest-card np-latest-timeline" href="/timeline.html">
-          <img src="/images/thumbs/metal-gear-solid-greatest-hits-playstation-1.webp" alt="Metal Gear Solid, photographed from RC's PlayStation shelf" width="360" height="478" loading="lazy" decoding="async">
-          <div>
-            <p class="mag-kicker">1985-2026</p>
-            <h3>Gaming Timeline</h3>
-            <p>RC's Top 3 games per year. 1998 opens on Metal Gear Solid at #1.</p>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <section class="np-console-shelf" aria-labelledby="npConsoleShelfH">
-      <div class="mag-head">
-        <h2 id="npConsoleShelfH">Owned console shelf</h2>
-        <a class="mag-more" href="/consoles.html">All 24 consoles -&gt;</a>
-      </div>
-      <p class="np-shelf-lead">Real hardware photos from the vault. Open a console to see every game RC owns for it.</p>
-      <div class="np-console-strip" id="npConsoleStrip"></div>
-    </section>
-
-    <section class="np-pulse" id="npPulse" aria-live="polite">
-      <div class="np-pulse-head"><h2>Happening Now</h2><span>Live community pulse</span></div>
-      <div class="np-pulse-grid">
-        <a href="/reviews.html"><b>Latest review</b><span>Honest and Unpopular Reviews No. 74 is up.</span><em>4.5 / 5</em></a>
-        <a href="/arcade.html"><b>Arcade #1</b><span>No arcade high score posted yet today.</span><em>Today's high score</em></a>
-        <a href="/trivia.html"><b>Trivia #1</b><span>Today's trivia board is open.</span><em>Daily photo trivia</em></a>
-        <a href="/overrated.html"><b>Hottest debate</b><span>No heated debate yet. Cast the first vote.</span><em>Community votes</em></a>
-      </div>
-    </section>
-
-    <section class="hp-memoriam" aria-labelledby="hpMemoriamH">
-      <p class="hp-memoriam-k">In memoriam</p>
-      <h2 class="hp-memoriam-name" id="hpMemoriamH">Clint Eastwood</h2>
-      <p class="hp-memoriam-dates"><time datetime="1930-05-31">May 31, 1930</time> to <time datetime="2026-12-22">December 22, 2026</time></p>
-      <hr class="hp-memoriam-rule">
-      <div class="hp-memoriam-body">
-        <figure class="hp-memoriam-game">
-          <a href="/game/dirty-harry-nes.html">
-            <img src="/images/thumbs/dirty-harry-nes.webp" width="360" height="478" alt="Dirty Harry, my complete-in-box NES copy" loading="lazy" decoding="async">
-          </a>
-          <figcaption><a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES)</figcaption>
-        </figure>
-        <div class="hp-memoriam-copy">
-          <p class="hp-memoriam-text">The icon passed away on December 22, 2026, at age 96, at his ranch in Carmel, California. Across seven decades as an actor and director, his films included <cite>The Good, the Bad and the Ugly</cite>, <cite>Dirty Harry</cite>, <cite>Unforgiven</cite>, and <cite>Million Dollar Baby</cite>.</p>
-          <p class="hp-memoriam-shelf">Shelf: <a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES) · <a href="/movies.html?q=Unforgiven">Unforgiven</a> · <a href="/movies.html?q=Gran%20Torino">Gran Torino</a> · <a href="/movies.html?q=In%20the%20Line%20of%20Fire">In the Line of Fire</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="np-home-play" aria-label="Console Wars, game compare, tier challenge, and Shelf Trivia">
-      <a href="/wars.html">
-        <span class="np-play-frame"><img src="/images/super-nintendo-console.webp" alt="" width="360" height="270" loading="lazy" decoding="async"></span>
-        <div class="np-play-body">
-          <p class="mag-kicker">Console Wars</p>
-          <h3>SNES vs. Genesis and more</h3>
-          <p class="np-play-desc">Generation matchups from the 24 consoles I own, with real shelf counts.</p>
-          <span class="np-play-cta">Play Now →</span>
-        </div>
-      </a>
-      <a href="/compare.html">
-        <span class="np-play-frame"><img src="/images/thumbs/metal-gear-solid-greatest-hits-playstation-1.webp" alt="" width="360" height="478" loading="lazy" decoding="async"></span>
-        <div class="np-play-body">
-          <p class="mag-kicker">Game vs. Game</p>
-          <h3>Metal Gear Solid vs. Ocarina</h3>
-          <p class="np-play-desc">Pick any two of the 870 games on the shelf and download a matchup card.</p>
-          <span class="np-play-cta">Compare →</span>
-        </div>
-      </a>
-      <a href="/rankings.html#challenge-tiers">
-        <span class="np-play-frame"><img src="/images/sega-dreamcast-console.webp" alt="" width="360" height="270" loading="lazy" decoding="async"></span>
-        <div class="np-play-body">
-          <p class="mag-kicker">Challenge RC</p>
-          <h3>Rebuild my console tiers</h3>
-          <p class="np-play-desc">Move the 24 owned consoles through S to D and compare against my list.</p>
-          <span class="np-play-cta">Build Tiers →</span>
-        </div>
-      </a>
-      <a href="/trivia.html">
-        <span class="np-play-frame"><img src="/images/thumbs/adventure-island-nes.webp" alt="" width="360" height="478" loading="lazy" decoding="async"></span>
-        <div class="np-play-body">
-          <p class="mag-kicker">Shelf Trivia</p>
-          <h3>10 rounds from my real shelf</h3>
-          <p class="np-play-desc">Guess the year, console, condition, and my score, then share your X card.</p>
-          <span class="np-play-cta">Start Quiz →</span>
-        </div>
-      </a>
-    </section>
-
-    <!-- latest headlines: written by tools/build_news.py -->
-    <section class="hp-news" id="hpHeadlines" aria-labelledby="hpNewsH">
-      <div class="hp-news-item">
-        <div class="hp-news-head">
-          <span class="hp-news-tag">Gaming news</span>
-          <h2 class="hp-news-title" id="hpNewsH">Latest Headlines</h2>
-          <p class="hp-news-text">The newest stories from the gaming outlets. Each headline links to the original article.</p>
-        </div>
-        <div class="hp-news-acts">
-          <a class="hp-news-cta" href="/news/">All gaming news -&gt;</a>
-        </div>
-        <ul class="hp-news-updates" aria-label="Latest headlines">
-        <li>
-          <div class="hp-news-when">
-            <span class="hp-news-label">Nintendo Life</span>
-            <time class="hp-news-date" datetime="2026-12-24T01:55:00Z">Dec 23, 6:55 PM</time>
-          </div>
-          <p class="hp-news-utext"><a href="https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster" rel="noopener noreferrer"><b>ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster</b></a></p>
-        </li>
-        <li>
-          <div class="hp-news-when">
-            <span class="hp-news-label">IGN</span>
-            <time class="hp-news-date" datetime="2026-12-24T01:35:01Z">Dec 23, 6:35 PM</time>
-          </div>
-          <p class="hp-news-utext"><a href="https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks" rel="noopener noreferrer"><b>27 Years Since its Launch, LEGO Racers Just Got New Tracks</b></a></p>
-        </li>
-        <li>
-          <div class="hp-news-when">
-            <span class="hp-news-label">Nintendo Life</span>
-            <time class="hp-news-date" datetime="2026-12-24T00:55:00Z">Dec 23, 5:55 PM</time>
-          </div>
-          <p class="hp-news-utext"><a href="https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2" rel="noopener noreferrer"><b>THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2</b></a></p>
-        </li>
-        <li>
-          <div class="hp-news-when">
-            <span class="hp-news-label">Push Square</span>
-            <time class="hp-news-date" datetime="2026-12-24T00:30:00Z">Dec 23, 5:30 PM</time>
-          </div>
-          <p class="hp-news-utext"><a href="https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video" rel="noopener noreferrer"><b>GTA 6's Lucia Actress Stars in New Travis Scott Music Video</b></a></p>
-        </li>
-        <li>
-          <div class="hp-news-when">
-            <span class="hp-news-label">Push Square</span>
-            <time class="hp-news-date" datetime="2026-12-24T00:00:00Z">Dec 23, 5:00 PM</time>
-          </div>
-          <p class="hp-news-utext"><a href="https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning" rel="noopener noreferrer"><b>LEGO The Incredibles Suddenly Delisted on PS4 without Warning</b></a></p>
-        </li>
-        </ul>
-      </div>
-    </section>
-    <!-- /latest headlines -->
-
-    <section class="mag-rail-wrap" aria-labelledby="magBestH">
-      <div class="mag-head">
-        <h2 id="magBestH">Best Games</h2>
-        <a class="mag-more" href="/best/">See all -&gt;</a>
-      </div>
-      <div class="mag-rail" id="magBestRail"></div>
-    </section>
-
-    <section class="mag-rail-wrap" aria-labelledby="magRevH">
-      <div class="mag-head">
-        <h2 id="magRevH">Latest Honest &amp; Unpopular Reviews</h2>
-        <a class="mag-more" href="/reviews.html">See all -&gt;</a>
-      </div>
-      <div class="mag-rail" id="magReviewRail"></div>
-    </section>
-
-    <section class="mag-rail-wrap" aria-labelledby="magAddH">
-      <div class="mag-head">
-        <h2 id="magAddH">Recently Added</h2>
-        <a class="mag-more" href="#recently-added">See all -&gt;</a>
-      </div>
-      <div class="mag-rail" id="magAddedRail"></div>
-    </section>
-
-    <!-- LATEST VIDEOS: newest public uploads. /latest-videos.js fills both rows from /data/latest-videos.json
-         (refreshed by the "Latest videos feed" GitHub Action). The channel cards stay if the file will not load. -->
-    <section class="lv" id="videos" aria-labelledby="lvH">
-      <div class="hp-sign"><h2 class="ht-sh" id="lvH">Latest Videos</h2></div>
-      <div class="lv-grp">
-        <div class="lv-plat"><h3><svg class="lv-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="2" width="8" height="5" fill="#ff0033"/><rect x="1" y="1" width="6" height="7" fill="#ff0033"/><rect x="3" y="3" width="1" height="3" fill="#fff"/><rect x="4" y="4" width="1" height="1" fill="#fff"/></svg>YouTube <small>Videos</small></h3><span class="lv-acts"><a class="lv-all" href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><a class="lv-all" href="https://www.youtube.com/@TheNostalgiaPro/videos" target="_blank" rel="noopener">See all</a></span></div>
-        <div class="lv-row lv-wide" id="lvYV"><a class="lv-empty" href="https://www.youtube.com/@TheNostalgiaPro/videos" target="_blank" rel="noopener">Watch on YouTube</a></div>
-      </div>
-      <div class="lv-grp">
-        <div class="lv-plat"><h3><svg class="lv-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="2" width="8" height="5" fill="#ff0033"/><rect x="1" y="1" width="6" height="7" fill="#ff0033"/><rect x="3" y="3" width="1" height="3" fill="#fff"/><rect x="4" y="4" width="1" height="1" fill="#fff"/></svg>YouTube <small>Shorts</small></h3><a class="lv-all" href="https://www.youtube.com/@TheNostalgiaPro/shorts" target="_blank" rel="noopener">See all</a></div>
-        <div class="lv-row lv-tall" id="lvYS"><a class="lv-empty" href="https://www.youtube.com/@TheNostalgiaPro/shorts" target="_blank" rel="noopener">Watch on YouTube</a></div>
-      </div>
-      <div class="lv-grp">
-        <div class="lv-plat"><h3><svg class="lv-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="4" y="0" width="1" height="6" fill="#eceae2"/><rect x="5" y="1" width="2" height="1" fill="#25f4ee"/><rect x="6" y="2" width="1" height="1" fill="#fe2c55"/><rect x="2" y="4" width="2" height="1" fill="#eceae2"/><rect x="1" y="5" width="1" height="2" fill="#25f4ee"/><rect x="2" y="7" width="2" height="1" fill="#eceae2"/><rect x="4" y="5" width="1" height="2" fill="#fe2c55"/></svg>TikTok</h3><a class="lv-all" href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">See all</a></div>
-        <div class="lv-row lv-tall" id="lvTT"><a class="lv-empty" href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">Watch on TikTok</a></div>
-      </div>
-      <!-- No reel feed in the repo, so this is a follow card. No third-party embed. -->
-      <div class="lv-grp lv-ig">
-        <a class="ig-card" href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="noopener">
-          <span class="ig-copy">
-            <span class="ig-k">On Instagram: @thenostalgiapro</span>
-            <span class="ig-s">The same shorts, as Reels. Shelf photos from the shop.</span>
-          </span>
-          <span class="ig-btn">Follow</span>
-        </a>
-      </div>
-    </section>
-    <script src="/latest-videos.js?v=249" defer></script>
-
-    <section class="np-arcade-floor" aria-labelledby="magArcadeH">
-      <div class="mag-head">
-        <h2 id="magArcadeH">Free arcade cabinets</h2>
-        <a class="mag-more" href="/arcade.html">Play all 27 -&gt;</a>
-      </div>
-      <p class="np-shelf-lead">Twenty-seven original cabinets. No ads, no login, no download. Open a cabinet and play in one click.</p>
-      <div class="np-arcade-strip" id="npArcadeStrip"></div>
-    </section>
-
-    <section class="mag-merch" aria-labelledby="merchH">
-      <div class="mag-head">
-        <h2 id="merchH">Merch</h2>
-        <a class="mag-more" href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop All Merch -&gt;</a>
-      </div>
-      <div class="mag-merch-rail">
-        <a href="https://shop.thenostalgiapro.com/products/nostalgia-pro-jersey-navy" target="_blank" rel="noopener"><img src="/images/merch-fw-nostalgia-pro-jersey-navy.webp" alt="Nostalgia Pro Jersey" loading="lazy" decoding="async"><b>Nostalgia Pro Jersey</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/usa-flag-dad-hat" target="_blank" rel="noopener"><img src="/images/merch-fw-usa-flag-dad-hat-a.webp" alt="USA Flag Dad Hat" loading="lazy" decoding="async"><b>USA Flag Dad Hat</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/script-structured-cap" target="_blank" rel="noopener"><img src="/images/merch-fw-script-structured-cap-a.webp" alt="Script Structured Cap" loading="lazy" decoding="async"><b>Script Structured Cap</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/physical-media-forever-tee" target="_blank" rel="noopener"><img src="/images/merch-fw-physical-media-forever-tee-a.webp" alt="Physical Media Forever Tee" loading="lazy" decoding="async"><b>Physical Media Forever Tee</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/on-the-shelf-tee" target="_blank" rel="noopener"><img src="/images/merch-fw-on-the-shelf-tee-a.webp" alt="On The Shelf Tee" loading="lazy" decoding="async"><b>On The Shelf Tee</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/collector-varsity-hoodie" target="_blank" rel="noopener"><img src="/images/merch-fw-collector-varsity-hoodie-a.webp" alt="Collector Varsity Hoodie" loading="lazy" decoding="async"><b>Collector Varsity Hoodie</b></a>
-      </div>
-      <p style="margin:14px 0 0"><a class="mag-btn" href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop All Merch -&gt;</a></p>
-    </section>
-
-    <section class="mag-shelf" aria-labelledby="theshelf">
-      <div class="mag-head">
-        <h2 id="theshelf">The shelf, one console at a time</h2>
-        <a class="mag-more" href="/games.html">Browse Full 870-Game Shelf -&gt;</a>
-      </div>
-      <div class="mag-tabs" id="magShelfTabs" role="tablist" aria-label="Consoles"></div>
-      <div class="mag-shelf-grid" id="magShelfGrid"></div>
-    </section>
-
-    <section class="hp-fullshelf" id="full-shelf" aria-labelledby="hpShelfH">
-      <span id="recently-added" hidden></span>
-      <div class="hp-sign hp-shelfsign"><h2 class="ht-sh" id="hpShelfH">The full 870-game shelf</h2></div>
-      <div class="viewrow">
-        <div class="toggle" id="viewtoggle" role="group" aria-label="Sort by">
-          <button type="button" data-view="system" aria-pressed="true">By system</button>
-          <button type="button" data-view="franchise" aria-pressed="false">By series</button>
-          <button type="button" data-view="genre" aria-pressed="false">By genre</button>
-          <button type="button" data-view="year" aria-pressed="false">By year</button>
-          <button type="button" data-view="added" aria-pressed="false">Recently added</button>
-        </div>
-        <div class="toggle" id="yearorder" role="group" aria-label="Year order" hidden>
-          <button type="button" data-order="newest" aria-pressed="true">Newest</button>
-          <button type="button" data-order="oldest" aria-pressed="false">Oldest</button>
-        </div>
-        <div class="filters" id="filters"></div>
-      </div>
-      <div class="cols">
-        <nav aria-label="Jump the shelf"><ul id="rail"></ul></nav>
-        <main id="results"></main>
-      </div>
-    </section>
-
-  <div class="np-legacy" hidden aria-hidden="true">
-    <div class="scores" id="scores"></div>
-    <div id="consoleChips"></div>
-    <div class="hp-band hp-dates" id="hpDates">
-      <h2 class="hp-dates-when" id="hpDatesWhen"></h2>
-      <section class="todaybar" id="todaybar"></section>
-      <section class="todaybar otdbar" id="otdbar"></section>
+      <a class="pr-more" href="/reviews.html">All 72 reviews</a>
     </div>
-    <div class="savebar" id="savebar">
-      <p id="savemsg">Unsaved changes</p>
-      <button type="button" id="saveBtn">Save to site</button>
-      <button type="button" class="ghost" id="undoBtn">Undo</button>
+    <div class="pr-spread">
+      <a class="pr-spread-lead" id="prSpreadLead" href="/reviews/no-73-star-fox.html"></a>
+      <div class="pr-spread-side" id="prSpreadSide"></div>
     </div>
-    <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt="" hidden><p>Click anywhere to close</p></div>
-    <span data-media="film">245</span>
-  </div>
+  </section>
 
-  <footer>
-    <form class="npsub npsub-foot" action="https://nostalgiapro.substack.com/subscribe" method="get" target="_blank"><p class="npsub-txt"><b>Get the weekly roundup.</b>Every review and ranking I post, once a week.</p><div class="npsub-row"><input type="email" name="email" required placeholder="Your email" autocomplete="email" aria-label="Your email address"><button type="submit">Subscribe</button></div><p class="npsub-note">Opens my Substack in a new tab to confirm.</p></form>
-    <div class="legend">
-      <span><i class="mark cib"></i> Complete in box</span>
-      <span><i class="mark"></i> Loose</span>
-      <span><i class="mark part"></i> Missing a piece</span>
-      <span><i class="mark sealed"></i> Sealed</span>
+  <section class="pr-section" id="vault-strip" aria-labelledby="stripH">
+    <div class="pr-section-head">
+      <div>
+        <p class="pr-kicker">Physical media and free play</p>
+        <h2 id="stripH">The vault beyond the carts</h2>
+      </div>
     </div>
-    <div class="elsewhere">
-      <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
-      <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <div class="pr-strip">
+      <a href="/games.html">
+        <img src="/images/nintendo-64-console.webp" alt="Nintendo 64 photographed from the collection" width="640" height="480" loading="lazy" decoding="async">
+        <div><p class="pr-kicker">Collector vault</p><h3>870 games, 646 complete</h3></div>
+      </a>
+      <a href="/movies.html">
+        <img src="/images/the-matrix-4k-ultra-hd.webp" alt="The Matrix 4K Ultra HD, photographed copy" width="400" height="600" loading="lazy" decoding="async">
+        <div><p class="pr-kicker">Cinema shelf</p><h3>245 movies</h3></div>
+      </a>
+      <a href="/arcade.html">
+        <img src="/arcade/covers/01-shelf-links.webp" alt="Shelf Links arcade cabinet" width="360" height="480" loading="lazy" decoding="async">
+        <div><p class="pr-kicker">Free arcade</p><h3>27 cabinets</h3></div>
+      </a>
+    </div>
+  </section>
+
+  <footer class="pr-footer">
+    <div class="pr-foot-links">
+      <a href="/about.html">About</a>
+      <a href="/games.html">Games</a>
+      <a href="/consoles.html">Consoles</a>
+      <a href="/reviews.html">Reviews</a>
+      <a href="/movies.html">Movies</a>
+      <a href="/arcade.html">Arcade</a>
+      <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X</a>
+      <a href="https://www.youtube.com/@TheNostalgiaPro" target="_blank" rel="noopener">YouTube</a>
       <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
-      <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
-      <a href="https://club.com/nostalgiapro" target="_blank" rel="me noopener">Club</a>
-      <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
-      <a class="applink" data-np-applink hidden href="https://play.google.com/store/apps/details?id=com.thenostalgiapro.shelf" target="_blank" rel="noopener">Get the Android app</a>
-      <a class="applink" data-np-applink hidden href="https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360" target="_blank" rel="noopener">Get the iOS app</a>
-      <a href="/news/">News</a>
-      <a href="/media.html">Partnerships</a>
     </div>
-    <p>The Nostalgia Pro. Games I haven't photographed yet show a stand-in cover (<a href="/credits.html">image credits</a>).</p>
-    <p class="bestviewed y1996only">
-      <a href="mailto:thenostalgiapro@gmail.com">E-mail me</a><br>
-      Best viewed at 800x600
-    </p>
+    <p>The Nostalgia Pro. Every featured photo is a real copy from the collection.</p>
   </footer>
-
 </div>
-
-<!-- ============================================================================
-     LIVE DATA + APP SCRIPT IS PASTED BELOW.
-     The single <script> from the live index.html (the one that starts with
-     const RAW (the live script starts with ## NES). Data blobs are verbatim. The following path fixes
-     were applied in the logic only so links and photos use root-absolute paths:
-
-       - function gamePage(g){ return "game/" + slug(g) + ".html"; }
-          ->                    return "/game/" + slug(g) + ".html";
-       - const SHOT_TRIES = ["images/{s}.webp", "images/{s}.jpg", "images/placeholders/{s}.webp"];
-          ->                 ["/images/{s}.webp", "/images/{s}.jpg", "/images/placeholders/{s}.webp"];
-       - href="reviews.html#r-${r[0]}"            ->  href="/reviews.html#r-${r[0]}"
-       - href="lists.html#game=                   ->  href="/lists.html#game=            (2 places, in extras())
-       - href="anniversaries.html"                ->  href="/anniversaries.html"         (2 places: extras() and todayBar())
-       - [systems.length, "systems", "consoles.html"]  ->  [systems.length, "systems", "/consoles.html"]   (in drawScores())
-       - <a href="consoles.html">See the consoles</a>  ->  <a href="/consoles.html">See the consoles</a>   (in updateVerdict())
-       - <a href="${m.p}">On the                  ->  <a href="/${m.p}">On the           (in updateVerdict(); only if the
-          MEDIA_INDEX "p" values are relative like "movies.html", which they are in the sample)
-
-     Everything else in this file already uses root-absolute paths.
-     ============================================================================ -->
-<!-- ============================================================================
-     LIVE DATA + APP SCRIPT GOES HERE (paste from the current live index.html,
-     the script that starts with const RAW). This script is the live data script, with root-absolute path fixes already applied
-     (gamePage, SHOT_TRIES, reviews/lists/anniversaries/consoles links, /${m.p}).
-     Keep those fixes when the script is pasted back. Do not rewrite RAW,
-     MEDIA_INDEX, GENRES, RELEASED, or the other data blobs.
-     ============================================================================ -->
-<script src="/data/catalog-home.js?v=262"></script>
-<script src="/js/home-app.js?v=262"></script>
-
+<script src="/js/premier-data.js?v=267"></script>
+<script src="/js/premier-home.js?v=267"></script>
 <script>
-/* Other shelves: movies, TV, music, board games, and comics & books are counted from MEDIA_INDEX
-   (in the data script above), the same way the game count comes from RAW.
-   Every [data-media="film|tv|music|board game|comics & books"] gets its live number. If the
-   index is missing, the snapshot numbers in the HTML stay as they are. */
-(function(){
-  var idx;
-  try { idx = MEDIA_INDEX; } catch (e) { return; }
-  if (!idx || !idx.length) return;
-  var n = {};
-  idx.forEach(function(m){ n[m.k] = (n[m.k] || 0) + 1; });
-  document.querySelectorAll("[data-media]").forEach(function(e){
-    e.textContent = n[e.getAttribute("data-media")] || 0;
-  });
-})();
-</script>
-
-<script>
-/* On this day in pop culture: four of today's, one each from different
-   shelves, oldest first, from the site's own data file (data/on-this-day/MM.json). */
-(function otdTeaser(){
-  const bar = document.getElementById("otdbar");
-  if (!bar || !window.fetch) return;
-  const now = new Date();
-  const p = n => String(n).padStart(2, "0");
-  const k = p(now.getMonth()+1) + "-" + p(now.getDate());
-  const e = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  fetch("/data/on-this-day/" + p(now.getMonth()+1) + ".json")
-    .then(r => r.ok ? r.json() : null)
-    .then(data => {
-      const xs = data && data.days && data.days[k];
-      if (xs && xs.length) {
-        /* One per shelf, four in all, shown oldest first. TV prefers US shows
-           (US networks or syndication), then other English-language channels,
-           then entries that name no channel. A day whose only TV is a foreign
-           network or a non-English title skips TV and uses the next shelf. */
-        const US_TV = ["ABC","NBC","CBS","Fox","FOX","Fox Kids","PBS","The WB","UPN","The CW","Cartoon Network",
-          "Nickelodeon","Nick Jr.","Disney Channel","Disney XD","Disney Jr","Toon Disney","Freeform","USA Network",
-          "Syfy","Sci-Fi Channel","MTV","VH1","Comedy Central","TNT","TBS","HBO","Showtime","AMC","FX","History",
-          "TLC","Lifetime","TV Land","Discovery Channel","Animal Planet","Prime Time Entertainment Network",
-          "Adult Swim","Netflix","Hulu","ESPN","CNN","Food Network","Bravo","A&E","BET","Starz","Spike","G4",
-          "Hallmark Channel","Paramount+","Disney+","Peacock","Prime Video","Apple TV+","TV"];
-        const EN_TV = ["BBC","the BBC","BBC One","BBC Two","BBC Three","ITV","ITV1","Channel 4","Channel 5",
-          "Sky One","CBC Television","YTV","Teletoon","Treehouse TV","Network 10","Nine Network","Seven Network","the Seven Network"];
-        const tvScore = x => {
-          const t = String(x.text);
-          if (/in syndication|\bUS\b|American/.test(t)) return 3;
-          const m = t.match(/ on (.+?)\.?$/);
-          if (m) {
-            const net = m[1].split(",")[0].trim();
-            if (US_TV.includes(net)) return 3;
-            if (EN_TV.includes(net)) return 2;
-            return 0;
-          }
-          if (/[\u00C0-\u024F\u0400-\u04FF\u0900-\u097F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]/.test(t)) return 0;
-          if (/^\u201c(El|La|Los|Las|De|Un|Una) /.test(t)) return 0;
-          /* foreign shows in the data that name no channel */
-          if (/Patito Feo|Amanda O\u201d|Kaun Banega|Uttaran|Balika Vadhu|Pleasant Goat|Patrol 03|The Fixies|Arabela|Inspector Rex|TG4/.test(t)) return 0;
-          return 1;
-        };
-        const tv = xs.filter(x => x.cat === "TV" && tvScore(x) > 0)
-                     .sort((a, b) => tvScore(b) - tvScore(a))[0];
-        const ok = x => x.cat !== "TV" || x === tv;
-        const order = ["Games","Movies","Music","TV","Toys","Sports","Tech"];
-        const pick = [];
-        for (const c of order) {
-          const x = c === "TV" ? tv : xs.find(x => x.cat === c);
-          if (x) pick.push(x);
-          if (pick.length === 4) break;
-        }
-        /* a day with fewer than four usable shelves fills up with its other entries */
-        for (const x of xs) {
-          if (pick.length === 4) break;
-          if (!pick.includes(x) && ok(x)) pick.push(x);
-        }
-        pick.sort((a, b) => a.y - b.y);
-        bar.className = "todaybar otdbar on";
-        bar.innerHTML =
-          `<h3 class="lbl">On this day</h3><div class="items">` +
-          pick.map(x => `<div class="otd-item"><b class="otd-year">${x.y}</b><span class="otd-body"><span class="otd-cat">${e(x.cat)}</span><span class="otd-text">${e(x.text)}</span></span></div>`).join("") +
-          `</div><a class="more" href="/onthisday.html">More from today</a>`;
-      }
-      if (typeof stampDatesHead === "function") stampDatesHead();
-    })
-    .catch(() => { if (typeof stampDatesHead === "function") stampDatesHead(); });
-})();
-</script>
-<script>
-/* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)
-  addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
-</script>
-<script>
-/* Back to top. Appears once you've scrolled far enough to want it. */
-(function(){
-  var b = document.createElement("button");
-  b.id = "totop";
-  b.type = "button";
-  b.setAttribute("aria-label", "Back to top");
-  b.innerHTML = "&#9650;";
-  b.addEventListener("click", function(){
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  });
-  document.body.appendChild(b);
-
-  function check(){ b.classList.toggle("on", window.scrollY > 600); }
-  addEventListener("scroll", check, { passive: true });
-  check();
-})();
-</script>
-<script>
-/* Phones: back to top sits in the bottom corner, right where a Subscribe button can be.
-   While any Subscribe button is on screen, the button steps out of the way (CSS: body.npsub-vis). */
-(function(){
-  if (!("IntersectionObserver" in window)) return;
-  var btns = document.querySelectorAll(".npsub button[type=submit]"), seen = new Set();
-  if (!btns.length) return;
-  var io = new IntersectionObserver(function(es){
-    es.forEach(function(e){ if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
-    document.body.classList.toggle("npsub-vis", seen.size > 0);
-  });
-  btns.forEach(function(x){ io.observe(x); });
-})();
-</script>
-<script>
-/* echo the systems count from the stats bar into the welcome line */
-(function(){
-  var s = document.querySelectorAll("#scores .score b")[1];
-  if (s) document.querySelectorAll("[data-syscount]").forEach(function(e){ e.textContent = s.textContent; });
-})();
-
-</script>
-<script>
-/* Homepage tiles: today's Which Came First? number (midnight Arizona time)
-   and, if you've played Shelf vs. Mine, your match. */
-(function(){
-  var EPOCH = Date.UTC(2026, 9, 26), DAY = 864e5;
-  var n = Math.floor((Date.now() - 7 * 3600e3 - EPOCH) / DAY) + 1;
-  if (n >= 1) {
-    var f = document.getElementById("firstKick"), fd = false;
-    try { var t = JSON.parse(localStorage.getItem("np-first-v1")); fd = !!(t && t.days && t.days[n] && t.days[n].done); } catch (e) {}
-    if (f) f.textContent = "Which Came First? #" + n + (fd ? " \u00b7 done today" : " \u00b7 new today");
-  }
-  try {
-    var m = JSON.parse(localStorage.getItem("np-match-v1")), tot = parseInt(document.getElementById("gamecount").textContent, 10);
-    if (m && m.owned && m.owned.length && tot) {
-      var p = 100 * m.owned.length / tot;
-      document.getElementById("matchPct").textContent = (p < 1 ? "<1" : Math.round(p)) + "%";
-    }
-  } catch (e) {}
-})();
-</script>
-<script>
-/* The logo column is taller than the cards, so the two card rows do not share a height.
-   On a wide screen, grow the shorter row until it matches the other. */
-(function(){
-  var l = document.querySelector(".ht-acts-l"), r = document.querySelector(".ht-acts-r");
-  if (!l || !r) return;
-  var mq = window.matchMedia("(min-width:1100px)");
-  function sync(){
-    if (!mq.matches) { l.style.minHeight = ""; return; }
-    l.style.minHeight = "0px";
-    var lh = l.getBoundingClientRect().height, rh = r.getBoundingClientRect().height;
-    l.style.minHeight = Math.max(lh, rh) + "px";
-  }
-  if (window.ResizeObserver) new ResizeObserver(sync).observe(r);
-  window.addEventListener("resize", sync);
-  if (mq.addEventListener) mq.addEventListener("change", sync);
-  sync();
-})();
+  addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
 </script>
 <script src="/growth.js" data-rate="visit"></script>
-<script src="/js/magazine-home.js?v=266"></script>
-<script src="/js/home-flagship.js?v=266"></script>
-<script src="/js/x-match-card.js?v=260"></script>
-<script src="/js/live-api.js?v=262"></script>
-<script src="/js/home-pulse.js?v=265"></script>
-<script src="/js/my-shelf.js?v=262"></script>
-<script src="/home.js"></script>
 </body>
 </html>
