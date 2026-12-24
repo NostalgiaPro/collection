@@ -86,7 +86,7 @@ wait_loaded "loaded /index.html"
 sleep 2
 shot "02-shelf.png"
 start_app "nostalgiapro://lists"
-wait_loaded "lists.html"
+wait_loaded "rankings.html"
 sleep 2
 shot "03-lists.png"
 start_app "nostalgiapro://demo"

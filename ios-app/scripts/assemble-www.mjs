@@ -107,6 +107,7 @@ const size = measure(www);
 const required = [
   "index.html",
   "lists.html",
+  "rankings.html",
   "np-app.js",
   "reviews.html",
   "anniversaries.html",

@@ -119,7 +119,7 @@ public class MainActivity extends BridgeActivity {
         tabs.setItemTextColor(tabColors());
         tabs.getMenu().add(0, 0, 0, "Arcade").setIcon(R.drawable.ic_tab_arcade);
         tabs.getMenu().add(0, 1, 1, "Shelf").setIcon(R.drawable.ic_tab_shelf);
-        tabs.getMenu().add(0, 2, 2, "Lists").setIcon(R.drawable.ic_tab_lists);
+        tabs.getMenu().add(0, 2, 2, "Rankings").setIcon(R.drawable.ic_tab_lists);
         tabs.getMenu().add(0, 3, 3, "Demo").setIcon(R.drawable.ic_tab_demo);
         tabs.setSelectedItemId(0);
         tabs.setOnItemSelectedListener(this::onTab);
@@ -143,8 +143,8 @@ public class MainActivity extends BridgeActivity {
                 loadLocal("/index.html");
                 break;
             case 2:
-                section.setText("Lists");
-                loadLocal("/lists.html");
+                section.setText("Rankings");
+                loadLocal("/rankings.html");
                 break;
             case 3:
                 section.setText("Demo");
@@ -171,7 +171,7 @@ public class MainActivity extends BridgeActivity {
             title = "Demo";
         } else if (url.contains("lists") || url.contains("reviews") || url.contains("rankings") || url.contains("overrated")) {
             id = 2;
-            title = "Lists";
+            title = "Rankings";
         } else if (!url.contains("/arcade")) {
             id = 1;
             title = "Shelf";
@@ -203,7 +203,7 @@ public class MainActivity extends BridgeActivity {
                 path = "/index.html";
                 break;
             case "lists":
-                path = "/lists.html";
+                path = "/rankings.html";
                 break;
             case "demo":
                 path = "/play/index.html";
