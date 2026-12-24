@@ -646,40 +646,8 @@ def build():
     gaps = [n for n in range(1, max(nums) + 1) if n not in nums]
     desc = (f"My Honest and Unpopular Reviews, all {len(revs)} of them: the score out of five, "
             f"a short excerpt, and a link to the full review.")
-    h = [head("The Nostalgia Pro | Honest and Unpopular Reviews", desc, "/reviews.html", None, "940px", CSS)]
-    h.append('<body>\n' + BODY_JS + '<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
-    h.append("  <h1>Honest and Unpopular Reviews</h1>\n")
-    h.append("  <p class=\"standfirst\">Every game I've reviewed, newest first. Each card opens the full review. "
-             "Filter by console, search by title, or sort by number, rating or title.</p>\n")
-    h.append(nav("/reviews.html"))
-    h.append('  <div class="scores">\n'
-             f'    <div class="score"><b>{len(revs)}</b><span>reviews</span></div>\n'
-             f'    <div class="score"><b>{len(order)}</b><span>consoles</span></div>\n'
-             f'    <div class="score"><b>{avg:.1f}</b><span>average</span></div>\n'
-             f'    <div class="score"><b>{fives}</b><span>perfect scores</span></div>\n  </div>\n')
-    h.append('</header>\n\n')
-    h.append('<p class="barlabel">Console</p>\n<div class="chips" id="sysChips">\n'
-             f'  <button class="chip" data-sys="all" aria-pressed="true">All<em>{len(revs)}</em></button>\n')
-    for s in order:
-        h.append(f'  <button class="chip" data-sys="{esc(s)}" aria-pressed="false">{esc(s)}<em>{tally[s]}</em></button>\n')
-    h.append('</div>\n\n<p class="barlabel">Sort</p>\n<div class="chips" id="sortChips">\n')
-    for k, label, on in [("new", "Newest", True), ("num", "By number", False), ("high", "Highest rated", False),
-                         ("low", "Lowest rated", False), ("az", "Title A\u2013Z", False)]:
-        h.append(f'  <button class="chip" data-sort="{k}" aria-pressed="{"true" if on else "false"}">{label}</button>\n')
-    h.append('</div>\n\n<p class="find"><label class="barlabel" for="find">Search</label>'
-             '<input id="find" type="search" placeholder="Search by title" autocomplete="off" spellcheck="false"></p>\n'
-             '<div class="tools"><p>Open a review to read the whole thing</p></div>\n')
-    h.append('<ol class="reviews" id="list">\n')
-    for r in sorted(revs, key=lambda r: (r["date"], r.get("time") or ""), reverse=True):
-        h.append(item(r, colors))
-    h.append('</ol>\n<p class="empty" id="empty" hidden>Nothing reviewed on that one yet.</p>\n\n')
-    h.append('<p class="note">Each card opens the full review, copied word for word from my post. Scores are out of five.</p>\n\n')
-    h.append(shop_strip())
-    h.append('</div>\n')
-    h.append(JS)
-    h.append(FOOT_JS)
-    with open(os.path.join(sd.ROOT, "reviews.html"), "w", encoding="utf-8") as f:
-        f.write("".join(h))
+    from build_wave2_inner import build_reviews
+    build_reviews()
     write_review_pages(revs)
     sync_review_sitemap(revs)
     sync_index(revs)
