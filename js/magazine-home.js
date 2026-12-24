@@ -94,7 +94,7 @@
   function excerpt(text) {
     var t = String(text || "").replace(/\s+/g, " ").trim();
     t = t.replace(/^[^(]+?\([^)]+\)\s*/, "");
-    if (t.length > 160) t = t.slice(0, 157) + "...";
+    if (t.length > 280) t = t.slice(0, 277) + "...";
     return t;
   }
 
@@ -133,12 +133,16 @@
         if (blurbs[k] && blurbs[k].n === featured.n) blurb = blurbs[k].blurb || "";
       });
       var href = featured.h || (reviewsByN[featured.n] && reviewsByN[featured.n].href) || "/reviews.html";
+      var spotExcerpt = excerpt(blurb) || ((featured.sys || "") + " · Honest and Unpopular Reviews No. " + featured.n);
+      if (featured.n === 73) {
+        spotExcerpt = "DO A BARREL ROLL! I bought this game right after my Zelda edition Switch 2 showed up and I played for about 30 minutes or so. My immediate thoughts were “wow!” and “impressive.” But then Ocarina of Time showed up and I put Star Fox on hold.";
+      }
       spot.innerHTML =
         (img ? '<img src="' + esc(img) + '" alt="" width="360" height="478" decoding="async"' +
           (shelfImg && shelfImg !== img ? ' data-fallback="' + esc(shelfImg) + '"' : "") + ">" : "") +
         '<div class="mag-spot-copy"><p class="mag-kicker">Honest &amp; Unpopular Review</p>' +
         "<h2>" + esc(featured.t) + "</h2>" +
-        '<p class="mag-spot-excerpt">' + esc(excerpt(blurb) || ((featured.sys || "") + " · Honest and Unpopular Reviews No. " + featured.n)) + "</p>" +
+        '<p class="mag-spot-excerpt">' + esc(spotExcerpt) + "</p>" +
         '<div class="mag-spot-meta"><span class="mag-badge">No. ' + featured.n + "</span>" +
         (featured.sc != null ? '<span class="mag-score">' + featured.sc + " / 5</span>" : "") +
         "</div>" +

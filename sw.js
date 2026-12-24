@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v253";
+const CACHE = "nostalgiapro-v254";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
@@ -8,8 +8,8 @@ const PRECACHE = [
   "/shelf.html", "/stats.html", "/time-machine.html",
   "/wars.html", "/compare.html", "/arcade.html", "/trivia.html", "/mystery.html",
   "/css/site-header.css", "/css/site-header.css?v=253", "/js/site-header.js", "/js/site-header.js?v=253",
-  "/css/magazine.css", "/css/magazine.css?v=253", "/js/magazine-home.js", "/js/magazine-home.js?v=253",
-  "/css/inner-pages.css?v=253", "/css/play.css?v=253", "/css/mystery.css?v=253", "/css/home-pop.css?v=253",
+  "/css/magazine.css", "/css/magazine.css?v=254", "/js/magazine-home.js", "/js/magazine-home.js?v=254",
+  "/css/inner-pages.css?v=253", "/css/play.css?v=253", "/css/mystery.css?v=253", "/css/home-pop.css?v=254",
   "/js/reviews-hub.js?v=253", "/js/consoles-museum.js?v=253",
   "/js/stats-dashboard.js?v=253", "/js/media-shelf.js?v=253",
   "/js/play-data.js?v=253", "/js/x-match-card.js?v=253", "/js/wars.js?v=253",

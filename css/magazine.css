@@ -20,7 +20,7 @@
 .mag-more:hover,.mag-more:focus-visible{color:var(--hot)}
 
 .mag-spot{
-  display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;margin:28px 0 0;
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:28px 0 0;
   align-items:stretch;
 }
 .mag-spot-main,.mag-spot-card{

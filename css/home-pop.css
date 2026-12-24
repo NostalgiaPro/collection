@@ -143,7 +143,7 @@ body.np-magazine .hp-memoriam-shelf a{color:#f6e1c6}
 /* ---------- Featured bento: identical top/bottom edges ---------- */
 body.np-magazine .mag-spot{
   display:grid;
-  grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
   gap:16px;
   margin:22px 0 0;
   align-items:stretch;
@@ -160,17 +160,17 @@ body.np-magazine .mag-spot-card{
   color:inherit;text-decoration:none;
 }
 body.np-magazine .mag-spot-main{
-  grid-template-columns:200px minmax(0,1fr);
+  grid-template-columns:168px minmax(0,1fr);
   align-items:stretch;
 }
 body.np-magazine .mag-spot-main img{
-  width:200px;height:100%;min-height:100%;
+  width:168px;height:100%;min-height:100%;
   aspect-ratio:auto;object-fit:cover;object-position:center top;
   background:#0a0c11;
 }
 body.np-magazine .mag-spot-copy{
   display:flex;flex-direction:column;min-width:0;min-height:100%;
-  padding:18px 18px 16px;
+  padding:14px 16px 14px;
 }
 body.np-magazine .mag-spot-copy h2,
 body.np-magazine .mag-spot-card h3{
@@ -178,14 +178,14 @@ body.np-magazine .mag-spot-card h3{
   font-family:"Righteous",sans-serif;font-weight:400;
   line-height:1.15;color:#fff;
 }
-body.np-magazine .mag-spot-copy h2{font-size:clamp(24px,2.6vw,34px)}
+body.np-magazine .mag-spot-copy h2{font-size:clamp(22px,2.4vw,30px);margin:4px 0 6px}
 body.np-magazine .mag-spot-card h3{font-size:20px}
 body.np-magazine .mag-spot-excerpt{
-  margin:0;color:#d5d0c6;font-size:15px;line-height:1.45;
-  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;
+  margin:0;color:#d5d0c6;font-size:15px;line-height:1.4;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;overflow:hidden;
 }
 body.np-magazine .mag-spot-meta{
-  display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0;
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 0;
 }
 body.np-magazine .mag-score{
   display:inline-flex;align-items:center;
@@ -202,7 +202,7 @@ body.np-magazine .mag-badge{
 body.np-magazine .mag-spot-cta{
   display:inline-flex;align-items:center;justify-content:center;
   margin-top:auto;align-self:flex-start;
-  min-height:42px;padding:0 14px;border-radius:8px;
+  min-height:40px;padding:0 14px;border-radius:8px;
   background:var(--np-crimson);color:#fff;text-decoration:none;
   font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;
 }
@@ -222,12 +222,13 @@ body.np-magazine .mag-spot-card img{
   aspect-ratio:auto;object-fit:cover;object-position:center;
   background:#0a0c11;
 }
-body.np-magazine .mag-spot-card .mag-spot-copy{padding:14px 14px 12px}
+body.np-magazine .mag-spot-card .mag-spot-copy{padding:12px 14px 12px}
 body.np-magazine .mag-spot-card p{
   margin:0;color:#b7b3aa;font-size:14px;line-height:1.4;
   display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;
 }
 body.np-magazine .mag-spot-card .mag-spot-cta{
+  margin-top:auto;
   background:transparent;border:1px solid #3a4154;color:var(--np-cream);
 }
 
@@ -255,13 +256,9 @@ body.np-magazine .np-play-frame{
   overflow:hidden;
 }
 body.np-magazine .np-play-frame img{
-  display:block;width:100%;height:100%;max-width:none;
+  display:block;width:100%;height:100%;max-width:none;max-height:none;
   aspect-ratio:auto;object-fit:cover;object-position:center;
-  background:transparent;
-}
-body.np-magazine .np-play-frame.is-hw img{
-  object-fit:contain;padding:16px 18px;
-  filter:drop-shadow(0 0 12px rgba(244,196,48,.28));
+  padding:0;background:transparent;
 }
 body.np-magazine .np-play-body{
   display:flex;flex-direction:column;flex:1 1 auto;
