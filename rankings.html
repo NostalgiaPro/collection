@@ -42,7 +42,9 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/site-header.css?v=251">
+<link rel="stylesheet" href="/css/inner-pages.css?v=251">
+<link rel="stylesheet" href="/css/play.css?v=251">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -189,12 +191,18 @@
 </head>
 <body>
 <script src="/eras.js"></script>
-<script src="/js/site-header.js"></script>
+<script src="/js/site-header.js?v=251"></script>
 <div class="wrap">
 
 <header>
 <h1>Rankings</h1>
   <p class="standfirst">Every ranking I've posted on X, word for word, with a link back to each post.</p>
+  <div class="np-play-links">
+    <a class="hot" href="#challenge-tiers">Challenge my console tiers</a>
+    <a href="/wars.html">Console Wars</a>
+    <a href="/compare.html">Game vs. Game</a>
+    <a href="/consoles.html">24 owned consoles</a>
+  </div>
   <!-- best-games -->
   <p class="standfirst">Best games by console, in the order I ranked them.</p>
   <div class="navrow">
@@ -209,6 +217,30 @@
   </div>
   <!-- /best-games -->
 </header>
+
+<section class="np-play" id="challenge-tiers">
+  <p class="np-kicker">December 23 owned-console tiers</p>
+  <h2>Challenge RC's Tiers</h2>
+  <p class="standfirst">These are the 24 consoles I own, pre-loaded with my December 23 tiers. Tap a console, then tap S / A / B / C / D. Works on a phone without dragging. PC was not on that list, so it starts unranked.</p>
+  <p class="np-matchline" id="tierMatch">24/24 match RC's list</p>
+  <div class="np-tier-move" id="tierMove">
+    <button type="button" data-tier="S">S</button>
+    <button type="button" data-tier="A">A</button>
+    <button type="button" data-tier="B">B</button>
+    <button type="button" data-tier="C">C</button>
+    <button type="button" data-tier="D">D</button>
+    <button type="button" data-tier="U">Unranked</button>
+  </div>
+  <div class="np-tier-board" id="tierBoard"><p class="np-note">Loading the 24 owned consoles.</p></div>
+  <div class="np-play-links">
+    <button type="button" class="np-play-btn" id="resetTiers">Reset to RC's tiers</button>
+    <button type="button" class="np-play-btn hot" id="downloadTiers">Download 1200×675 X Tier Card</button>
+  </div>
+  <div class="np-card-stage">
+    <canvas id="tierCard" width="1200" height="675" hidden></canvas>
+    <img id="tierPreview" alt="Console tier card preview" width="1200" height="675">
+  </div>
+</section>
 
 <section class="crosscut" id="crosscut" hidden>
   <h2>Games that keep showing up</h2>
@@ -1999,7 +2031,25 @@ Which 1995 fighter did you like more?</blockquote></details>
 
 <p class="note">The most overrated games are on the <a href="/overrated.html" style="color:inherit">Overrated</a> page.</p>
 
+<footer>
+  <div class="elsewhere">
+    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="/">The shelf</a>
+    <a href="/wars.html">Console Wars</a>
+    <a href="/compare.html">Compare</a>
+    <a href="/consoles.html">Consoles</a>
+    <a href="/reviews.html">Reviews</a>
+    <a href="/stats.html">Stats</a>
+  </div>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> · <a href="/stats.html">The numbers</a></p>
+</footer>
+
 </div>
+<script src="/js/play-data.js?v=251"></script>
+<script src="/js/x-match-card.js?v=251"></script>
+<script src="/js/tier-maker.js?v=251"></script>
 <script>
 /* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)

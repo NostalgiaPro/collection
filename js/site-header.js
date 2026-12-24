@@ -95,6 +95,8 @@
               ["Best Games", "best/index.html"],
               ["Timeline", "timeline.html"],
               ["Rankings", "rankings.html"],
+              ["Console Wars", "wars.html"],
+              ["Compare Games", "compare.html"],
               ["Stats", "stats.html"]
             ]) +
             '<a href="' + href("reviews.html") + '">Reviews</a>' +
@@ -134,6 +136,8 @@
           link("Best Games", "best/index.html") +
           link("Timeline", "timeline.html") +
           link("Rankings", "rankings.html") +
+          link("Console Wars", "wars.html") +
+          link("Compare Games", "compare.html") +
           link("Stats", "stats.html") +
           "<h2>Reviews</h2>" +
           link("Honest and Unpopular Reviews", "reviews.html") +
@@ -174,6 +178,8 @@
     document.body.classList.add("np-has-head");
     document.body.insertAdjacentHTML("afterbegin", headerHTML());
     bind();
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", injectGameCompare);
+    else injectGameCompare();
     function applyFind() {
       var q = new URLSearchParams(location.search).get("find");
       if (!q) return;
@@ -189,6 +195,21 @@
     }
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", applyFind);
     else applyFind();
+  }
+
+  function injectGameCompare() {
+    var path = location.pathname || "";
+    var m = path.match(/\/game\/([^/]+)\.html$/i);
+    if (!m || document.getElementById("npGameCompare")) return;
+    if (/Redirect/i.test(document.title || "")) return;
+    var slug = m[1];
+    var bar = document.createElement("p");
+    bar.id = "npGameCompare";
+    bar.className = "np-game-compare";
+    bar.innerHTML = '<a href="' + href("compare.html?a=" + encodeURIComponent(slug)) + '">Compare this game</a>' +
+      '<a href="' + href("wars.html") + '">Console Wars</a>';
+    var host = document.querySelector(".gm-pills") || document.querySelector(".wrap header") || document.querySelector(".wrap");
+    if (host) host.appendChild(bar);
   }
 
   function headEl() { return document.getElementById("npSiteHead"); }

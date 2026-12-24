@@ -421,6 +421,16 @@ body.np-has-head {
   cursor: pointer;
 }
 
+.np-game-compare{
+  display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;
+}
+.np-game-compare a{
+  display:inline-flex;align-items:center;min-height:40px;padding:0 12px;
+  border:1px solid #2c3040;border-radius:999px;color:#eceae2;text-decoration:none;
+  font-family:"Righteous",sans-serif;font-size:12px;
+}
+.np-game-compare a:hover{border-color:#ff4b3e;color:#ff4b3e}
+
 /* Duplicate chrome from the old site. The unified header replaces it. */
 body.np-has-head .navmenu,
 body.np-has-head .navtoggle,
