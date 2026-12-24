@@ -73,13 +73,67 @@
     }).then(function () { C.preview(els.canvas, els.preview); });
   }
 
+  function loadLive(cb) {
+    if (window.NPLive) return cb(window.NPLive);
+    var s = document.createElement("script");
+    s.src = "/js/live-api.js?v=261";
+    s.onload = function () { cb(window.NPLive || null); };
+    s.onerror = function () { cb(null); };
+    document.head.appendChild(s);
+  }
+  function paintCompareVote(a, b) {
+    var box = document.getElementById("cmpVote");
+    if (!box || !a || !b) return;
+    loadLive(function (L) {
+      var id = L ? L.sortedPair(a.k, b.k) : [a.k, b.k].sort().join("__");
+      var picked = L ? L.votedChoice("compare", id) : "";
+      function paint(counts, total, note) {
+        counts = counts || {};
+        var aN = L ? L.countFor(counts, a.k) : (counts[a.k] || 0);
+        var bN = L ? L.countFor(counts, b.k) : (counts[b.k] || 0);
+        var aPct = total ? Math.round(aN * 1000 / total) / 10 : 0;
+        var bPct = total ? Math.round(bN * 1000 / total) / 10 : 0;
+        box.innerHTML =
+          '<p class="np-vote-kicker">Community vote</p><h2>Who Wins?</h2>' +
+          '<div class="np-vote-actions">' +
+            '<button type="button" data-choice="' + P.esc(a.k) + '" aria-pressed="' + (picked === a.k) + '"' + (picked ? " disabled" : "") + ">" + P.esc(a.t) + "</button>" +
+            '<button type="button" data-choice="' + P.esc(b.k) + '" aria-pressed="' + (picked === b.k) + '"' + (picked ? " disabled" : "") + ">" + P.esc(b.t) + "</button>" +
+          "</div>" +
+          '<div class="np-vote-bars">' +
+            '<div class="np-vote-row"><b>' + P.esc(a.t) + "</b><span>" + aPct + "%</span><i class=\"np-vote-track\"><i class=\"np-vote-fill\" style=\"width:" + aPct + '%"></i></i></div>' +
+            '<div class="np-vote-row"><b>' + P.esc(b.t) + "</b><span>" + bPct + "%</span><i class=\"np-vote-track\"><i class=\"np-vote-fill alt\" style=\"width:" + bPct + '%"></i></i></div>' +
+          "</div>" +
+          '<p class="np-vote-note">' + P.esc(note || (total ? total + " votes" : "Tap a winner.")) + "</p>";
+      }
+      paint({}, 0, L ? "Loading live votes…" : "Live votes are offline.");
+      if (!L) return;
+      L.votesGet("compare", id).then(function (res) {
+        if (res && res.ok) paint(res.counts, res.total, picked ? "Your vote is in." : "");
+        else paint({}, 0, "Live votes are offline. The matchup still works.");
+      });
+      box.onclick = function (e) {
+        var btn = e.target.closest("button[data-choice]");
+        if (!btn || picked) return;
+        var choice = btn.getAttribute("data-choice");
+        L.votesPost({ type: "compare", id: id, choice: L.choiceKey(choice) }).then(function (res) {
+          if (res && res.ok) {
+            picked = choice;
+            L.markVoted("compare", id, choice);
+            paint(res.counts, res.total, "Vote counted.");
+          } else paint({}, 0, "Could not send that vote.");
+        });
+      };
+    });
+  }
+
   function render() {
     var a = game(state.a), b = game(state.b);
     if (els.qa && a) els.qa.value = a.t + " · " + a.s;
     if (els.qb && b) els.qb.value = b.t + " · " + b.s;
     if (els.nameA && a) els.nameA.textContent = a.t + " · " + a.s;
     if (els.nameB && b) els.nameB.textContent = b.t + " · " + b.s;
-    if (els.grid) els.grid.innerHTML = cardHTML(a) + cardHTML(b);
+    if (els.grid) els.grid.innerHTML = cardHTML(a) + '<div class="np-vote np-cmp-vote" id="cmpVote"></div>' + cardHTML(b);
+    paintCompareVote(a, b);
     paintCard();
     var q = new URLSearchParams();
     q.set("a", state.a);

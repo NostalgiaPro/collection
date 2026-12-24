@@ -33,6 +33,41 @@
       .trim();
   }
   function azDay(ms) { return Math.floor((ms - AZ_OFF) / DAY); }
+  function azStamp() {
+    return new Date(Date.now() - AZ_OFF).toISOString().slice(0, 10);
+  }
+  function loadLive(cb) {
+    if (root.NPLive) return cb(root.NPLive);
+    var s = document.createElement("script");
+    s.src = "/js/live-api.js?v=261";
+    s.onload = function () { cb(root.NPLive || null); };
+    s.onerror = function () { cb(null); };
+    document.head.appendChild(s);
+  }
+  function mysteryDay() { return azStamp(); }
+  function globalHTML(stats, note) {
+    stats = stats || {};
+    var dist = stats.distribution || {};
+    var plays = stats.total_plays || 0;
+    var max = 1;
+    ["1", "2", "3", "4", "5"].forEach(function (k) { if ((dist[k] || 0) > max) max = dist[k]; });
+    return (
+      '<div class="mc-global" data-mc-global>' +
+        "<h3>Today's Global Solve Rate</h3>" +
+        '<div class="mc-global-kpis">' +
+          "<div><b>" + (stats.solve_rate != null ? stats.solve_rate : 0) + "%</b><span>Solve rate</span></div>" +
+          "<div><b>" + plays + "</b><span>Plays</span></div>" +
+          "<div><b>" + (stats.total_wins || 0) + "</b><span>Solves</span></div>" +
+        "</div>" +
+        '<div class="mc-dist">' + ["1", "2", "3", "4", "5"].map(function (k) {
+          var n = dist[k] || 0;
+          var w = Math.round(n * 100 / max);
+          return '<div class="mc-dist-row"><span>' + k + "</span><i class=\"mc-dist-track\"><i class=\"mc-dist-fill\" style=\"width:" + w + '%"></i></i><span>' + n + "</span></div>";
+        }).join("") + "</div>" +
+        (note ? '<p class="mc-live-count">' + esc(note) + "</p>" : "") +
+      "</div>"
+    );
+  }
   function epochDay() { return Math.round(Date.parse(EPOCH + "T00:00:00Z") / DAY); }
   function puzzleNo(day) { return (day == null ? azDay(Date.now()) : day) - epochDay() + 1; }
   function mulberry32(a) {
@@ -210,6 +245,7 @@
         '<h2 class="mc-title">Today\'s Mystery Cart</h2></div>' +
         '<p class="mc-day" data-mc-day></p></div>' +
         '<div class="mc-stats" data-mc-stats></div>' +
+        '<p class="mc-live-count" data-mc-live>Checking today\'s global play count…</p>' +
         '<div class="mc-stage"><canvas data-mc-canvas width="640" height="480" aria-label="Zoomed photo of today\'s mystery cart"></canvas></div>' +
         '<div class="mc-guesses" data-mc-pips aria-hidden="true"></div>' +
         '<ul class="mc-clues" data-mc-clues></ul>' +
@@ -244,6 +280,7 @@
     var pipsEl = $("[data-mc-pips]", mount);
     var dayEl = $("[data-mc-day]", mount);
     var statsEl = $("[data-mc-stats]", mount);
+    var liveEl = $("[data-mc-live]", mount);
     var img = new Image();
     img.decoding = "async";
 
@@ -335,6 +372,7 @@
       statusEl.textContent = didWin
         ? "Solved in " + guesses.length + "/5."
         : "Five guesses used. Come back tomorrow for a new Mystery Cart.";
+      if (mode === "daily") reportMystery(didWin, guesses.length);
       $("[data-mc-copy]", resultBox).addEventListener("click", function () {
         var text = shareText(mode === "daily" ? todayNo : "P", guesses, won);
         if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -454,6 +492,54 @@
     $("[data-mc-skip]", mount).addEventListener("click", function () { applyGuess("", true); });
     $("[data-mc-practice]", mount).addEventListener("click", function () {
       startRound(pickPractice(pool, game), "practice");
+    });
+
+    function paintLive(stats, note) {
+      var liveText = stats && stats.ok !== false
+        ? (stats.total_plays || 0) + " plays today · " + (stats.solve_rate || 0) + "% global solve rate"
+        : (note || "Global Mystery Cart stats are offline. Local streaks still work.");
+      if (liveEl) liveEl.textContent = liveText;
+      var aside = document.getElementById("mysteryLiveCount");
+      if (aside) aside.textContent = liveText;
+      var box = $("[data-mc-global]", resultBox);
+      if (box && stats) box.outerHTML = globalHTML(stats, note);
+    }
+    function reportMystery(didWin, guessCount) {
+      loadLive(function (L) {
+        var day = mysteryDay();
+        var mountGlobal = function (stats, note) {
+          if (!$("[data-mc-global]", resultBox)) {
+            resultBox.insertAdjacentHTML("beforeend", globalHTML(stats, note));
+          } else paintLive(stats, note);
+          paintLive(stats, note);
+        };
+        if (!L) {
+          mountGlobal({}, "Global stats are offline. Your result is saved on this device.");
+          return;
+        }
+        var after = function (stats) {
+          mountGlobal(stats && stats.ok ? stats : {}, stats && stats.ok ? "" : "Global stats are offline. Your result is saved on this device.");
+        };
+        if (L.mysteryPosted(day)) {
+          L.mysteryGet(day).then(after);
+          return;
+        }
+        var payload = { day: day, won: !!didWin };
+        if (didWin) payload.guesses = Math.max(1, Math.min(5, guessCount || 1));
+        L.mysteryPost(payload).then(function (res) {
+          if (res && res.ok) L.markMysteryPosted(day);
+          after(res);
+        });
+      });
+    }
+    loadLive(function (L) {
+      if (!L) {
+        if (liveEl) liveEl.textContent = "Global Mystery Cart stats are offline. Local streaks still work.";
+        return;
+      }
+      L.mysteryGet(mysteryDay()).then(function (res) {
+        paintLive(res && res.ok ? res : null);
+      });
     });
 
     var daily = pickDaily(pool, todayNo);

@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v260";
+const CACHE = "nostalgiapro-v261";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
@@ -12,10 +12,11 @@ const PRECACHE = [
   "/css/inner-pages.css?v=260", "/css/play.css?v=260", "/css/mystery.css?v=253", "/css/home-pop.css?v=259",
   "/js/reviews-hub.js?v=253", "/js/consoles-museum.js?v=260",
   "/js/stats-dashboard.js?v=253", "/js/media-shelf.js?v=253",
-  "/js/play-data.js?v=256", "/js/x-match-card.js?v=260", "/js/wars.js?v=260",
-  "/js/compare.js?v=260", "/js/tier-maker.js?v=260",
-  "/js/arcade-lobby.js?v=260", "/js/trivia.js?v=253", "/js/mystery-cart.js?v=260", "/data/reviews-index.json",
-  "/css/timeline.css", "/js/timeline.js",
+  "/js/play-data.js?v=256", "/js/x-match-card.js?v=260", "/js/wars.js?v=261",
+  "/js/compare.js?v=261", "/js/tier-maker.js?v=260",
+  "/js/arcade-lobby.js?v=260", "/js/trivia.js?v=253", "/js/mystery-cart.js?v=261", "/data/reviews-index.json",
+  "/css/timeline.css", "/js/timeline.js?v=261", "/css/live.css?v=261",
+  "/js/live-api.js?v=261", "/js/live-arcade.js?v=261", "/js/live-votes.js?v=261",
   "/css/console-hub.css?v=260", "/js/console-hub.js", "/js/console-hub.js?v=260",
   "/css/game-magazine.css", "/css/game-magazine.css?v=255", "/css/challenge-card.css", "/css/challenge-card.css?v=255", "/js/challenge-card.js",
   "/retro.css", "/type.css", "/themes.css", "/eras.css", "/eras.js", "/theme.js",
@@ -29,7 +30,7 @@ const PRECACHE = [
   "/fonts/TitilliumWeb-700-normal-latin.woff2",
   "/count.js", "/favicon.ico", "/site-chrome.js",
   "/images/np-script.webp",
-  "/data/shelf-games.json", "/data/search-index.json", "/data/timeline-top3.json",
+  "/data/shelf-games.json", "/data/search-index.json", "/data/timeline-top3.json", "/data/top3_1985_2026.json",
   "/data/themes.json", "/data/review-blurbs.json"
 ];
 
