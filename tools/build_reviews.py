@@ -515,10 +515,12 @@ def sync_index(revs):
         if len(sigs) == 1:
             n, sc = next(iter(sigs))
             rv[k] = [n, sc]
-    p = os.path.join(sd.ROOT, "index.html")
+    catalog = os.path.join(sd.ROOT, "data", "catalog-home.js")
+    p = catalog if os.path.exists(catalog) else os.path.join(sd.ROOT, "index.html")
     src = open(p, encoding="utf-8").read()
-    new = "const REVIEWED = " + json.dumps(rv, separators=(",", ":"), ensure_ascii=False, sort_keys=True) + ";"
-    src2 = re.sub(r"const REVIEWED = \{.*?\};", lambda m: new, src, count=1)
+    keyword = "var" if "var REVIEWED = " in src else "const"
+    new = keyword + " REVIEWED = " + json.dumps(rv, separators=(",", ":"), ensure_ascii=False, sort_keys=True) + ";"
+    src2 = re.sub(r"(?:const|var) REVIEWED = \{.*?\};", lambda m: new, src, count=1)
     if src2 != src:
         open(p, "w", encoding="utf-8").write(src2)
 

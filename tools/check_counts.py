@@ -41,7 +41,7 @@ def cond_cls(raw):
 
 
 def parse_raw(src, label):
-    m = re.search(r"const RAW = `([\s\S]*?)`;", src)
+    m = re.search(r"(?:const|var) RAW = `([\s\S]*?)`;", src)
     if not m:
         return None
     systems = {}
@@ -123,11 +123,20 @@ def best_counts():
 
 def main():
     errors = []
-    index_src = read("index.html")
-    index = parse_raw(index_src, "index.html")
-    if not index:
-        print("check_counts: index.html has no RAW block", file=sys.stderr)
-        return 1
+    catalog_rel = "data/catalog-home.js"
+    catalog_path = os.path.join(ROOT, catalog_rel)
+    if os.path.exists(catalog_path):
+        index_src = read(catalog_rel)
+        index = parse_raw(index_src, catalog_rel)
+        if not index:
+            print("check_counts: data/catalog-home.js has no RAW block", file=sys.stderr)
+            return 1
+    else:
+        index_src = read("index.html")
+        index = parse_raw(index_src, "index.html")
+        if not index:
+            print("check_counts: index.html has no RAW block", file=sys.stderr)
+            return 1
     shelf = parse_json()
 
     if index["total"] != shelf["total"]:
@@ -193,7 +202,7 @@ def main():
     print(
         f"check_counts: {expect} games "
         f"({shelf['cond']['cib']} complete, {shelf['cond']['loose']} loose) "
-        f"agree across index.html, data/shelf-games.json, consoles.html, stats.html, and /best/"
+        f"agree across the homepage catalog, data/shelf-games.json, consoles.html, stats.html, and /best/"
     )
     return 0
 

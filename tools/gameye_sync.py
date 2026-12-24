@@ -75,7 +75,7 @@ PLATFORM_MAP = {
 }
 
 # Files that embed a const RAW = `...` shelf copy. Only production pages.
-RAW_FILES = ["index.html", "stats.html", "consoles.html"]
+RAW_FILES = ["data/catalog-home.js", "index.html", "stats.html", "consoles.html"]
 
 # Condition for auto-added lines. Site parser falls back to "unknown" if missing;
 # we use an explicit neutral label that renders as dim text and counts as loose.
@@ -187,9 +187,9 @@ def fetch_collection() -> tuple[list[dict], list[dict], int]:
 
 
 def read_site_games(html: str) -> list[dict]:
-    m = re.search(r"const RAW = `([\s\S]*?)`;", html)
+    m = re.search(r"(?:const|var) RAW = `([\s\S]*?)`;", html)
     if not m:
-        raise SystemExit("RAW block not found in index.html")
+        raise SystemExit("RAW block not found in homepage catalog")
     games = []
     cur = None
     for line in m.group(1).split("\n"):
@@ -328,7 +328,7 @@ def insert_raw_line(raw: str, system: str, title: str, cond: str) -> str:
 def rewrite_raw_in_file(path: str, system: str, title: str, cond: str) -> bool:
     full = os.path.join(ROOT, path)
     text = open(full, encoding="utf-8").read()
-    m = re.search(r"const RAW = `([\s\S]*?)`;", text)
+    m = re.search(r"(?:const|var) RAW = `([\s\S]*?)`;", text)
     if not m:
         return False
     new_raw = insert_raw_line(m.group(1), system, title, cond)
@@ -477,7 +477,7 @@ def sync(dry_run: bool = False, simulate: str | None = None) -> int:
     known_ids = set(baseline.get("item_ids") or [])
 
     site_games = read_site_games(
-        open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+        open(os.path.join(ROOT, "data", "catalog-home.js"), encoding="utf-8").read()
     )
     famicom_nkeys = {g["nkey"] for g in site_games if g["system"] == "Famicom"}
     by_nkey, by_soft, by_sys = index_site(site_games)
@@ -694,7 +694,7 @@ def main():
         return 2
 
     site = read_site_games(
-        open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+        open(os.path.join(ROOT, "data", "catalog-home.js"), encoding="utf-8").read()
     )
     games_n = sum(1 for r in records if r.get("category_id") == 0)
     print(f"fetched full_count={full} games={games_n} site_games={len(site)}")

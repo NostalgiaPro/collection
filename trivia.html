@@ -45,6 +45,8 @@
 <link rel="stylesheet" href="/css/site-header.css?v=260">
 <link rel="stylesheet" href="/css/inner-pages.css?v=260">
 <link rel="stylesheet" href="/css/play.css?v=260">
+<link rel="stylesheet" href="/css/live.css?v=262">
+<link rel="stylesheet" href="/css/shelf.css?v=262">
 <script src="/theme.js"></script>
 <style>
   :root{ --bg:#101219; --bg2:#171a23; --panel:#1d2029; --text:#eceae2; --dim:#8e93a2; --line:#2c3040; --hot:#ff4b3e; }
@@ -62,33 +64,44 @@
 <script src="/js/site-header.js?v=260"></script>
 <div class="wrap">
 <header>
-  <p class="np-kicker">10 rounds from the real shelf</p>
-  <h1>Shelf Trivia</h1>
-  <p class="np-standfirst">Every question uses a physical copy I own, a real release year, a real console, a real CIB or loose status, or a real Honest and Unpopular Review score. Nothing here is invented.</p>
+  <p class="np-kicker">Daily photo trivia from the real shelf</p>
+  <h1>Shelf Photo Trivia</h1>
+  <p class="np-standfirst">Ten timed questions from physical copies I own. The daily challenge is the same worldwide on each Arizona calendar day. Practice mode stays endless.</p>
   <div class="np-play-links">
-    <button type="button" class="np-play-btn hot" id="startTrivia">Start 10 rounds</button>
+    <button type="button" class="np-play-btn hot" id="startTrivia">Start today's 10</button>
+    <button type="button" class="np-play-btn" id="practiceTrivia">Practice mode</button>
     <a href="/arcade.html">Free Arcade</a>
-    <a href="/wars.html">Console Wars</a>
-    <a href="/reviews.html">Reviews</a>
+    <a href="/mystery.html">Mystery Cart</a>
   </div>
 </header>
 <div class="np-trivia-hud">
   <div class="np-kpi"><b id="hudRound">Ready</b><span>Round</span></div>
   <div class="np-kpi"><b id="hudScore">0</b><span>Score</span></div>
+  <div class="np-kpi"><b id="hudTime" class="np-trivia-timer">0:00</b><span>Timer</span></div>
   <div class="np-kpi"><b id="hudBest">0 / 10</b><span>Personal best</span></div>
 </div>
 <p class="np-countline">Daily streak: <span id="hudStreak">0</span></p>
 <div class="np-trivia-stage" id="triviaStage">
   <p class="np-kicker">How it plays</p>
   <h2 class="np-trivia-q">Tap an answer. Ten questions. One score card.</h2>
-  <p class="np-trivia-clue">Release Year, Which Console?, Shelf Check, and RC's Verdict, mixed from the 870 games and 71 reviews.</p>
+  <p class="np-trivia-clue">Release Year, Which Console?, Shelf Check, and RC's Verdict, mixed from real photos of the 870 games and 71 reviews.</p>
 </div>
+<section class="np-lb np-lb-mini" aria-labelledby="triviaBoardH">
+  <p class="np-lb-kicker">Global board</p>
+  <h2 id="triviaBoardH">Daily &amp; All-Time Top 10</h2>
+  <div class="np-lb-submit">
+    <label for="triviaTag">Arcade tag</label>
+    <input id="triviaTag" maxlength="12" autocomplete="off" spellcheck="false" placeholder="YOURTAG">
+    <button type="button" id="triviaSubmit">Save tag for the board</button>
+  </div>
+  <div id="triviaBoard"><p class="np-lb-empty">Leaderboard loads when the live board is reachable.</p></div>
+</section>
 <div class="np-card-stage" id="cardStage" hidden>
   <p class="np-barlabel">Share score card</p>
   <canvas id="xCard" width="1200" height="675" hidden></canvas>
   <img id="xPreview" alt="Shelf Trivia score card preview" width="1200" height="675">
   <div class="np-play-links">
-    <button type="button" class="np-play-btn hot" id="downloadCard">Download 1200×675 X Score Card</button>
+    <button type="button" class="np-play-btn hot" id="downloadCard">Save Trivia Card (PNG)</button>
   </div>
 </div>
 <footer>
@@ -120,8 +133,10 @@
   <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
 </footer>
 </div>
+<script src="/js/live-api.js?v=262"></script>
 <script src="/js/x-match-card.js?v=260"></script>
-<script src="/js/trivia.js?v=255"></script>
+<script src="/js/trivia.js?v=262"></script>
+<script src="/js/my-shelf.js?v=262"></script>
 <script>
 if ("serviceWorker" in navigator)
   addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
