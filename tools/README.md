@@ -15,7 +15,7 @@ else. Run them from the repo root.
 | Digital games beaten / 100% | `tools/data/digital_games.json` (title, platform, box art path + source, wiki link) |
 | Genre, release dates, ASMR videos | `GENRES`, `RELEASED`, `VIDEOS` in `index.html` |
 | Review scores | `R` in `reviews.html` |
-| Rankings | `LISTS` in `lists.html` |
+| Rankings lists (legacy compact data) | `tools/data/lists.json` (`lists.html` redirects to `rankings.html`) |
 | RC's X posts | `tools/data/x_posts.json` (id, created_at, text, reply_to) |
 | Rankings and overrated posts (word for word) | `tools/data/rankings.json` |
 
@@ -43,11 +43,12 @@ game, A to Z), and rewrites the console and A-to-Z section of `sitemap.xml`
 (between the `game pages` comments; the rest of the sitemap is left alone).
 Pages for games that left the shelf are deleted.
 
-Each `/game/<slug>.html` page gets `<meta name="robots" content="noindex, follow">`.
-Those pages stay live and linked from the shelf, consoles, reviews and lists.
-They are not listed in `sitemap.xml`. The block between the `game pages`
-comments lists the console pages and `/games/` only. Redirect stubs are not
-listed either. `sitemap.xml`'s `<urlset>` declares `xmlns:image` and
+A `/game/<slug>.html` page is indexable when RC's take, review, or ranking-reason
+text is at least 75 words. Those pages get `<meta name="robots" content="index, follow">`
+and are listed in `sitemap.xml`. Thinner stub pages stay
+`<meta name="robots" content="noindex, follow">` and stay out of the sitemap.
+The block between the `game pages` comments lists the console pages, `/games/`,
+and the indexable game pages. Redirect stubs are not listed. `sitemap.xml`'s `<urlset>` declares `xmlns:image` and
 `xmlns:video` (`http://www.google.com/schemas/sitemap-image/1.1` and
 `http://www.google.com/schemas/sitemap-video/1.1`) because review pages use
 image entries. The generated console and A-to-Z entries do not include

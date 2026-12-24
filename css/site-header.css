@@ -308,7 +308,7 @@ body.np-has-head {
   align-items: center;
   justify-content: center;
   color: var(--np-head-dim);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -338,7 +338,7 @@ body.np-has-head {
   border-radius: 999px;
   background: #1c2230;
   color: var(--np-head-dim);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.03em;
   line-height: 20px;
@@ -362,7 +362,7 @@ body.np-has-head {
   border-radius: 999px;
   color: var(--np-head-text);
   text-decoration: none;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.03em;
   text-transform: uppercase;
@@ -375,14 +375,14 @@ body.np-has-head {
 .np-group {
   margin: 8px 0 0;
   color: var(--np-head-dim);
-  font-size: 13px;
+  font-size: 14px;
 }
 .np-group {
   margin-top: 14px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .np-drawer {
@@ -399,7 +399,7 @@ body.np-has-head {
 }
 .np-drawer h2 {
   margin: 16px 0 8px;
-  font: 700 11px/1 "Titillium Web", sans-serif;
+  font: 700 12px/1 "Titillium Web", sans-serif;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--np-head-dim);

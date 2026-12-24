@@ -3,14 +3,14 @@
   "use strict";
 
   var BEST = [
-    { href: "/best/nes-games.html", name: "Best NES Games", sys: "NES", img: "/images/nintendo-entertainment-system-console.webp" },
-    { href: "/best/snes-games.html", name: "Best SNES Games", sys: "SNES", img: "/images/super-nintendo-console.webp" },
-    { href: "/best/sega-genesis-games.html", name: "Best Genesis Games", sys: "Sega Genesis", img: "/images/sega-genesis-console.webp" },
-    { href: "/best/n64-games.html", name: "Best N64 Games", sys: "Nintendo 64", img: "/images/nintendo-64-console.webp" },
-    { href: "/best/ps1-games.html", name: "Best PS1 Games", sys: "PlayStation 1", img: "/images/sony-playstation-console.webp" },
-    { href: "/best/gamecube-games.html", name: "Best GameCube Games", sys: "GameCube", img: "/images/nintendo-gamecube-console.webp" },
-    { href: "/best/original-xbox-games.html", name: "Best Xbox Games", sys: "Xbox", img: "/images/xbox-console.webp" },
-    { href: "/best/xbox-360-games.html", name: "Best Xbox 360 Games", sys: "Xbox 360", img: "/images/xbox-360-console.webp" }
+    { href: "/best/nes-games.html", name: "Best NES Games", sys: "NES", img: "/images/thumbs/nintendo-entertainment-system-console.webp" },
+    { href: "/best/snes-games.html", name: "Best SNES Games", sys: "SNES", img: "/images/thumbs/super-nintendo-console.webp" },
+    { href: "/best/sega-genesis-games.html", name: "Best Genesis Games", sys: "Sega Genesis", img: "/images/thumbs/sega-genesis-console.webp" },
+    { href: "/best/n64-games.html", name: "Best N64 Games", sys: "Nintendo 64", img: "/images/thumbs/nintendo-64-console.webp" },
+    { href: "/best/ps1-games.html", name: "Best PS1 Games", sys: "PlayStation 1", img: "/images/thumbs/sony-playstation-console.webp" },
+    { href: "/best/gamecube-games.html", name: "Best GameCube Games", sys: "GameCube", img: "/images/thumbs/nintendo-gamecube-console.webp" },
+    { href: "/best/original-xbox-games.html", name: "Best Xbox Games", sys: "Xbox", img: "/images/thumbs/xbox-console.webp" },
+    { href: "/best/xbox-360-games.html", name: "Best Xbox 360 Games", sys: "Xbox 360", img: "/images/thumbs/xbox-360-console.webp" }
   ];
 
   function $(id) { return document.getElementById(id); }
@@ -19,9 +19,17 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
     });
   }
+  function thumb(src) {
+    if (!src) return "";
+    var path = String(src).replace(/^\//, "");
+    var base = path.split("/").pop() || "";
+    var stem = base.replace(/\.[^.]+$/, "");
+    if (stem) return "/images/thumbs/" + stem + ".webp";
+    return src.charAt(0) === "/" ? src : "/" + path;
+  }
   function cover(g) {
-    if (g && g.i) return "/" + String(g.i).replace(/^\//, "");
-    if (g && g.k) return "/images/" + g.k + ".webp";
+    if (g && g.i) return thumb("/" + String(g.i).replace(/^\//, ""));
+    if (g && g.k) return thumb("/images/" + g.k + ".webp");
     return "";
   }
 
@@ -75,7 +83,7 @@
     if (spot && featured) {
       var img = featGame ? cover(featGame) : "";
       spot.innerHTML =
-        (img ? '<img src="' + esc(img) + '" alt="">' : "") +
+        (img ? '<img src="' + esc(img) + '" alt="" width="360" height="478" decoding="async">' : "") +
         '<div class="mag-spot-copy"><p class="mag-kicker">Honest &amp; Unpopular Review</p>' +
         "<h2>" + esc(featured.t) + "</h2>" +
         "<p>" + esc((featured.sys || "") + " · Honest and Unpopular Reviews No. " + featured.n) + "</p>" +
@@ -147,7 +155,7 @@
       if (!grid) return;
       var rows = (shelf.games || []).filter(function (g) { return g.s === idx; });
       grid.innerHTML = rows.map(function (g) {
-        return '<a href="/game/' + esc(g.k) + '.html"><img src="' + esc(cover(g)) + '" alt="" loading="lazy"><span>' +
+        return '<a href="/game/' + esc(g.k) + '.html"><img src="' + esc(cover(g)) + '" alt="" loading="lazy" decoding="async" width="240" height="320"><span>' +
           esc(g.d || g.t) + "</span></a>";
       }).join("");
     }

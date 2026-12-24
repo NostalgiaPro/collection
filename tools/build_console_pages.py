@@ -37,34 +37,34 @@ esc = sd.esc
 OUT = os.path.join(sd.ROOT, "console")
 MIN_GAMES = 1       # every console on the shelf gets a page
 
-CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.08em;margin:30px 0 0}
+CSS = """  .crumb{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.08em;margin:30px 0 0}
   .crumb a{color:var(--dim);text-decoration:none}
   .crumb a:hover{color:var(--hot)}
   h1{color:var(--c)}
-  .sec{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.1em;color:var(--c);margin:44px 0 6px}
-  .why{font-size:13.5px;color:var(--dim);margin:0 0 18px;max-width:70ch}
+  .sec{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--c);margin:44px 0 6px}
+  .why{font-size:14px;color:var(--dim);margin:0 0 18px;max-width:70ch}
   .why a{color:var(--dim)}
   .pick{display:grid;grid-template-columns:110px 1fr;gap:18px;margin:0 0 16px;background:var(--bg2);
     border:1px solid var(--line);border-left:4px solid var(--c);border-radius:2px;padding:16px}
   .pick img,.pick .nopic{width:110px;border:1px solid var(--line);border-radius:2px;display:block}
   .pick .nopic{aspect-ratio:3/4;border-style:dashed;display:flex;align-items:center;justify-content:center;
-    font-family:"Righteous",sans-serif;font-size:8px;color:var(--dim);text-align:center;padding:6px}
+    font-family:"Righteous",sans-serif;font-size:12px;color:var(--dim);text-align:center;padding:6px}
   .pick h3{font-family:"Titillium Web",sans-serif;font-size:20px;margin:0 0 8px;line-height:1.25}
   .pick h3 a{color:inherit;text-decoration:none}
   .pick h3 a:hover{color:var(--c)}
-  .pick h3 em{font-style:normal;font-family:"Righteous",sans-serif;font-size:11px;color:var(--c);margin-right:10px}
+  .pick h3 em{font-style:normal;font-family:"Righteous",sans-serif;font-size:12px;color:var(--c);margin-right:10px}
   .pick blockquote{margin:0;white-space:pre-line;font-size:14.5px}
-  .pick .meta{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.05em;color:var(--dim);margin:12px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .pick .meta{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;color:var(--dim);margin:12px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
   .pick .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .pick .meta a:hover{border-color:var(--hot);color:var(--hot)}
   .shelfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:14px;margin:8px 0 0}
   .tile{text-decoration:none;color:inherit;display:block}
   .tile .im{aspect-ratio:3/4;background:var(--panel) center/cover no-repeat;border:1px solid var(--line);border-radius:2px;
-    display:flex;align-items:center;justify-content:center;font-family:"Righteous",sans-serif;font-size:8px;color:var(--dim);
+    display:flex;align-items:center;justify-content:center;font-family:"Righteous",sans-serif;font-size:12px;color:var(--dim);
     text-align:center;padding:6px}
   .tile:hover .im{border-color:var(--c)}
-  .tile span{display:block;font-size:12.5px;line-height:1.3;margin-top:6px}
-  .famous{font-size:13.5px;color:var(--dim)}
+  .tile span{display:block;font-size:14px;line-height:1.3;margin-top:6px}
+  .famous{font-size:14px;color:var(--dim)}
   .famous a{color:var(--dim)}
   @media (max-width:600px){ .pick{grid-template-columns:80px 1fr} .pick img,.pick .nopic{width:80px}
     .shelfgrid{grid-template-columns:repeat(3,1fr)} }
@@ -160,7 +160,7 @@ def cond_key(g):
 
 
 def tile(g):
-    ph = sd.photo_for(g["slug"])
+    ph = sd.thumb_for(sd.photo_for(g["slug"]))
     im = (f'<div class="im" style="background-image:url(\'{esc(ph)}\')"></div>' if ph
           else f'<div class="im">No photo yet</div>')
     year = ""
@@ -192,7 +192,7 @@ def best_strip(system_name):
     cards = []
     for n, img, href, title in items:
         cards.append(
-            f'<a href="{esc(href)}"><img src="{esc(img)}" alt="" loading="lazy">'
+            f'<a href="{esc(href)}"><img src="{esc(sd.thumb_for(img))}" alt="" loading="lazy" decoding="async" width="240" height="320">'
             f'<b>{esc(title)}</b><em>#{esc(n)}</em></a>'
         )
     return (
@@ -215,8 +215,8 @@ def review_strip(system_name, games):
         if not hit:
             continue
         href = sd.review_page_path(r["n"], r["title"])
-        photo = sd.photo_for(hit["slug"]) or ""
-        img = f'<img src="{esc(photo)}" alt="" loading="lazy">' if photo else '<div class="hub-ph"></div>'
+        photo = sd.thumb_for(sd.photo_for(hit["slug"]) or "") or ""
+        img = f'<img src="{esc(photo)}" alt="" loading="lazy" decoding="async" width="240" height="320">' if photo else '<div class="hub-ph"></div>'
         score = r.get("score")
         rows.append((r["n"], f'<a href="{esc(href)}">{img}<b>{esc(r["title"])}</b>'
                      f'<em>No. {r["n"]}' + (f" · {score}/5" if score is not None else "") + "</em></a>"))
@@ -282,14 +282,14 @@ def build_page(sysinfo, games, thread, matcher):
     complete = sum(1 for g in games if cond_key(g) == "cib")
     loose = sum(1 for g in games if cond_key(g) in ("loose", "part"))
     sealed = sum(1 for g in games if cond_key(g) == "sealed")
-    photo = HW_PHOTO.get(name)
+    photo = sd.thumb_for(HW_PHOTO.get(name)) if HW_PHOTO.get(name) else None
     year = HW_YEAR.get(name)
     era = ""
     if year:
         era = f"{year} · {(year // 10) * 10}s"
     h.append('<div class="hub-banner">')
     if photo:
-        h.append(f'<img src="{esc(photo)}" alt="{esc(name)} hardware">')
+        h.append(f'<img src="{esc(photo)}" alt="{esc(name)} hardware" width="360" decoding="async" fetchpriority="high">')
     else:
         h.append('<div></div>')
     h.append(f'<div><h1>{esc(name)}</h1>')
@@ -322,8 +322,8 @@ def build_page(sysinfo, games, thread, matcher):
             gs = e["games"]
             for g in gs:
                 shown.add(g["slug"])
-            ph = sd.photo_for(gs[0]["slug"]) if gs else None
-            pic = (f'<img loading="lazy" src="{esc(ph)}" alt="{esc(gs[0]["title"])}">' if ph
+            ph = sd.thumb_for(sd.photo_for(gs[0]["slug"])) if gs else None
+            pic = (f'<img loading="lazy" decoding="async" width="220" height="292" src="{esc(ph)}" alt="{esc(gs[0]["title"])}">' if ph
                    else f'<div class="nopic">{"No photo yet" if gs else "Not on the shelf"}</div>')
             title = esc(e["title"])
             if len(gs) == 1:

@@ -365,7 +365,7 @@ a.ht-soc:visited{color:var(--text)}
   box-shadow:0 18px 36px -20px var(--hot);
 }
 .o1 #q{border-radius:var(--hp-r);border-bottom-width:4px}
-#q::placeholder{color:#565c6e;font-weight:500}
+#q::placeholder{color:#a7adbb;font-weight:500}
 #q:focus{outline:none;border-color:var(--hot);box-shadow:0 0 0 3px rgba(255,75,62,.18),0 18px 36px -20px var(--hot)}
 .btn,.o1 .btn{
   display:flex;align-items:center;justify-content:center;text-align:center;
@@ -756,7 +756,7 @@ a.score:hover::after,a.score:focus-visible::after{opacity:1}
 .npsub-row{flex:1 1 300px;display:flex;flex-wrap:wrap;gap:8px;min-width:0}
 .npsub input{flex:1 1 180px;min-width:0;background:var(--hp-well);border:2px solid var(--line);color:var(--text);
   font-family:"Titillium Web",sans-serif;font-size:16px;padding:11px 12px;border-radius:6px}
-.npsub input::placeholder{color:#565c6e}
+.npsub input::placeholder{color:#a7adbb}
 .npsub input:focus{outline:none;border-color:var(--hot);box-shadow:0 0 0 3px rgba(255,75,62,.18)}
 .npsub button{flex:1 1 auto;cursor:pointer;background:var(--hot);color:var(--hp-on-hot);
   border:2px solid var(--hot);border-bottom:4px solid rgba(0,0,0,.35);border-radius:6px;
@@ -1673,7 +1673,6 @@ body.y1996 .npmerch .npmerch-btn{color:#000}
 </script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<link rel="stylesheet" href="/shop-layout.css">
 <style>
 /* Shop look: keep the memorial quieter than the cream-and-red signs. merch.css
    paints every h2 as uppercase Graduate; the name stays in mixed case. */
@@ -1747,7 +1746,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
 <section class="shophero" aria-label="Retro video game collection, honest reviews, and a free arcade">
     <div class="o1-strip" aria-hidden="true">
       <div class="o1-track">
-        <img src="/images/strip/super-mario-bros-3-nes.webp" alt="" width="120" height="160" decoding="async">
+        <img src="/images/strip/super-mario-bros-3-nes.webp" alt="" width="120" height="160" decoding="async" fetchpriority="high">
         <img src="/images/strip/legend-of-zelda-nes.webp" alt="" width="120" height="160" decoding="async">
         <img src="/images/strip/sonic-the-hedgehog-2-not-for-resale-sega-genesis.webp" alt="" width="120" height="160" decoding="async">
         <img src="/images/strip/goldeneye-007-nintendo-64.webp" alt="" width="120" height="160" decoding="async">
@@ -1806,7 +1805,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
       <div class="hp-memoriam-body">
         <figure class="hp-memoriam-game">
           <a href="/game/dirty-harry-nes.html">
-            <img src="/images/dirty-harry-nes.webp" width="753" height="1000" alt="Dirty Harry, my complete-in-box NES copy">
+            <img src="/images/thumbs/dirty-harry-nes.webp" width="360" height="478" alt="Dirty Harry, my complete-in-box NES copy" loading="lazy" decoding="async">
           </a>
           <figcaption><a href="/game/dirty-harry-nes.html">Dirty Harry</a> (NES)</figcaption>
         </figure>
@@ -1872,7 +1871,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
 
     <section class="mag-spot" aria-label="Editorial spotlight">
       <a class="mag-spot-main" id="magSpotReview" href="/reviews.html">
-        <img src="/images/star-fox-nintendo-switch-2.webp" alt="">
+        <img src="/images/thumbs/star-fox-nintendo-switch-2.webp" alt="" width="360" height="478" decoding="async">
         <div class="mag-spot-copy">
           <p class="mag-kicker">Honest &amp; Unpopular Review</p>
           <h2>Latest review</h2>
@@ -1881,7 +1880,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
       </a>
       <div class="mag-spot-side">
         <a class="mag-spot-card" href="/timeline.html">
-          <img src="/images/metal-gear-solid-greatest-hits-playstation-1.webp" alt="">
+          <img src="/images/thumbs/metal-gear-solid-greatest-hits-playstation-1.webp" alt="" width="360" height="478" loading="lazy" decoding="async">
           <div class="mag-spot-copy">
             <p class="mag-kicker">1985–2026</p>
             <h3>Gaming Timeline</h3>
@@ -1889,7 +1888,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
           </div>
         </a>
         <a class="mag-spot-card" href="/best/n64-games.html">
-          <img src="/images/wave-race-64-nintendo-64.webp" alt="">
+          <img src="/images/thumbs/wave-race-64-nintendo-64.webp" alt="" width="360" height="478" loading="lazy" decoding="async">
           <div class="mag-spot-copy">
             <p class="mag-kicker">Best Games</p>
             <h3>Best N64 Games</h3>
@@ -1953,7 +1952,7 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     <script src="/latest-videos.js" defer></script>
 
     <section class="mag-arcade" aria-labelledby="magArcadeH">
-      <img src="/arcade/og-hub.jpg" alt="" width="1200" height="630">
+      <img src="/arcade/og-hub.webp" alt="" width="960" height="504" loading="lazy" decoding="async">
       <div>
         <p class="mag-kicker">Free to play</p>
         <h2 id="magArcadeH">Free 3D Browser Arcade</h2>
@@ -1969,12 +1968,12 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
         <a class="mag-more" href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop All Merch -&gt;</a>
       </div>
       <div class="mag-merch-rail">
-        <a href="https://shop.thenostalgiapro.com/products/nostalgia-pro-jersey-navy" target="_blank" rel="noopener"><img src="/images/merch-fw-nostalgia-pro-jersey-navy.webp" alt="Nostalgia Pro Jersey"><b>Nostalgia Pro Jersey</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/usa-flag-dad-hat" target="_blank" rel="noopener"><img src="/images/merch-fw-usa-flag-dad-hat-a.webp" alt="USA Flag Dad Hat"><b>USA Flag Dad Hat</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/script-structured-cap" target="_blank" rel="noopener"><img src="/images/merch-fw-script-structured-cap-a.webp" alt="Script Structured Cap"><b>Script Structured Cap</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/physical-media-forever-tee" target="_blank" rel="noopener"><img src="/images/merch-fw-physical-media-forever-tee-a.webp" alt="Physical Media Forever Tee"><b>Physical Media Forever Tee</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/on-the-shelf-tee" target="_blank" rel="noopener"><img src="/images/merch-fw-on-the-shelf-tee-a.webp" alt="On The Shelf Tee"><b>On The Shelf Tee</b></a>
-        <a href="https://shop.thenostalgiapro.com/products/collector-varsity-hoodie" target="_blank" rel="noopener"><img src="/images/merch-fw-collector-varsity-hoodie-a.webp" alt="Collector Varsity Hoodie"><b>Collector Varsity Hoodie</b></a>
+        <a href="https://shop.thenostalgiapro.com/products/nostalgia-pro-jersey-navy" target="_blank" rel="noopener"><img src="/images/merch-fw-nostalgia-pro-jersey-navy.webp" alt="Nostalgia Pro Jersey" loading="lazy" decoding="async"><b>Nostalgia Pro Jersey</b></a>
+        <a href="https://shop.thenostalgiapro.com/products/usa-flag-dad-hat" target="_blank" rel="noopener"><img src="/images/merch-fw-usa-flag-dad-hat-a.webp" alt="USA Flag Dad Hat" loading="lazy" decoding="async"><b>USA Flag Dad Hat</b></a>
+        <a href="https://shop.thenostalgiapro.com/products/script-structured-cap" target="_blank" rel="noopener"><img src="/images/merch-fw-script-structured-cap-a.webp" alt="Script Structured Cap" loading="lazy" decoding="async"><b>Script Structured Cap</b></a>
+        <a href="https://shop.thenostalgiapro.com/products/physical-media-forever-tee" target="_blank" rel="noopener"><img src="/images/merch-fw-physical-media-forever-tee-a.webp" alt="Physical Media Forever Tee" loading="lazy" decoding="async"><b>Physical Media Forever Tee</b></a>
+        <a href="https://shop.thenostalgiapro.com/products/on-the-shelf-tee" target="_blank" rel="noopener"><img src="/images/merch-fw-on-the-shelf-tee-a.webp" alt="On The Shelf Tee" loading="lazy" decoding="async"><b>On The Shelf Tee</b></a>
+        <a href="https://shop.thenostalgiapro.com/products/collector-varsity-hoodie" target="_blank" rel="noopener"><img src="/images/merch-fw-collector-varsity-hoodie-a.webp" alt="Collector Varsity Hoodie" loading="lazy" decoding="async"><b>Collector Varsity Hoodie</b></a>
       </div>
       <p style="margin:14px 0 0"><a class="mag-btn" href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop All Merch -&gt;</a></p>
     </section>
@@ -4226,9 +4225,9 @@ function extras(g){
   const ranks = RANKED[k];
   if (ranks) {
     const best = ranks.slice().sort((a,b) => a[1] - b[1])[0];
-    out.push(`<a href="/lists.html#game=${encodeURIComponent(g.title)}">No. ${best[1]} &middot; ${best[0]}</a>`);
+    out.push(`<a href="/rankings.html#game=${encodeURIComponent(g.title)}">No. ${best[1]} &middot; ${best[0]}</a>`);
     if (ranks.length > 1)
-      out.push(`<a href="/lists.html#game=${encodeURIComponent(g.title)}">on ${ranks.length} lists</a>`);
+      out.push(`<a href="/rankings.html#game=${encodeURIComponent(g.title)}">on ${ranks.length} lists</a>`);
   }
   if (isBeaten(g)) out.push(`<span class="done">Beaten</span>`);
   if (isCompleted(g)) out.push(`<span class="hundo">100%</span>`);

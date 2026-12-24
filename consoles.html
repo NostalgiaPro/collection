@@ -70,7 +70,7 @@
   .navrow{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
   .navbtn{
     display:inline-flex;align-items:center;border:2px solid var(--line);color:var(--dim);
-    text-decoration:none;font-family:"Righteous",sans-serif;font-size:11px;
+    text-decoration:none;    font-family:"Righteous",sans-serif;font-size:12px;
     letter-spacing:.05em;padding:9px 14px;border-radius:2px;
   }
   .navbtn:hover{border-color:var(--hot);color:var(--hot)}
@@ -85,12 +85,12 @@
   .card:hover{border-color:var(--c)}
   .cardmain{display:flex;flex-direction:column;text-decoration:none;color:inherit;flex:1}
   .more{display:block;margin:0 18px 16px;padding:8px 10px;border:1px solid var(--line);border-radius:2px;
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);text-decoration:none}
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:#d5d8e2;text-decoration:none}
   .more:hover{border-color:var(--c);color:var(--c)}
   .shot{
     height:150px;background:var(--panel) center/cover no-repeat;
     display:flex;align-items:center;justify-content:center;
-    font-family:"Righteous",sans-serif;font-size:9px;letter-spacing:.05em;
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
     color:var(--dim);text-align:center;padding:12px;
     border-bottom:1px solid var(--line);
   }
@@ -100,7 +100,7 @@
     margin:0;color:var(--c);letter-spacing:-.005em;
   }
   .launch{
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;
     color:var(--dim);margin:8px 0 0;
   }
   .launch b{color:var(--text);font-weight:400}
@@ -112,17 +112,17 @@
   }
   .nums div span{
     display:block;margin-top:6px;font-family:"Righteous",sans-serif;
-    font-size:9px;letter-spacing:.07em;color:var(--dim);
+    font-size:12px;letter-spacing:.07em;color:var(--dim);
   }
-  .key{display:flex;flex-wrap:wrap;gap:18px;margin:26px 0 0;font-size:12.5px;color:var(--dim)}
+  .key{display:flex;flex-wrap:wrap;gap:18px;margin:26px 0 0;font-size:14px;color:var(--dim)}
   .key span{display:flex;align-items:center;gap:7px}
   .key i{width:11px;height:11px;border-radius:1px;display:block}
-  .note{font-size:13px;color:var(--dim);margin-top:32px;max-width:64ch}
+  .note{font-size:14px;color:var(--dim);margin-top:32px;max-width:64ch}
   footer{margin:56px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
   footer .elsewhere{display:flex;flex-wrap:wrap;gap:10px}
-  footer .elsewhere a{color:var(--dim);text-decoration:none;border:1px solid var(--line);font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;padding:8px 12px;border-radius:2px}
+  footer .elsewhere a{color:#d5d8e2;text-decoration:none;border:1px solid var(--line);font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;padding:8px 12px;border-radius:2px}
   footer .elsewhere a:hover{border-color:var(--hot);color:var(--hot)}
-  footer p{margin:16px 0 0;color:var(--dim);font-size:13px}
+  footer p{margin:16px 0 0;color:var(--dim);font-size:14px}
   footer p a{color:var(--text)}
 </style>
 <link rel="stylesheet" href="/merch.css">
@@ -186,29 +186,29 @@ const COLORS = {
    shelf, but that hardware is not. Xbox One and Xbox Series X|S each get
    one card so a library is never counted twice. */
 const OWNED = [
-  {name:"Nintendo Entertainment System", shelf:"NES", photo:"/images/nintendo-entertainment-system-console.webp"},
-  {name:"Famicom", shelf:"Famicom", photo:"/images/famicom-console.webp"},
-  {name:"Super Nintendo", shelf:"SNES", photo:"/images/super-nintendo-console.webp"},
-  {name:"Nintendo 64", shelf:"Nintendo 64", photo:"/images/nintendo-64-console.webp"},
-  {name:"Nintendo GameCube", shelf:"GameCube", photo:"/images/nintendo-gamecube-console.webp"},
-  {name:"Game Boy Color", shelf:"Game Boy Color", photo:"/images/placeholders/game-boy-color-console.webp"},
-  {name:"Nintendo DS", shelf:"Nintendo DS", photo:"/images/nintendo-ds-console.webp"},
-  {name:"Nintendo 3DS", shelf:"Nintendo 3DS", photo:"/images/placeholders/nintendo-3ds-console.webp"},
-  {name:"Nintendo Wii", shelf:"Wii", photo:"/images/nintendo-wii-console.webp"},
-  {name:"Nintendo Switch", shelf:"Nintendo Switch", photo:"/images/placeholders/nintendo-switch-console.webp"},
+  {name:"Nintendo Entertainment System", shelf:"NES", photo:"/images/thumbs/nintendo-entertainment-system-console.webp"},
+  {name:"Famicom", shelf:"Famicom", photo:"/images/thumbs/famicom-console.webp"},
+  {name:"Super Nintendo", shelf:"SNES", photo:"/images/thumbs/super-nintendo-console.webp"},
+  {name:"Nintendo 64", shelf:"Nintendo 64", photo:"/images/thumbs/nintendo-64-console.webp"},
+  {name:"Nintendo GameCube", shelf:"GameCube", photo:"/images/thumbs/nintendo-gamecube-console.webp"},
+  {name:"Game Boy Color", shelf:"Game Boy Color", photo:"/images/thumbs/game-boy-color-console.webp"},
+  {name:"Nintendo DS", shelf:"Nintendo DS", photo:"/images/thumbs/nintendo-ds-console.webp"},
+  {name:"Nintendo 3DS", shelf:"Nintendo 3DS", photo:"/images/thumbs/nintendo-3ds-console.webp"},
+  {name:"Nintendo Wii", shelf:"Wii", photo:"/images/thumbs/nintendo-wii-console.webp"},
+  {name:"Nintendo Switch", shelf:"Nintendo Switch", photo:"/images/thumbs/nintendo-switch-console.webp"},
   {name:"Nintendo Switch 2", shelf:"Nintendo Switch 2"},
-  {name:"Sony PlayStation", shelf:"PlayStation 1", photo:"/images/sony-playstation-console.webp"},
-  {name:"PlayStation 2", shelf:"PlayStation 2", photo:"/images/playstation-2-console.webp"},
-  {name:"PlayStation 3", shelf:"PlayStation 3", photo:"/images/playstation-3-console.webp"},
-  {name:"PlayStation 4", shelf:"PlayStation 4", photo:"/images/playstation-4-console.webp"},
-  {name:"Xbox", shelf:"Xbox", photo:"/images/xbox-console.webp"},
-  {name:"Xbox 360", shelf:"Xbox 360", photo:"/images/xbox-360-console.webp"},
-  {name:"Xbox One", shelf:"Xbox One", photo:"/images/xbox-one-x-console.webp", note:"Xbox One X hardware"},
-  {name:"Xbox Series X|S", shelf:"Xbox Series X/S", photo:"/images/xbox-series-x-console.webp", note:"Series X and Series S hardware"},
-  {name:"Sega Genesis", shelf:"Sega Genesis", photo:"/images/sega-genesis-console.webp"},
-  {name:"Sega Dreamcast", shelf:"Sega Dreamcast", photo:"/images/sega-dreamcast-console.webp"},
-  {name:"Sega Saturn", shelf:"Sega Saturn", photo:"/images/sega-saturn-console.webp"},
-  {name:"Atari 7800+", shelf:"Atari 7800+", photo:"/images/atari-7800-console.webp"},
+  {name:"Sony PlayStation", shelf:"PlayStation 1", photo:"/images/thumbs/sony-playstation-console.webp"},
+  {name:"PlayStation 2", shelf:"PlayStation 2", photo:"/images/thumbs/playstation-2-console.webp"},
+  {name:"PlayStation 3", shelf:"PlayStation 3", photo:"/images/thumbs/playstation-3-console.webp"},
+  {name:"PlayStation 4", shelf:"PlayStation 4", photo:"/images/thumbs/playstation-4-console.webp"},
+  {name:"Xbox", shelf:"Xbox", photo:"/images/thumbs/xbox-console.webp"},
+  {name:"Xbox 360", shelf:"Xbox 360", photo:"/images/thumbs/xbox-360-console.webp"},
+  {name:"Xbox One", shelf:"Xbox One", photo:"/images/thumbs/xbox-one-x-console.webp", note:"Xbox One X hardware"},
+  {name:"Xbox Series X|S", shelf:"Xbox Series X/S", photo:"/images/thumbs/xbox-series-x-console.webp", note:"Series X and Series S hardware"},
+  {name:"Sega Genesis", shelf:"Sega Genesis", photo:"/images/thumbs/sega-genesis-console.webp"},
+  {name:"Sega Dreamcast", shelf:"Sega Dreamcast", photo:"/images/thumbs/sega-dreamcast-console.webp"},
+  {name:"Sega Saturn", shelf:"Sega Saturn", photo:"/images/thumbs/sega-saturn-console.webp"},
+  {name:"Atari 7800+", shelf:"Atari 7800+", photo:"/images/thumbs/atari-7800-console.webp"},
   {name:"PC", shelf:"PC"}
 ];
 const HW = {

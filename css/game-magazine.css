@@ -5,7 +5,7 @@
 .gm-kicker a,.gm-badge{
   display:inline-flex;align-items:center;min-height:28px;padding:0 10px;border-radius:999px;
   border:1px solid var(--line);color:var(--text);text-decoration:none;
-  font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
+  font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
 }
 .gm-badge.hot{background:var(--hot);border-color:var(--hot);color:#12070a}
 .gm-badge.rank{border-color:var(--c,var(--hot));color:var(--c,var(--hot))}
@@ -31,7 +31,7 @@
 .gm-facts{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .gm-facts li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
 .gm-facts b{
-  flex:0 0 120px;font-family:"Righteous",sans-serif;font-weight:400;font-size:11px;
+  flex:0 0 120px;font-family:"Righteous",sans-serif;font-weight:400;font-size:12px;
   letter-spacing:.08em;color:var(--dim);padding-top:3px;
 }
 .gm-related{margin:28px 0 0}
@@ -42,4 +42,4 @@
 .gm-related-rail img,.gm-related-rail .nopic{
   width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--line);border-radius:4px;background:#0a0c11;display:block;
 }
-.gm-related-rail span{display:block;margin-top:6px;font-size:12.5px;line-height:1.3}
+.gm-related-rail span{display:block;margin-top:6px;font-size:14px;line-height:1.3}

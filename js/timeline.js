@@ -24,9 +24,16 @@
     if (!m) return [];
     try { return JSON.parse(m[1]); } catch (e) { return []; }
   }
+  function thumb(src) {
+    if (!src) return "";
+    var path = String(src).replace(/^\//, "");
+    var base = path.split("/").pop() || "";
+    var stem = base.replace(/\.[^.]+$/, "");
+    return stem ? "/images/thumbs/" + stem + ".webp" : src;
+  }
   function cover(row) {
-    if (row.cover) return row.cover;
-    if (row.slug) return "/images/" + row.slug + ".webp";
+    if (row.cover) return thumb(row.cover);
+    if (row.slug) return thumb("/images/" + row.slug + ".webp");
     return "";
   }
 
@@ -57,7 +64,7 @@
     if (top) {
       top.innerHTML = picks.map(function (p) {
         var img = cover(p)
-          ? '<img src="' + esc(cover(p)) + '" alt="' + esc(p.title) + '">'
+          ? '<img src="' + esc(cover(p)) + '" alt="' + esc(p.title) + '" width="360" height="478" decoding="async">'
           : '<div class="tl-ph">No cover yet</div>';
         var href = p.href || "#";
         return '<a class="tl-pick r' + p.rank + '" href="' + esc(href) + '"><div class="tl-art">' +
@@ -77,8 +84,8 @@
       also.innerHTML = shelfGames.length
         ? shelfGames.map(function (g) {
             var sys = state.shelf.systems[g.s] ? state.shelf.systems[g.s].n : "";
-            return '<a href="/game/' + esc(g.k) + '.html"><img src="/' + esc(String(g.i || "").replace(/^\//, "")) +
-              '" alt="" loading="lazy"><span>' + esc(g.d || g.t) + (sys ? " · " + esc(sys) : "") + "</span></a>";
+            return '<a href="/game/' + esc(g.k) + '.html"><img src="' + esc(thumb("/" + String(g.i || "").replace(/^\//, ""))) +
+              '" alt="" loading="lazy" decoding="async" width="240" height="320"><span>' + esc(g.d || g.t) + (sys ? " · " + esc(sys) : "") + "</span></a>";
           }).join("")
         : '<p class="tl-empty">No other shelf games from ' + year + ".</p>";
     }

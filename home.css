@@ -14,8 +14,8 @@
   border:none;border-radius:0;background:none;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
 .ht .scores::-webkit-scrollbar{display:none}
 .ht .score,.ht .o1 .score{flex:none;display:flex;align-items:baseline;gap:5px;padding:0;background:none;border:none}
-.ht .score b,.ht .o1 .score b{display:inline;font-size:11px;line-height:1.6;color:var(--text)}
-.ht .score span,.ht .o1 .score span{display:inline;margin:0;font-size:10px;letter-spacing:.06em;color:var(--dim)}
+.ht .score b,.ht .o1 .score b{display:inline;font-size:12px;line-height:1.6;color:var(--text)}
+.ht .score span,.ht .o1 .score span{display:inline;margin:0;font-size:12px;letter-spacing:.06em;color:var(--dim)}
 .ht a.score::after{bottom:-2px;height:1px}
 .ht .score + .score::before{content:"";align-self:center;width:3px;height:3px;margin-right:9px;background:var(--line)}
 
@@ -23,9 +23,9 @@
 .ht-tm{position:relative;z-index:5}
 .ht-tmbtn{display:inline-flex;align-items:center;gap:7px;cursor:pointer;padding:6px 9px;border-radius:3px;
   background:rgba(16,18,25,.86);border:1px solid var(--line);color:var(--text);
-  font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+  font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .ht-tmbtn .ht-px{width:14px;height:12px}
-.ht-tmbtn b{font-family:"Righteous",sans-serif;font-weight:400;font-size:8px;color:var(--hot)}
+.ht-tmbtn b{font-family:"Righteous",sans-serif;font-weight:400;font-size:12px;color:var(--hot)}
 .ht-tmbtn:hover,.ht-tmbtn[aria-expanded="true"]{border-color:var(--hot)}
 .ht-tmbtn:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 .ht-tmpanel{position:absolute;right:0;top:calc(100% + 6px);width:236px;display:grid;grid-template-columns:1fr 1fr;gap:6px;
@@ -100,8 +100,8 @@ html.np-twa .ht-shop{grid-template-columns:1fr}
 @media (max-width:560px){
   .ht .scores{align-items:center;gap:0 6px;justify-content:safe center;margin-left:-12px;margin-right:-12px;padding:2px 12px}
   .ht .score,.ht .o1 .score{gap:3px}
-  .ht .score b,.ht .o1 .score b{font-size:7px}
-  .ht .score span,.ht .o1 .score span{font-family:"Titillium Web","Titillium Web",sans-serif;font-weight:500;font-size:11px;letter-spacing:0}
+  .ht .score b,.ht .o1 .score b{font-size:12px}
+  .ht .score span,.ht .o1 .score span{font-family:"Titillium Web","Titillium Web",sans-serif;font-weight:500;font-size:12px;letter-spacing:0}
   .ht .score + .score::before{display:none}
   /* "232 beaten (37%)": the percent tucks in after beaten to keep it on one line */
   .ht .score:last-child{margin-left:-5px}
@@ -114,8 +114,8 @@ html.np-twa .ht-shop{grid-template-columns:1fr}
   .ht-a .ht-tm-a{top:8px;right:-6px}
   .ht-a .ht-acts{margin-top:16px}
   .ht-actico{width:40px;height:40px;padding:6px}
-  .ht-acttxt b{font-size:11px}
-  .ht-acttxt span{font-size:13px}
+  .ht-acttxt b{font-size:14px}
+  .ht-acttxt span{font-size:14px}
   .ht-a .searchbar{margin-top:10px}
   .ht-new{margin-top:20px}
 }

@@ -9,7 +9,7 @@ from sitedata import esc
 import site_config as cfg
 import site_head
 
-NAV = [("/", "The shelf"), ("/digital.html", "Digital"), ("/reviews.html", "Reviews"), ("/lists.html", "Lists"),
+NAV = [("/", "The shelf"), ("/digital.html", "Digital"), ("/reviews.html", "Reviews"),
        ("/rankings.html", "Rankings"), ("/best/", "Best games"), ("/overrated.html", "Overrated"),
        ("/rank.html", "Rank games"), ("/match.html", "Shelf vs. Mine"), ("/first.html", "Which Came First?"),
        ("/streaks.html", "Streaks &amp; badges"), ("/spines.html", "Spine shelf"), ("/tonight.html", "Play tonight"),
@@ -45,13 +45,13 @@ BASE_CSS = """  :root{
   .navbtn{
     display:inline-flex;align-items:center;text-decoration:none;
     border:2px solid var(--line);color:var(--dim);
-    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
     padding:9px 14px;border-radius:2px;
   }
   .navbtn:hover{border-color:var(--hot);color:var(--hot)}
   .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-  .barlabel{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
-  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
+  .barlabel{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
+  .note{font-size:14px;color:var(--dim);margin-top:34px;max-width:64ch}
   .xpost{
     margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);
     border-left:4px solid var(--c,var(--hot));border-radius:2px;padding:14px 18px;
@@ -59,9 +59,9 @@ BASE_CSS = """  :root{
   .xpost blockquote{margin:0;white-space:pre-line;font-size:15px}
   .xpost .meta{
     display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0;
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:var(--dim);
   }
-  .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
+  .xpost .meta a{color:#d5d8e2;text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
 """
 

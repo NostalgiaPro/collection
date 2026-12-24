@@ -86,7 +86,7 @@
       '<header class="np-sitehead" id="npSiteHead">' +
         '<div class="np-sitehead-bar">' +
           '<a class="np-brand" href="' + href("") + '">' +
-            '<img src="' + href("images/np-script.webp") + '" width="1800" height="748" alt="The Nostalgia Pro">' +
+            '<img src="' + href("images/np-script.webp") + '" width="400" height="166" alt="The Nostalgia Pro" decoding="async" fetchpriority="high">' +
           "</a>" +
           '<nav class="np-nav" aria-label="Primary">' +
             drop("Games", [
@@ -94,7 +94,7 @@
               ["Consoles", "consoles.html"],
               ["Best Games", "best/index.html"],
               ["Timeline", "timeline.html"],
-              ["Rankings", "lists.html"],
+              ["Rankings", "rankings.html"],
               ["Stats", "stats.html"]
             ]) +
             '<a href="' + href("reviews.html") + '">Reviews</a>' +
@@ -133,7 +133,7 @@
           link("Consoles", "consoles.html") +
           link("Best Games", "best/index.html") +
           link("Timeline", "timeline.html") +
-          link("Rankings", "lists.html") +
+          link("Rankings", "rankings.html") +
           link("Stats", "stats.html") +
           "<h2>Reviews</h2>" +
           link("Honest and Unpopular Reviews", "reviews.html") +
