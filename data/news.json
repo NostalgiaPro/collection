@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T02:46:44Z",
+  "generated": "2026-12-24T02:47:42Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -49,7 +49,12 @@
       ],
       "shelf": [],
       "game": "GTA 6",
-      "trailer": null
+      "trailer": {
+        "id": "GngdDIlOtVc",
+        "title": "Every Grand Theft Auto VI (GTA 6) Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=GngdDIlOtVc"
+      }
     },
     {
       "headline": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
@@ -99,10 +104,10 @@
       "shelf": [],
       "game": "Final Fantasy 7",
       "trailer": {
-        "id": "8JszLth0_Gc",
-        "title": "Final Fantasy VII Revelation - Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=8JszLth0_Gc"
+        "id": "T5qF29xPdNY",
+        "title": "FINAL FANTASY VII REVELATION Trailer #4 | The Battle for the Planet",
+        "channel": "スクウェア・エニックス",
+        "url": "https://www.youtube.com/watch?v=T5qF29xPdNY"
       }
     },
     {
