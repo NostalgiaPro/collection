@@ -9,6 +9,24 @@
   "items": [
     {
       "type": "site",
+      "category": "movie",
+      "title": "The Bourne Complete Collection",
+      "text": "New on the movie shelf. Sealed Blu-ray.",
+      "url": "/movies.html",
+      "image": "/images/the-bourne-complete-collection-blu-ray.webp",
+      "date": "2026-12-24"
+    },
+    {
+      "type": "site",
+      "category": "movie",
+      "title": "We Were Soldiers",
+      "text": "New on the movie shelf. 4K Ultra HD with slipcover.",
+      "url": "/movies.html",
+      "image": "/images/we-were-soldiers-4k-ultra-hd.webp",
+      "date": "2026-12-24"
+    },
+    {
+      "type": "site",
       "title": "John Madden Football '93 [Limited 1st Round Edition]",
       "text": "On the Sega Genesis shelf.",
       "url": "/game/john-madden-football-93-limited-1st-round-edition-sega-genesis.html",
