@@ -17,13 +17,24 @@ def read(name):
 
 
 def _template(src, name):
-    m = re.search(r"const %s = `([\s\S]*?)`;" % name, src)
+    m = re.search(r"(?:const|var) %s = `([\s\S]*?)`;" % name, src)
     return m.group(1) if m else ""
 
 
 def _json_const(src, name):
-    m = re.search(r"const %s = (\{.*?\});\n" % name, src)
+    m = re.search(r"(?:const|var) %s = (\{.*?\});\n" % name, src)
     return json.loads(m.group(1)) if m else {}
+
+
+def catalog_src():
+    """Homepage shelf blobs live in data/catalog-home.js after the v262 split.
+    index.html and js/home-app.js stay in the search so older copies still load."""
+    chunks = []
+    for rel in ("data/catalog-home.js", "js/home-app.js", "index.html"):
+        path = os.path.join(ROOT, rel)
+        if os.path.exists(path):
+            chunks.append(read(rel))
+    return "\n".join(chunks)
 
 
 def fold(s):
@@ -104,7 +115,7 @@ def load_released_fills():
 
 
 def load_shelf():
-    src = read("index.html")
+    src = catalog_src()
     raw = _template(src, "RAW")
     beaten = {x.strip().lower() for x in _template(src, "BEATEN").split("\n") if x.strip()}
     endless = {x.strip().lower() for x in _template(src, "NO_ENDING").split("\n") if x.strip()}
@@ -115,9 +126,10 @@ def load_shelf():
     released = _json_const(src, "RELEASED")
     facts = load_facts()
     fills = load_released_fills()
-    m = re.search(r"const VIDEOS = \{([\s\S]*?)\n\};", src)
+    m = re.search(r"(?:const|var) VIDEOS = \{([\s\S]*?)\n\};", src)
     videos = dict(re.findall(r'"([^"]+)":"([^"]+)"', m.group(1))) if m else {}
-    colors = dict((k, v) for k, v in re.findall(r'"([^"]+)":\s*\["(#[0-9a-fA-F]+)"', src.split("const COLORS = {", 1)[1].split("};", 1)[0]))
+    color_src = src.split("COLORS = {", 1)[1].split("};", 1)[0] if "COLORS = {" in src else ""
+    colors = dict((k, v) for k, v in re.findall(r'"([^"]+)":\s*\["(#[0-9a-fA-F]+)"', color_src))
     systems, games, cur = [], [], None
     for line in raw.split("\n"):
         line = line.strip()

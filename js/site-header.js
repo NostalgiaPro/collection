@@ -60,12 +60,28 @@
   }
 
   function injectCSS() {
-    if (document.getElementById("npFlagshipCSS")) return;
-    var link = document.createElement("link");
-    link.id = "npFlagshipCSS";
-    link.rel = "stylesheet";
-    link.href = href("css/flagship.css?v=260");
-    document.head.appendChild(link);
+    if (!document.getElementById("npFlagshipCSS")) {
+      var link = document.createElement("link");
+      link.id = "npFlagshipCSS";
+      link.rel = "stylesheet";
+      link.href = href("css/flagship.css?v=260");
+      document.head.appendChild(link);
+    }
+    if (!document.getElementById("npShelfCSS") && !document.querySelector('link[href*="css/shelf.css"]')) {
+      var shelf = document.createElement("link");
+      shelf.id = "npShelfCSS";
+      shelf.rel = "stylesheet";
+      shelf.href = href("css/shelf.css?v=262");
+      document.head.appendChild(shelf);
+    }
+  }
+
+  function loadShelfKit() {
+    if (window.NPShelf || document.getElementById("npMyShelfJS")) return;
+    var s = document.createElement("script");
+    s.id = "npMyShelfJS";
+    s.src = href("js/my-shelf.js?v=262");
+    document.head.appendChild(s);
   }
 
   function loadJSON(url, key) {
@@ -210,6 +226,7 @@
     document.body.classList.add("np-has-head");
     document.body.insertAdjacentHTML("afterbegin", headerHTML());
     bind();
+    loadShelfKit();
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", injectGameCompare);
     else injectGameCompare();
     function applyFind() {

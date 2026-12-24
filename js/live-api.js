@@ -173,6 +173,45 @@
     if (!list.length) return Promise.resolve({ ok: true, type: type, results: {} });
     return request("/api/votes/batch?type=" + encodeURIComponent(type) + "&ids=" + encodeURIComponent(list.join(",")));
   }
+  function votesTop(type, limit) {
+    return request("/api/votes/top?type=" + encodeURIComponent(type || "overrated") +
+      "&limit=" + encodeURIComponent(limit || 10));
+  }
+  function triviaLeaderboard(mode, day, limit) {
+    var q = "/api/trivia/leaderboard?mode=" + encodeURIComponent(mode || "daily") +
+      "&limit=" + encodeURIComponent(limit || 10);
+    if ((mode || "daily") === "daily") q += "&day=" + encodeURIComponent(day || azStamp());
+    return request(q);
+  }
+  function triviaSubmit(payload) {
+    return request("/api/trivia/leaderboard", { method: "POST", body: payload });
+  }
+  function shelfGet(slugs) {
+    var list = (slugs || []).slice(0, 50);
+    if (!list.length) return Promise.resolve({ ok: true, results: {} });
+    return request("/api/shelf?slugs=" + encodeURIComponent(list.join(",")));
+  }
+  function shelfGetAll(slugs) {
+    var chunks = [];
+    var copy = (slugs || []).slice();
+    while (copy.length) chunks.push(copy.splice(0, 50));
+    return chunks.reduce(function (prev, chunk) {
+      return prev.then(function (acc) {
+        return shelfGet(chunk).then(function (res) {
+          if (res && res.ok && res.results) {
+            Object.keys(res.results).forEach(function (k) { acc.results[k] = res.results[k]; });
+          } else acc.ok = false;
+          return acc;
+        });
+      });
+    }, Promise.resolve({ ok: true, results: {} }));
+  }
+  function shelfPost(payload) {
+    return request("/api/shelf", { method: "POST", body: payload });
+  }
+  function pulseGet(day) {
+    return request("/api/pulse?day=" + encodeURIComponent(day || azStamp()));
+  }
   function votesBatchAll(type, ids) {
     var chunks = [];
     var copy = (ids || []).slice();
@@ -224,6 +263,13 @@
     votesGet: votesGet,
     votesPost: votesPost,
     votesBatch: votesBatch,
-    votesBatchAll: votesBatchAll
+    votesBatchAll: votesBatchAll,
+    votesTop: votesTop,
+    triviaLeaderboard: triviaLeaderboard,
+    triviaSubmit: triviaSubmit,
+    shelfGet: shelfGet,
+    shelfGetAll: shelfGetAll,
+    shelfPost: shelfPost,
+    pulseGet: pulseGet
   };
 })(window);

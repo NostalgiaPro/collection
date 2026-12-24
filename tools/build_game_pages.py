@@ -1060,6 +1060,8 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         )
     else:
         h.append('<script src="/js/challenge-card.js"></script>\n')
+    h.append('<script src="/js/live-api.js?v=262"></script>\n')
+    h.append('<script src="/js/my-shelf.js?v=262"></script>\n')
     h.append("\n" + elsewhere("Watch my ASMR shorts, get the free weekly roundup, grab a shirt, or play the free arcade."))
     h.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All '
              + str(total) + ' games, A to Z</a> &middot; <a href="https://x.com/' + cfg.X_HANDLE +

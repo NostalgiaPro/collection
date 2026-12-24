@@ -1,0 +1,161 @@
+/* My Shelf vs RC, Happening Now pulse, community votes, trivia board, tonight picker. */
+
+.np-shelf-launch{
+  appearance:none;border:1px solid var(--np-head-line,#2a2f3d);background:transparent;
+  color:var(--np-head-text,#eceae2);font:600 12px/1 "Titillium Web",system-ui,sans-serif;
+  letter-spacing:.04em;text-transform:uppercase;padding:10px 12px;border-radius:4px;cursor:pointer;
+  min-height:40px;white-space:nowrap;
+}
+.np-shelf-launch:hover,.np-shelf-launch[aria-expanded="true"]{
+  border-color:#f4c430;color:#f4c430;
+}
+.np-shelf-back{
+  position:fixed;inset:0;background:rgba(6,8,12,.62);z-index:1200;opacity:0;pointer-events:none;
+  transition:opacity .18s ease;
+}
+.np-shelf-back.is-on{opacity:1;pointer-events:auto}
+.np-shelf-drawer{
+  position:fixed;top:0;right:0;bottom:0;width:min(440px,100vw);z-index:1201;
+  background:#12151e;color:#eceae2;border-left:1px solid #2c3040;
+  transform:translateX(104%);transition:transform .2s ease;overflow:auto;
+  padding:18px 18px 32px;box-shadow:-18px 0 40px rgba(0,0,0,.35);
+}
+.np-shelf-drawer.is-on{transform:none}
+.np-shelf-drawer h2{
+  margin:0;font-family:"Righteous",sans-serif;font-weight:400;font-size:22px;
+}
+.np-shelf-kicker{
+  margin:0 0 6px;font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:#ff4b3e;
+}
+.np-shelf-lead{margin:8px 0 0;color:#8e93a2;font-size:14px}
+.np-shelf-kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 0}
+.np-shelf-kpis div{
+  padding:12px;border:1px solid #2c3040;border-radius:10px;background:#171a23;
+}
+.np-shelf-kpis b{display:block;font-family:"Righteous",sans-serif;font-weight:400;font-size:22px;color:#f4c430}
+.np-shelf-kpis span{display:block;margin-top:4px;color:#8e93a2;font-size:12px}
+.np-shelf-bars{display:grid;gap:8px;margin:16px 0 0}
+.np-shelf-bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;font-size:13px}
+.np-shelf-bar i{
+  grid-column:1 / -1;display:block;height:8px;border-radius:999px;background:#0a0c11;
+  border:1px solid #2c3040;overflow:hidden;
+}
+.np-shelf-bar i b{display:block;height:100%;background:#f4c430}
+.np-shelf-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.np-shelf-actions button,.np-shelf-close{
+  min-height:44px;padding:0 14px;border-radius:8px;cursor:pointer;
+  border:1px solid #2c3040;background:#1d2029;color:#eceae2;
+  font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.04em;
+}
+.np-shelf-actions button.hot{background:#ff4b3e;border-color:#ff4b3e;color:#12070a}
+.np-shelf-close{position:absolute;top:14px;right:14px}
+.np-shelf-note{margin:10px 0 0;color:#8e93a2;font-size:13px}
+.np-shelf-card{margin:14px 0 0}
+.np-shelf-card img{width:100%;height:auto;border:1px solid #2c3040;border-radius:10px;background:#0a0c11}
+.np-own{
+  display:inline-flex;flex-wrap:wrap;gap:6px;margin:6px 0 0;
+}
+.np-own button{
+  min-height:32px;padding:0 8px;border-radius:6px;cursor:pointer;
+  border:1px solid #2c3040;background:#171a23;color:#eceae2;
+  font:600 11px/1 "Titillium Web",sans-serif;letter-spacing:.03em;
+}
+.np-own button[aria-pressed="true"]{background:#f4c430;border-color:#f4c430;color:#12070a}
+.games .np-own{margin:4px 0 0}
+.np-card .np-own{margin:10px 0 0}
+
+.np-pulse{
+  margin:16px 0 0;padding:12px 14px;border:1px solid #2c3040;border-radius:12px;
+  background:linear-gradient(180deg,#171b27,#12151e);
+}
+.np-pulse-head{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;
+}
+.np-pulse-head h2{
+  margin:0;font-family:"Righteous",sans-serif;font-weight:400;font-size:16px;
+}
+.np-pulse-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0 0;
+}
+.np-pulse a{
+  display:block;min-width:0;padding:10px;border:1px solid #2c3040;border-radius:10px;
+  background:#0f121a;color:inherit;text-decoration:none;
+}
+.np-pulse a:hover{border-color:#ff4b3e}
+.np-pulse b{display:block;font-family:"Righteous",sans-serif;font-weight:400;font-size:13px;color:#f4c430}
+.np-pulse span{display:block;margin-top:4px;color:#c5c9d4;font-size:13px;line-height:1.35}
+.np-pulse em{display:block;margin-top:4px;color:#8e93a2;font-size:12px;font-style:normal}
+
+.np-hot-takes,.np-rank-vote,.np-game-live,.np-related-shelf{
+  margin:18px 0 0;padding:14px 16px;background:#171a23;border:1px solid #2c3040;border-radius:12px;
+}
+.np-hot-takes h2,.np-game-live h2,.np-related-shelf h2{
+  margin:0;font-family:"Righteous",sans-serif;font-weight:400;font-size:18px;
+}
+.np-hot-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.np-hot-list a{color:#eceae2;text-decoration:none}
+.np-hot-list a:hover{color:#ff4b3e}
+.np-related-rail{
+  display:flex;gap:10px;overflow-x:auto;padding:12px 0 4px;scroll-snap-type:x proximity;
+}
+.np-related-rail a{
+  flex:0 0 112px;min-width:0;text-decoration:none;color:inherit;scroll-snap-align:start;
+}
+.np-related-rail img{
+  width:112px;height:148px;object-fit:cover;border:1px solid #2c3040;border-radius:8px;background:#0a0c11;display:block;
+}
+.np-related-rail span{display:block;margin-top:6px;font-size:12px;line-height:1.3}
+
+.np-trivia-timer{
+  font-family:"Righteous",sans-serif;color:#f4c430;
+}
+.np-lb-mini{margin:18px 0 0}
+
+.tn-pills,.tn-toggles{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.tn-pills button,.tn-toggles button{
+  min-height:40px;padding:0 12px;border-radius:999px;cursor:pointer;
+  border:1px solid #2c3040;background:#1d2029;color:#eceae2;
+  font-family:"Righteous",sans-serif;font-size:12px;
+}
+.tn-pills button[aria-pressed="true"],.tn-toggles button[aria-pressed="true"]{
+  background:#ff4b3e;border-color:#ff4b3e;color:#12070a;
+}
+.tn-stage{
+  margin:18px 0 0;padding:16px;border:1px solid #2c3040;border-radius:14px;background:#171a23;
+}
+.tn-reel{
+  display:flex;gap:10px;overflow:hidden;min-height:210px;align-items:center;justify-content:center;
+}
+.tn-reel img{
+  width:120px;height:160px;object-fit:cover;border-radius:8px;border:1px solid #2c3040;background:#0a0c11;
+  opacity:.45;transform:scale(.92);transition:transform .2s ease, opacity .2s ease;
+}
+.tn-reel img.is-pick{opacity:1;transform:scale(1.08);border-color:#f4c430}
+.tn-spin{
+  display:flex;justify-content:center;margin:16px 0 0;
+}
+.tn-spin button{
+  min-height:48px;padding:0 22px;border:0;border-radius:10px;cursor:pointer;
+  background:#ff4b3e;color:#12070a;font-family:"Righteous",sans-serif;font-size:16px;
+}
+.tn-result{
+  display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px;margin:16px 0 0;
+}
+.tn-result img{width:100%;height:auto;border-radius:10px;border:1px solid #2c3040;background:#0a0c11}
+.tn-result h2{margin:0;font-family:"Righteous",sans-serif;font-weight:400;font-size:22px}
+.tn-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.tn-links a,.tn-links button{
+  min-height:40px;padding:0 12px;border-radius:8px;border:1px solid #2c3040;
+  background:#1d2029;color:#eceae2;text-decoration:none;display:inline-flex;align-items:center;
+  font-family:"Righteous",sans-serif;font-size:12px;cursor:pointer;
+}
+
+@media (max-width:860px){
+  .np-pulse-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tn-result{grid-template-columns:minmax(0,1fr)}
+  .np-shelf-launch{padding:10px 8px;font-size:11px}
+}
+@media (max-width:520px){
+  .np-pulse-grid{grid-template-columns:minmax(0,1fr)}
+}

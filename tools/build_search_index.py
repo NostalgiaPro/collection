@@ -113,8 +113,8 @@ def youtube_ids():
 
 
 def media_index():
-    src = sd.read("index.html")
-    m = re.search(r"const MEDIA_INDEX = (\[.*?\]);", src)
+    src = sd.catalog_src()
+    m = re.search(r"(?:const|var) MEDIA_INDEX = (\[.*?\]);", src)
     if not m:
         return []
     items = []
@@ -287,8 +287,8 @@ def main():
     revs = load_json(os.path.join(ROOT, "tools", "data", "reviews.json"))
     systems, loaded = sd.load_shelf()
     ranked = {}
-    src = sd.read("index.html")
-    m = re.search(r"const RANKED = (\{.*?\});", src)
+    src = sd.catalog_src()
+    m = re.search(r"(?:const|var) RANKED = (\{.*?\});", src)
     if m:
         ranked = json.loads(m.group(1))
     by_slug, review_cards = reviews_by_slug(revs)
