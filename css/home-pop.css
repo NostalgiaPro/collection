@@ -1,0 +1,335 @@
+/* Homepage pop: split hero, compact tribute, aligned bento and play row.
+   Loaded after shop-layout.css so these rules win. */
+
+:root{
+  --np-crimson:#e63946;
+  --np-gold:#f4c430;
+  --np-cream:#f6efe4;
+}
+
+body.np-magazine{
+  --hot:#e63946;
+  --text:#f6efe4;
+  background:#0b0d12;
+}
+body.np-magazine::before{
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(230,57,70,.28), transparent 52%),
+    radial-gradient(ellipse at 80% 8%, rgba(244,196,48,.12), transparent 36%),
+    repeating-linear-gradient(to bottom, rgba(255,255,255,.02) 0 1px, transparent 1px 3px);
+}
+
+/* ---------- Split hero ---------- */
+body.np-magazine .shophero{
+  min-height:0;
+  border-top:0;
+  border-bottom:3px solid var(--np-crimson);
+  background:#07080c;
+}
+body.np-magazine .shophero .o1-track img{
+  opacity:.72;filter:saturate(1.08) brightness(.78) contrast(1.08);
+}
+body.np-magazine .shophero-shade{
+  background:
+    radial-gradient(ellipse at 28% 40%, rgba(230,57,70,.22), transparent 46%),
+    radial-gradient(ellipse at 78% 30%, rgba(244,196,48,.12), transparent 40%),
+    linear-gradient(180deg, rgba(7,8,12,.42), rgba(7,8,12,.78) 38%, rgba(7,8,12,.94)),
+    repeating-linear-gradient(to bottom, rgba(0,0,0,.22) 0 1px, transparent 1px 3px);
+}
+body.np-magazine .shophero-copy,
+body.np-magazine .np-hero-split{
+  position:relative;z-index:1;
+}
+.np-hero-split{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);
+  gap:22px;
+  align-items:stretch;
+  max-width:1220px;
+  margin:0 auto;
+  padding:28px 22px 26px;
+}
+.np-hero-copy{
+  display:flex;flex-direction:column;justify-content:center;
+  min-width:0;text-align:left;
+}
+.np-hero-kicker{
+  margin:0 0 8px;
+  font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--np-gold);
+}
+body.np-magazine .shophero h1,
+.np-hero-copy h1{
+  margin:0;
+  max-width:14ch;
+  font-family:"Righteous",sans-serif;font-weight:400;
+  font-size:clamp(34px,4.6vw,58px) !important;
+  line-height:.98 !important;
+  letter-spacing:.01em;
+  color:#fff;
+  text-shadow:0 3px 0 #000, 0 0 28px rgba(230,57,70,.45);
+}
+body.np-magazine .shophero .standfirst,
+.np-hero-copy .standfirst{
+  max-width:42ch;margin:12px 0 0;
+  color:var(--np-cream);font-size:16px;line-height:1.4;
+}
+.np-hero-ctas{
+  display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;
+}
+.np-cta-hot,.np-cta-ghost{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:46px;padding:0 14px;border-radius:8px;text-decoration:none;
+  font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;
+}
+.np-cta-hot{
+  background:var(--np-crimson);border:2px solid var(--np-crimson);color:#fff;
+  box-shadow:0 0 22px rgba(230,57,70,.55),0 8px 18px rgba(0,0,0,.35);
+}
+.np-cta-hot:hover{filter:brightness(1.08)}
+.np-cta-ghost{
+  background:rgba(10,12,18,.72);border:1px solid rgba(246,239,228,.28);color:var(--np-cream);
+}
+.np-cta-ghost:hover{border-color:var(--np-gold);color:var(--np-gold)}
+.np-hero-stats{
+  margin:14px 0 0;padding:8px 0 0;
+  border-top:1px solid rgba(244,196,48,.28);
+  font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.08em;
+  color:var(--np-gold);
+}
+.np-hero-game{min-width:0;display:flex}
+.np-hero-game .mc{width:100%;height:100%}
+
+/* ---------- Compact Clint tribute ribbon ---------- */
+body.np-magazine .hp-memoriam,
+body.np-magazine:not(.npskin):not(.y1996) .hp-memoriam{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;
+  max-width:none;width:100%;
+  margin:14px 0 0;padding:10px 14px;
+  min-height:0;max-height:110px;
+  text-align:left;
+  background:#101218;
+  border:1px solid #3d342c;border-radius:8px;
+  box-shadow:none;
+}
+body.np-magazine .hp-memoriam-k{
+  margin:0;flex:none;
+  font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.16em;
+  text-transform:uppercase;color:#cbb89a;
+}
+body.np-magazine .hp-memoriam-name{
+  margin:0;flex:none;
+  font-family:"Righteous",sans-serif;font-weight:400;
+  font-size:18px;line-height:1.1;letter-spacing:.02em;color:#f6e1c6;
+  text-transform:none;
+}
+body.np-magazine .hp-memoriam-dates{
+  margin:0;flex:none;font-size:13px;color:#cbb89a;
+}
+body.np-magazine .hp-memoriam-rule,
+body.np-magazine .hp-memoriam-game,
+body.np-magazine .hp-memoriam-text{display:none}
+body.np-magazine .hp-memoriam-body{
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;
+  margin:0;flex:1 1 280px;min-width:0;
+}
+body.np-magazine .hp-memoriam-copy{min-width:0}
+body.np-magazine .hp-memoriam-shelf{
+  margin:0;font-size:13px;line-height:1.35;color:#cbb89a;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+body.np-magazine .hp-memoriam-shelf a{color:#f6e1c6}
+
+/* ---------- Featured bento: identical top/bottom edges ---------- */
+body.np-magazine .mag-spot{
+  display:grid;
+  grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
+  gap:16px;
+  margin:22px 0 0;
+  align-items:stretch;
+}
+body.np-magazine .mag-spot-main,
+body.np-magazine .mag-spot-card{
+  display:grid;
+  min-height:100%;
+  height:100%;
+  background:#141824;
+  border:1px solid #2c3040;
+  border-radius:12px;
+  overflow:hidden;
+  color:inherit;text-decoration:none;
+}
+body.np-magazine .mag-spot-main{
+  grid-template-columns:200px minmax(0,1fr);
+  align-items:stretch;
+}
+body.np-magazine .mag-spot-main img{
+  width:200px;height:100%;min-height:100%;
+  aspect-ratio:auto;object-fit:cover;object-position:center top;
+  background:#0a0c11;
+}
+body.np-magazine .mag-spot-copy{
+  display:flex;flex-direction:column;min-width:0;min-height:100%;
+  padding:18px 18px 16px;
+}
+body.np-magazine .mag-spot-copy h2,
+body.np-magazine .mag-spot-card h3{
+  margin:6px 0 8px;
+  font-family:"Righteous",sans-serif;font-weight:400;
+  line-height:1.15;color:#fff;
+}
+body.np-magazine .mag-spot-copy h2{font-size:clamp(24px,2.6vw,34px)}
+body.np-magazine .mag-spot-card h3{font-size:20px}
+body.np-magazine .mag-spot-excerpt{
+  margin:0;color:#d5d0c6;font-size:15px;line-height:1.45;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;
+}
+body.np-magazine .mag-spot-meta{
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0;
+}
+body.np-magazine .mag-score{
+  display:inline-flex;align-items:center;
+  margin:0;padding:3px 8px;border-radius:999px;
+  background:var(--np-crimson);color:#fff;
+  font-family:"Righteous",sans-serif;font-size:12px;
+}
+body.np-magazine .mag-badge{
+  display:inline-flex;align-items:center;margin:0;
+  padding:3px 8px;border-radius:999px;
+  border:1px solid var(--np-gold);color:var(--np-gold);
+  font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.04em;
+}
+body.np-magazine .mag-spot-cta{
+  display:inline-flex;align-items:center;justify-content:center;
+  margin-top:auto;align-self:flex-start;
+  min-height:42px;padding:0 14px;border-radius:8px;
+  background:var(--np-crimson);color:#fff;text-decoration:none;
+  font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;
+}
+body.np-magazine .mag-spot-side{
+  display:grid;
+  grid-template-rows:1fr 1fr;
+  gap:16px;
+  min-height:100%;
+  height:100%;
+}
+body.np-magazine .mag-spot-card{
+  grid-template-columns:96px minmax(0,1fr);
+  align-items:stretch;
+}
+body.np-magazine .mag-spot-card img{
+  width:96px;height:100%;min-height:0;
+  aspect-ratio:auto;object-fit:cover;object-position:center;
+  background:#0a0c11;
+}
+body.np-magazine .mag-spot-card .mag-spot-copy{padding:14px 14px 12px}
+body.np-magazine .mag-spot-card p{
+  margin:0;color:#b7b3aa;font-size:14px;line-height:1.4;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;
+}
+body.np-magazine .mag-spot-card .mag-spot-cta{
+  background:transparent;border:1px solid #3a4154;color:var(--np-cream);
+}
+
+/* ---------- 4-card play row: shared frames, baselines, footers ---------- */
+body.np-magazine .np-home-play{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px;
+  margin:22px 0 0;
+  align-items:stretch;
+}
+body.np-magazine .np-home-play a{
+  display:flex;flex-direction:column;
+  height:100%;min-width:0;max-width:100%;
+  overflow:hidden;
+  background:#141824;border:1px solid #2c3040;border-radius:12px;
+  color:inherit;text-decoration:none;
+}
+body.np-magazine .np-play-frame{
+  display:flex;align-items:center;justify-content:center;
+  width:100%;aspect-ratio:16/10;flex:none;
+  background:
+    radial-gradient(circle at 50% 40%, rgba(230,57,70,.16), transparent 58%),
+    #0a0c11;
+  overflow:hidden;
+}
+body.np-magazine .np-play-frame img{
+  display:block;width:100%;height:100%;max-width:none;
+  aspect-ratio:auto;object-fit:cover;object-position:center;
+  background:transparent;
+}
+body.np-magazine .np-play-frame.is-hw img{
+  object-fit:contain;padding:16px 18px;
+  filter:drop-shadow(0 0 12px rgba(244,196,48,.28));
+}
+body.np-magazine .np-play-body{
+  display:flex;flex-direction:column;flex:1 1 auto;
+  min-width:0;padding:12px 14px 14px;
+}
+body.np-magazine .np-home-play .mag-kicker{
+  margin:0;min-height:1.2em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+body.np-magazine .np-home-play h3{
+  margin:6px 0 0;
+  min-height:2.4em;
+  font-family:"Righteous",sans-serif;font-weight:400;
+  font-size:18px;line-height:1.2;color:#fff;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;
+}
+body.np-magazine .np-home-play .np-play-desc{
+  margin:8px 0 0;
+  min-height:2.7em;
+  color:#b7b3aa;font-size:14px;line-height:1.35;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;
+}
+body.np-magazine .np-play-cta{
+  display:inline-flex;align-items:center;
+  margin-top:auto;padding-top:12px;
+  font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;
+  color:var(--np-gold);
+}
+body.np-magazine .mag-card.console img,
+body.np-magazine .mag-card.console .mag-ph{
+  width:100%;height:auto;aspect-ratio:4/3;
+  object-fit:cover;object-position:center;
+  padding:0;background:#0d1018;
+}
+
+@media (max-width:1039px){
+  body.np-magazine .np-home-play{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .np-hero-split{
+    grid-template-columns:minmax(0,1fr);
+    gap:16px;padding:18px 16px 18px;
+  }
+  .np-hero-copy h1{max-width:none;font-size:clamp(30px,9vw,42px) !important}
+  body.np-magazine .mag-spot{grid-template-columns:minmax(0,1fr);gap:12px}
+  body.np-magazine .mag-spot-main{grid-template-columns:minmax(0,1fr)}
+  body.np-magazine .mag-spot-main img{
+    width:100%;height:auto;min-height:0;aspect-ratio:16/9;
+  }
+  body.np-magazine .mag-spot-side{grid-template-rows:none;height:auto}
+  body.np-magazine .mag-spot-card{grid-template-columns:96px minmax(0,1fr);min-height:112px}
+  body.np-magazine .mag-spot-card img{width:96px;height:100%}
+  body.np-magazine .hp-memoriam,
+  body.np-magazine:not(.npskin):not(.y1996) .hp-memoriam{
+    max-height:none;padding:10px 12px;
+  }
+}
+@media (max-width:719px){
+  body.np-magazine .np-home-play{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:412px){
+  .np-hero-split,.np-hero-game,.mc-mount,
+  body.np-magazine .mag-spot-main,
+  body.np-magazine .mag-spot-card,
+  body.np-magazine .np-home-play a,
+  body.np-magazine .hp-memoriam{
+    max-width:380px;
+  }
+  .np-hero-ctas{flex-direction:column;align-items:stretch}
+  .np-cta-hot,.np-cta-ghost{width:100%}
+}
