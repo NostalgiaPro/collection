@@ -434,6 +434,12 @@ body.np-has-head .wrap > header > p.wordmark {
 body.np-has-head .wrap > header {
   padding-top: 22px;
 }
+/* The announcement bar belongs on the sticky header only. */
+body.np-has-head .wrap header::before,
+body.np-has-head .wrap > header::before {
+  content: none !important;
+  display: none !important;
+}
 
 @media (min-width: 900px) {
   .np-nav { display: flex; }

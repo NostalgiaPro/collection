@@ -112,11 +112,122 @@ def find_threads(posts, matcher):
     return threads
 
 
+HW_PHOTO = {
+    "NES": "/images/nintendo-entertainment-system-console.webp",
+    "Famicom": "/images/famicom-console.webp",
+    "SNES": "/images/super-nintendo-console.webp",
+    "Nintendo 64": "/images/nintendo-64-console.webp",
+    "GameCube": "/images/nintendo-gamecube-console.webp",
+    "Nintendo DS": "/images/nintendo-ds-console.webp",
+    "Wii": "/images/nintendo-wii-console.webp",
+    "PlayStation 1": "/images/sony-playstation-console.webp",
+    "PlayStation 2": "/images/playstation-2-console.webp",
+    "PlayStation 3": "/images/playstation-3-console.webp",
+    "PlayStation 4": "/images/playstation-4-console.webp",
+    "Xbox": "/images/xbox-console.webp",
+    "Xbox 360": "/images/xbox-360-console.webp",
+    "Xbox One": "/images/xbox-one-x-console.webp",
+    "Xbox Series X/S": "/images/xbox-series-x-console.webp",
+    "Sega Genesis": "/images/sega-genesis-console.webp",
+    "Sega Dreamcast": "/images/sega-dreamcast-console.webp",
+    "Sega Saturn": "/images/sega-saturn-console.webp",
+    "Atari 7800+": "/images/atari-7800-console.webp",
+}
+HW_YEAR = {
+    "NES": 1985, "Famicom": 1983, "SNES": 1991, "Nintendo 64": 1996, "GameCube": 2001,
+    "Game Boy Color": 1998, "Nintendo DS": 2004, "Nintendo 3DS": 2011, "Wii": 2006,
+    "Nintendo Switch": 2017, "Nintendo Switch 2": 2025, "PlayStation 1": 1995,
+    "PlayStation 2": 2000, "PlayStation 3": 2006, "PlayStation 4": 2013, "Xbox": 2001,
+    "Xbox 360": 2005, "Xbox One": 2013, "Xbox Series X/S": 2020, "Sega Genesis": 1989,
+    "Sega Dreamcast": 1999, "Sega Saturn": 1995,
+}
+BEST_SLUG = {
+    "NES": "nes-games", "SNES": "snes-games", "Sega Genesis": "sega-genesis-games",
+    "Nintendo 64": "n64-games", "PlayStation 1": "ps1-games", "GameCube": "gamecube-games",
+    "Xbox": "original-xbox-games", "Xbox 360": "xbox-360-games",
+}
+
+
+def cond_key(g):
+    c = (g.get("cond") or "").strip().lower()
+    if c == "sealed":
+        return "sealed"
+    if c in ("cib", "cib+"):
+        return "cib"
+    if c.startswith("missing") or c in ("partial", "manual only"):
+        return "part"
+    return "loose"
+
+
 def tile(g):
     ph = sd.photo_for(g["slug"])
     im = (f'<div class="im" style="background-image:url(\'{esc(ph)}\')"></div>' if ph
           else f'<div class="im">No photo yet</div>')
-    return f'<a class="tile" href="/game/{g["slug"]}.html">{im}<span>{esc(g["title"])}</span></a>'
+    year = ""
+    if g.get("released") and g["released"][-1]:
+        year = str(g["released"][-1])
+    reviewed = "1" if g.get("review") else "0"
+    ranked = "1" if g.get("ranks") else "0"
+    return (
+        f'<a class="tile" href="/game/{g["slug"]}.html" data-cond="{cond_key(g)}" '
+        f'data-year="{esc(year)}" data-reviewed="{reviewed}" data-ranked="{ranked}" '
+        f'data-title="{esc(g["title"])}">{im}<span>{esc(g["title"])}</span></a>'
+    )
+
+
+def best_strip(system_name):
+    slug = BEST_SLUG.get(system_name)
+    if not slug:
+        return ""
+    path = os.path.join(sd.ROOT, "best", slug + ".html")
+    if not os.path.exists(path):
+        return ""
+    src = open(path, encoding="utf-8").read()
+    items = re.findall(
+        r'<li value="(\d+)">[\s\S]*?<img[^>]+src="([^"]+)"[\s\S]*?<h2><a href="([^"]+)">([^<]+)</a>',
+        src,
+    )[:6]
+    if not items:
+        return ""
+    cards = []
+    for n, img, href, title in items:
+        cards.append(
+            f'<a href="{esc(href)}"><img src="{esc(img)}" alt="" loading="lazy">'
+            f'<b>{esc(title)}</b><em>#{esc(n)}</em></a>'
+        )
+    return (
+        '<section class="hub-strip"><h2>Best Games on This System</h2>'
+        f'<p class="why"><a href="/best/{slug}.html">See the full ranking</a></p>'
+        '<div class="hub-rail">' + "".join(cards) + "</div></section>\n"
+    )
+
+
+def review_strip(system_name, games):
+    slugs = {g["slug"] for g in games}
+    path = os.path.join(sd.DATA, "reviews.json")
+    if not os.path.exists(path):
+        return ""
+    rows = []
+    for r in json.load(open(path, encoding="utf-8")):
+        if r.get("kind") != "game":
+            continue
+        hit = next((s for s in (r.get("shelf") or []) if s.get("slug") in slugs), None)
+        if not hit:
+            continue
+        href = sd.review_page_path(r["n"], r["title"])
+        photo = sd.photo_for(hit["slug"]) or ""
+        img = f'<img src="{esc(photo)}" alt="" loading="lazy">' if photo else '<div class="hub-ph"></div>'
+        score = r.get("score")
+        rows.append((r["n"], f'<a href="{esc(href)}">{img}<b>{esc(r["title"])}</b>'
+                     f'<em>No. {r["n"]}' + (f" · {score}/5" if score is not None else "") + "</em></a>"))
+    rows.sort(key=lambda x: -x[0])
+    rows = [h for _, h in rows[:8]]
+    if not rows:
+        return ""
+    return (
+        '<section class="hub-strip"><h2>RC\'s Reviews on This System</h2>'
+        '<div class="hub-rail">' + "".join(rows) + "</div></section>\n"
+    )
 
 
 def entry_text(post, title):
@@ -158,19 +269,47 @@ def build_page(sysinfo, games, thread, matcher):
         ],
     }
     ld_tag = '<script type="application/ld+json">\n' + json.dumps(con_ld, ensure_ascii=False, indent=2).replace("<", "\\u003c") + '\n</script>\n'
-    h.append(head(f"{name} Game Collection ({games_txt}) | The Nostalgia Pro", desc, f"/console/{sid}.html", sd.photo_for(card["slug"]) if card else None,
-                  "980px", CSS + NAV_CSS + FOOT_CSS,
-                  image_alt=f"{card['title']}, one of my {name} games" if card else None).replace("</head>\n", ld_tag + "</head>\n", 1))
+    page_head = head(f"{name} Game Collection ({games_txt}) | The Nostalgia Pro", desc, f"/console/{sid}.html", sd.photo_for(card["slug"]) if card else None,
+                  "1100px", CSS + NAV_CSS + FOOT_CSS,
+                  image_alt=f"{card['title']}, one of my {name} games" if card else None).replace("</head>\n", ld_tag + "</head>\n", 1)
+    page_head = page_head.replace("</head>",
+        '<link rel="stylesheet" href="/css/console-hub.css">\n'
+        '<link rel="stylesheet" href="/css/challenge-card.css">\n</head>', 1)
+    h.append(page_head)
     h.append(f'<body style="--c:{color}">\n' + BODY_JS + f'<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
     h.append(nav("/consoles.html", collapse=True))
     h.append(f'  <p class="crumb"><a href="/consoles.html">&larr; All consoles</a></p>\n')
-    h.append(f'  <h1>{esc(name)}</h1>\n  <p class="standfirst">{n} games on the shelf. '
-             f'<a href="/#{sid}" style="color:inherit">See them all on the shelf</a>.</p>\n')
-    from build_best import console_best_block
-    block = console_best_block(name)
-    if block:
-        h.append(block)
+    complete = sum(1 for g in games if cond_key(g) == "cib")
+    loose = sum(1 for g in games if cond_key(g) in ("loose", "part"))
+    sealed = sum(1 for g in games if cond_key(g) == "sealed")
+    photo = HW_PHOTO.get(name)
+    year = HW_YEAR.get(name)
+    era = ""
+    if year:
+        era = f"{year} · {(year // 10) * 10}s"
+    h.append('<div class="hub-banner">')
+    if photo:
+        h.append(f'<img src="{esc(photo)}" alt="{esc(name)} hardware">')
+    else:
+        h.append('<div></div>')
+    h.append(f'<div><h1>{esc(name)}</h1>')
+    h.append(f'<p class="standfirst">{n} games on the shelf'
+             + (f" · launched {year}" if year else "")
+             + (f" · {era.split(' · ')[-1]} hardware" if era else "") + ".</p>")
+    h.append('<div class="hub-stats">'
+             f'<span><b>{n}</b> owned</span>'
+             f'<span><b>{complete}</b> complete</span>'
+             f'<span><b>{loose}</b> loose</span>'
+             f'<span><b>{sealed}</b> sealed</span>'
+             + (f'<span><b>{year}</b> era / year</span>' if year else "")
+             + "</div>")
+    if BEST_SLUG.get(name):
+        h.append(f'<p class="standfirst"><a class="hub-best" href="/best/{BEST_SLUG[name]}.html">{esc(name)} best games</a></p>')
+        h.append('<button type="button" class="np-challenge-launch" id="hubChallenge">Share / Challenge My List</button>')
+    h.append("</div></div>\n")
     h.append("</header>\n")
+    h.append(best_strip(name))
+    h.append(review_strip(name, games))
 
     shown = set()
     if thread:
@@ -217,17 +356,47 @@ def build_page(sysinfo, games, thread, matcher):
     fam = {g["slug"] for g in famous}
     rest = sorted((g for g in games if g["slug"] not in fam and g["slug"] not in shown),
                   key=lambda g: g["nkey"])
+    # Hub shelf lists every owned game so the filter pills can find Complete / Loose / Sealed copies.
+    shelf_games = sorted(games, key=lambda g: g["nkey"])
+    h.append(f'\n<section class="hub-shelf"><h2>Shelf · {len(shelf_games)} games</h2>\n')
+    h.append('<div class="hub-tools" id="hubPills">'
+             '<button type="button" data-mode="all" aria-pressed="true">All</button>'
+             '<button type="button" data-mode="complete" aria-pressed="false">Complete</button>'
+             '<button type="button" data-mode="loose" aria-pressed="false">Loose</button>'
+             '<button type="button" data-mode="sealed" aria-pressed="false">Sealed</button>'
+             '<button type="button" data-mode="reviewed" aria-pressed="false">Reviewed</button>'
+             '<button type="button" data-mode="ranked" aria-pressed="false">Ranked</button>'
+             '<select id="hubSort" aria-label="Sort shelf">'
+             '<option value="title">Sort by title</option>'
+             '<option value="year">Sort by year</option></select>'
+             '<input id="hubFilter" type="search" placeholder="Filter titles" aria-label="Filter titles">'
+             '</div>\n')
+    h.append('<div class="hub-grid shelfgrid" id="hubGrid">\n' + "\n".join(tile(g) for g in shelf_games) + '\n</div>\n')
     if thread:
-        h.append(f'\n<p class="sec">ALSO ON THE SHELF &middot; {len(rest)} GAMES</p>\n<p class="why">{why}</p>\n')
-    else:
-        h.append(f'\n<p class="sec">ON THE SHELF, A TO Z &middot; {len(rest)} GAMES</p>\n')
-    h.append('<div class="shelfgrid">\n' + "\n".join(tile(g) for g in rest) + '\n</div>\n')
-    if famous:
-        h.append('<p class="famous" style="margin-top:22px">Left out: ' +
-                 ", ".join(f'<a href="/game/{g["slug"]}.html">{esc(g["title"])}</a>' for g in famous) + '.</p>\n')
+        h.append(f'<p class="why">{why}</p>\n')
+    h.append("</section>\n")
     h.append("\n" + elsewhere())
     h.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/consoles.html">All consoles</a> &middot; '
              f'<a href="https://x.com/{cfg.X_HANDLE}" target="_blank" rel="noopener">@{cfg.X_HANDLE} on X</a></p>\n</footer>\n\n</div>\n')
+    h.append('<script src="/js/console-hub.js"></script>\n')
+    h.append('<script src="/js/challenge-card.js"></script>\n')
+    if BEST_SLUG.get(name):
+        h.append(
+            "<script>document.getElementById('hubChallenge')&&document.getElementById('hubChallenge')"
+            ".addEventListener('click',function(){if(!window.npChallenge)return;"
+            "var cards=[].slice.call(document.querySelectorAll('.hub-strip .hub-rail a')).slice(0,5).map(function(a,i){"
+            "var img=a.querySelector('img');return {rank:i+1,title:(a.querySelector('b')||{}).textContent||'',"
+            "cover:img?img.getAttribute('src'):'',href:a.getAttribute('href'),"
+            "slug:(a.getAttribute('href')||'').replace(/^\\/game\\//,'').replace(/\\.html$/,'')};});"
+            "var pool=[].slice.call(document.querySelectorAll('#hubGrid a')).map(function(a){"
+            "var img=a.querySelector('.im');var bg=img?img.style.backgroundImage:'';"
+            "var cover=(bg.match(/url\\(['\\\"]?(.*?)['\\\"]?\\)/)||[])[1]||'';"
+            "return {title:a.getAttribute('data-title'),cover:cover,href:a.getAttribute('href'),"
+            "slug:(a.getAttribute('href')||'').replace(/^\\/game\\//,'').replace(/\\.html$/,'')};});"
+            "window.npChallenge.open({kind:'console',title:'Best " + name.replace("'", "\\'") + " Games',"
+            "shareText:'The Nostalgia Pro\\'s Top 5 " + name.replace("'", "\\'") + " Games — thenostalgiapro.com/console/" + sid + ".html',"
+            "picks:cards,pool:pool,count:Math.min(5,cards.length||5)});});</script>\n"
+        )
     h.append(FOOT_JS)
     return "".join(h), len(rest), len(famous)
 

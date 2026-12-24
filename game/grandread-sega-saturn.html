@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/grandread-sega-saturn.html#game","name":"Grandread","url":"https://thenostalgiapro.com/game/grandread-sega-saturn.html","gamePlatform":"Sega Saturn","description":"Grandread for the Sega Saturn, released in 1997 by Banpresto Co., Ltd., developed by C-Lab. Complete in box. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/grandread-sega-saturn.webp","genre":"RPG","publisher":{"@type":"Organization","name":"Banpresto Co., Ltd."},"author":{"@type":"Organization","name":"C-Lab"},"datePublished":"1997-11","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Sega Saturn","item":"https://thenostalgiapro.com/console/sega-saturn.html"},{"@type":"ListItem","position":3,"name":"Grandread","item":"https://thenostalgiapro.com/game/grandread-sega-saturn.html"}]}]}</script>
 </head>
 <body>
@@ -179,31 +181,50 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/sega-saturn.html">Sega Saturn</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/sega-saturn.html">Sega Saturn</a></p>
 </header>
 
-<div class="game" style="--c:#4a63c9;--ink:#0b0d12">
-  <div><img class="photo" src="/images/grandread-sega-saturn.webp" width="753" height="1000" alt="Grandread, my complete-in-box Sega Saturn copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/sega-saturn.html">Sega Saturn</a>
-    <h1>Grandread (Sega Saturn)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#4a63c9;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/sega-saturn.html">Sega Saturn</a>
+    <span class="gm-badge">1997</span>
+    <span class="gm-badge">Complete in box</span>
+  </div>
+  <h1>Grandread</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/grandread-sega-saturn.webp" width="753" height="1000" alt="Grandread, my complete-in-box Sega Saturn copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>RPG</span></li>
       <li><b>RELEASED</b><span>November 1997</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/sega-saturn.html" style="color:inherit">Sega Saturn hub</a></span></li>
       <li><b>PUBLISHER</b><span>Banpresto Co., Ltd.</span></li>
       <li><b>DEVELOPER</b><span>C-Lab</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
       <li><b>CO-OP</b><span>No</span></li>
       <li><b>REGION</b><span>Japan</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Grandread%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/doom-sega-saturn.html"><img src="/images/doom-sega-saturn.webp" alt="" loading="lazy"><span>Doom</span></a>
+    <a href="/game/black-dawn-sega-saturn.html"><img src="/images/black-dawn-sega-saturn.webp" alt="" loading="lazy"><span>Black Dawn</span></a>
+    <a href="/game/christmas-nights-into-dreams-sega-saturn.html"><img src="/images/christmas-nights-into-dreams-sega-saturn.webp" alt="" loading="lazy"><span>Christmas Nights Into Dreams</span></a>
+    <a href="/game/congo-the-movie-the-lost-city-of-zinj-sega-saturn.html"><img src="/images/congo-the-movie-the-lost-city-of-zinj-sega-saturn.webp" alt="" loading="lazy"><span>Congo The Movie: The Lost City of Zinj</span></a>
+    <a href="/game/space-jam-sega-saturn.html"><img src="/images/space-jam-sega-saturn.webp" alt="" loading="lazy"><span>Space Jam</span></a>
+    <a href="/game/x-men-children-of-the-atom-sega-saturn.html"><img src="/images/x-men-children-of-the-atom-sega-saturn.webp" alt="" loading="lazy"><span>X-Men: Children Of The Atom</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE SEGA SATURN GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -218,6 +239,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

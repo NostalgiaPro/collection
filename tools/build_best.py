@@ -231,6 +231,13 @@ def patch_existing_pages():
     _upsert(rankings, rankings_links_html(), anchor, before=False)
     for c in CONSOLES:
         path = os.path.join(sd.ROOT, "console", c["console_id"] + ".html")
+        src = open(path, encoding="utf-8").read()
+        # Console hubs already link the ranking from the hero and the Best Games strip.
+        if 'class="hub-banner"' in src:
+            cleaned = MARKER.sub("", src)
+            if cleaned != src:
+                open(path, "w", encoding="utf-8").write(cleaned)
+            continue
         _upsert(path, console_best_block(c["system"]), "</header>", before=True)
 
 
@@ -421,8 +428,11 @@ def build_list_page(c, groups, entries, owned, color):
     title = f'{c["h1"]}: My Top Picks From My Collection | The Nostalgia Pro'
     desc = list_desc(c, groups, owned, entries)
     card = next((e["photo"][0] for e in entries if e["photo"]), None)
-    html = head(title, desc, f'/best/{c["slug"]}.html', card, "980px", CSS + NAV_CSS + FOOT_CSS,
+    html = head(title, desc, f'/best/{c["slug"]}.html', card, "980px",
+                CSS + NAV_CSS + FOOT_CSS + "\n",
                 image_alt=entries[0]["name"] if entries else None)
+    html = html.replace("</head>",
+                        '<link rel="stylesheet" href="/css/challenge-card.css">\n</head>', 1)
     elements = []
     for e in entries:
         el = {"@type": "ListItem", "position": e["n"], "name": e["name"]}
@@ -460,7 +470,9 @@ def build_list_page(c, groups, entries, owned, color):
              wordmark(), "\n", nav("/best/", collapse=True),
              '  <p class="crumb"><a href="/best/">&larr; Best games</a></p>\n',
              f'  <h1>{esc(c["h1"])}</h1>\n',
-             f'  <p class="standfirst">{intro}</p>\n</header>\n\n',
+             f'  <p class="standfirst">{intro}</p>\n'
+             '  <button type="button" class="np-challenge-launch" id="npChallengeLaunch">Share / Challenge My List</button>\n'
+             '</header>\n\n',
              '<ol class="best">\n', "".join(render_entry(e) for e in entries), "</ol>\n"]
     rank_links = ", ".join(
         f'<a href="/rankings.html#{esc(e["key"])}" style="color:inherit">{esc(e["heading"])}</a>'
@@ -470,6 +482,7 @@ def build_list_page(c, groups, entries, owned, color):
     parts.append(elsewhere())
     parts.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/best/">Best games</a> &middot; '
                  f'<a href="/rankings.html">Rankings</a></p>\n</footer>\n\n</div>\n')
+    parts.append('<script src="/js/challenge-card.js"></script>\n')
     parts.append(FOOT_JS)
     page = "".join(parts)
     if "noindex" in page:
@@ -630,7 +643,7 @@ def main():
 
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(build_hub(pages, total))
     # Drop a page whose console fell out of CONSOLES.
-    keep = {c["slug"] + ".html" for c in CONSOLES} | {"index.html"}
+    keep = {c["slug"] + ".html" for c in CONSOLES} | {"index.html", "n64.html"}
     for f in os.listdir(OUT):
         if f.endswith(".html") and f not in keep:
             os.remove(os.path.join(OUT, f))

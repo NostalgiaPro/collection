@@ -184,6 +184,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/pinball-nes.html#game","name":"Pinball","url":"https://thenostalgiapro.com/game/pinball-nes.html","gamePlatform":"NES","description":"Pinball for the NES, released in 1985 by Nintendo, developed by HAL Laboratory, Nintendo R&D2. Complete in box. No ending. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/pinball-nes.webp","genre":"Action","publisher":{"@type":"Organization","name":"Nintendo"},"author":{"@type":"Organization","name":"HAL Laboratory, Nintendo R&D2"},"datePublished":"1985-10-18","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":2}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/console/nes.html"},{"@type":"ListItem","position":3,"name":"Pinball","item":"https://thenostalgiapro.com/game/pinball-nes.html"}]}]}</script>
 </head>
 <body>
@@ -192,37 +194,46 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
 </header>
 
-<div class="game" style="--c:#d3d0c8;--ink:#0b0d12">
-  <div><img class="photo" src="/images/pinball-nes.webp" width="753" height="1000" alt="Pinball, my complete-in-box NES copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/nes.html">NES</a>
-    <h1>Pinball (NES) Review: <span class="played">Played on Original Hardware</span></h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
-      <li><b>CONDITION</b><span>Complete in box</span></li>
-      <li><b>BEATEN</b><span>No ending</span></li>
-      <li><b>GENRE</b><span>Action</span></li>
-      <li><b>RELEASED</b><span>October 18, 1985</span></li>
-      <li><b>PUBLISHER</b><span>Nintendo</span></li>
-      <li><b>DEVELOPER</b><span>HAL Laboratory, Nintendo R&amp;D2</span></li>
-      <li><b>PLAYERS</b><span>2</span></li>
-      <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://www.youtube.com/watch?v=As5GouoF3CU&amp;t=369s" target="_blank" rel="noopener">Watch on YouTube</a>
-      <a href="https://en.wikipedia.org/w/index.php?search=Pinball%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+<div class="gm-top" style="--c:#d3d0c8;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/nes.html">NES</a>
+    <span class="gm-badge">1985</span>
+    <span class="gm-badge">Complete in box</span>
   </div>
+  <h1>Pinball</h1>
+  <p class="standfirst">Played on original hardware.</p>
 </div>
+<div class="gm-hero"><img class="photo" src="/images/pinball-nes.webp" width="753" height="1000" alt="Pinball, my complete-in-box NES copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+    <a href="https://www.youtube.com/watch?v=As5GouoF3CU&amp;t=369s" target="_blank" rel="noopener">YouTube</a>
+  </div>
+</section>
 
 <h2 class="barlabel">WATCH IT</h2>
 <div class="watch">
   <div class="frame"><button type="button" class="yt-facade" data-src="https://www.youtube-nocookie.com/embed/As5GouoF3CU?start=369" data-title="Opening my boxed TMNT, Zelda II, and more complete NES copies on a CRT (Part 1)" aria-label="Play video, starts at 6:09"><img src="https://i.ytimg.com/vi/As5GouoF3CU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
   <p><a href="https://www.youtube.com/watch?v=As5GouoF3CU&amp;t=369s" target="_blank" rel="noopener">Watch on YouTube, starts at 6:09</a></p>
 </div>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
+      <li><b>CONDITION</b><span>Complete in box</span></li>
+      <li><b>BEATEN</b><span>No ending</span></li>
+      <li><b>GENRE</b><span>Action</span></li>
+      <li><b>RELEASED</b><span>October 18, 1985</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/nes.html" style="color:inherit">NES hub</a></span></li>
+      <li><b>PUBLISHER</b><span>Nintendo</span></li>
+      <li><b>DEVELOPER</b><span>HAL Laboratory, Nintendo R&amp;D2</span></li>
+      <li><b>PLAYERS</b><span>2</span></li>
+      <li><b>CO-OP</b><span>No</span></li>
+  </ul>
+</section>
 
 <h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>
 <ul class="ranks">
@@ -249,6 +260,17 @@ Super Mario Bros. is the easy one and it's still the right one. Everything after
 Pinball is one table, one ball, no ramps, no multiball. You bump it around and then it drains. The bonus stage where Mario catches a girl on a trampoline is the most interesting thing in the cart, and it's a minigame.
 
 What are your picks for 1985?</blockquote><div class="meta"><span>August 25, 2026</span><a href="https://x.com/NostalgiaPro/status/2092456257563267470" target="_blank" rel="noopener">View on X</a></div></article>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/hogan-s-alley-nes.html"><img src="/images/hogan-s-alley-nes.webp" alt="" loading="lazy"><span>Hogan's Alley</span></a>
+    <a href="/game/super-mario-bros-5-screw-nes.html"><img src="/images/super-mario-bros-5-screw-nes.webp" alt="" loading="lazy"><span>Super Mario Bros. [5 Screw]</span></a>
+    <a href="/game/jaws-nes.html"><img src="/images/jaws-nes.webp" alt="" loading="lazy"><span>Jaws</span></a>
+    <a href="/game/karate-kid-nes.html"><img src="/images/karate-kid-nes.webp" alt="" loading="lazy"><span>Karate Kid</span></a>
+    <a href="/game/double-dragon-nes.html"><img src="/images/double-dragon-nes.webp" alt="" loading="lazy"><span>Double Dragon</span></a>
+    <a href="/game/indiana-jones-and-the-temple-of-doom-nes.html"><img src="/images/indiana-jones-and-the-temple-of-doom-nes.webp" alt="" loading="lazy"><span>Indiana Jones and the Temple of Doom</span></a>
+  </div>
+</section>
 
 <h2 class="barlabel">MORE NES GAMES IN THE COLLECTION</h2>
 <ul class="mentions">
@@ -262,6 +284,7 @@ What are your picks for 1985?</blockquote><div class="meta"><span>August 25, 202
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

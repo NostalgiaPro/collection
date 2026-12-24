@@ -5,6 +5,7 @@
 
 Adds css/site-header.css and js/site-header.js, removes the old shop bar
 and 12–18 button nav grids, and leaves page body content in place.
+The Games dropdown (including Timeline) is rendered by js/site-header.js.
 Safe to re-run. Test folders, /play/, /preview/, and individual arcade
 games are left alone.
 """
@@ -54,6 +55,8 @@ HOME_SEARCH_INPUT_RE = re.compile(
 
 
 def skip(rel):
+    if rel == "best/n64.html":
+        return True
     if SKIP_DIR.search(rel):
         return True
     if rel.startswith("arcade/") and rel != "arcade/index.html" and not rel.startswith("arcade/trophies"):

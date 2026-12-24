@@ -812,6 +812,9 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     if video:
         css += FACADE_CSS
     h = [head(title, desc, path, photo, "980px", css, image_alt=alt)]
+    h[0] = h[0].replace("</head>",
+                        '<link rel="stylesheet" href="/css/game-magazine.css">\n'
+                        '<link rel="stylesheet" href="/css/challenge-card.css">\n</head>', 1)
     # No <base> tag. Game pages use root-absolute URLs, so local servers and
     # GitHub Pages load this checkout's CSS/JS instead of the live site.
     if score:
@@ -823,21 +826,83 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     h.append(nav(collapse=True))
     h.append(f'  <p class="crumb"><a href="/">The shelf</a> &middot; '
              f'<a href="/console/{esc(g["system_id"])}.html">{esc(g["system"])}</a></p>\n</header>\n\n')
-    h.append(f'<div class="game" style="--c:{g["color"]};--ink:{ink}">\n  <div>')
+
+    best_rank = None
+    for item in ranks or []:
+        place = item.get("place") if isinstance(item, dict) else None
+        title_l = (item.get("title") or "").lower() if isinstance(item, dict) else ""
+        digits = re.sub(r"[^0-9]", "", str(place or ""))
+        sys_l = g["system"].lower()
+        aliases = {sys_l, sys_l.replace("nintendo ", ""), sys_l.replace("sega ", ""),
+                   "n64" if "64" in sys_l else "", "nes" if sys_l == "nes" else "",
+                   "snes" if sys_l == "snes" else "", "ps1" if "playstation 1" in sys_l else ""}
+        console_list = any(a and a in title_l for a in aliases if a)
+        if digits and console_list:
+            n = int(digits)
+            if best_rank is None or n < best_rank:
+                best_rank = n
+    if best_rank is None:
+        for lt, pos in (g.get("ranks") or []):
+            if isinstance(pos, int) and ("best" in str(lt).lower() or "top" in str(lt).lower()):
+                if best_rank is None or pos < best_rank:
+                    best_rank = pos
+
+    h.append(f'<div class="gm-top" style="--c:{g["color"]};--ink:{ink}">\n')
+    h.append('  <div class="gm-kicker">\n')
+    h.append(f'    <a href="/console/{esc(g["system_id"])}.html">{esc(g["system"])}</a>\n')
+    if year:
+        h.append(f'    <span class="gm-badge">{esc(str(year))}</span>\n')
+    h.append(f'    <span class="gm-badge">{esc(cond)}</span>\n')
+    if score:
+        h.append(f'    <span class="gm-badge hot">{format_score(score)}/5</span>\n')
+    if best_rank:
+        h.append(f'    <span class="gm-badge rank">Best rank #{best_rank}</span>\n')
+    h.append('  </div>\n')
+    if reviewish:
+        h.append(f'  <h1>{esc(g["title"])}</h1>\n')
+        h.append('  <p class="standfirst">Played on original hardware.</p>\n')
+    else:
+        h.append(f'  <h1>{esc(g["title"])}</h1>\n')
+    h.append('</div>\n')
+
+    h.append('<div class="gm-hero">')
     if photo:
         wh = image_size(photo)
         dims = f' width="{wh[0]}" height="{wh[1]}"' if wh else ""
         h.append(f'<img class="photo" src="{esc(photo)}"{dims} alt="{esc(alt)}" fetchpriority="high">')
     else:
         h.append('<div class="nophoto">No photo yet</div>')
-    h.append('</div>\n  <div>\n')
-    h.append(f'    <a class="sysname" href="/console/{esc(g["system_id"])}.html">{esc(g["system"])}</a>\n')
-    if reviewish:
-        h.append(f'    <h1>{esc(g["title"])} ({esc(g["system"])}) Review: '
-                 f'<span class="played">Played on Original Hardware</span></h1>\n')
-    else:
-        h.append(f'    <h1>{esc(g["title"])} ({esc(g["system"])})</h1>\n')
-    h.append('    <h2 class="barlabel tight">MY COPY</h2>\n    <ul class="facts">\n')
+    h.append('</div>\n')
+
+    h.append('<section class="gm-review">\n  <h2>RC\'s Score &amp; Honest Take</h2>\n')
+    if score:
+        h.append(f'  <p class="standfirst">I rate it a {format_score(score)} out of 5.</p>\n')
+    if quotes:
+        h.append(quote_html(quotes[0]))
+    elif review_rec and review_rec.get("text"):
+        first = first_sentence(review_rec.get("text") or "")
+        if first:
+            h.append(f'<blockquote class="take">&ldquo;{esc(first)}&rdquo;</blockquote>\n')
+    h.append('  <div class="gm-pills">\n')
+    if score and review:
+        href = sd.review_page_path(review[0], review[3])
+        h.append(f'    <a href="{esc(href)}">Substack Review</a>\n')
+        if review[2]:
+            h.append(f'    <a href="{esc(review[2])}" target="_blank" rel="noopener">X Thread</a>\n')
+    if video:
+        h.append(f'    <a href="{esc(video["watch"])}" target="_blank" rel="noopener">YouTube</a>\n')
+    if best_rank:
+        h.append('    <button type="button" class="np-challenge-launch" id="gmChallenge">Challenge My List</button>\n')
+    h.append('  </div>\n</section>\n')
+
+    if quotes:
+        h.append('\n<h2 class="barlabel">WHAT I THINK</h2>\n')
+        for q in quotes:
+            h.append(quote_html(q))
+    if video:
+        h.append("\n" + player_html(g, video))
+
+    h.append('<section class="gm-collect">\n  <h2>Collector Details</h2>\n  <ul class="gm-facts facts">\n')
     h.append(f'      <li><b>CONDITION</b><span>{esc(cond)}</span></li>\n')
     cls = ' class="yes"' if g["beaten"] else ""
     badge = ' <i class="hundo" title="100% complete">100%</i>' if g.get("completed") else ""
@@ -847,30 +912,16 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     rel = released_text(g.get("released"))
     if rel:
         h.append(f'      <li><b>RELEASED</b><span>{rel}</span></li>\n')
+    elif year:
+        h.append(f'      <li><b>YEAR</b><span>{esc(str(year))}</span></li>\n')
+    edition = ""
+    m_ed = re.search(r"\[([^\]]+)\]", g["title"])
+    if m_ed:
+        edition = m_ed.group(1)
+        h.append(f'      <li><b>EDITION</b><span>{esc(edition)}</span></li>\n')
+    h.append(f'      <li><b>CONSOLE</b><span><a href="/console/{esc(g["system_id"])}.html" style="color:inherit">{esc(g["system"])} hub</a></span></li>\n')
     h.append(fact_rows(g))
-    if score and review:
-        href = sd.review_page_path(review[0], review[3])
-        h.append(f'      <li><b>MY REVIEW</b><span><a href="{esc(href)}" style="color:inherit">'
-                 f'{format_score(score)} out of 5 &middot; Honest and Unpopular Reviews No. {review[0]}</a></span></li>\n')
-    elif score:
-        h.append(f'      <li><b>MY REVIEW</b><span>{format_score(score)} out of 5</span></li>\n')
-    h.append('    </ul>\n    <div class="links">\n')
-    if video:
-        link = "Watch my ASMR short on YouTube" if video["kind"] == "short" else "Watch on YouTube"
-        h.append(f'      <a href="{esc(video["watch"])}" target="_blank" rel="noopener">{link}</a>\n')
-    if score and review:
-        href = sd.review_page_path(review[0], review[3])
-        h.append(f'      <a href="{esc(href)}">Read my review</a>\n')
-        if review[2]:
-            h.append(f'      <a href="{esc(review[2])}" target="_blank" rel="noopener">Read it on X</a>\n')
-    h.append(f'      <a href="https://en.wikipedia.org/w/index.php?search={_q(g["title"] + " video game")}" target="_blank" rel="noopener">Look it up on Wikipedia</a>\n')
-    h.append('    </div>\n  </div>\n</div>\n')
-    if quotes:
-        h.append('\n<h2 class="barlabel">WHAT I THINK</h2>\n')
-        for q in quotes:
-            h.append(quote_html(q))
-    if video:
-        h.append("\n" + player_html(g, video))
+    h.append('  </ul>\n</section>\n')
     if ranks or overrated or (score and review):
         h.append('\n<h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>\n<ul class="ranks">\n')
         h.append(rank_rows(ranks))
@@ -890,8 +941,45 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
         for p in posts:
             h.append(post_block(p, g["color"]) + "\n")
     prev, nxt, more = related
+    picked, seen = [], {g["slug"]}
+    for x in ([prev] if prev else []) + ([nxt] if nxt else []) + list(more):
+        if not x or x["slug"] in seen:
+            continue
+        seen.add(x["slug"])
+        picked.append(x)
+        if len(picked) == 6:
+            break
+    if len(picked) < 3:
+        year_peers = [x for x in pack["all_games"]
+                      if x["slug"] not in seen and release_year(x.get("released")) == year]
+        for x in year_peers:
+            picked.append(x)
+            seen.add(x["slug"])
+            if len(picked) == 6:
+                break
+    h.append('<section class="gm-related">\n  <h2>Related Games</h2>\n  <div class="gm-related-rail">\n')
+    for x in picked[:6]:
+        ph = sd.photo_for(x["slug"])
+        img = (f'<img src="{esc(ph)}" alt="" loading="lazy">' if ph
+               else '<div class="nopic">No photo yet</div>')
+        h.append(f'    <a href="/game/{esc(x["slug"])}.html">{img}<span>{esc(x["title"])}</span></a>\n')
+    h.append('  </div>\n</section>\n')
     h.append(more_games_html(g, pack["all_games"], prev, nxt, more, reviewish))
     h.append('\n<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>\n')
+    if best_rank:
+        h.append(
+            "<script src=\"/js/challenge-card.js\"></script>\n"
+            "<script>document.getElementById('gmChallenge')&&document.getElementById('gmChallenge')"
+            ".addEventListener('click',function(){if(!window.npChallenge)return;"
+            "window.npChallenge.open({kind:'console',title:'Best " + g["system"].replace("'", "\\'") + " Games',"
+            "shareText:'The Nostalgia Pro — thenostalgiapro.com/game/" + g["slug"] + ".html',"
+            "picks:[{rank:" + str(best_rank) + ",title:" + json.dumps(g["title"]) +
+            ",cover:" + json.dumps(photo or "") + ",slug:" + json.dumps(g["slug"]) + "}],"
+            "pool:[{rank:" + str(best_rank) + ",title:" + json.dumps(g["title"]) +
+            ",cover:" + json.dumps(photo or "") + ",slug:" + json.dumps(g["slug"]) + "}],count:1});});</script>\n"
+        )
+    else:
+        h.append('<script src="/js/challenge-card.js"></script>\n')
     h.append("\n" + elsewhere("Watch my ASMR shorts, get the free weekly roundup, grab a shirt, or play the free arcade."))
     h.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All '
              + str(total) + ' games, A to Z</a> &middot; <a href="https://x.com/' + cfg.X_HANDLE +
@@ -1058,6 +1146,9 @@ def patch_home(systems):
     /console/ URL. The A-to-Z page is linked beside them."""
     p = os.path.join(sd.ROOT, "index.html")
     src = open(p, encoding="utf-8").read()
+    # The magazine homepage no longer carries the old console-chip shelf.
+    if 'class="hp-cons-row" id="consoleChips"' not in src:
+        return
     chips = []
     ids = {}
     for s in systems:
@@ -1205,11 +1296,14 @@ def check_pages(games, packs):
         reviewish = bool(pack["video"] or pack["quotes"]) and not pack["hold"]
         h1 = re.search(r"<h1>(.*?)</h1>", html, re.S)
         h1 = re.sub(r"<[^>]+>", "", h1.group(1)) if h1 else ""
+        h1 = h1.replace("&amp;", "&").replace("&quot;", '"')
         if reviewish:
             if "Review: Played on Original Hardware" not in title:
                 bad.append(f"{g['slug']} title is not a review title: {title}")
-            if "Review: Played on Original Hardware" not in h1:
+            if g["title"] not in h1 and "Review: Played on Original Hardware" not in h1:
                 bad.append(f"{g['slug']} h1 is not a review heading: {h1}")
+            if "Played on original hardware" not in html and "Played on Original Hardware" not in html:
+                bad.append(f"{g['slug']} missing original-hardware line")
             if f"MORE {g['system'].upper()} GAMES IN THE COLLECTION" not in html:
                 bad.append(f"{g['slug']} missing collection links")
             block = re.search(r"GAMES IN THE COLLECTION</h2>\s*<ul class=\"mentions\">(.*?)</ul>", html, re.S)

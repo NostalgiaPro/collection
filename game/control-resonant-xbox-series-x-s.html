@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/control-resonant-xbox-series-x-s.html#game","name":"Control Resonant","url":"https://thenostalgiapro.com/game/control-resonant-xbox-series-x-s.html","gamePlatform":"Xbox Series X/S","description":"Control Resonant for the Xbox Series X/S, published by Remedy Entertainment, developed by Remedy Entertainment. Sealed. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/control-resonant-xbox-series-x-s.webp","genre":"Action","publisher":{"@type":"Organization","name":"Remedy Entertainment"},"author":{"@type":"Organization","name":"Remedy Entertainment"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Xbox Series X/S","item":"https://thenostalgiapro.com/console/xbox-series-x-s.html"},{"@type":"ListItem","position":3,"name":"Control Resonant","item":"https://thenostalgiapro.com/game/control-resonant-xbox-series-x-s.html"}]}]}</script>
 </head>
 <body>
@@ -179,27 +181,45 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-series-x-s.html">Xbox Series X/S</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-series-x-s.html">Xbox Series X/S</a></p>
 </header>
 
-<div class="game" style="--c:#2ed15a;--ink:#0b0d12">
-  <div><img class="photo" src="/images/control-resonant-xbox-series-x-s.webp" width="753" height="1000" alt="Control Resonant, my sealed Xbox Series X/S copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/xbox-series-x-s.html">Xbox Series X/S</a>
-    <h1>Control Resonant (Xbox Series X/S)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#2ed15a;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/xbox-series-x-s.html">Xbox Series X/S</a>
+    <span class="gm-badge">Sealed</span>
+  </div>
+  <h1>Control Resonant</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/control-resonant-xbox-series-x-s.webp" width="753" height="1000" alt="Control Resonant, my sealed Xbox Series X/S copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Sealed</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Action</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/xbox-series-x-s.html" style="color:inherit">Xbox Series X/S hub</a></span></li>
       <li><b>PUBLISHER</b><span>Remedy Entertainment</span></li>
       <li><b>DEVELOPER</b><span>Remedy Entertainment</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Control%20Resonant%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/clive-barker-s-hellraiser-revival-xbox-series-x-s.html"><img src="/images/clive-barker-s-hellraiser-revival-xbox-series-x-s.webp" alt="" loading="lazy"><span>Clive Barker's Hellraiser: Revival</span></a>
+    <a href="/game/resident-evil-requiem-xbox-series-x-s.html"><img src="/images/resident-evil-requiem-xbox-series-x-s.webp" alt="" loading="lazy"><span>Resident Evil Requiem</span></a>
+    <a href="/game/lego-batman-legacy-of-the-dark-knight-xbox-series-x-s.html"><img src="/images/lego-batman-legacy-of-the-dark-knight-xbox-series-x-s.webp" alt="" loading="lazy"><span>LEGO Batman: Legacy of the Dark Knight</span></a>
+    <a href="/game/metal-gear-solid-delta-snake-eater-tactical-edition-xbox-series-x-s.html"><img src="/images/metal-gear-solid-delta-snake-eater-tactical-edition-xbox-series-x-s.webp" alt="" loading="lazy"><span>Metal Gear Solid Delta: Snake Eater [Tactical Edition]</span></a>
+    <a href="/game/star-wars-outlaws-gold-edition-xbox-series-x-s.html"><img src="/images/star-wars-outlaws-gold-edition-xbox-series-x-s.webp" alt="" loading="lazy"><span>Star Wars Outlaws [Gold Edition]</span></a>
+    <a href="/game/007-first-light-xbox-series-x-s.html"><img src="/images/007-first-light-xbox-series-x-s.webp" alt="" loading="lazy"><span>007 First Light</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE XBOX SERIES X/S GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -217,6 +237,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

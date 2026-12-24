@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/500-000-games-pc.html#game","name":"500,000 Games","url":"https://thenostalgiapro.com/game/500-000-games-pc.html","gamePlatform":"PC","description":"500,000 Games for the PC, published by Viva Media. Loose. No ending. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/500-000-games-pc.webp","genre":"Compilation","publisher":{"@type":"Organization","name":"Viva Media"},"numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"PC","item":"https://thenostalgiapro.com/console/pc.html"},{"@type":"ListItem","position":3,"name":"500,000 Games","item":"https://thenostalgiapro.com/game/500-000-games-pc.html"}]}]}</script>
 </head>
 <body>
@@ -179,27 +181,45 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/pc.html">PC</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/pc.html">PC</a></p>
 </header>
 
-<div class="game" style="--c:#9aa3b5;--ink:#0b0d12">
-  <div><img class="photo" src="/images/500-000-games-pc.webp" width="753" height="1000" alt="500,000 Games, my loose PC copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/pc.html">PC</a>
-    <h1>500,000 Games (PC)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#9aa3b5;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/pc.html">PC</a>
+    <span class="gm-badge">Loose</span>
+  </div>
+  <h1>500,000 Games</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/500-000-games-pc.webp" width="753" height="1000" alt="500,000 Games, my loose PC copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span>No ending</span></li>
       <li><b>GENRE</b><span>Compilation</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/pc.html" style="color:inherit">PC hub</a></span></li>
       <li><b>PUBLISHER</b><span>Viva Media</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=500%2C000%20Games%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/star-wars-the-old-republic-pc.html"><img src="/images/star-wars-the-old-republic-pc.webp" alt="" loading="lazy"><span>Star Wars: The Old Republic</span></a>
+    <a href="/game/windows-arcade-pack-pc.html"><img src="/images/windows-arcade-pack-pc.webp" alt="" loading="lazy"><span>Windows Arcade Pack</span></a>
+    <a href="/game/battlefield-2-pc.html"><img src="/images/battlefield-2-pc.webp" alt="" loading="lazy"><span>Battlefield 2</span></a>
+    <a href="/game/chessmaster-6000-pc.html"><img src="/images/chessmaster-6000-pc.webp" alt="" loading="lazy"><span>Chessmaster 6000</span></a>
+    <a href="/game/dilbert-s-desktop-games-pc.html"><img src="/images/dilbert-s-desktop-games-pc.webp" alt="" loading="lazy"><span>Dilbert's Desktop Games</span></a>
+    <a href="/game/driver-sold-out-pc.html"><img src="/images/driver-sold-out-pc.webp" alt="" loading="lazy"><span>Driver [Sold Out]</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE PC GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -214,6 +234,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

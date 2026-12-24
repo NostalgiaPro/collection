@@ -93,6 +93,7 @@
               ["Full Shelf", "shelf.html"],
               ["Consoles", "consoles.html"],
               ["Best Games", "best/index.html"],
+              ["Timeline", "timeline.html"],
               ["Rankings", "lists.html"],
               ["Stats", "stats.html"]
             ]) +
@@ -131,6 +132,7 @@
           link("Full Shelf", "shelf.html") +
           link("Consoles", "consoles.html") +
           link("Best Games", "best/index.html") +
+          link("Timeline", "timeline.html") +
           link("Rankings", "lists.html") +
           link("Stats", "stats.html") +
           "<h2>Reviews</h2>" +

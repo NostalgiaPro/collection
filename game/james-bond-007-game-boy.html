@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/james-bond-007-game-boy.html#game","name":"James Bond 007","url":"https://thenostalgiapro.com/game/james-bond-007-game-boy.html","gamePlatform":"Game Boy","description":"James Bond 007 for the Game Boy, released in 1998 by Nintendo, developed by Saffire Corporation. Loose. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/james-bond-007-game-boy.webp","genre":"Adventure","publisher":{"@type":"Organization","name":"Nintendo"},"author":{"@type":"Organization","name":"Saffire Corporation"},"datePublished":"1998-02-28","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Game Boy","item":"https://thenostalgiapro.com/console/game-boy.html"},{"@type":"ListItem","position":3,"name":"James Bond 007","item":"https://thenostalgiapro.com/game/james-bond-007-game-boy.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/game-boy.html">Game Boy</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/game-boy.html">Game Boy</a></p>
 </header>
 
-<div class="game" style="--c:#9bbc0f;--ink:#0b0d12">
-  <div><img class="photo" src="/images/james-bond-007-game-boy.webp" width="753" height="1000" alt="James Bond 007, my loose Game Boy cartridge" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/game-boy.html">Game Boy</a>
-    <h1>James Bond 007 (Game Boy)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#9bbc0f;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/game-boy.html">Game Boy</a>
+    <span class="gm-badge">1998</span>
+    <span class="gm-badge">Loose</span>
+  </div>
+  <h1>James Bond 007</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/james-bond-007-game-boy.webp" width="753" height="1000" alt="James Bond 007, my loose Game Boy cartridge" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Adventure</span></li>
       <li><b>RELEASED</b><span>February 28, 1998</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/game-boy.html" style="color:inherit">Game Boy hub</a></span></li>
       <li><b>PUBLISHER</b><span>Nintendo</span></li>
       <li><b>DEVELOPER</b><span>Saffire Corporation</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=James%20Bond%20007%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/frogger-game-boy.html"><img src="/images/frogger-game-boy.webp" alt="" loading="lazy"><span>Frogger</span></a>
+    <a href="/game/ken-griffey-jr-presents-major-league-baseball-game-boy.html"><img src="/images/ken-griffey-jr-presents-major-league-baseball-game-boy.webp" alt="" loading="lazy"><span>Ken Griffey Jr. Presents Major League Baseball</span></a>
+    <a href="/game/micro-machines-game-boy.html"><img src="/images/micro-machines-game-boy.webp" alt="" loading="lazy"><span>Micro Machines</span></a>
+    <a href="/game/nfl-quarterback-club-ii-game-boy.html"><img src="/images/nfl-quarterback-club-ii-game-boy.webp" alt="" loading="lazy"><span>NFL Quarterback Club II</span></a>
+    <a href="/game/casino-funpak-game-boy.html"><img src="/images/casino-funpak-game-boy.webp" alt="" loading="lazy"><span>Casino FunPak</span></a>
+    <a href="/game/yoshi-s-cookie-game-boy.html"><img src="/images/yoshi-s-cookie-game-boy.webp" alt="" loading="lazy"><span>Yoshi's Cookie</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE GAME BOY GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -219,6 +240,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

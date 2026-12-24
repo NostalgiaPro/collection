@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/halo-the-master-chief-collection-xbox-one.html#game","name":"Halo: The Master Chief Collection","url":"https://thenostalgiapro.com/game/halo-the-master-chief-collection-xbox-one.html","gamePlatform":"Xbox One","description":"Halo: The Master Chief Collection for the Xbox One, released in 2014 by Microsoft Studios, developed by 343 Industries. Complete in box. Beaten. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/halo-the-master-chief-collection-xbox-one.webp","genre":"Compilation","publisher":{"@type":"Organization","name":"Microsoft Studios"},"author":{"@type":"Organization","name":"343 Industries"},"datePublished":"2014-11-11","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":4}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Xbox One","item":"https://thenostalgiapro.com/console/xbox-one.html"},{"@type":"ListItem","position":3,"name":"Halo: The Master Chief Collection","item":"https://thenostalgiapro.com/game/halo-the-master-chief-collection-xbox-one.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-one.html">Xbox One</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-one.html">Xbox One</a></p>
 </header>
 
-<div class="game" style="--c:#3aa832;--ink:#0b0d12">
-  <div><img class="photo" src="/images/halo-the-master-chief-collection-xbox-one.webp" width="753" height="1000" alt="Halo: The Master Chief Collection, my complete-in-box Xbox One copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/xbox-one.html">Xbox One</a>
-    <h1>Halo: The Master Chief Collection (Xbox One)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#3aa832;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/xbox-one.html">Xbox One</a>
+    <span class="gm-badge">2014</span>
+    <span class="gm-badge">Complete in box</span>
+  </div>
+  <h1>Halo: The Master Chief Collection</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/halo-the-master-chief-collection-xbox-one.webp" width="753" height="1000" alt="Halo: The Master Chief Collection, my complete-in-box Xbox One copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span class="yes">Beaten</span></li>
       <li><b>GENRE</b><span>Compilation</span></li>
       <li><b>RELEASED</b><span>November 11, 2014</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/xbox-one.html" style="color:inherit">Xbox One hub</a></span></li>
       <li><b>PUBLISHER</b><span>Microsoft Studios</span></li>
       <li><b>DEVELOPER</b><span>343 Industries</span></li>
       <li><b>PLAYERS</b><span>4</span></li>
       <li><b>CO-OP</b><span>Yes</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Halo%3A%20The%20Master%20Chief%20Collection%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/grand-theft-auto-v-xbox-one.html"><img src="/images/grand-theft-auto-v-xbox-one.webp" alt="" loading="lazy"><span>Grand Theft Auto V</span></a>
+    <a href="/game/wolfenstein-the-new-order-xbox-one.html"><img src="/images/wolfenstein-the-new-order-xbox-one.webp" alt="" loading="lazy"><span>Wolfenstein: The New Order</span></a>
+    <a href="/game/borderlands-the-handsome-collection-xbox-one.html"><img src="/images/borderlands-the-handsome-collection-xbox-one.webp" alt="" loading="lazy"><span>Borderlands: The Handsome Collection</span></a>
+    <a href="/game/teenage-mutant-ninja-turtles-the-cowabunga-collection-xbox-one.html"><img src="/images/teenage-mutant-ninja-turtles-the-cowabunga-collection-xbox-one.webp" alt="" loading="lazy"><span>Teenage Mutant Ninja Turtles: The Cowabunga Collection</span></a>
+    <a href="/game/assassin-s-creed-syndicate-xbox-one.html"><img src="/images/assassin-s-creed-syndicate-xbox-one.webp" alt="" loading="lazy"><span>Assassin's Creed: Syndicate</span></a>
+    <a href="/game/batman-arkham-knight-xbox-one.html"><img src="/images/batman-arkham-knight-xbox-one.webp" alt="" loading="lazy"><span>Batman: Arkham Knight</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE XBOX ONE GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

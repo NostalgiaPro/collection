@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/sonic-superstars-xbox-one.html#game","name":"Sonic Superstars","url":"https://thenostalgiapro.com/game/sonic-superstars-xbox-one.html","gamePlatform":"Xbox One","description":"Sonic Superstars for the Xbox One, released in 2023 by Sega, developed by Arzest, Sonic Team. Complete in box. Beaten. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/sonic-superstars-xbox-one.webp","genre":"Platformer","publisher":{"@type":"Organization","name":"Sega"},"author":{"@type":"Organization","name":"Arzest, Sonic Team"},"datePublished":"2023-10-17","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":3}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Xbox One","item":"https://thenostalgiapro.com/console/xbox-one.html"},{"@type":"ListItem","position":3,"name":"Sonic Superstars","item":"https://thenostalgiapro.com/game/sonic-superstars-xbox-one.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-one.html">Xbox One</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/xbox-one.html">Xbox One</a></p>
 </header>
 
-<div class="game" style="--c:#3aa832;--ink:#0b0d12">
-  <div><img class="photo" src="/images/sonic-superstars-xbox-one.webp" width="753" height="1000" alt="Sonic Superstars, my complete-in-box Xbox One copy" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/xbox-one.html">Xbox One</a>
-    <h1>Sonic Superstars (Xbox One)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#3aa832;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/xbox-one.html">Xbox One</a>
+    <span class="gm-badge">2023</span>
+    <span class="gm-badge">Complete in box</span>
+  </div>
+  <h1>Sonic Superstars</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/sonic-superstars-xbox-one.webp" width="753" height="1000" alt="Sonic Superstars, my complete-in-box Xbox One copy" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Complete in box</span></li>
       <li><b>BEATEN</b><span class="yes">Beaten</span></li>
       <li><b>GENRE</b><span>Platformer</span></li>
       <li><b>RELEASED</b><span>October 17, 2023</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/xbox-one.html" style="color:inherit">Xbox One hub</a></span></li>
       <li><b>PUBLISHER</b><span>Sega</span></li>
       <li><b>DEVELOPER</b><span>Arzest, Sonic Team</span></li>
       <li><b>PLAYERS</b><span>3</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Sonic%20Superstars%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/teenage-mutant-ninja-turtles-the-cowabunga-collection-xbox-one.html"><img src="/images/teenage-mutant-ninja-turtles-the-cowabunga-collection-xbox-one.webp" alt="" loading="lazy"><span>Teenage Mutant Ninja Turtles: The Cowabunga Collection</span></a>
+    <a href="/game/epic-mickey-rebrushed-xbox-one.html"><img src="/images/epic-mickey-rebrushed-xbox-one.webp" alt="" loading="lazy"><span>Epic Mickey: Rebrushed</span></a>
+    <a href="/game/sonic-frontiers-xbox-one.html"><img src="/images/sonic-frontiers-xbox-one.webp" alt="" loading="lazy"><span>Sonic Frontiers</span></a>
+    <a href="/game/sonic-x-shadow-generations-day-one-edition-xbox-one.html"><img src="/images/sonic-x-shadow-generations-day-one-edition-xbox-one.webp" alt="" loading="lazy"><span>Sonic X Shadow Generations [Day One Edition]</span></a>
+    <a href="/game/sonic-mania-collector-s-edition-xbox-one.html"><img src="/images/sonic-mania-collector-s-edition-xbox-one.webp" alt="" loading="lazy"><span>Sonic Mania Collector's Edition</span></a>
+    <a href="/game/call-of-duty-modern-warfare-ii-cross-gen-bundle-xbox-one.html"><img src="/images/call-of-duty-modern-warfare-ii-cross-gen-bundle-xbox-one.webp" alt="" loading="lazy"><span>Call of Duty: Modern Warfare II [Cross-Gen Bundle]</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE XBOX ONE GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/dinosaur-game-boy-color.html#game","name":"Dinosaur","url":"https://thenostalgiapro.com/game/dinosaur-game-boy-color.html","gamePlatform":"Game Boy Color","description":"Dinosaur for the Game Boy Color, released in 2000 by Ubisoft Entertainment, developed by Digital Eclipse Software, Inc. Loose. Not beaten yet. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/dinosaur-game-boy-color.webp","genre":"Adventure","publisher":{"@type":"Organization","name":"Ubisoft Entertainment"},"author":{"@type":"Organization","name":"Digital Eclipse Software, Inc."},"datePublished":"2000-05-19","numberOfPlayers":{"@type":"QuantitativeValue","maxValue":1}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"Game Boy Color","item":"https://thenostalgiapro.com/console/game-boy-color.html"},{"@type":"ListItem","position":3,"name":"Dinosaur","item":"https://thenostalgiapro.com/game/dinosaur-game-boy-color.html"}]}]}</script>
 </head>
 <body>
@@ -179,30 +181,49 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/game-boy-color.html">Game Boy Color</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/game-boy-color.html">Game Boy Color</a></p>
 </header>
 
-<div class="game" style="--c:#3fb8b0;--ink:#0b0d12">
-  <div><img class="photo" src="/images/dinosaur-game-boy-color.webp" width="753" height="1000" alt="Dinosaur, my loose Game Boy Color cartridge" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/game-boy-color.html">Game Boy Color</a>
-    <h1>Dinosaur (Game Boy Color)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#3fb8b0;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/game-boy-color.html">Game Boy Color</a>
+    <span class="gm-badge">2000</span>
+    <span class="gm-badge">Loose</span>
+  </div>
+  <h1>Dinosaur</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/dinosaur-game-boy-color.webp" width="753" height="1000" alt="Dinosaur, my loose Game Boy Color cartridge" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span>Not beaten yet</span></li>
       <li><b>GENRE</b><span>Adventure</span></li>
       <li><b>RELEASED</b><span>May 19, 2000</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/game-boy-color.html" style="color:inherit">Game Boy Color hub</a></span></li>
       <li><b>PUBLISHER</b><span>Ubisoft Entertainment</span></li>
       <li><b>DEVELOPER</b><span>Digital Eclipse Software, Inc.</span></li>
       <li><b>PLAYERS</b><span>1</span></li>
       <li><b>CO-OP</b><span>No</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Dinosaur%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
+  </ul>
+</section>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/croc-game-boy-color.html"><img src="/images/croc-game-boy-color.webp" alt="" loading="lazy"><span>Croc</span></a>
+    <a href="/game/frogger-2-swampy-s-revenge-game-boy-color.html"><img src="/images/frogger-2-swampy-s-revenge-game-boy-color.webp" alt="" loading="lazy"><span>Frogger 2: Swampy's Revenge</span></a>
+    <a href="/game/grinch-game-boy-color.html"><img src="/images/grinch-game-boy-color.webp" alt="" loading="lazy"><span>Grinch</span></a>
+    <a href="/game/e-t-the-extra-terrestrial-escape-from-planet-earth-game-boy-color.html"><img src="/images/e-t-the-extra-terrestrial-escape-from-planet-earth-game-boy-color.webp" alt="" loading="lazy"><span>E.T. The Extra-Terrestrial: Escape from Planet Earth</span></a>
+    <a href="/game/legend-of-zelda-oracle-of-seasons-game-boy-color.html"><img src="/images/legend-of-zelda-oracle-of-seasons-game-boy-color.webp" alt="" loading="lazy"><span>Legend of Zelda: Oracle of Seasons</span></a>
+    <a href="/game/quest-for-camelot-game-boy-color.html"><img src="/images/quest-for-camelot-game-boy-color.webp" alt="" loading="lazy"><span>Quest for Camelot</span></a>
   </div>
-</div>
+</section>
 
 <h2 class="barlabel">MORE GAME BOY COLOR GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -220,6 +241,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>

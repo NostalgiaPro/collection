@@ -171,6 +171,8 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/game-magazine.css">
+<link rel="stylesheet" href="/css/challenge-card.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"https://thenostalgiapro.com/game/xenophobe-nes.html#game","name":"Xenophobe","url":"https://thenostalgiapro.com/game/xenophobe-nes.html","gamePlatform":"NES","description":"Xenophobe for the NES, released in 1988 by Sun Corporation, developed by Midway. Loose. No ending. 1 of 870 games I own.","image":"https://thenostalgiapro.com/images/xenophobe-nes.webp","genre":"Shooter","publisher":{"@type":"Organization","name":"Sun Corporation"},"author":{"@type":"Organization","name":"Midway"},"datePublished":"1988-12"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Nostalgia Pro","item":"https://thenostalgiapro.com/"},{"@type":"ListItem","position":2,"name":"NES","item":"https://thenostalgiapro.com/console/nes.html"},{"@type":"ListItem","position":3,"name":"Xenophobe","item":"https://thenostalgiapro.com/game/xenophobe-nes.html"}]}]}</script>
 </head>
 <body>
@@ -179,29 +181,37 @@
 <div class="wrap">
 
 <header>
-<p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
+  
+  <p class="crumb"><a href="/">The shelf</a> &middot; <a href="/console/nes.html">NES</a></p>
 </header>
 
-<div class="game" style="--c:#d3d0c8;--ink:#0b0d12">
-  <div><img class="photo" src="/images/xenophobe-nes.webp" width="753" height="1000" alt="Xenophobe, my loose NES cartridge" fetchpriority="high"></div>
-  <div>
-    <a class="sysname" href="/console/nes.html">NES</a>
-    <h1>Xenophobe (NES)</h1>
-    <h2 class="barlabel tight">MY COPY</h2>
-    <ul class="facts">
+<div class="gm-top" style="--c:#d3d0c8;--ink:#0b0d12">
+  <div class="gm-kicker">
+    <a href="/console/nes.html">NES</a>
+    <span class="gm-badge">1988</span>
+    <span class="gm-badge">Loose</span>
+  </div>
+  <h1>Xenophobe</h1>
+</div>
+<div class="gm-hero"><img class="photo" src="/images/xenophobe-nes.webp" width="753" height="1000" alt="Xenophobe, my loose NES cartridge" fetchpriority="high"></div>
+<section class="gm-review">
+  <h2>RC's Score &amp; Honest Take</h2>
+  <div class="gm-pills">
+  </div>
+</section>
+<section class="gm-collect">
+  <h2>Collector Details</h2>
+  <ul class="gm-facts facts">
       <li><b>CONDITION</b><span>Loose</span></li>
       <li><b>BEATEN</b><span>No ending</span></li>
       <li><b>GENRE</b><span>Shooter</span></li>
       <li><b>RELEASED</b><span>December 1988</span></li>
+      <li><b>CONSOLE</b><span><a href="/console/nes.html" style="color:inherit">NES hub</a></span></li>
       <li><b>PUBLISHER</b><span>Sun Corporation</span></li>
       <li><b>DEVELOPER</b><span>Midway</span></li>
       <li><b>CO-OP</b><span>Yes</span></li>
-    </ul>
-    <div class="links">
-      <a href="https://en.wikipedia.org/w/index.php?search=Xenophobe%20video%20game" target="_blank" rel="noopener">Look it up on Wikipedia</a>
-    </div>
-  </div>
-</div>
+  </ul>
+</section>
 
 <h2 class="barlabel" id="rankings">IN MY RANKINGS</h2>
 <ul class="ranks">
@@ -212,6 +222,17 @@
 <ul class="mentions">
   <li><a href="/lists.html#game=Xenophobe"><em>C tier</em>I decided to make a tier ranking based on the NES games I own</a></li>
 </ul>
+<section class="gm-related">
+  <h2>Related Games</h2>
+  <div class="gm-related-rail">
+    <a href="/game/world-class-track-meet-nes.html"><img src="/images/world-class-track-meet-nes.webp" alt="" loading="lazy"><span>World Class Track Meet</span></a>
+    <a href="/game/zelda-ii-the-adventure-of-link-nes.html"><img src="/images/zelda-ii-the-adventure-of-link-nes.webp" alt="" loading="lazy"><span>Zelda II: The Adventure of Link</span></a>
+    <a href="/game/contra-nes.html"><img src="/images/contra-nes.webp" alt="" loading="lazy"><span>Contra</span></a>
+    <a href="/game/defender-ii-nes.html"><img src="/images/defender-ii-nes.webp" alt="" loading="lazy"><span>Defender II</span></a>
+    <a href="/game/galaga-demons-of-death-nes.html"><img src="/images/galaga-demons-of-death-nes.webp" alt="" loading="lazy"><span>Galaga: Demons of Death</span></a>
+    <a href="/game/ikari-warriors-ii-victory-road-nes.html"><img src="/images/ikari-warriors-ii-victory-road-nes.webp" alt="" loading="lazy"><span>Ikari Warriors II: Victory Road</span></a>
+  </div>
+</section>
 
 <h2 class="barlabel">MORE NES GAMES FROM MY SHELF</h2>
 <ul class="mentions">
@@ -229,6 +250,7 @@
 </ul>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo"><img alt=""></div>
+<script src="/js/challenge-card.js"></script>
 
 <section class="elsewhere" aria-labelledby="elsewhereH">
   <h2 id="elsewhereH">More from The Nostalgia Pro</h2>
