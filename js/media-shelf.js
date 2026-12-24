@@ -47,12 +47,14 @@
       return a.t.localeCompare(b.t);
     });
     grid.innerHTML = rows.map(function (x) {
+      var standin = !!(x.img && x.img.indexOf("/placeholders/") !== -1);
       var shot = x.img
         ? '<img class="shot" src="' + x.img + '" alt="' + esc(x.t) + '" width="240" height="360" loading="lazy" decoding="async"' +
           (x.back ? ' data-back="' + esc(x.back) + '"' : "") + ">"
         : '<div class="np-ph">' + esc(x.f) + "</div>";
-      return '<article class="np-card media' + (kind === "albums" ? " music" : "") + '">' +
+      return '<article class="np-card media' + (kind === "albums" ? " music" : "") + (standin ? " is-standin" : "") + '">' +
         shot +
+        (standin ? '<span class="np-standin-badge">Stand-in</span>' : "") +
         '<div class="np-card-body">' +
           '<div class="np-meta"><span class="np-plat">' + esc(x.f) + "</span>" +
           (x.s ? '<span class="np-badge">Sealed</span>' : "") +

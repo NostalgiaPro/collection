@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v262";
+const CACHE = "nostalgiapro-v263";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
@@ -7,18 +7,19 @@ const PRECACHE = [
   "/consoles.html", "/rankings.html", "/reviews.html", "/timeline.html",
   "/shelf.html", "/stats.html", "/time-machine.html",
   "/wars.html", "/compare.html", "/arcade.html", "/trivia.html", "/mystery.html",
-  "/css/flagship.css", "/css/flagship.css?v=260", "/css/site-header.css", "/css/site-header.css?v=260", "/js/site-header.js", "/js/site-header.js?v=260",
+  "/css/flagship.css", "/css/flagship.css?v=260", "/css/site-header.css", "/css/site-header.css?v=263", "/js/site-header.js", "/js/site-header.js?v=263",
   "/css/magazine.css", "/css/magazine.css?v=255", "/js/magazine-home.js", "/js/magazine-home.js?v=255",
-  "/css/inner-pages.css?v=260", "/css/play.css?v=260", "/css/mystery.css?v=253", "/css/home-pop.css?v=259",
+  "/css/inner-pages.css?v=263", "/css/play.css?v=260", "/css/mystery.css?v=253", "/css/home-pop.css?v=259",
   "/js/reviews-hub.js?v=253", "/js/consoles-museum.js?v=260",
-  "/js/stats-dashboard.js?v=253", "/js/media-shelf.js?v=253",
+  "/js/stats-dashboard.js?v=263", "/js/media-shelf.js?v=263", "/js/collection-shelf.js?v=263",
+  "/data/image-index.json",
   "/js/play-data.js?v=256", "/js/x-match-card.js?v=260", "/js/wars.js?v=261",
   "/js/compare.js?v=261", "/js/tier-maker.js?v=260",
   "/js/arcade-lobby.js?v=260", "/js/trivia.js?v=253", "/js/mystery-cart.js?v=261", "/data/reviews-index.json",
   "/css/timeline.css", "/js/timeline.js?v=261", "/css/live.css?v=261",
   "/js/live-api.js?v=262", "/js/live-arcade.js?v=261", "/js/live-votes.js?v=261",
   "/js/my-shelf.js?v=262", "/js/home-pulse.js?v=262", "/js/page-votes.js?v=262",
-  "/js/home-app.js?v=262", "/data/catalog-home.js?v=262", "/css/shelf.css?v=262",
+  "/js/home-app.js?v=262", "/data/catalog-home.js?v=262", "/css/shelf.css?v=263",
   "/css/home-index.css?v=262", "/js/trivia.js?v=262", "/tonight.html",
   "/css/console-hub.css?v=260", "/js/console-hub.js", "/js/console-hub.js?v=260",
   "/css/game-magazine.css", "/css/game-magazine.css?v=255", "/css/challenge-card.css", "/css/challenge-card.css?v=255", "/js/challenge-card.js",
