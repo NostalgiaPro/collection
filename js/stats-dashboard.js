@@ -77,14 +77,46 @@
     var n = function (c) { return all.filter(function (g) { return g.cls === c; }).length; };
     var owned = Object.keys(OWNED).length;
     var reviewN = reviews.length;
+    var photographed = shelf.games.filter(function (g) {
+      return g.i && String(g.i).indexOf("placeholders/") === -1;
+    }).length;
     document.getElementById("kpis").innerHTML = [
       kpi(all.length, "Games"),
+      kpi(systems.filter(function (s) { return s.games.length; }).length, "Systems"),
       kpi(n("cib"), "Complete"),
+      kpi(n("part"), "Missing a piece"),
       kpi(n("loose"), "Loose"),
       kpi(owned, "Owned Consoles"),
       kpi(movies, "Movies"),
       kpi(reviewN, "Total Reviews")
     ].join("");
+    var split = document.getElementById("condSplit");
+    if (split) {
+      var total = all.length || 1;
+      split.innerHTML = '<div class="np-split" role="img" aria-label="Complete, missing a piece, and loose">' +
+        '<i style="width:' + (n("cib") / total * 100) + '%;background:#3fbf6a"></i>' +
+        '<i style="width:' + (n("part") / total * 100) + '%;background:#c9c34a"></i>' +
+        '<i style="width:' + (n("loose") / total * 100) + '%;background:#6b7185"></i></div>' +
+        '<div class="np-legend"><span><i style="background:#3fbf6a"></i>' + n("cib") + ' complete</span>' +
+        '<span><i style="background:#c9c34a"></i>' + n("part") + ' missing a piece</span>' +
+        '<span><i style="background:#6b7185"></i>' + n("loose") + ' loose</span>' +
+        '<span>' + photographed + ' photographed</span></div>';
+    }
+    var yearsEl = document.getElementById("byYear");
+    if (yearsEl) {
+      var decades = {};
+      shelf.games.forEach(function (g) {
+        if (!g.y) return;
+        var d = Math.floor(g.y / 10) * 10;
+        decades[d] = (decades[d] || 0) + 1;
+      });
+      var keys = Object.keys(decades).map(Number).sort(function (a, b) { return a - b; });
+      var maxD = Math.max.apply(null, keys.map(function (k) { return decades[k]; }).concat([1]));
+      yearsEl.innerHTML = '<div class="np-yearbars">' + keys.map(function (k) {
+        var h = Math.max(6, Math.round(decades[k] / maxD * 100));
+        return '<span title="' + k + "s: " + decades[k] + '"><i style="height:' + h + '%"></i><b>' + String(k).slice(2) + "s</b></span>";
+      }).join("") + "</div>";
+    }
     var countEl = document.querySelector('[data-count="games"]');
     if (countEl) countEl.textContent = all.length;
 

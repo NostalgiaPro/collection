@@ -42,7 +42,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/site-header.css?v=263">
+<link rel="stylesheet" href="/css/inner-pages.css?v=263">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -62,7 +63,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 22px 90px}
 
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}.wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}.wordmark img{display:block;width:min(240px,72vw);height:auto}
@@ -121,7 +122,7 @@
   .shelfbox .row{display:flex;align-items:baseline;gap:12px;padding:7px 0;border-top:1px solid var(--line)}
   .shelfbox .row:first-of-type{border-top:none}
   .shelfbox .row{align-items:center}
-  .shelfbox .row .pic{flex:none;width:40px;height:40px;object-fit:cover;border:1px solid var(--line);border-radius:2px;background:#0a0c11}
+  .shelfbox .row .pic{flex:none;width:56px;height:74px;object-fit:contain;border:1px solid var(--line);border-radius:6px;background:#0a0c11}
   .shelfbox .row .pic.none{display:inline-block}
   .shelfbox .row .t{flex:1;min-width:0;font-size:15px}
   .shelfbox .row .t a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--line)}
@@ -165,13 +166,14 @@
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 </head>
-<body>
+<body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js"></script>
+<script src="/js/site-header.js?v=263"></script>
 <div class="wrap">
 
 <header>
-<h1>On this day</h1>
+<p class="np-kicker">From the calendar</p>
+  <h1>On this day</h1>
   <p class="standfirst">Pop culture from 1980 on, one day at a time. Films, TV, music, games, toys, sports and gadgets, and whatever on my shelf turns a year older.</p>
 </header>
 

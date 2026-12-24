@@ -42,7 +42,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/site-header.css?v=263">
+<link rel="stylesheet" href="/css/inner-pages.css?v=263">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -62,7 +63,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 22px 90px}
 
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}.wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}.wordmark img{display:block;width:min(240px,72vw);height:auto}
@@ -141,13 +142,14 @@
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 </head>
-<body>
+<body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js"></script>
+<script src="/js/site-header.js?v=263"></script>
 <div class="wrap">
 
 <header>
-<h1>Anniversaries</h1>
+<p class="np-kicker">Shelf birthdays</p>
+  <h1>Anniversaries</h1>
   <p class="standfirst">What on the shelf is having a birthday. Today, and the months ahead.</p>
 </header>
 
@@ -1330,11 +1332,20 @@ const MON=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DE
    then a stand-in cover from images/placeholders/ (see credits.html).
    Whatever loads first wins. */
 const SHOT_TRIES = ["images/{s}.webp", "images/{s}.jpg", "images/placeholders/{s}.webp"];
+let HAVE_SHOTS = null;
+const shotsReady = fetch("/data/image-index.json").then(r => r.ok ? r.json() : []).then(list => {
+  HAVE_SHOTS = new Set(list);
+}).catch(() => { HAVE_SHOTS = new Set(); });
 /* "a|b" tries every file for a, then every file for b */
-function shotTries(s){ return s.split("|").flatMap(one => SHOT_TRIES.map(p => p.replace("{s}", one))); }
+function shotTries(s, allowStandin){
+  const all = s.split("|").flatMap(one => SHOT_TRIES.map(p => p.replace("{s}", one)));
+  let list = (!HAVE_SHOTS || !HAVE_SHOTS.size) ? all : all.filter(p => HAVE_SHOTS.has(p));
+  if (allowStandin === false) list = list.filter(p => p.indexOf("placeholders/") === -1);
+  return list;
+}
 function shotAttrs(s){
   const t = shotTries(s);
-  return `src="${t[0]}" data-next="${t.slice(1).join("|")}" onerror="nextShot(this)"`;
+  return `src="${t[0] || ""}" data-next="${t.slice(1).join("|")}" onerror="nextShot(this)"`;
 }
 function nextShot(img){
   const t = (img.dataset.next || "").split("|").filter(Boolean);
@@ -1342,8 +1353,8 @@ function nextShot(img){
   img.dataset.next = t.slice(1).join("|");
   img.src = t[0];
 }
-function loadShot(s, ok, fail){
-  const t = shotTries(s);
+function loadShot(s, ok, fail, allowStandin){
+  const t = shotTries(s, allowStandin);
   (function next(){
     if (!t.length) { if (fail) fail(); return; }
     const u = t.shift(), i = new Image();
@@ -1359,8 +1370,16 @@ const slug = (t,c) => (t+"-"+c).toLowerCase().normalize("NFD")
 /* Consoles without their own photo fall back to the stand-in, which is
    named after the console's full name (super-nintendo-console.webp). */
 const HW_STANDIN = {"Xbox Series X/S":"xbox-series-x-console"};
+/* Consoles without a hardware photo use a real photographed copy from the shelf. */
+const HW_REAL = {
+  "Game Boy":"tetris-game-boy",
+  "Game Boy Color":"legend-of-zelda-oracle-of-seasons-game-boy-color",
+  "Nintendo 3DS":"legend-of-zelda-a-link-between-worlds-nintendo-3ds",
+  "Nintendo Switch":"legend-of-zelda-breath-of-the-wild-nintendo-switch",
+  "Nintendo Switch 2":"legend-of-zelda-ocarina-of-time-nintendo-switch-2"
+};
 const shotSlug = x => x.hw
-  ? [slug(x.con,"console"), slug(x.name,"console"), HW_STANDIN[x.con]].filter(Boolean).join("|")
+  ? [HW_REAL[x.con], slug(x.con,"console"), slug(x.name,"console"), HW_STANDIN[x.con]].filter(Boolean).join("|")
   : slug(x.name,x.con);
 
 const now = new Date();
@@ -1443,10 +1462,10 @@ if (hero) {
        <p>${subLabel(hero)}, ${MON[hero.m-1].charAt(0)+MON[hero.m-1].slice(1).toLowerCase()} ${hero.d}, ${hero.y}.</p>
        ${sameDay.length ? `<div class="riders">Same day: ${ridersText(sameDay)}.</div>` : ""}
      </div>`;
-  loadShot(sl, u => {
+  shotsReady.then(() => loadShot(sl, u => {
     const h = document.getElementById("heroShot");
     h.style.backgroundImage = `url('${u}')`; h.textContent = "";
-  });
+  }, null, !hero.hw));
 }
 
 /* ---- today ---- */
@@ -1483,7 +1502,7 @@ function draw(){
       <div class="date"><div class="mon">${MON[w.getMonth()]}</div><span class="num">${w.getDate()}</span></div>
       <div class="entries">${xs.map(x => {
         const sl = shotSlug(x);
-        return `<div class="entry" data-shot="${sl}" data-con="${x.hw ? "Console" : x.con}"${x.kind!=="game"?" data-nomedia":""}>
+        return `<div class="entry" data-shot="${sl}" data-hw="${x.hw ? "1" : ""}" data-con="${x.hw ? "Console" : x.con}"${x.kind!=="game"?" data-nomedia":""}>
           <span class="meta"><span class="title">${x.hw?`<b>${x.name}</b>`:x.name}</span>
           <span class="sys" style="--c:${COLORS[x.con]||"#8e93a2"}">${subLabel(x)}</span></span>
           <span class="yrs${isRound(x.age)?" round":""}">${x.age} yrs</span></div>`;
@@ -1493,13 +1512,19 @@ function draw(){
   document.querySelectorAll(".entry[data-shot]:not([data-nomedia])").forEach(entry => {
     const sl = entry.dataset.shot, img = new Image();
     img.className = "shot"; img.loading = "lazy"; img.alt = "";
-    const tries = shotTries(sl);
+    const tries = shotTries(sl, entry.dataset.hw !== "1");
     img.onerror = () => {
       if (tries.length) { img.src = tries.shift(); return; }
       const box = document.createElement("span");
       box.className = "shot missing"; box.textContent = entry.dataset.con || "";
       img.replaceWith(box);
     };
+    if (!tries.length) {
+      const box = document.createElement("span");
+      box.className = "shot missing"; box.textContent = entry.dataset.con || "";
+      entry.prepend(box);
+      return;
+    }
     img.src = tries.shift();
     entry.prepend(img);
   });
@@ -1542,7 +1567,7 @@ document.querySelectorAll(".chip[data-kind]").forEach(el => el.addEventListener(
   draw();
 }));
 
-draw();
+shotsReady.then(draw);
 </script>
 <script>
 /* Installable, and the whole collection works offline once you've opened it. */

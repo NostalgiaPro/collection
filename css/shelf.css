@@ -19,8 +19,9 @@
   background:#12151e;color:#eceae2;border-left:1px solid #2c3040;
   transform:translateX(104%);transition:transform .2s ease;overflow:auto;
   padding:18px 18px 32px;box-shadow:-18px 0 40px rgba(0,0,0,.35);
+  visibility:hidden;
 }
-.np-shelf-drawer.is-on{transform:none}
+.np-shelf-drawer.is-on{transform:none;visibility:visible}
 .np-shelf-drawer h2{
   margin:0;font-family:"Righteous",sans-serif;font-weight:400;font-size:22px;
 }

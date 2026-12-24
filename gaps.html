@@ -42,7 +42,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/site-header.css?v=263">
+<link rel="stylesheet" href="/css/inner-pages.css?v=263">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -62,7 +63,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 22px 90px}
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}.wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}.wordmark img{display:block;width:min(240px,72vw);height:auto}
   h1{font-family:"Righteous",sans-serif;font-size:clamp(15px,3vw,28px);line-height:1.55;margin:0}
@@ -193,12 +194,13 @@
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 </head>
-<body>
+<body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js"></script>
+<script src="/js/site-header.js?v=263"></script>
 <div class="wrap">
 <header>
-<h1>The gaps</h1>
+<p class="np-kicker">Series gaps</p>
+  <h1>The gaps</h1>
   <p class="standfirst">Series where I own some of the run but not all of it. What to look for next time I'm in a shop.</p>
 <div class="scores">
     <div class="score"><b>11</b><span>series</span></div>
@@ -278,6 +280,27 @@ won't show up here. Final Fantasy II and III here are the North American SNES re
       Best viewed at 800x600
     </p>
 </div>
+<script>
+fetch("/data/shelf-games.json").then(r => r.json()).then(shelf => {
+  const fold = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  document.querySelectorAll(".gap").forEach(gap => {
+    const names = [...gap.querySelectorAll(".titles b")].map(b => fold(b.textContent.replace(/\s*\[[^\]]*\]/g, "")));
+    const shots = [];
+    names.forEach(name => {
+      const hit = shelf.games.find(g => fold(g.t) === name || fold(g.d) === name);
+      if (hit && hit.i && String(hit.i).indexOf("placeholders/") === -1) shots.push(hit);
+    });
+    if (!shots.length) return;
+    const row = document.createElement("div");
+    row.className = "np-gap-shots";
+    row.innerHTML = shots.slice(0, 8).map(g =>
+      `<img src="/${String(g.i).replace(/^\//, "")}" alt="${g.t.replace(/"/g, "&quot;")}" width="56" height="74" loading="lazy">`
+    ).join("");
+    const titles = gap.querySelector(".titles");
+    if (titles) titles.after(row);
+  });
+}).catch(() => {});
+</script>
 <script>
 /* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)

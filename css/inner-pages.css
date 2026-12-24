@@ -66,6 +66,16 @@
   max-width:100%;
 }
 .np-toolbar > *{min-width:0;max-width:100%}
+@media (min-width: 720px){
+  .np-toolbar{
+    grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);
+    align-items:end;
+  }
+  .np-toolbar:not(:has(.np-pills)){
+    grid-template-columns:minmax(0,2fr) minmax(0,1fr);
+  }
+  .np-toolbar > div:has(.np-pills){grid-column:1 / -1}
+}
 .np-toolbar label,.np-barlabel{
   display:block;
   margin:0 0 6px;
@@ -210,6 +220,105 @@
 }
 .np-card.media img,.np-card.media .np-ph{aspect-ratio:2/3}
 .np-card.music img,.np-card.music .np-ph{aspect-ratio:1/1}
+.np-card.media img,.np-card.book img,.np-card.board img{
+  object-fit:contain;
+  background:#0a0c11;
+}
+.np-card{position:relative}
+.np-card.is-standin{
+  border-style:dashed;
+  border-color:#5a5344;
+}
+.np-card.is-standin img{
+  object-fit:contain;
+  padding:10px;
+  background:
+    linear-gradient(180deg, rgba(244,196,48,.06), transparent 42%),
+    #12151c;
+}
+.np-standin-badge{
+  display:inline-flex;
+  align-items:center;
+  min-height:22px;
+  padding:0 7px;
+  border-radius:999px;
+  border:1px dashed #c9b27a;
+  color:#e6d3a1;
+  font-family:"Righteous",sans-serif;
+  font-size:11px;
+  letter-spacing:.04em;
+}
+.np-card.is-standin .np-standin-badge{
+  position:absolute;
+  top:10px;
+  left:10px;
+  z-index:1;
+  background:rgba(18,21,28,.9);
+}
+.np-card.digital img{
+  aspect-ratio:3/4;
+  object-fit:contain;
+  background:#0a0c11;
+}
+.np-card.cards img{
+  aspect-ratio:3/4;
+  object-fit:cover;
+  background:#0a0c11;
+}
+.np-gap-shots{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:12px 0 0;
+}
+.np-gap-shots img{
+  width:56px;
+  height:74px;
+  object-fit:contain;
+  background:#0a0c11;
+  border:1px solid var(--line);
+  border-radius:6px;
+}
+.np-yearbars{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(18px,1fr));
+  gap:4px;
+  align-items:end;
+  min-height:120px;
+  margin:8px 0 0;
+}
+.np-yearbars span{
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  align-items:center;
+  min-width:0;
+  height:120px;
+}
+.np-yearbars i{
+  display:block;
+  width:100%;
+  max-width:18px;
+  background:#ff4b3e;
+  border-radius:3px 3px 0 0;
+}
+.np-yearbars b{
+  display:block;
+  margin-top:6px;
+  font-family:"Righteous",sans-serif;
+  font-size:9px;
+  color:var(--dim);
+  font-weight:400;
+}
+.np-split{
+  display:flex;
+  height:16px;
+  border-radius:99px;
+  overflow:hidden;
+  background:var(--panel);
+  margin:0 0 10px;
+}
+.np-split i{display:block;height:100%}
 .np-ph{
   display:flex;
   align-items:center;
@@ -426,9 +535,12 @@
   .np-chart-row{grid-template-columns:minmax(0,180px) minmax(0,1fr) 48px}
 }
 @media (min-width:1040px){
-  .np-kpis{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .np-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
   .np-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
   .np-grid.consoles{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:1200px){
+  .np-kpis{grid-template-columns:repeat(8,minmax(0,1fr))}
 }
 @media (max-width:412px){
   .np-inner .wrap{padding-left:16px;padding-right:16px}

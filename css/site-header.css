@@ -489,10 +489,38 @@ body.np-has-head .wrap > header::before {
 
 @media (max-width: 899px) {
   .np-sitehead.is-searching .np-search-panel { display: none; }
-  .np-brand img { width: min(132px, 42vw); }
+  .np-sitehead-bar {
+    gap: 8px;
+    padding: 8px 10px;
+    max-width: 100%;
+  }
+  .np-brand { min-width: 0; }
+  .np-brand img { width: min(112px, 30vw); }
+  .np-actions {
+    min-width: 0;
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    gap: 6px;
+  }
+  .np-search-launch,
+  .np-shelf-launch,
+  .np-random,
+  .np-burger {
+    flex: none;
+    min-width: 40px;
+    padding: 0 8px;
+  }
+  .np-shelf-launch {
+    padding: 8px 8px;
+    font-size: 11px;
+  }
   .np-hero-search input {
     height: 50px;
     padding-left: 42px;
     font-size: 14px;
   }
+}
+@media (max-width: 412px) {
+  .np-brand img { width: min(96px, 28vw); }
+  .np-shelf-launch { letter-spacing: 0.02em; }
 }
