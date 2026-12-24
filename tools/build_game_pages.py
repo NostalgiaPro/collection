@@ -812,10 +812,8 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     if video:
         css += FACADE_CSS
     h = [head(title, desc, path, photo, "980px", css, image_alt=alt)]
-    if reviewish or video:
-        # Same-origin base, so a commit preview (raw.githack.com) still loads
-        # the site's CSS, fonts and photos. On the live site this changes nothing.
-        h[0] = h[0].replace("<head>\n", f'<head>\n<base href="{cfg.SITE_URL}/">\n', 1)
+    # No <base> tag. Game pages use root-absolute URLs, so local servers and
+    # GitHub Pages load this checkout's CSS/JS instead of the live site.
     if score:
         h[0] = h[0].replace('property="og:type" content="website"', 'property="og:type" content="article"', 1)
     if 'name="robots"' not in h[0]:

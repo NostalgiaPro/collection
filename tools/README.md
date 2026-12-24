@@ -447,6 +447,7 @@ always newest first, so it needs no updating. Shorts count as uploads too.
   self-hosted fonts from `/fonts/`, the GoatCounter page view `/count.js`).
   `pagekit.head()` uses it for generated pages; run it after adding a
   hand-made page. Test folders (`*-test/`, `preview/`) are skipped.
+* `check_counts.py`: compares game counts across `index.html`, `data/shelf-games.json`, `consoles.html`, `stats.html`, and `/best/`. Exits non-zero if any disagree.
 * `sync_counts.py`: writes the shelf's game and system counts into the
   hand-made pages' titles, share tags and fallbacks. It also rewrites
   standing whole-collection lines ("collection of N games", and a homepage

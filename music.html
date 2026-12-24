@@ -149,6 +149,12 @@
   .shot:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
   .empty{padding:44px 0;color:var(--dim)}
   .note{font-size:13px;color:var(--dim);margin-top:30px;max-width:62ch}
+  footer{margin:56px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
+  footer .elsewhere{display:flex;flex-wrap:wrap;gap:10px}
+  footer .elsewhere a{color:var(--dim);text-decoration:none;border:1px solid var(--line);font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;padding:8px 12px;border-radius:2px}
+  footer .elsewhere a:hover{border-color:var(--hot);color:var(--hot)}
+  footer p{margin:16px 0 0;color:var(--dim);font-size:13px}
+  footer p a{color:var(--text)}
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
@@ -185,7 +191,23 @@
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Cover"><div class="sides" hidden><button type="button" data-side="front" aria-pressed="true">Front</button><button type="button" data-side="back" aria-pressed="false">Back</button></div><img alt=""><p>Click anywhere to close</p></div>
 
-<p class="note">First pass, transcribed from photos of the shelf. Corrections to come. Covers I haven't photographed yet are stand-ins (<a href="credits.html">image credits</a>).</p>
+<p class="note">Covers I haven't photographed yet are stand-ins (<a href="credits.html">image credits</a>).</p>
+<footer>
+  <div class="elsewhere">
+    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
+    <a href="https://club.com/nostalgiapro" target="_blank" rel="me noopener">Club</a>
+    <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
+    <a class="applink" data-np-applink hidden href="https://play.google.com/store/apps/details?id=com.thenostalgiapro.shelf" target="_blank" rel="noopener">Get the Android app</a>
+    <a class="applink" data-np-applink hidden href="https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360" target="_blank" rel="noopener">Get the iOS app</a>
+    <a href="/news/">News</a>
+    <a href="/media.html">Partnerships</a>
+  </div>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
+</footer>
 </div>
 
 <script>
