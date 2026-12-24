@@ -172,8 +172,21 @@
     document.body.classList.add("np-has-head");
     document.body.insertAdjacentHTML("afterbegin", headerHTML());
     bind();
-    var q = new URLSearchParams(location.search).get("find");
-    if (q) openSearch(q);
+    function applyFind() {
+      var q = new URLSearchParams(location.search).get("find");
+      if (!q) return;
+      var hero = heroField();
+      if (hero) {
+        hero.value = q;
+        syncFields(q);
+        runSearch(q);
+        hero.focus();
+      } else {
+        openSearch(q);
+      }
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", applyFind);
+    else applyFind();
   }
 
   function headEl() { return document.getElementById("npSiteHead"); }
@@ -188,8 +201,17 @@
     $(".np-random", head).addEventListener("click", goRandom);
     $(".np-random-drawer", head).addEventListener("click", goRandom);
     desk.addEventListener("focus", function () { openSearch(desk.value, true); });
-    desk.addEventListener("input", function () { runSearch(desk.value); });
-    mobile.addEventListener("input", function () { runSearch(mobile.value); });
+    desk.addEventListener("input", function () { syncFields(desk.value); runSearch(desk.value); });
+    mobile.addEventListener("input", function () { syncFields(mobile.value); runSearch(mobile.value); });
+    document.addEventListener("focusin", function (e) {
+      if (e.target && e.target.id === "npHeroSearch" && e.target.value.trim()) runSearch(e.target.value);
+    });
+    document.addEventListener("input", function (e) {
+      if (e.target && e.target.id === "npHeroSearch") {
+        syncFields(e.target.value);
+        runSearch(e.target.value);
+      }
+    });
 
     head.querySelectorAll(".np-drop > button").forEach(function (btn) {
       btn.addEventListener("click", function (e) {
@@ -205,9 +227,13 @@
     });
 
     document.addEventListener("click", function (e) {
+      var heroWrap = document.querySelector(".np-hero-search");
       if (!head.contains(e.target)) {
         closeDrops();
         if (window.matchMedia("(min-width:900px)").matches) closeSearch(true);
+      }
+      if (heroWrap && !heroWrap.contains(e.target) && !head.contains(e.target)) {
+        hideHeroResults();
       }
     });
 
@@ -228,6 +254,7 @@
         closeSearch();
         closeMenu();
         closeDrops();
+        hideHeroResults();
       }
     });
   }
@@ -254,6 +281,24 @@
     if (b) b.setAttribute("aria-expanded", "false");
   }
 
+  function heroField() { return document.getElementById("npHeroSearch"); }
+  function heroBox() { return document.getElementById("npResultsHero"); }
+
+  function syncFields(value) {
+    var desk = $("#npSearchDesk");
+    var mobile = $("#npSearchMobile");
+    var hero = heroField();
+    if (desk && desk.value !== value) desk.value = value;
+    if (mobile && mobile.value !== value) mobile.value = value;
+    if (hero && hero.value !== value) hero.value = value;
+  }
+
+  function hideHeroResults() {
+    var box = heroBox();
+    if (!box) return;
+    box.hidden = true;
+  }
+
   function openSearch(prefill, keepIfEmpty) {
     var head = headEl();
     closeMenu();
@@ -261,8 +306,7 @@
     var desk = $("#npSearchDesk");
     var mobile = $("#npSearchMobile");
     if (prefill != null && prefill !== "") {
-      desk.value = prefill;
-      mobile.value = prefill;
+      syncFields(prefill);
     }
     var mobileView = window.matchMedia("(max-width:899px)").matches;
     var field = mobileView ? mobile : desk;
@@ -286,9 +330,14 @@
     var q = fold(raw);
     var deskBox = $("#npResultsDesk");
     var mobBox = $("#npResultsMobile");
+    var hero = heroBox();
     if (!q) {
       deskBox.innerHTML = "";
       mobBox.innerHTML = "";
+      if (hero) {
+        hero.innerHTML = "";
+        hero.hidden = true;
+      }
       return;
     }
     loadIndex().then(function (idx) {
@@ -297,10 +346,19 @@
       mobBox.innerHTML = html;
       bindHits(deskBox);
       bindHits(mobBox);
+      if (hero) {
+        hero.innerHTML = html;
+        hero.hidden = false;
+        bindHits(hero);
+      }
     }).catch(function () {
       var msg = '<p class="np-empty">Search is unavailable right now.</p>';
       deskBox.innerHTML = msg;
       mobBox.innerHTML = msg;
+      if (hero) {
+        hero.innerHTML = msg;
+        hero.hidden = false;
+      }
     });
   }
 

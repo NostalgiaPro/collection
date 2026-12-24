@@ -355,7 +355,6 @@ a.ht-soc:visited{color:var(--text)}
 /* --- The counter: search, verdict, scoreboard. Full width of the column, same edges as the game card. --- */
 .hp-counter{max-width:none;width:100%;min-width:0;margin:56px auto 0}
 .searchbar,.o1 .searchbar{display:flex;justify-content:center;align-items:center;max-width:none;margin:0}
-.o1 .searchbar #whatnext{width:min(360px,100%)}
 #q{
   grid-column:1 / -1;width:100%;min-width:0;scroll-margin-top:90px;
   background:var(--hp-well);color:var(--text);
@@ -1789,9 +1788,11 @@ body:not(.npskin):not(.y1996) .o1-nav details.o1-group .shelflink.o1-pill:hover{
     <div class="shophero-copy">
       <h1>Retro video game collection, honest reviews, and a free arcade</h1>
       <p class="standfirst"><b id="gamecount">870</b> games across <b data-syscount>30</b> systems, plus movies, TV, music, and the rest of the shelf.</p>
-      <div class="searchbar">
-<button class="btn" id="whatnext" type="button">What should I play?</button>
-    </div>
+      <div class="searchbar np-hero-search">
+        <label class="np-hero-search-label" for="npHeroSearch">Search the collection</label>
+        <input id="npHeroSearch" type="search" placeholder="Search 870 games, reviews, consoles, movies..." autocomplete="off" spellcheck="false" aria-label="Search 870 games, reviews, consoles, movies">
+        <div class="np-results" id="npResultsHero" hidden></div>
+      </div>
     <div id="verdict" role="status" aria-live="polite"></div>
     </div>
   </section>
@@ -4972,23 +4973,7 @@ if (luckyBtn) luckyBtn.addEventListener("click", () => {
   verdict.innerHTML = pullCard(g, "Random pull", `${esc(g.system)} &middot; ${esc(g.cond)}`);
 });
 
-/* Something you own, can finish, and haven't. */
-document.getElementById("whatnext").addEventListener("click", () => {
-  const pool = all.filter(g => !isBeaten(g) && !isEndless(g));
-  if (!pool.length) {
-    verdict.className = "on";
-    verdict.innerHTML = `<div class="vbox" style="--hit:#3fbf6a">
-      <p class="vhead">Nothing left</p>
-      <p style="margin:0;color:var(--dim)">Every game with an ending is marked beaten.</p></div>`;
-    return;
-  }
-  const g = pool[Math.floor(Math.random() * pool.length)];
-  if (qEl) qEl.value = "";
-  query = ""; Q = null;
-  verdict.className = "on";
-  verdict.innerHTML = pullCard(g, "Play this",
-    `${esc(g.system)} &middot; ${esc(g.cond)} &middot; one of ${pool.length} I haven't finished`);
-});
+/* Hero search is wired by /js/site-header.js to the site-wide Content Router. */
 
 document.getElementById("viewtoggle").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b || b.dataset.view === view) return;

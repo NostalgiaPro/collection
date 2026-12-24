@@ -119,6 +119,14 @@ def patch_home(src):
         count=1,
     )
     src = HOME_SEARCH_INPUT_RE.sub("\n", src, count=1)
+    src = src.replace(
+        '<button class="btn" id="whatnext" type="button">What should I play?</button>',
+        '<label class="np-hero-search-label" for="npHeroSearch">Search the collection</label>\n'
+        '        <input id="npHeroSearch" type="search" placeholder="Search 870 games, reviews, consoles, movies..." '
+        'autocomplete="off" spellcheck="false" aria-label="Search 870 games, reviews, consoles, movies">\n'
+        '        <div class="np-results" id="npResultsHero" hidden></div>',
+    )
+    src = src.replace('class="searchbar"', 'class="searchbar np-hero-search"', 1)
     # Guard homepage search listeners if the old input is gone.
     if 'document.getElementById("q")' in src and 'id="q"' not in src.split("<body", 1)[-1]:
         src = src.replace(
