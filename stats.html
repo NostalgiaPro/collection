@@ -19,11 +19,11 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="The collection by the numbers. Games per console, biggest franchises, condition breakdown, and how much of it I've actually finished.">
+<meta name="description" content="The collection by the numbers. Games per console, complete vs loose, generation breakdown, and review scores.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
 <meta property="og:title" content="The Nostalgia Pro | The numbers">
-<meta property="og:description" content="The collection by the numbers. Games per console, biggest franchises, condition breakdown, and how much of it I've actually finished.">
+<meta property="og:description" content="The collection by the numbers. Games per console, complete vs loose, generation breakdown, and review scores.">
 <meta property="og:url" content="https://thenostalgiapro.com/stats.html">
 <meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="The Nostalgia Pro | The numbers">
-<meta name="twitter:description" content="The collection by the numbers. Games per console, biggest franchises, condition breakdown, and how much of it I've actually finished.">
+<meta name="twitter:description" content="The collection by the numbers. Games per console, complete vs loose, generation breakdown, and review scores.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
 <link rel="canonical" href="https://thenostalgiapro.com/stats.html">
 <title>The Nostalgia Pro | The numbers</title>
@@ -42,7 +42,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/site-header.css?v=250">
+<link rel="stylesheet" href="/css/inner-pages.css?v=250">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -62,143 +63,85 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:0 22px 90px}
-  header{padding:44px 0 0}
-  .wordmark{margin:0 0 18px;line-height:0}.wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}.wordmark img{display:block;width:min(240px,72vw);height:auto}
-  h1{font-family:"Righteous",sans-serif;font-size:clamp(15px,3vw,26px);line-height:1.55;margin:0}
-  .standfirst{color:var(--dim);font-size:15px;margin:14px 0 0;max-width:62ch}
-  .navrow{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
-  .navbtn{
-    display:inline-flex;align-items:center;text-decoration:none;border:2px solid var(--line);color:var(--dim);
-    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;padding:9px 14px;border-radius:2px;
-  }
-  .navbtn:hover{border-color:var(--hot);color:var(--hot)}
-  .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-
-  .big{display:flex;flex-wrap:wrap;gap:30px;margin:34px 0 0}
-  .big div b{display:block;font-family:"Righteous",sans-serif;font-size:24px}
-  .big div span{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.09em;color:var(--dim)}
-
-  h2.sec{
-    font-family:"Righteous",sans-serif;font-weight:700;font-size:11px;letter-spacing:.1em;
-    color:var(--dim);margin:44px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);
-  }
-  .row{display:flex;align-items:center;gap:12px;padding:5px 0}
-  .row .nm{flex:0 0 150px;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .track{flex:1;height:15px;min-width:0}
-  .track .fill{height:100%;display:flex;border-radius:1px;overflow:hidden;background:var(--panel)}
-  .track i{display:block;height:100%}
-  .row .v{flex:0 0 58px;text-align:right;font-family:"Righteous",sans-serif;font-size:10px;color:var(--dim)}
-  .key{display:flex;flex-wrap:wrap;gap:16px;margin:0 0 14px;font-size:12.5px;color:var(--dim)}
-  .key span{display:flex;align-items:center;gap:6px}
-  .key i{width:11px;height:11px;border-radius:1px;display:block}
-  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px 90px}
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 </head>
-<body>
+<body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js"></script>
+<script src="/js/site-header.js?v=250"></script>
 <div class="wrap">
 <header>
-<h1>The numbers</h1>
-  <p class="standfirst">What <b data-count="games" style="font-weight:inherit">870</b> games actually look like when you add them up.</p>
-<div class="big" id="big"></div>
+  <p class="np-kicker">Collection analytics</p>
+  <h1>The numbers</h1>
+  <p class="np-standfirst">What <b data-count="games">870</b> games actually look like when you add them up. Totals update from the live shelf list.</p>
+  <div class="np-kpis" id="kpis">
+    <div class="np-kpi"><b data-count="games">870</b><span>Games</span></div>
+    <div class="np-kpi"><b>646</b><span>Complete</span></div>
+    <div class="np-kpi"><b>177</b><span>Loose</span></div>
+    <div class="np-kpi"><b>24</b><span>Owned Consoles</span></div>
+    <div class="np-kpi"><b>245</b><span>Movies</span></div>
+    <div class="np-kpi"><b>71</b><span>Total Reviews</span></div>
+  </div>
 </header>
 
-<h2 class="sec">Games per console</h2>
-<div class="key">
-  <span><i style="background:#3fbf6a"></i>Complete in box</span>
-  <span><i style="background:#c9c34a"></i>Missing a piece</span>
-  <span><i style="background:#6b7185"></i>Loose</span>
+<section class="np-chart">
+  <h2>Games by console</h2>
+  <div id="bySys"></div>
+</section>
+
+<section class="np-chart">
+  <h2>Complete vs. loose by console</h2>
+  <div class="np-legend">
+    <span><i style="background:#3fbf6a"></i>Complete in box</span>
+    <span><i style="background:#c9c34a"></i>Missing a piece</span>
+    <span><i style="background:#6b7185"></i>Loose</span>
+  </div>
+  <div id="byCondSys"></div>
+</section>
+
+<section class="np-chart">
+  <h2>Collection by era / generation</h2>
+  <div id="byEra"></div>
+</section>
+
+<section class="np-chart">
+  <h2>Review score distribution</h2>
+  <div id="byScore"></div>
+</section>
+
+<p class="np-note">Built from the same shelf data as the rest of the site (<a href="/data/shelf-games.json">shelf-games.json</a>), plus the movie shelf and the review index.</p>
+<footer>
+  <div class="elsewhere">
+    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
+    <a href="https://club.com/nostalgiapro" target="_blank" rel="me noopener">Club</a>
+    <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
+    <a class="applink" data-np-applink hidden href="https://play.google.com/store/apps/details?id=com.thenostalgiapro.shelf" target="_blank" rel="noopener">Get the Android app</a>
+    <a class="applink" data-np-applink hidden href="https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360" target="_blank" rel="noopener">Get the iOS app</a>
+    <a href="/">The shelf</a>
+    <a href="/reviews.html">Reviews</a>
+    <a href="/consoles.html">Consoles</a>
+    <a href="/stats.html">Stats</a>
+    <a href="/movies.html">Movies</a>
+    <a href="/tv.html">TV</a>
+    <a href="/music.html">Music</a>
+    <a href="/news/">News</a>
+    <a href="/media.html">Partnerships</a>
+  </div>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
+</footer>
 </div>
-<div id="bySys"></div>
-
-<h2 class="sec">Biggest franchises</h2>
-<div id="byFran"></div>
-
-<h2 class="sec">Condition across the whole shelf</h2>
-<div id="byCond"></div>
-
-<p class="note">Built from the same shelf data as the rest of the site (<a href="/data/shelf-games.json">shelf-games.json</a>).</p>
-</div>
-
+<script src="/js/stats-dashboard.js?v=250"></script>
 <script>
-const FRANCHISES = [["Star Wars", ["star wars", "super star wars", "lego star wars"]], ["Metal Gear", ["metal gear", "snake's revenge"]], ["Mario", ["mario", "yoshi", "luigi's mansion", "wrecking crew"]], ["Batman", ["batman", "arkham"]], ["Halo", ["halo"]], ["Teenage Mutant Ninja Turtles", ["teenage mutant", "tmnt"]], ["James Bond 007", ["007", "goldeneye", "james bond", "nightfire", "tomorrow never dies", "world is not enough", "quantum of solace", "blood stone", "russia with love", "everything or nothing", "agent under fire", "the duel"]], ["Spider-Man", ["spider-man", "venom - ", "separation anxiety", "maximum carnage"]], ["X-Men", ["x-men", "x2:", "wolverine"]], ["Mortal Kombat", ["mortal kombat"]], ["Call of Duty", ["call of duty"]], ["Sonic the Hedgehog", ["sonic"]], ["Street Fighter", ["street fighter"]], ["Tom Clancy", ["tom clancy", "ghost recon", "splinter cell", "rainbow six", "the division"]], ["The Legend of Zelda", ["zelda"]], ["Terminator", ["terminator", "t2: the arcade", "t2: judgment"]], ["RoboCop", ["robocop"]], ["Tiger Woods PGA Tour", ["tiger woods"]], ["Final Fantasy", ["final fantasy"]], ["Battlefield", ["battlefield"]], ["Mega Man", ["mega man"]], ["Gran Turismo", ["gran turismo"]], ["WWF / WWE", ["wwf", "wwe", "wrestlemania"]], ["Madden NFL", ["madden"]], ["NBA Jam", ["nba jam"]], ["Looney Tunes", ["looney tunes", "bugs bunny", "taz-mania", "tiny toon", "speedy gonzales", "sylvester and tweety", "road runner"]], ["Gears of War", ["gears of war"]], ["Doom", ["doom"]], ["Quake", ["quake"]], ["Wolfenstein", ["wolfenstein"]], ["Star Fox", ["star fox"]], ["Syphon Filter", ["syphon filter"]], ["Assassin's Creed", ["assassin's creed"]], ["Project Gotham Racing", ["project gotham"]], ["World Series Baseball", ["world series baseball"]], ["Major League Baseball 2K", ["major league baseball 2k", "mlb 20", "mlb the show", "mlb slugfest", "mlb superstars"]], ["Metroid", ["metroid"]], ["Donkey Kong", ["donkey kong", "diddy kong", "dk: jungle"]], ["Punch-Out!!", ["punch-out"]], ["Tetris", ["tetris"]], ["Contra", ["contra", "super c "]], ["Killer Instinct", ["killer instinct"]], ["Outlaw", ["outlaw "]], ["Army Men", ["army men"]], ["Turok", ["turok"]], ["Streets of Rage", ["streets of rage"]], ["Twisted Metal", ["twisted metal"]], ["Onimusha", ["onimusha"]], ["Darksiders", ["darksiders"]], ["Ken Griffey Jr.", ["griffey"]], ["WCW / nWo", ["wcw"]], ["NFL Quarterback Club", ["quarterback club"]], ["ESPN", ["espn"]], ["NCAA Football", ["ncaa football", "ncaa college", "ncaa gamebreaker"]], ["Triple Play", ["triple play"]], ["NBA Live / ShootOut", ["nba live", "nba shootout", "nba shootout", "nba showtime", "nba street", "nba showdown"]], ["Extreme-G", ["extreme-g", "xgiii"]], ["ATV / MX Offroad", ["atv offroad", "mx vs. atv"]], ["Need for Speed", ["need for speed"]], ["Simpsons", ["simpsons"]], ["Jurassic Park", ["jurassic park"]], ["Mission: Impossible", ["mission: impossible"]], ["Ren & Stimpy", ["ren & stimpy"]], ["Adventure Island", ["adventure island"]], ["Adventures of Lolo", ["adventures of lolo"]], ["Double Dragon", ["double dragon"]], ["Ikari Warriors", ["ikari warriors"]], ["Dragon Warrior", ["dragon warrior"]], ["Top Gun", ["top gun"]], ["Pitfall", ["pitfall"]], ["Pac-Man", ["pac-man"]], ["Caesars Palace", ["caesar"]], ["Sly Cooper", ["sly collection"]], ["Wave Race", ["wave race"]], ["Pilotwings", ["pilotwings"]], ["Excite", ["excitebike", "excite truck"]], ["Crazy Taxi", ["crazy taxi"]], ["Carmen Sandiego", ["carmen sandiego"]], ["Frogger", ["frogger"]], ["Justice League", ["justice league"]], ["Superman", ["superman"]], ["Hulk", ["hulk"]], ["Guitar Hero", ["guitar hero"]], ["Civilization", ["civilization"]], ["Chessmaster", ["chessmaster"]], ["Hardball", ["hardball"]], ["Big Bumpin' / Burger King", ["big bumpin", "sneak king"]], ["Unreal", ["unreal"]], ["Bram Stoker's Dracula", ["bram stoker"]], ["Cliffhanger", ["cliffhanger"]], ["American Gladiators", ["american gladiators"]], ["Judge Dredd", ["judge dredd"]], ["Captain America and the Avengers", ["captain america"]], ["Minority Report", ["minority report"]], ["Gun", ["gun ("]], ["Barkley Shut Up and Jam!", ["barkley"]], ["Strike series", ["desert strike", "jungle strike", "urban strike"]], ["Epic Mickey", ["epic mickey"]], ["The Jungle Book", ["jungle book"]], ["Spot", ["spot:", "spot goes", "cool spot"]]];
-
-function condCls(c){
-  c = String(c||"unknown").toLowerCase();
-  if (c==="cib"||c==="cib+"||c==="sealed") return "cib";
-  if (c.startsWith("missing")||c==="partial"||c==="manual only") return "part";
-  return "loose";
-}
-function render(data){
-  const systems=data.systems.map(s=>({name:s.n, games:[], color:s.c}));
-  data.games.forEach(g=>{
-    const sys=systems[g.s];
-    if(!sys) return;
-    sys.games.push({title:g.t, system:sys.name, cls:condCls(g.c)});
-  });
-  const all=systems.flatMap(s=>s.games);
-  const n=c=>all.filter(g=>g.cls===c).length;
-  const countEl=document.querySelector('[data-count="games"]');
-  if(countEl) countEl.textContent=all.length;
-
-  document.getElementById("big").innerHTML=[
-    [all.length,"games"],[systems.length,"systems"],
-    [n("cib"),"complete"],[n("part"),"missing a piece"],[n("loose"),"loose"],
-    [Math.round(n("cib")/all.length*100)+"%","complete in box"]
-  ].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join("");
-
-  const TINT={cib:"#3fbf6a",part:"#c9c34a",loose:"#6b7185"};
-  function stack(el,rows,max){
-    el.innerHTML=rows.map(([name,gs])=>{
-      const w=gs.length/max*100;
-      const seg=["cib","part","loose"].map(k=>{
-        const c=gs.filter(g=>g.cls===k).length;
-        return c?`<i style="width:${c/gs.length*100}%;background:${TINT[k]}"></i>`:"";
-      }).join("");
-      return `<div class="row"><span class="nm">${name}</span>
-        <span class="track"><span class="fill" style="width:${w.toFixed(2)}%">${seg}</span></span>
-        <span class="v">${gs.length}</span></div>`;
-    }).join("");
-  }
-
-  const bySys=systems.filter(s=>s.games.length>1).sort((a,b)=>b.games.length-a.games.length);
-  stack(document.getElementById("bySys"), bySys.map(s=>[s.name,s.games]), bySys[0].games.length);
-
-  function seriesOf(t){
-    const tl=t.toLowerCase();
-    for (const [nm,pats] of FRANCHISES) for (const p of pats) if (tl.includes(p)) return nm;
-    return null;
-  }
-  const fr=new Map();
-  for (const g of all){ const k=seriesOf(g.title); if(!k) continue;
-    if(!fr.has(k)) fr.set(k,[]); fr.get(k).push(g); }
-  const topFr=[...fr].filter(([,v])=>v.length>=6).sort((a,b)=>b[1].length-a[1].length).slice(0,18);
-  stack(document.getElementById("byFran"), topFr, topFr[0][1].length);
-
-  stack(document.getElementById("byCond"),
-    [["Complete in box",all.filter(g=>g.cls==="cib")],
-     ["Missing a piece",all.filter(g=>g.cls==="part")],
-     ["Loose",all.filter(g=>g.cls==="loose")]],
-    all.filter(g=>g.cls==="cib").length);
-}
-fetch("/data/shelf-games.json").then(r=>{
-  if(!r.ok) throw new Error("shelf-games.json "+r.status);
-  return r.json();
-}).then(render).catch(()=>{
-  document.getElementById("big").innerHTML='<div><b data-count="games">870</b><span>games</span></div>';
-});
-</script>
-<script>
-/* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)
   addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
 </script>
 <script>
-/* Back to top. Appears once you've scrolled far enough to want it. */
 (function(){
   var b = document.createElement("button");
   b.id = "totop";
@@ -209,7 +152,6 @@ if ("serviceWorker" in navigator)
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
   document.body.appendChild(b);
-
   function check(){ b.classList.toggle("on", window.scrollY > 600); }
   addEventListener("scroll", check, { passive: true });
   check();

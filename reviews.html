@@ -42,7 +42,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/site-header.css?v=250">
+<link rel="stylesheet" href="/css/inner-pages.css?v=250">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -62,501 +63,747 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:940px;margin:0 auto;padding:0 22px 90px}
-  header{padding:44px 0 0}
-  .wordmark{margin:0 0 18px;line-height:0}
-  .wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}
-  .wordmark img{display:block;width:min(240px,72vw);height:auto}
-  h1{font-family:"Righteous",sans-serif;font-size:clamp(22px,3.6vw,34px);line-height:1.2;letter-spacing:.02em;margin:0;overflow-wrap:break-word}
-  .standfirst{color:var(--dim);font-size:15px;margin:14px 0 0;max-width:62ch}
-  .navrow{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
-  .navbtn{
-    display:inline-flex;align-items:center;text-decoration:none;
-    border:2px solid var(--line);color:var(--dim);
-    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
-    padding:9px 14px;border-radius:2px;
-  }
-  .navbtn:hover{border-color:var(--hot);color:var(--hot)}
-  .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-  .barlabel{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
-  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
-  .xpost{
-    margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);
-    border-left:4px solid var(--c,var(--hot));border-radius:2px;padding:14px 18px;
-  }
-  .xpost blockquote{margin:0;white-space:pre-line;font-size:15px}
-  .xpost .meta{
-    display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0;
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);
-  }
-  .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
-  .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
-  .scores{display:flex;flex-wrap:wrap;margin:24px 0 0;border:2px solid var(--line);border-radius:2px;overflow:hidden}
-  .score{flex:1 1 130px;padding:13px 15px;background:var(--bg2);border-right:1px solid var(--line)}
-  .score:last-child{border-right:none}
-  .score b{display:block;font-family:"Righteous",sans-serif;font-size:18px;line-height:1}
-  .score span{display:block;margin-top:8px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.09em;color:var(--dim)}
-  .chips{display:flex;flex-wrap:wrap;gap:7px}
-  .chip{background:transparent;border:1px solid var(--line);color:var(--dim);font-family:"Titillium Web",sans-serif;
-    font-size:13px;font-weight:500;padding:6px 12px;border-radius:2px;cursor:pointer}
-  .chip:hover{border-color:#4a5064;color:var(--text)}
-  .chip[aria-pressed="true"]{background:var(--text);border-color:var(--text);color:var(--bg)}
-  .chip em{font-style:normal;font-family:"Righteous",sans-serif;font-size:10px;opacity:.7;margin-left:6px}
-  .tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 0;flex-wrap:wrap}
-  .tools p{margin:0;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.08em;color:var(--dim)}
-  ol.reviews{list-style:none;margin:10px 0 0;padding:0}
-  ol.reviews>li{border-bottom:1px solid var(--line);border-left:4px solid var(--c,var(--line));background:var(--bg2)}
-  ol.reviews>li:first-child{border-top:1px solid var(--line)}
-  ol.reviews>li[hidden]{display:none}
-  a.rv{display:flex;align-items:center;gap:14px;padding:12px 12px 6px;text-decoration:none;color:inherit}
-  a.rv:hover{background:var(--panel)}
-  a.rv:focus-visible{outline:2px solid var(--c);outline-offset:-2px}
-  .num{flex:none;width:44px;font-family:"Righteous",sans-serif;font-size:12px;color:var(--dim)}
-  .who{flex:1;min-width:0}
-  .who b{display:block;font-weight:600;font-size:16px;line-height:1.3}
-  .who span{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--c,var(--dim))}
-  .who span time{color:var(--dim)}
-  .rating{flex:none;font-family:"Righteous",sans-serif;font-size:13px;white-space:nowrap}
-  .r5{color:#3fbf6a}.r4{color:#c9c34a}.r3{color:#e0913a}.r2{color:#e0663a}.r1{color:var(--hot)}
-  .rnone{color:var(--dim);font-size:10px;font-family:"Righteous",sans-serif}
-  .excerpt{margin:0;padding:0 18px 14px 70px;color:var(--dim);font-size:14.5px;line-height:1.5}
-  .excerpt a{color:var(--text);text-decoration:none}
-  .excerpt a:hover,.excerpt a:focus-visible{color:var(--hot);outline:none}
-  .empty{color:var(--dim);padding:26px 0}
-  .find{margin:18px 0 0}
-  .find input{width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--line);border-radius:2px;
-    background:var(--bg2);color:var(--text);font-family:"Titillium Web",sans-serif;font-size:15px}
-  .find input:focus-visible{outline:2px solid var(--hot);outline-offset:1px}
-  body.y1996 ol.reviews>li{background:#000;border:2px ridge #808080;border-left:6px solid var(--c,#808080);margin:0 0 6px}
-  body.y1996 a.rv:hover{background:#000040}
-  body.y1996 .num{font-family:"Courier New",monospace;font-size:14px;color:#ffff00}
-  body.y1996 .who b{font-family:"Times New Roman",Times,serif;color:#00ffff;text-decoration:underline;font-weight:700}
-  body.y1996 .who span{font-family:"Courier New",monospace;font-size:12px}
-  body.y1996 .rating{font-family:"Courier New",monospace;font-size:16px;font-weight:700}
-  body.y1996 .excerpt{font-family:"Times New Roman",Times,serif;color:#c0c0c0;font-size:16px}
-  body.y1996 .excerpt a{color:#00ffff;text-decoration:underline}
-  body.y1996 .tools p{font-family:"Courier New",monospace;color:#c0c0c0}
-  body.y1996 .find input{font-family:"Courier New",monospace;background:#000;color:#fff;border:2px inset #808080}
-  @media (max-width:640px){
-    a.rv{gap:10px;padding:11px 10px 4px}
-    .num{width:34px;font-size:10px}
-    .who b{font-size:15px}
-    .rating{font-size:11px}
-    .excerpt{padding:0 14px 14px 14px}
-  }
-  /* "Shop the merch" strip at the bottom of the page body. */
-  .shopstrip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 18px;
-    margin:36px 0 0;padding:18px 20px;background:var(--bg2);border:1px solid var(--line);border-left:6px solid var(--hot);border-radius:2px}
-  .shopstrip p{margin:0;font-family:"Righteous",sans-serif;font-size:18px;letter-spacing:.04em;line-height:1.3}
-  .shopstrip small{display:block;margin-top:4px;font-family:"Titillium Web",system-ui,sans-serif;font-weight:400;
-    font-size:14px;letter-spacing:0;color:var(--dim)}
-  .shopstrip a{display:inline-block;font-family:"Righteous",sans-serif;font-size:14px;letter-spacing:.06em;
-    color:#F6E1C6;background:var(--hot);border:2px solid var(--hot);border-radius:2px;padding:10px 18px;text-decoration:none}
-  .shopstrip a:hover,.shopstrip a:focus-visible{filter:brightness(1.15);outline:2px solid var(--text);outline-offset:2px}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px 90px}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Honest and Unpopular Reviews", "url": "https://thenostalgiapro.com/reviews.html", "numberOfItems": 71, "itemListOrder": "https://schema.org/ItemListOrderDescending", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://thenostalgiapro.com/reviews/no-73-star-fox.html", "name": "Star Fox (Nintendo Switch 2) Review - 4.5/5"}, {"@type": "ListItem", "position": 2, "url": "https://thenostalgiapro.com/reviews/no-72-donkey-kong-bananza.html", "name": "Donkey Kong Bananza (Nintendo Switch 2) Review - 4/5"}, {"@type": "ListItem", "position": 3, "url": "https://thenostalgiapro.com/reviews/no-71-gears-of-war-e-day.html", "name": "Gears of War: E-Day (Xbox Series X/S) Review - 4.5/5"}, {"@type": "ListItem", "position": 4, "url": "https://thenostalgiapro.com/reviews/no-70-star-wars-galactic-racer.html", "name": "Star Wars: Galactic Racer (Xbox Series X/S) Review - 3/5"}, {"@type": "ListItem", "position": 5, "url": "https://thenostalgiapro.com/reviews/no-69-007-first-light.html", "name": "007 First Light (Xbox Series X/S) Review - 3.5/5"}, {"@type": "ListItem", "position": 6, "url": "https://thenostalgiapro.com/reviews/no-68-pragmata.html", "name": "Pragmata (Xbox Series X/S) Review - 4.5/5"}, {"@type": "ListItem", "position": 7, "url": "https://thenostalgiapro.com/reviews/no-67-clive-barker-s-hellraiser-revival.html", "name": "Clive Barker's Hellraiser: Revival (Xbox Series X/S) Review - 4/5"}, {"@type": "ListItem", "position": 8, "url": "https://thenostalgiapro.com/reviews/no-66-resident-evil-requiem.html", "name": "Resident Evil Requiem (Xbox Series X/S) Review - 4.5/5"}, {"@type": "ListItem", "position": 9, "url": "https://thenostalgiapro.com/reviews/no-65-lego-batman-legacy-of-the-dark-knight.html", "name": "LEGO Batman: Legacy of the Dark Knight (Xbox Series X/S) Review - 5/5"}, {"@type": "ListItem", "position": 10, "url": "https://thenostalgiapro.com/reviews/no-64-legend-of-zelda-ocarina-of-time.html", "name": "Legend of Zelda: Ocarina of Time (Nintendo Switch 2) Review - 5/5"}, {"@type": "ListItem", "position": 11, "url": "https://thenostalgiapro.com/reviews/no-62-halo-2.html", "name": "Halo 2 (Xbox) Review - 5/5"}, {"@type": "ListItem", "position": 12, "url": "https://thenostalgiapro.com/reviews/no-60-sony-playstation-2.html", "name": "Sony PlayStation 2 (PlayStation 2) Review - 4.5/5"}, {"@type": "ListItem", "position": 13, "url": "https://thenostalgiapro.com/reviews/no-59-max-payne-3.html", "name": "Max Payne 3 (Xbox 360) Review - 4.5/5"}, {"@type": "ListItem", "position": 14, "url": "https://thenostalgiapro.com/reviews/no-58-disney-epic-mickey-rebrushed.html", "name": "Disney Epic Mickey: Rebrushed (Xbox One) Review - 5/5"}, {"@type": "ListItem", "position": 15, "url": "https://thenostalgiapro.com/reviews/no-57-michael-jordan-chaos-in-the-windy-city.html", "name": "Michael Jordan: Chaos in the Windy City (SNES) Review - 4.5/5"}, {"@type": "ListItem", "position": 16, "url": "https://thenostalgiapro.com/reviews/no-56-teenage-mutant-ninja-turtles-tournament-fighters.html", "name": "Teenage Mutant Ninja Turtles: Tournament Fighters (SNES) Review - 4.5/5"}, {"@type": "ListItem", "position": 17, "url": "https://thenostalgiapro.com/reviews/no-55-fable-ii.html", "name": "Fable II (Xbox 360) Review - 3.5/5"}, {"@type": "ListItem", "position": 18, "url": "https://thenostalgiapro.com/reviews/no-54-contra.html", "name": "Contra (NES) Review - 4.5/5"}, {"@type": "ListItem", "position": 19, "url": "https://thenostalgiapro.com/reviews/no-53-nintendo-64.html", "name": "Nintendo 64 (Nintendo 64) Review - 4.5/5"}, {"@type": "ListItem", "position": 20, "url": "https://thenostalgiapro.com/reviews/no-52-gears-of-war.html", "name": "Gears of War (Xbox 360) Review - 4/5"}, {"@type": "ListItem", "position": 21, "url": "https://thenostalgiapro.com/reviews/no-51-pilotwings-64.html", "name": "Pilotwings 64 (Nintendo 64) Review - 4.5/5"}, {"@type": "ListItem", "position": 22, "url": "https://thenostalgiapro.com/reviews/no-50-street-fighter-ii-turbo.html", "name": "Street Fighter II Turbo (SNES) Review - 5/5"}, {"@type": "ListItem", "position": 23, "url": "https://thenostalgiapro.com/reviews/no-49-batman-returns.html", "name": "Batman Returns (SNES) Review - 4.5/5"}, {"@type": "ListItem", "position": 24, "url": "https://thenostalgiapro.com/reviews/no-48-super-mario-bros-2.html", "name": "Super Mario Bros. 2 (NES) Review - 4.5/5"}, {"@type": "ListItem", "position": 25, "url": "https://thenostalgiapro.com/reviews/no-47-mario-kart-double-dash.html", "name": "Mario Kart: Double Dash!! (GameCube) Review - 4/5"}, {"@type": "ListItem", "position": 26, "url": "https://thenostalgiapro.com/reviews/no-46-halo-combat-evolved.html", "name": "Halo: Combat Evolved (Xbox) Review - 5/5"}, {"@type": "ListItem", "position": 27, "url": "https://thenostalgiapro.com/reviews/no-45-star-fox.html", "name": "Star Fox (SNES) Review - 5/5"}, {"@type": "ListItem", "position": 28, "url": "https://thenostalgiapro.com/reviews/no-44-streets-of-rage-2.html", "name": "Streets of Rage 2 (Sega Genesis) Review - 5/5"}, {"@type": "ListItem", "position": 29, "url": "https://thenostalgiapro.com/reviews/no-43-perfect-dark.html", "name": "Perfect Dark (Nintendo 64) Review - 5/5"}, {"@type": "ListItem", "position": 30, "url": "https://thenostalgiapro.com/reviews/no-42-diddy-kong-racing.html", "name": "Diddy Kong Racing (Nintendo 64) Review - 4/5"}, {"@type": "ListItem", "position": 31, "url": "https://thenostalgiapro.com/reviews/no-41-halo-reach.html", "name": "Halo: Reach (Xbox 360) Review - 4.5/5"}, {"@type": "ListItem", "position": 32, "url": "https://thenostalgiapro.com/reviews/no-40-sony-playstation.html", "name": "Sony PlayStation (PlayStation 1) Review - 4/5"}, {"@type": "ListItem", "position": 33, "url": "https://thenostalgiapro.com/reviews/no-39-the-legend-of-zelda-majora-s-mask.html", "name": "The Legend of Zelda: Majora's Mask (Nintendo 64) Review - 4.5/5"}, {"@type": "ListItem", "position": 34, "url": "https://thenostalgiapro.com/reviews/no-38-x-men-origins-wolverine.html", "name": "X-Men Origins: Wolverine (Xbox 360 / PlayStation 3) Review - 4.5/5"}, {"@type": "ListItem", "position": 35, "url": "https://thenostalgiapro.com/reviews/no-37-x-men-legends.html", "name": "X-Men Legends (Xbox) Review - 4.5/5"}, {"@type": "ListItem", "position": 36, "url": "https://thenostalgiapro.com/reviews/no-36-tetris.html", "name": "Tetris (Game Boy) Review - 5/5"}, {"@type": "ListItem", "position": 37, "url": "https://thenostalgiapro.com/reviews/no-35-007-tomorrow-never-dies.html", "name": "007 Tomorrow Never Dies (PlayStation 1) Review - 4/5"}, {"@type": "ListItem", "position": 38, "url": "https://thenostalgiapro.com/reviews/no-34-metal-gear-solid-4-guns-of-the-patriots.html", "name": "Metal Gear Solid 4: Guns of the Patriots (PlayStation 3) Review - 5/5"}, {"@type": "ListItem", "position": 39, "url": "https://thenostalgiapro.com/reviews/no-33-star-wars-episode-i-racer.html", "name": "Star Wars Episode I: Racer (Nintendo 64) Review - 4.5/5"}, {"@type": "ListItem", "position": 40, "url": "https://thenostalgiapro.com/reviews/no-32-star-fox-adventures.html", "name": "Star Fox Adventures (GameCube) Review - 4.5/5"}, {"@type": "ListItem", "position": 41, "url": "https://thenostalgiapro.com/reviews/no-31-sega-dreamcast.html", "name": "Sega Dreamcast (Sega Dreamcast) Review - 5/5"}, {"@type": "ListItem", "position": 42, "url": "https://thenostalgiapro.com/reviews/no-30-killer-instinct.html", "name": "Killer Instinct (SNES) Review - 4.5/5"}, {"@type": "ListItem", "position": 43, "url": "https://thenostalgiapro.com/reviews/no-29-metal-gear-solid.html", "name": "Metal Gear Solid (PlayStation 1) Review - 5/5"}, {"@type": "ListItem", "position": 44, "url": "https://thenostalgiapro.com/reviews/no-28-gun.html", "name": "Gun (Xbox) Review - 4/5"}, {"@type": "ListItem", "position": 45, "url": "https://thenostalgiapro.com/reviews/no-27-popeye.html", "name": "Popeye (NES) Review - 4/5"}, {"@type": "ListItem", "position": 46, "url": "https://thenostalgiapro.com/reviews/no-26-goldeneye-007.html", "name": "GoldenEye 007 (Nintendo 64) Review - 4.5/5"}, {"@type": "ListItem", "position": 47, "url": "https://thenostalgiapro.com/reviews/no-25-galaga-demons-of-death.html", "name": "Galaga: Demons of Death (NES) Review - 4.5/5"}, {"@type": "ListItem", "position": 48, "url": "https://thenostalgiapro.com/reviews/no-24-paperboy.html", "name": "Paperboy (NES) Review - 4.5/5"}, {"@type": "ListItem", "position": 49, "url": "https://thenostalgiapro.com/reviews/no-23-mario-kart-64.html", "name": "Mario Kart 64 (Nintendo 64) Review - 4/5"}, {"@type": "ListItem", "position": 50, "url": "https://thenostalgiapro.com/reviews/no-22-captain-america-and-the-avengers.html", "name": "Captain America and the Avengers (SNES) Review - 4/5"}, {"@type": "ListItem", "position": 51, "url": "https://thenostalgiapro.com/reviews/no-21-gran-turismo.html", "name": "Gran Turismo (PlayStation 1) Review - 4.5/5"}, {"@type": "ListItem", "position": 52, "url": "https://thenostalgiapro.com/reviews/no-20-mega-man-legends.html", "name": "Mega Man Legends (PlayStation 1) Review - 4.5/5"}, {"@type": "ListItem", "position": 53, "url": "https://thenostalgiapro.com/reviews/no-19-super-mario-world.html", "name": "Super Mario World (SNES) Review - 5/5"}, {"@type": "ListItem", "position": 54, "url": "https://thenostalgiapro.com/reviews/no-18-super-mario-64.html", "name": "Super Mario 64 (Nintendo 64) Review - 4/5"}, {"@type": "ListItem", "position": 55, "url": "https://thenostalgiapro.com/reviews/no-17-wave-race-64.html", "name": "Wave Race 64 (Nintendo 64) Review - 5/5"}, {"@type": "ListItem", "position": 56, "url": "https://thenostalgiapro.com/reviews/no-16-zelda-ii-the-adventure-of-link.html", "name": "Zelda II: The Adventure of Link (NES) Review - 4.5/5"}, {"@type": "ListItem", "position": 57, "url": "https://thenostalgiapro.com/reviews/no-15-final-fantasy-vii.html", "name": "Final Fantasy VII (PlayStation 1) Review - 3/5"}, {"@type": "ListItem", "position": 58, "url": "https://thenostalgiapro.com/reviews/no-14-mvp-baseball-2005.html", "name": "MVP Baseball 2005 (GameCube) Review - 5/5"}, {"@type": "ListItem", "position": 59, "url": "https://thenostalgiapro.com/reviews/no-13-metroid-prime.html", "name": "Metroid Prime (GameCube) Review - 4.5/5"}, {"@type": "ListItem", "position": 60, "url": "https://thenostalgiapro.com/reviews/no-12-super-mario-kart.html", "name": "Super Mario Kart (SNES) Review - 4/5"}, {"@type": "ListItem", "position": 61, "url": "https://thenostalgiapro.com/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html", "name": "The Legend of Zelda: Ocarina of Time (Nintendo 64) Review - 4/5"}, {"@type": "ListItem", "position": 62, "url": "https://thenostalgiapro.com/reviews/no-10-super-mario-world-2-yoshi-s-island.html", "name": "Super Mario World 2: Yoshi's Island (SNES) Review - 5/5"}, {"@type": "ListItem", "position": 63, "url": "https://thenostalgiapro.com/reviews/no-9-predator.html", "name": "Predator (NES) Review - 1/5"}, {"@type": "ListItem", "position": 64, "url": "https://thenostalgiapro.com/reviews/no-8-bill-ted-s-excellent-video-game-adventure.html", "name": "Bill & Ted's Excellent Video Game Adventure (NES) Review - 1/5"}, {"@type": "ListItem", "position": 65, "url": "https://thenostalgiapro.com/reviews/no-7-r-c-pro-am.html", "name": "R.C. Pro-Am (NES) Review - 4/5"}, {"@type": "ListItem", "position": 66, "url": "https://thenostalgiapro.com/reviews/no-6-mega-man-2.html", "name": "Mega Man 2 (NES) Review - 3/5"}, {"@type": "ListItem", "position": 67, "url": "https://thenostalgiapro.com/reviews/no-5-the-legend-of-zelda.html", "name": "The Legend of Zelda (NES) Review - 4/5"}, {"@type": "ListItem", "position": 68, "url": "https://thenostalgiapro.com/reviews/no-4-batman-the-video-game.html", "name": "Batman: The Video Game (NES) Review - 4/5"}, {"@type": "ListItem", "position": 69, "url": "https://thenostalgiapro.com/reviews/no-3-the-adventures-of-gilligan-s-island.html", "name": "The Adventures of Gilligan's Island (NES) Review - 1/5"}, {"@type": "ListItem", "position": 70, "url": "https://thenostalgiapro.com/reviews/no-2-adventures-of-dino-riki.html", "name": "Adventures of Dino Riki (NES) Review - 1/5"}, {"@type": "ListItem", "position": 71, "url": "https://thenostalgiapro.com/reviews/no-1-adventure-island.html", "name": "Adventure Island (NES) Review - 4/5"}]}</script>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 </head>
-<body>
+<body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js"></script>
+<script src="/js/site-header.js?v=250"></script>
 <div class="wrap">
-
 <header>
-<h1>Honest and Unpopular Reviews</h1>
-  <p class="standfirst">Every game I've reviewed, newest first. Each card opens the full review. Filter by console, search by title, or sort by number, rating or title.</p>
-<div class="scores">
-    <div class="score"><b>71</b><span>reviews</span></div>
-    <div class="score"><b>15</b><span>consoles</span></div>
-    <div class="score"><b>4.2</b><span>average</span></div>
-    <div class="score"><b>17</b><span>perfect scores</span></div>
+  <p class="np-kicker">Honest &amp; Unpopular Reviews</p>
+  <h1>The review magazine</h1>
+  <p class="np-standfirst">Every review I've posted, newest first. Scores are out of five. Filter by console or score, search a title, or sort the stack.</p>
+  <div class="np-kpis">
+    <div class="np-kpi"><b>71</b><span>Reviews</span></div>
+    <div class="np-kpi"><b>15</b><span>Consoles</span></div>
+    <div class="np-kpi"><b>4.2</b><span>Average</span></div>
+    <div class="np-kpi"><b>17</b><span>Perfect scores</span></div>
   </div>
 </header>
 
-<p class="barlabel">Console</p>
-<div class="chips" id="sysChips">
-  <button class="chip" data-sys="all" aria-pressed="true">All<em>71</em></button>
-  <button class="chip" data-sys="NES" aria-pressed="false">NES<em>15</em></button>
-  <button class="chip" data-sys="Nintendo 64" aria-pressed="false">Nintendo 64<em>11</em></button>
-  <button class="chip" data-sys="SNES" aria-pressed="false">SNES<em>10</em></button>
-  <button class="chip" data-sys="Xbox Series X/S" aria-pressed="false">Xbox Series X/S<em>7</em></button>
-  <button class="chip" data-sys="PlayStation 1" aria-pressed="false">PlayStation 1<em>6</em></button>
-  <button class="chip" data-sys="Xbox 360" aria-pressed="false">Xbox 360<em>5</em></button>
-  <button class="chip" data-sys="GameCube" aria-pressed="false">GameCube<em>4</em></button>
-  <button class="chip" data-sys="Xbox" aria-pressed="false">Xbox<em>4</em></button>
-  <button class="chip" data-sys="Nintendo Switch 2" aria-pressed="false">Nintendo Switch 2<em>3</em></button>
-  <button class="chip" data-sys="PlayStation 3" aria-pressed="false">PlayStation 3<em>2</em></button>
-  <button class="chip" data-sys="Game Boy" aria-pressed="false">Game Boy<em>1</em></button>
-  <button class="chip" data-sys="PlayStation 2" aria-pressed="false">PlayStation 2<em>1</em></button>
-  <button class="chip" data-sys="Sega Dreamcast" aria-pressed="false">Sega Dreamcast<em>1</em></button>
-  <button class="chip" data-sys="Sega Genesis" aria-pressed="false">Sega Genesis<em>1</em></button>
-  <button class="chip" data-sys="Xbox One" aria-pressed="false">Xbox One<em>1</em></button>
+<div class="np-spot">
+  <a href="/reviews/no-73-star-fox.html"><img src="/images/reviews/73-star-fox.webp" alt="Star Fox" width="600" height="797" decoding="async" fetchpriority="high"></a>
+  <div class="np-spot-copy">
+    <p class="np-kicker">Featured latest review</p>
+    <div class="np-meta"><span class="np-badge">No. 73</span><span class="np-score">4.5/5</span><span class="np-plat">Nintendo Switch 2</span></div>
+    <h2>Star Fox</h2>
+    <p></p>
+    <div class="np-spot-actions">
+      <a href="/reviews/no-73-star-fox.html">Read the full review</a>
+      <a href="/game/star-fox-nintendo-switch-2.html">Open the game page</a>
+    </div>
+  </div>
 </div>
 
-<p class="barlabel">Sort</p>
-<div class="chips" id="sortChips">
-  <button class="chip" data-sort="new" aria-pressed="true">Newest</button>
-  <button class="chip" data-sort="num" aria-pressed="false">By number</button>
-  <button class="chip" data-sort="high" aria-pressed="false">Highest rated</button>
-  <button class="chip" data-sort="low" aria-pressed="false">Lowest rated</button>
-  <button class="chip" data-sort="az" aria-pressed="false">Title A–Z</button>
+<div class="np-toolbar">
+  <div>
+    <label for="find">Search</label>
+    <input id="find" type="search" placeholder="Search by title" autocomplete="off" spellcheck="false">
+  </div>
+  <div>
+    <p class="np-barlabel">Console</p>
+    <div class="np-pills" id="sysChips">
+    <button type="button" data-sys="all" aria-pressed="true">All</button><button type="button" data-sys="NES" aria-pressed="false">NES</button><button type="button" data-sys="Nintendo 64" aria-pressed="false">Nintendo 64</button><button type="button" data-sys="SNES" aria-pressed="false">SNES</button><button type="button" data-sys="Xbox Series X/S" aria-pressed="false">Xbox Series X/S</button><button type="button" data-sys="PlayStation 1" aria-pressed="false">PlayStation 1</button><button type="button" data-sys="Xbox 360" aria-pressed="false">Xbox 360</button><button type="button" data-sys="GameCube" aria-pressed="false">GameCube</button><button type="button" data-sys="Xbox" aria-pressed="false">Xbox</button><button type="button" data-sys="Nintendo Switch 2" aria-pressed="false">Nintendo Switch 2</button><button type="button" data-sys="PlayStation 3" aria-pressed="false">PlayStation 3</button><button type="button" data-sys="Game Boy" aria-pressed="false">Game Boy</button><button type="button" data-sys="PlayStation 2" aria-pressed="false">PlayStation 2</button><button type="button" data-sys="Sega Dreamcast" aria-pressed="false">Sega Dreamcast</button><button type="button" data-sys="Sega Genesis" aria-pressed="false">Sega Genesis</button><button type="button" data-sys="Xbox One" aria-pressed="false">Xbox One</button>
+    </div>
+  </div>
+  <div>
+    <p class="np-barlabel">Score</p>
+    <div class="np-pills" id="scoreChips">
+      <button type="button" data-score="all" aria-pressed="true">All</button>
+      <button type="button" data-score="5" aria-pressed="false">5/5</button>
+      <button type="button" data-score="4.5" aria-pressed="false">4.5/5</button>
+      <button type="button" data-score="4" aria-pressed="false">4/5</button>
+      <button type="button" data-score="low" aria-pressed="false">&le;3.5/5</button>
+    </div>
+  </div>
+  <div>
+    <label for="sortReviews">Sort</label>
+    <select id="sortReviews">
+      <option value="new">Newest</option>
+      <option value="high">Highest Score</option>
+      <option value="low">Lowest Score</option>
+      <option value="az">A–Z</option>
+    </select>
+  </div>
 </div>
-
-<p class="find"><label class="barlabel" for="find">Search</label><input id="find" type="search" placeholder="Search by title" autocomplete="off" spellcheck="false"></p>
-<div class="tools"><p>Open a review to read the whole thing</p></div>
-<ol class="reviews" id="list">
-<li id="r-73" data-n="73" data-t="2026-12-19T19:30" data-v="4.5" data-k="star fox" data-sys="Nintendo Switch 2" style="--c:#ff3c5f">
-<a class="rv" href="/reviews/no-73-star-fox.html"><span class="num">73</span><span class="who"><b>Star Fox</b><span>Nintendo Switch 2 &middot; <time datetime="2026-12-19">Dec 19, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">DO A BARREL ROLL! I bought this game right after my Zelda edition Switch 2 showed up and I played for about 30 minutes or so. <a href="/reviews/no-73-star-fox.html">Read the full review</a></p>
-</li>
-<li id="r-72" data-n="72" data-t="2026-12-19T01:36" data-v="4.0" data-k="donkey kong bananza" data-sys="Nintendo Switch 2" style="--c:#ff3c5f">
-<a class="rv" href="/reviews/no-72-donkey-kong-bananza.html"><span class="num">72</span><span class="who"><b>Donkey Kong Bananza</b><span>Nintendo Switch 2 &middot; <time datetime="2026-12-19">Dec 19, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">Holy difficulty spike! I felt like I was cheesing through the whole entire game until the very end when all of a sudden the game got hard. <a href="/reviews/no-72-donkey-kong-bananza.html">Read the full review</a></p>
-</li>
-<li id="r-71" data-n="71" data-t="2026-12-15T22:54" data-v="4.5" data-k="gears of war e day" data-sys="Xbox Series X/S" style="--c:#2ed15a">
-<a class="rv" href="/reviews/no-71-gears-of-war-e-day.html"><span class="num">71</span><span class="who"><b>Gears of War: E-Day</b><span>Xbox Series X/S &middot; <time datetime="2026-12-15">Dec 15, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">This is the best Gears campaign ever made. Hands down. <a href="/reviews/no-71-gears-of-war-e-day.html">Read the full review</a></p>
-</li>
-<li id="r-70" data-n="70" data-t="2026-12-12T19:24" data-v="3.0" data-k="star wars galactic racer" data-sys="Xbox Series X/S" style="--c:#2ed15a">
-<a class="rv" href="/reviews/no-70-star-wars-galactic-racer.html"><span class="num">70</span><span class="who"><b>Star Wars: Galactic Racer</b><span>Xbox Series X/S &middot; <time datetime="2026-12-12">Dec 12, 2026</time></span></span><span class="rating r3">3/5</span></a>
-<p class="excerpt">Do you like games that force you to grind for upgrades? If you do, this game is perfect for you. <a href="/reviews/no-70-star-wars-galactic-racer.html">Read the full review</a></p>
-</li>
-<li id="r-69" data-n="69" data-t="2026-12-11T16:14" data-v="3.5" data-k="007 first light" data-sys="Xbox Series X/S" style="--c:#2ed15a">
-<a class="rv" href="/reviews/no-69-007-first-light.html"><span class="num">69</span><span class="who"><b>007 First Light</b><span>Xbox Series X/S &middot; <time datetime="2026-12-11">Dec 11, 2026</time></span></span><span class="rating r3">3.5/5</span></a>
-<p class="excerpt">This is the most overrated game of 2026. I had high hopes for this game when it released earlier this year. <a href="/reviews/no-69-007-first-light.html">Read the full review</a></p>
-</li>
-<li id="r-68" data-n="68" data-t="2026-12-10T14:33" data-v="4.5" data-k="pragmata" data-sys="Xbox Series X/S" style="--c:#2ed15a">
-<a class="rv" href="/reviews/no-68-pragmata.html"><span class="num">68</span><span class="who"><b>Pragmata</b><span>Xbox Series X/S &middot; <time datetime="2026-12-10">Dec 10, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">I bought this game because so many people on X wouldn't stop talking about it. I'm almost never persuaded by public opinion on games, but this one looked different enough that I decided to see what all the commotion was about. <a href="/reviews/no-68-pragmata.html">Read the full review</a></p>
-</li>
-<li id="r-67" data-n="67" data-t="2026-12-08T09:00" data-v="4.0" data-k="clive barker s hellraiser revival" data-sys="Xbox Series X/S" style="--c:#2ed15a">
-<a class="rv" href="/reviews/no-67-clive-barker-s-hellraiser-revival.html"><span class="num">67</span><span class="who"><b>Clive Barker's Hellraiser: Revival</b><span>Xbox Series X/S &middot; <time datetime="2026-12-08">Dec 8, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">I'm just going to say it: this is the most effed up game I've ever played. The amount of gore, torture, gruesome acts in this game, I was not expecting it. <a href="/reviews/no-67-clive-barker-s-hellraiser-revival.html">Read the full review</a></p>
-</li>
-<li id="r-66" data-n="66" data-t="2026-12-06T09:00" data-v="4.5" data-k="resident evil requiem" data-sys="Xbox Series X/S" style="--c:#2ed15a">
-<a class="rv" href="/reviews/no-66-resident-evil-requiem.html"><span class="num">66</span><span class="who"><b>Resident Evil Requiem</b><span>Xbox Series X/S &middot; <time datetime="2026-12-06">Dec 6, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Full transparency upfront: I've never been a fan of RE games. I've tried playing a few Resident Evil games over the decades, and they're not my type of game. <a href="/reviews/no-66-resident-evil-requiem.html">Read the full review</a></p>
-</li>
-<li id="r-65" data-n="65" data-t="2026-12-01T08:45" data-v="5.0" data-k="lego batman legacy of the dark knight" data-sys="Xbox Series X/S" style="--c:#2ed15a">
-<a class="rv" href="/reviews/no-65-lego-batman-legacy-of-the-dark-knight.html"><span class="num">65</span><span class="who"><b>LEGO Batman: Legacy of the Dark Knight</b><span>Xbox Series X/S &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">I finished this last night and holy smokes was this an absolute gem of a game. A lot of people earlier this year had crowned Pragmata the game of the year. <a href="/reviews/no-65-lego-batman-legacy-of-the-dark-knight.html">Read the full review</a></p>
-</li>
-<li id="r-64" data-n="64" data-t="2026-11-19T14:57" data-v="5.0" data-k="legend of zelda ocarina of time" data-sys="Nintendo Switch 2" style="--c:#ff3c5f">
-<a class="rv" href="/reviews/no-64-legend-of-zelda-ocarina-of-time.html"><span class="num">64</span><span class="who"><b>Legend of Zelda: Ocarina of Time</b><span>Nintendo Switch 2 &middot; <time datetime="2026-11-19">Nov 19, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Back in August, No. 11 in this series was the original Ocarina of Time on the N64. I called it wildly overrated and gave it a 4 out of 5. <a href="/reviews/no-64-legend-of-zelda-ocarina-of-time.html">Read the full review</a></p>
-</li>
-<li id="r-62" data-n="62" data-t="2026-11-09T12:02" data-v="5.0" data-k="halo 2" data-sys="Xbox" style="--c:#8ec63f">
-<a class="rv" href="/reviews/no-62-halo-2.html"><span class="num">62</span><span class="who"><b>Halo 2</b><span>Xbox &middot; <time datetime="2026-11-09">Nov 9, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">The game that sold me on an Xbox before I owned one. Most of us can name the one game that sold us on a console. <a href="/reviews/no-62-halo-2.html">Read the full review</a></p>
-</li>
-<li id="r-60" data-n="60" data-t="2026-10-26T13:00" data-v="4.5" data-k="sony playstation 2" data-sys="PlayStation 2" style="--c:#3b6fd4">
-<a class="rv" href="/reviews/no-60-sony-playstation-2.html"><span class="num">60</span><span class="who"><b>Sony PlayStation 2</b><span>PlayStation 2 &middot; <time datetime="2026-10-26">Oct 26, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">The best selling console of all time is only the second best console ever made. Sony sold over 160 million of them, more than any other console ever made. <a href="/reviews/no-60-sony-playstation-2.html">Read the full review</a></p>
-</li>
-<li id="r-59" data-n="59" data-t="2026-10-25T13:22" data-v="4.5" data-k="max payne 3" data-sys="Xbox 360" style="--c:#5fbf3a">
-<a class="rv" href="/reviews/no-59-max-payne-3.html"><span class="num">59</span><span class="who"><b>Max Payne 3</b><span>Xbox 360 &middot; <time datetime="2026-10-25">Oct 25, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Ask most people for Rockstar’s best game and it’s GTA V or Red Dead Redemption 2. I just played Max Payne 3 and I’m picking this one over anything Rockstar has ever made. <a href="/reviews/no-59-max-payne-3.html">Read the full review</a></p>
-</li>
-<li id="r-58" data-n="58" data-t="2026-10-08T16:26" data-v="5.0" data-k="disney epic mickey rebrushed" data-sys="Xbox One" style="--c:#3aa832">
-<a class="rv" href="/reviews/no-58-disney-epic-mickey-rebrushed.html"><span class="num">58</span><span class="who"><b>Disney Epic Mickey: Rebrushed</b><span>Xbox One &middot; <time datetime="2026-10-08">Oct 8, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">I completed Epic Mickey: Rebrushed yesterday. The game came out in 2024, and most critics gave it a 7 or an 8. <a href="/reviews/no-58-disney-epic-mickey-rebrushed.html">Read the full review</a></p>
-</li>
-<li id="r-57" data-n="57" data-t="2026-10-06T16:46" data-v="4.5" data-k="michael jordan chaos in the windy city" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-57-michael-jordan-chaos-in-the-windy-city.html"><span class="num">57</span><span class="who"><b>Michael Jordan: Chaos in the Windy City</b><span>SNES &middot; <time datetime="2026-10-06">Oct 6, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Back in the 90s it felt like every famous athlete got a video game, whether it made sense or not. I was all in on Michael Jordan as a kid. <a href="/reviews/no-57-michael-jordan-chaos-in-the-windy-city.html">Read the full review</a></p>
-</li>
-<li id="r-56" data-n="56" data-t="2026-10-05T16:20" data-v="4.5" data-k="teenage mutant ninja turtles tournament fighters" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-56-teenage-mutant-ninja-turtles-tournament-fighters.html"><span class="num">56</span><span class="who"><b>Teenage Mutant Ninja Turtles: Tournament Fighters</b><span>SNES &middot; <time datetime="2026-10-05">Oct 5, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">After Street Fighter II took off, every major franchise in the 90s wanted its own fighting game. Justice League got one, even the Power Rangers got one. <a href="/reviews/no-56-teenage-mutant-ninja-turtles-tournament-fighters.html">Read the full review</a></p>
-</li>
-<li id="r-55" data-n="55" data-t="2026-10-04T17:22" data-v="3.5" data-k="fable ii" data-sys="Xbox 360" style="--c:#5fbf3a">
-<a class="rv" href="/reviews/no-55-fable-ii.html"><span class="num">55</span><span class="who"><b>Fable II</b><span>Xbox 360 &middot; <time datetime="2026-10-04">Oct 4, 2026</time></span></span><span class="rating r3">3.5/5</span></a>
-<p class="excerpt">I completed Fable II today. I almost quit this game very early on. <a href="/reviews/no-55-fable-ii.html">Read the full review</a></p>
-</li>
-<li id="r-54" data-n="54" data-t="2026-09-30T13:29" data-v="4.5" data-k="contra" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-54-contra.html"><span class="num">54</span><span class="who"><b>Contra</b><span>NES &middot; <time datetime="2026-09-30">Sep 30, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Up, Up, Down, Down, Left, Right, Left, Right, B, A, Start. If you had an NES growing up, you know that code. <a href="/reviews/no-54-contra.html">Read the full review</a></p>
-</li>
-<li id="r-53" data-n="53" data-t="2026-09-29T15:05" data-v="4.5" data-k="nintendo 64" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-53-nintendo-64.html"><span class="num">53</span><span class="who"><b>Nintendo 64</b><span>Nintendo 64 &middot; <time datetime="2026-09-29">Sep 29, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Everybody says Sony won the 90s. If you're only counting consoles sold, sure, the PlayStation outsold the N64 3-to-1, but the N64 dominated pop culture. <a href="/reviews/no-53-nintendo-64.html">Read the full review</a></p>
-</li>
-<li id="r-52" data-n="52" data-t="2026-09-28T10:57" data-v="4.0" data-k="gears of war" data-sys="Xbox 360" style="--c:#5fbf3a">
-<a class="rv" href="/reviews/no-52-gears-of-war.html"><span class="num">52</span><span class="who"><b>Gears of War</b><span>Xbox 360 &middot; <time datetime="2026-09-28">Sep 28, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">There's always that one game you wrote off for years without ever giving it a chance. Admittedly, for me that was Gears of War. <a href="/reviews/no-52-gears-of-war.html">Read the full review</a></p>
-</li>
-<li id="r-51" data-n="51" data-t="2026-09-26T18:04" data-v="4.5" data-k="pilotwings 64" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-51-pilotwings-64.html"><span class="num">51</span><span class="who"><b>Pilotwings 64</b><span>Nintendo 64 &middot; <time datetime="2026-09-26">Sep 26, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">When people talk about the Nintendo 64 launch, Super Mario 64 is usually the only game that comes up. Pilotwings 64 came out right alongside it 30 years ago today, as one of only two games you could buy for the system on day one. <a href="/reviews/no-51-pilotwings-64.html">Read the full review</a></p>
-</li>
-<li id="r-50" data-n="50" data-t="2026-09-25T14:04" data-v="5.0" data-k="street fighter ii turbo" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-50-street-fighter-ii-turbo.html"><span class="num">50</span><span class="who"><b>Street Fighter II Turbo</b><span>SNES &middot; <time datetime="2026-09-25">Sep 25, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Everyone who played Street Fighter II as a kid had that one character they picked every single time. Mine was Ryu. <a href="/reviews/no-50-street-fighter-ii-turbo.html">Read the full review</a></p>
-</li>
-<li id="r-49" data-n="49" data-t="2026-09-24T13:43" data-v="4.5" data-k="batman returns" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-49-batman-returns.html"><span class="num">49</span><span class="who"><b>Batman Returns</b><span>SNES &middot; <time datetime="2026-09-24">Sep 24, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Nobody ever brings up this game when they talk about great Batman games. Konami made an absolute banger here, and it's constantly overlooked and never included in any all time lists, which is a travesty. <a href="/reviews/no-49-batman-returns.html">Read the full review</a></p>
-</li>
-<li id="r-48" data-n="48" data-t="2026-09-23T17:44" data-v="4.5" data-k="super mario bros 2" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-48-super-mario-bros-2.html"><span class="num">48</span><span class="who"><b>Super Mario Bros. 2</b><span>NES &middot; <time datetime="2026-09-23">Sep 23, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Super Mario Bros. 2 (NES) One of my earliest memories is my parents taking me to Toys &quot;R&quot; Us to buy a game for Christmas in 1988. I picked out Super Mario Bros. 2 (honestly, my mom probably picked it out because she was a huge fan of Mario Bros. at the time). <a href="/reviews/no-48-super-mario-bros-2.html">Read the full review</a></p>
-</li>
-<li id="r-47" data-n="47" data-t="2026-09-22" data-v="4.0" data-k="mario kart double dash" data-sys="GameCube" style="--c:#6f68c9">
-<a class="rv" href="/reviews/no-47-mario-kart-double-dash.html"><span class="num">47</span><span class="who"><b>Mario Kart: Double Dash!!</b><span>GameCube &middot; <time datetime="2026-09-22">Sep 22, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">Mario Kart: Double Dash!! (GameCube) Still to this day most people say Mario Kart 64 is the best Mario Kart game ever made. <a href="/reviews/no-47-mario-kart-double-dash.html">Read the full review</a></p>
-</li>
-<li id="r-46" data-n="46" data-t="2026-09-21T11:15" data-v="5.0" data-k="halo combat evolved" data-sys="Xbox" style="--c:#8ec63f">
-<a class="rv" href="/reviews/no-46-halo-combat-evolved.html"><span class="num">46</span><span class="who"><b>Halo: Combat Evolved</b><span>Xbox &middot; <time datetime="2026-09-21">Sep 21, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Have you ever played a game out of order or watched a sequel to a movie before seeing the original? That's what I did with Halo. <a href="/reviews/no-46-halo-combat-evolved.html">Read the full review</a></p>
-</li>
-<li id="r-45" data-n="45" data-t="2026-09-18T16:45" data-v="5.0" data-k="star fox" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-45-star-fox.html"><span class="num">45</span><span class="who"><b>Star Fox</b><span>SNES &middot; <time datetime="2026-09-18">Sep 18, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Just about every game on the Super Nintendo looked like it was a Super Nintendo game. That changed in 1993 when Star Fox showed up. <a href="/reviews/no-45-star-fox.html">Read the full review</a></p>
-</li>
-<li id="r-44" data-n="44" data-t="2026-09-17T16:41" data-v="5.0" data-k="streets of rage 2" data-sys="Sega Genesis" style="--c:#e04a3c">
-<a class="rv" href="/reviews/no-44-streets-of-rage-2.html"><span class="num">44</span><span class="who"><b>Streets of Rage 2</b><span>Sega Genesis &middot; <time datetime="2026-09-17">Sep 17, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Going back to the early to mid 1990s, the most popular games seem to be beat 'em ups. These games were everywhere and on every system. <a href="/reviews/no-44-streets-of-rage-2.html">Read the full review</a></p>
-</li>
-<li id="r-43" data-n="43" data-t="2026-09-16T16:20" data-v="5.0" data-k="perfect dark" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-43-perfect-dark.html"><span class="num">43</span><span class="who"><b>Perfect Dark</b><span>Nintendo 64 &middot; <time datetime="2026-09-16">Sep 16, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">There's always one major game that shows up at the end of a console's life, after everybody has already started looking at whatever is coming next. Pick the console, I'll show you the game. <a href="/reviews/no-43-perfect-dark.html">Read the full review</a></p>
-</li>
-<li id="r-42" data-n="42" data-t="2026-09-15T15:40" data-v="4.0" data-k="diddy kong racing" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-42-diddy-kong-racing.html"><span class="num">42</span><span class="who"><b>Diddy Kong Racing</b><span>Nintendo 64 &middot; <time datetime="2026-09-15">Sep 15, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">Everybody has a game from a console they owned that they somehow never got around to until years later. For me, that game is Diddy Kong Racing on the Nintendo 64. <a href="/reviews/no-42-diddy-kong-racing.html">Read the full review</a></p>
-</li>
-<li id="r-41" data-n="41" data-t="2026-09-14T08:30" data-v="4.5" data-k="halo reach" data-sys="Xbox 360" style="--c:#5fbf3a">
-<a class="rv" href="/reviews/no-41-halo-reach.html"><span class="num">41</span><span class="who"><b>Halo: Reach</b><span>Xbox 360 &middot; <time datetime="2026-09-14">Sep 14, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Remember Reach My all time favorite Halo game released 16 years ago today. Most of us have bought a console for one specific game at some point, with the rest of the library being stuff that showed up over the next few years. <a href="/reviews/no-41-halo-reach.html">Read the full review</a></p>
-</li>
-<li id="r-40" data-n="40" data-t="2026-09-09T11:00" data-v="4.0" data-k="sony playstation" data-sys="PlayStation 1" style="--c:#a9b0c4">
-<a class="rv" href="/reviews/no-40-sony-playstation.html"><span class="num">40</span><span class="who"><b>Sony PlayStation</b><span>PlayStation 1 &middot; <time datetime="2026-09-09">Sep 9, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">Growing up back in the 80s and 90s, we never got to pick the consoles we played. It was our parents, usually. <a href="/reviews/no-40-sony-playstation.html">Read the full review</a></p>
-</li>
-<li id="r-39" data-n="39" data-t="2026-09-08T17:25" data-v="4.5" data-k="legend of zelda majora s mask" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-39-the-legend-of-zelda-majora-s-mask.html"><span class="num">39</span><span class="who"><b>The Legend of Zelda: Majora's Mask</b><span>Nintendo 64 &middot; <time datetime="2026-09-08">Sep 8, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Nintendo released the trailer today for the Ocarina of Time remake. I already preordered the 40th Anniversary Zelda Switch 2 console it's coming on. <a href="/reviews/no-39-the-legend-of-zelda-majora-s-mask.html">Read the full review</a></p>
-</li>
-<li id="r-38" data-n="38" data-t="2026-09-07T17:53" data-v="4.5" data-k="x men origins wolverine" data-sys="Xbox 360|PlayStation 3" style="--c:#5fbf3a">
-<a class="rv" href="/reviews/no-38-x-men-origins-wolverine.html"><span class="num">38</span><span class="who"><b>X-Men Origins: Wolverine</b><span>Xbox 360 / PlayStation 3 &middot; <time datetime="2026-09-07">Sep 7, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">By the 2000s, movie tie-in games were starting to die down. Not every movie was getting a game release like the 80s and 90s produced. <a href="/reviews/no-38-x-men-origins-wolverine.html">Read the full review</a></p>
-</li>
-<li id="r-37" data-n="37" data-t="2026-09-06T13:41" data-v="4.5" data-k="x men legends" data-sys="Xbox" style="--c:#8ec63f">
-<a class="rv" href="/reviews/no-37-x-men-legends.html"><span class="num">37</span><span class="who"><b>X-Men Legends</b><span>Xbox &middot; <time datetime="2026-09-06">Sep 6, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">X-Men Legends came out in 2004 and I didn't get to it until early 2006, when it was marked down at Walmart for being old. I worked there then, so the employee discount took it down even further. <a href="/reviews/no-37-x-men-legends.html">Read the full review</a></p>
-</li>
-<li id="r-36" data-n="36" data-t="2026-09-05T17:49" data-v="5.0" data-k="tetris" data-sys="Game Boy" style="--c:#9bbc0f">
-<a class="rv" href="/reviews/no-36-tetris.html"><span class="num">36</span><span class="who"><b>Tetris</b><span>Game Boy &middot; <time datetime="2026-09-05">Sep 5, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Most games have a point where you're finished with them. You beat it, or you've seen everything in it, and that's the end of the time you spend with that game. <a href="/reviews/no-36-tetris.html">Read the full review</a></p>
-</li>
-<li id="r-35" data-n="35" data-t="2026-09-04T16:21" data-v="4.0" data-k="007 tomorrow never dies" data-sys="PlayStation 1" style="--c:#a9b0c4">
-<a class="rv" href="/reviews/no-35-007-tomorrow-never-dies.html"><span class="num">35</span><span class="who"><b>007 Tomorrow Never Dies</b><span>PlayStation 1 &middot; <time datetime="2026-09-04">Sep 4, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">The best Bond game I played this year came out in 1999, GoldenEye excluded. Two years after GoldenEye, this one showed up to a fight it had no chance in. <a href="/reviews/no-35-007-tomorrow-never-dies.html">Read the full review</a></p>
-</li>
-<li id="r-34" data-n="34" data-t="2026-09-03T13:25" data-v="5.0" data-k="metal gear solid 4 guns of the patriots" data-sys="PlayStation 3" style="--c:#c9a94a">
-<a class="rv" href="/reviews/no-34-metal-gear-solid-4-guns-of-the-patriots.html"><span class="num">34</span><span class="who"><b>Metal Gear Solid 4: Guns of the Patriots</b><span>PlayStation 3 &middot; <time datetime="2026-09-03">Sep 3, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Most series never get an ending. They just stop, or they get rebooted five years later. <a href="/reviews/no-34-metal-gear-solid-4-guns-of-the-patriots.html">Read the full review</a></p>
-</li>
-<li id="r-33" data-n="33" data-t="2026-09-02T15:20" data-v="4.5" data-k="star wars episode i racer" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-33-star-wars-episode-i-racer.html"><span class="num">33</span><span class="who"><b>Star Wars Episode I: Racer</b><span>Nintendo 64 &middot; <time datetime="2026-09-02">Sep 2, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Everybody likes to talk trash about The Phantom Menace. I'm not one of them. <a href="/reviews/no-33-star-wars-episode-i-racer.html">Read the full review</a></p>
-</li>
-<li id="r-32" data-n="32" data-t="2026-09-01T12:45" data-v="4.5" data-k="star fox adventures" data-sys="GameCube" style="--c:#6f68c9">
-<a class="rv" href="/reviews/no-32-star-fox-adventures.html"><span class="num">32</span><span class="who"><b>Star Fox Adventures</b><span>GameCube &middot; <time datetime="2026-09-01">Sep 1, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Every long running series has one game the fans decided doesn't count. Star Fox Adventures is that game, and it's my favorite one in the series. <a href="/reviews/no-32-star-fox-adventures.html">Read the full review</a></p>
-</li>
-<li id="r-31" data-n="31" data-t="2026-08-31T11:31" data-v="5.0" data-k="sega dreamcast" data-sys="Sega Dreamcast" style="--c:#f2793f">
-<a class="rv" href="/reviews/no-31-sega-dreamcast.html"><span class="num">31</span><span class="who"><b>Sega Dreamcast</b><span>Sega Dreamcast &middot; <time datetime="2026-08-31">Aug 31, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Every generation has one console people call ahead of its time, and it's usually a nice way of saying it lost. The Dreamcast launched September 9, 1999 and Sega pulled the plug on March 31, 2001. <a href="/reviews/no-31-sega-dreamcast.html">Read the full review</a></p>
-</li>
-<li id="r-30" data-n="30" data-t="2026-08-30T11:40" data-v="4.5" data-k="killer instinct" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-30-killer-instinct.html"><span class="num">30</span><span class="who"><b>Killer Instinct</b><span>SNES &middot; <time datetime="2026-08-30">Aug 30, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">Killer Instinct came out on the Super Nintendo 31 years ago today. When it came to fighting games on the Super Nintendo, we were a Street Fighter II house. <a href="/reviews/no-30-killer-instinct.html">Read the full review</a></p>
-</li>
-<li id="r-29" data-n="29" data-t="2026-08-28T11:09" data-v="5.0" data-k="metal gear solid" data-sys="PlayStation 1" style="--c:#a9b0c4">
-<a class="rv" href="/reviews/no-29-metal-gear-solid.html"><span class="num">29</span><span class="who"><b>Metal Gear Solid</b><span>PlayStation 1 &middot; <time datetime="2026-08-28">Aug 28, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Some of the best games I've ever played, I found by accident. I didn't get around to Metal Gear Solid until 2002. <a href="/reviews/no-29-metal-gear-solid.html">Read the full review</a></p>
-</li>
-<li id="r-28" data-n="28" data-t="2026-08-27T12:31" data-v="4.0" data-k="gun" data-sys="Xbox" style="--c:#8ec63f">
-<a class="rv" href="/reviews/no-28-gun.html"><span class="num">28</span><span class="who"><b>Gun</b><span>Xbox &middot; <time datetime="2026-08-27">Aug 27, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">Every so often a game comes out five years too early and gets buried for it. Gun was one of the first games I played on my Xbox that wasn't Halo or Madden. <a href="/reviews/no-28-gun.html">Read the full review</a></p>
-</li>
-<li id="r-27" data-n="27" data-t="2026-08-26T14:23" data-v="4.0" data-k="popeye" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-27-popeye.html"><span class="num">27</span><span class="who"><b>Popeye</b><span>NES &middot; <time datetime="2026-08-26">Aug 26, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">Donkey Kong is the most overrated arcade game Nintendo ever made, and the proof is sitting right next to it. Both games are the same three pieces. <a href="/reviews/no-27-popeye.html">Read the full review</a></p>
-</li>
-<li id="r-26" data-n="26" data-t="2026-08-25T12:46" data-v="4.5" data-k="goldeneye 007" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-26-goldeneye-007.html"><span class="num">26</span><span class="who"><b>GoldenEye 007</b><span>Nintendo 64 &middot; <time datetime="2026-08-25">Aug 25, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">GoldenEye came out in North America 29 years ago today. Growing up, kids from the neighborhood would come over on a Saturday and we'd spend the whole day on local split screen multiplayer. <a href="/reviews/no-26-goldeneye-007.html">Read the full review</a></p>
-</li>
-<li id="r-25" data-n="25" data-t="2026-08-24T16:01" data-v="4.5" data-k="galaga demons of death" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-25-galaga-demons-of-death.html"><span class="num">25</span><span class="who"><b>Galaga: Demons of Death</b><span>NES &middot; <time datetime="2026-08-24">Aug 24, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">There are arcade games everybody agrees you can't get the same experience out of at home. Galaga is the exception. <a href="/reviews/no-25-galaga-demons-of-death.html">Read the full review</a></p>
-</li>
-<li id="r-24" data-n="24" data-t="2026-08-23T11:28" data-v="4.5" data-k="paperboy" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-24-paperboy.html"><span class="num">24</span><span class="who"><b>Paperboy</b><span>NES &middot; <time datetime="2026-08-23">Aug 23, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">I have a real love/hate relationship with this game. It's one of the most nostalgic games I own and I rage quit almost every time I play it. <a href="/reviews/no-24-paperboy.html">Read the full review</a></p>
-</li>
-<li id="r-23" data-n="23" data-t="2026-08-21T19:32" data-v="4.0" data-k="mario kart 64" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-23-mario-kart-64.html"><span class="num">23</span><span class="who"><b>Mario Kart 64</b><span>Nintendo 64 &middot; <time datetime="2026-08-21">Aug 21, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">This was the multiplayer game we switched to when we needed a break from GoldenEye on weekend sleepovers in the late 90s. Mario Kart 64 is a fun game. <a href="/reviews/no-23-mario-kart-64.html">Read the full review</a></p>
-</li>
-<li id="r-22" data-n="22" data-t="2026-08-20T12:22" data-v="4.0" data-k="captain america and the avengers" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-22-captain-america-and-the-avengers.html"><span class="num">22</span><span class="who"><b>Captain America and the Avengers</b><span>SNES &middot; <time datetime="2026-08-20">Aug 20, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">Most of the games I played as a kid were never mine, they were Blockbuster's. I grabbed this game off the shelf only because of the box art. <a href="/reviews/no-22-captain-america-and-the-avengers.html">Read the full review</a></p>
-</li>
-<li id="r-21" data-n="21" data-t="2026-08-17T13:13" data-v="4.5" data-k="gran turismo" data-sys="PlayStation 1" style="--c:#a9b0c4">
-<a class="rv" href="/reviews/no-21-gran-turismo.html"><span class="num">21</span><span class="who"><b>Gran Turismo</b><span>PlayStation 1 &middot; <time datetime="2026-08-17">Aug 17, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">I own every Gran Turismo except GT4. The series peaked with the first one and never got back there. <a href="/reviews/no-21-gran-turismo.html">Read the full review</a></p>
-</li>
-<li id="r-20" data-n="20" data-t="2026-08-14T15:46" data-v="4.5" data-k="mega man legends" data-sys="PlayStation 1" style="--c:#a9b0c4">
-<a class="rv" href="/reviews/no-20-mega-man-legends.html"><span class="num">20</span><span class="who"><b>Mega Man Legends</b><span>PlayStation 1 &middot; <time datetime="2026-08-14">Aug 14, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">I came to PlayStation late. In 2001 I cashed my first paycheck from KFC and rode my bike down to Kmart and bought a PS1. <a href="/reviews/no-20-mega-man-legends.html">Read the full review</a></p>
-</li>
-<li id="r-19" data-n="19" data-t="2026-08-13T13:18" data-v="5.0" data-k="super mario world" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-19-super-mario-world.html"><span class="num">19</span><span class="who"><b>Super Mario World</b><span>SNES &middot; <time datetime="2026-08-13">Aug 13, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">For a lot of us this is the game that came in the box with the console. Ours showed up in 1993, and my mom and I sat there and played it the same way we'd played the NES games, except now I was looking at colors the NES couldn't do and I couldn't get over it. <a href="/reviews/no-19-super-mario-world.html">Read the full review</a></p>
-</li>
-<li id="r-18" data-n="18" data-t="2026-08-12T14:42" data-v="4.0" data-k="super mario 64" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-18-super-mario-64.html"><span class="num">18</span><span class="who"><b>Super Mario 64</b><span>Nintendo 64 &middot; <time datetime="2026-08-12">Aug 12, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">The most important game that launched the N64 and it did not age well. Before the game even started you could grab Mario's face and stretch it all over the screen. <a href="/reviews/no-18-super-mario-64.html">Read the full review</a></p>
-</li>
-<li id="r-17" data-n="17" data-t="2026-08-11T14:15" data-v="5.0" data-k="wave race 64" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-17-wave-race-64.html"><span class="num">17</span><span class="who"><b>Wave Race 64</b><span>Nintendo 64 &middot; <time datetime="2026-08-11">Aug 11, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Most people have Zelda: Ocarina of Time, Super Mario 64, or even Star Fox as their best N64 game ever made. I don't. <a href="/reviews/no-17-wave-race-64.html">Read the full review</a></p>
-</li>
-<li id="r-16" data-n="16" data-t="2026-08-10T15:38" data-v="4.5" data-k="zelda ii the adventure of link" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-16-zelda-ii-the-adventure-of-link.html"><span class="num">16</span><span class="who"><b>Zelda II: The Adventure of Link</b><span>NES &middot; <time datetime="2026-08-10">Aug 10, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">The Adventure of Link is a better game than Ocarina of Time. There. <a href="/reviews/no-16-zelda-ii-the-adventure-of-link.html">Read the full review</a></p>
-</li>
-<li id="r-15" data-n="15" data-t="2026-08-08T12:50" data-v="3.0" data-k="final fantasy vii" data-sys="PlayStation 1" style="--c:#a9b0c4">
-<a class="rv" href="/reviews/no-15-final-fantasy-vii.html"><span class="num">15</span><span class="who"><b>Final Fantasy VII</b><span>PlayStation 1 &middot; <time datetime="2026-08-08">Aug 8, 2026</time></span></span><span class="rating r3">3/5</span></a>
-<p class="excerpt">I've played Final Fantasy VII, I've played the remake, and both times I came away thinking the same thing. This game bored me. <a href="/reviews/no-15-final-fantasy-vii.html">Read the full review</a></p>
-</li>
-<li id="r-14" data-n="14" data-t="2026-08-07T12:07" data-v="5.0" data-k="mvp baseball 2005" data-sys="GameCube" style="--c:#6f68c9">
-<a class="rv" href="/reviews/no-14-mvp-baseball-2005.html"><span class="num">14</span><span class="who"><b>MVP Baseball 2005</b><span>GameCube &middot; <time datetime="2026-08-07">Aug 7, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">Nothing released since has been better, and that includes every game The Show has put out. Barry Bonds hit career homerun number 756 nineteen years ago today, passing Hank Aaron on the all-time homerun list, and the best baseball game ever made could not legally use him in the game. <a href="/reviews/no-14-mvp-baseball-2005.html">Read the full review</a></p>
-</li>
-<li id="r-13" data-n="13" data-t="2026-08-06T13:39" data-v="4.5" data-k="metroid prime" data-sys="GameCube" style="--c:#6f68c9">
-<a class="rv" href="/reviews/no-13-metroid-prime.html"><span class="num">13</span><span class="who"><b>Metroid Prime</b><span>GameCube &middot; <time datetime="2026-08-06">Aug 6, 2026</time></span></span><span class="rating r5">4.5/5</span></a>
-<p class="excerpt">I was a PS1 only guy until I bought a GameCube in 2003. I'd been playing MLB 2001 and Syphon Filter. <a href="/reviews/no-13-metroid-prime.html">Read the full review</a></p>
-</li>
-<li id="r-12" data-n="12" data-t="2026-08-05T12:06" data-v="4.0" data-k="super mario kart" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-12-super-mario-kart.html"><span class="num">12</span><span class="who"><b>Super Mario Kart</b><span>SNES &middot; <time datetime="2026-08-05">Aug 5, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">Mario Kart peaked in 1992. You press start and you're racing. <a href="/reviews/no-12-super-mario-kart.html">Read the full review</a></p>
-</li>
-<li id="r-11" data-n="11" data-t="2026-08-04T09:42" data-v="4.0" data-k="legend of zelda ocarina of time" data-sys="Nintendo 64" style="--c:#3fa65b">
-<a class="rv" href="/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html"><span class="num">11</span><span class="who"><b>The Legend of Zelda: Ocarina of Time</b><span>Nintendo 64 &middot; <time datetime="2026-08-04">Aug 4, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">I'm just going to say it: This is the most overrated game ever made. It's a good game. <a href="/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html">Read the full review</a></p>
-</li>
-<li id="r-10" data-n="10" data-t="2026-08-02T10:35" data-v="5.0" data-k="super mario world 2 yoshi s island" data-sys="SNES" style="--c:#8f6fd6">
-<a class="rv" href="/reviews/no-10-super-mario-world-2-yoshi-s-island.html"><span class="num">10</span><span class="who"><b>Super Mario World 2: Yoshi's Island</b><span>SNES &middot; <time datetime="2026-08-02">Aug 2, 2026</time></span></span><span class="rating r5">5/5</span></a>
-<p class="excerpt">This game never should have been called Super Mario World 2. Nintendo put Mario's name on it because Mario sells, and thirty years later people are still measuring it against a game it wasn't trying to be. <a href="/reviews/no-10-super-mario-world-2-yoshi-s-island.html">Read the full review</a></p>
-</li>
-<li id="r-9" data-n="9" data-t="2026-07-15T20:15" data-v="1.0" data-k="predator" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-9-predator.html"><span class="num">9</span><span class="who"><b>Predator</b><span>NES &middot; <time datetime="2026-07-15">Jul 15, 2026</time></span></span><span class="rating r1">1/5</span></a>
-<p class="excerpt">The only unpopular thing about this review is that I am even bothering to talk about it, because everyone already agrees this is one of the worst games of all time. You'd think a game based on one of the best action movies of the 80s would at least try. <a href="/reviews/no-9-predator.html">Read the full review</a></p>
-</li>
-<li id="r-8" data-n="8" data-t="2026-07-14T19:54" data-v="1.0" data-k="bill ted s excellent video game adventure" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-8-bill-ted-s-excellent-video-game-adventure.html"><span class="num">8</span><span class="who"><b>Bill &amp; Ted's Excellent Video Game Adventure</b><span>NES &middot; <time datetime="2026-07-14">Jul 14, 2026</time></span></span><span class="rating r1">1/5</span></a>
-<p class="excerpt">This is one of the worst games on the NES. You bounce around time zones grabbing items and there's no logic to any of it. <a href="/reviews/no-8-bill-ted-s-excellent-video-game-adventure.html">Read the full review</a></p>
-</li>
-<li id="r-7" data-n="7" data-t="2026-07-13T20:24" data-v="4.0" data-k="r c pro am" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-7-r-c-pro-am.html"><span class="num">7</span><span class="who"><b>R.C. Pro-Am</b><span>NES &middot; <time datetime="2026-07-13">Jul 13, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">R.C. Pro-Am (NES) Most people remember this one fondly and then leave it out of every serious racing conversation. <a href="/reviews/no-7-r-c-pro-am.html">Read the full review</a></p>
-</li>
-<li id="r-6" data-n="6" data-t="2026-07-02T13:19" data-v="3.0" data-k="mega man 2" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-6-mega-man-2.html"><span class="num">6</span><span class="who"><b>Mega Man 2</b><span>NES &middot; <time datetime="2026-07-02">Jul 2, 2026</time></span></span><span class="rating r3">3/5</span></a>
-<p class="excerpt">This is the crown jewel of the series for most people and I understand why. The soundtrack is one of the best on the console and the robot master lineup is iconic for a reason. <a href="/reviews/no-6-mega-man-2.html">Read the full review</a></p>
-</li>
-<li id="r-5" data-n="5" data-t="2026-07-01T14:42" data-v="4.0" data-k="legend of zelda" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-5-the-legend-of-zelda.html"><span class="num">5</span><span class="who"><b>The Legend of Zelda</b><span>NES &middot; <time datetime="2026-07-01">Jul 1, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">This game invented an entire genre and is heralded as one of the greatest games of all time. The opening hours are slow, and the game gives you almost nothing to go on. <a href="/reviews/no-5-the-legend-of-zelda.html">Read the full review</a></p>
-</li>
-<li id="r-4" data-n="4" data-t="2026-06-30T12:03" data-v="4.0" data-k="batman the video game" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-4-batman-the-video-game.html"><span class="num">4</span><span class="who"><b>Batman: The Video Game</b><span>NES &middot; <time datetime="2026-06-30">Jun 30, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">This is one of the best licensed games of the entire 8-bit era. It's a hard game, but it's a genuinely entertaining one. <a href="/reviews/no-4-batman-the-video-game.html">Read the full review</a></p>
-</li>
-<li id="r-3" data-n="3" data-t="2026-06-29T13:34" data-v="1.0" data-k="adventures of gilligan s island" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-3-the-adventures-of-gilligan-s-island.html"><span class="num">3</span><span class="who"><b>The Adventures of Gilligan's Island</b><span>NES &middot; <time datetime="2026-06-29">Jun 29, 2026</time></span></span><span class="rating r1">1/5</span></a>
-<p class="excerpt">I didn't last long with this one. You control the Skipper while Gilligan follows you around, except his AI is a disaster. <a href="/reviews/no-3-the-adventures-of-gilligan-s-island.html">Read the full review</a></p>
-</li>
-<li id="r-2" data-n="2" data-t="2026-06-28T13:03" data-v="1.0" data-k="adventures of dino riki" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-2-adventures-of-dino-riki.html"><span class="num">2</span><span class="who"><b>Adventures of Dino Riki</b><span>NES &middot; <time datetime="2026-06-28">Jun 28, 2026</time></span></span><span class="rating r1">1/5</span></a>
-<p class="excerpt">I lasted about five minutes with this one before it made me want to throw the controller. The overhead perspective makes it nearly impossible to judge your jumps, you're constantly dying on platforms because you can't tell where you're going to land. <a href="/reviews/no-2-adventures-of-dino-riki.html">Read the full review</a></p>
-</li>
-<li id="r-1" data-n="1" data-t="2026-06-27T18:16" data-v="4.0" data-k="adventure island" data-sys="NES" style="--c:#d3d0c8">
-<a class="rv" href="/reviews/no-1-adventure-island.html"><span class="num">1</span><span class="who"><b>Adventure Island</b><span>NES &middot; <time datetime="2026-06-27">Jun 27, 2026</time></span></span><span class="rating r4">4/5</span></a>
-<p class="excerpt">I'm starting a new thing on here. I'm going to be posting honest and probably unpopular reviews and ratings of retro video games on a near daily basis. <a href="/reviews/no-1-adventure-island.html">Read the full review</a></p>
-</li>
-</ol>
-<p class="empty" id="empty" hidden>Nothing reviewed on that one yet.</p>
-
-<p class="note">Each card opens the full review, copied word for word from my post. Scores are out of five.</p>
-
-<aside class="shopstrip" aria-label="Merch">
-  <p>Shop the merch<small>Tees, hats, caps and desk stuff.</small></p>
-  <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop the merch &rarr;</a>
-</aside>
+<p class="np-countline" id="shownCount">71 reviews</p>
+<div class="np-grid" id="reviewGrid">
+<article class="np-card" id="r-73" data-n="73" data-t="2026-12-19T19:30" data-v="4.5" data-k="star fox" data-sys="Nintendo Switch 2" style="--c:#ff3c5f">
+  <a href="/reviews/no-73-star-fox.html"><img src="/images/reviews/73-star-fox.webp" alt="Star Fox" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 73</span><span class="np-score">4.5/5</span><span class="np-plat">Nintendo Switch 2</span></div>
+    <h2 class="np-title">Star Fox</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-73-star-fox.html">Read review</a><a href="/game/star-fox-nintendo-switch-2.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-72" data-n="72" data-t="2026-12-19T01:36" data-v="4.0" data-k="donkey kong bananza" data-sys="Nintendo Switch 2" style="--c:#ff3c5f">
+  <a href="/reviews/no-72-donkey-kong-bananza.html"><img src="/images/reviews/72-donkey-kong-bananza.webp" alt="Donkey Kong Bananza" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 72</span><span class="np-score">4/5</span><span class="np-plat">Nintendo Switch 2</span></div>
+    <h2 class="np-title">Donkey Kong Bananza</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-72-donkey-kong-bananza.html">Read review</a><a href="/game/donkey-kong-bananza-nintendo-switch-2.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-71" data-n="71" data-t="2026-12-15T22:54" data-v="4.5" data-k="gears of war e day" data-sys="Xbox Series X/S" style="--c:#2ed15a">
+  <a href="/reviews/no-71-gears-of-war-e-day.html"><img src="/images/reviews/71-gears-of-war-e-day.webp" alt="Gears of War: E-Day" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 71</span><span class="np-score">4.5/5</span><span class="np-plat">Xbox Series X/S</span></div>
+    <h2 class="np-title">Gears of War: E-Day</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-71-gears-of-war-e-day.html">Read review</a><a href="/game/gears-of-war-e-day-xbox-series-x-s.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-70" data-n="70" data-t="2026-12-12T19:24" data-v="3.0" data-k="star wars galactic racer" data-sys="Xbox Series X/S" style="--c:#2ed15a">
+  <a href="/reviews/no-70-star-wars-galactic-racer.html"><img src="/images/reviews/70-star-wars-galactic-racer.webp" alt="Star Wars: Galactic Racer" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 70</span><span class="np-score">3/5</span><span class="np-plat">Xbox Series X/S</span></div>
+    <h2 class="np-title">Star Wars: Galactic Racer</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-70-star-wars-galactic-racer.html">Read review</a><a href="/game/star-wars-galactic-racer-xbox-series-x-s.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-69" data-n="69" data-t="2026-12-11T16:14" data-v="3.5" data-k="007 first light" data-sys="Xbox Series X/S" style="--c:#2ed15a">
+  <a href="/reviews/no-69-007-first-light.html"><img src="/images/reviews/69-007-first-light.webp" alt="007 First Light" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 69</span><span class="np-score">3.5/5</span><span class="np-plat">Xbox Series X/S</span></div>
+    <h2 class="np-title">007 First Light</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-69-007-first-light.html">Read review</a><a href="/game/007-first-light-xbox-series-x-s.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-68" data-n="68" data-t="2026-12-10T14:33" data-v="4.5" data-k="pragmata" data-sys="Xbox Series X/S" style="--c:#2ed15a">
+  <a href="/reviews/no-68-pragmata.html"><img src="/images/reviews/68-pragmata.webp" alt="Pragmata" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 68</span><span class="np-score">4.5/5</span><span class="np-plat">Xbox Series X/S</span></div>
+    <h2 class="np-title">Pragmata</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-68-pragmata.html">Read review</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-67" data-n="67" data-t="2026-12-08T09:00" data-v="4.0" data-k="clive barker s hellraiser revival" data-sys="Xbox Series X/S" style="--c:#2ed15a">
+  <a href="/reviews/no-67-clive-barker-s-hellraiser-revival.html"><img src="/images/reviews/67-clive-barker-s-hellraiser-revival.webp" alt="Clive Barker&#x27;s Hellraiser: Revival" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 67</span><span class="np-score">4/5</span><span class="np-plat">Xbox Series X/S</span></div>
+    <h2 class="np-title">Clive Barker&#x27;s Hellraiser: Revival</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-67-clive-barker-s-hellraiser-revival.html">Read review</a><a href="/game/clive-barker-s-hellraiser-revival-xbox-series-x-s.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-66" data-n="66" data-t="2026-12-06T09:00" data-v="4.5" data-k="resident evil requiem" data-sys="Xbox Series X/S" style="--c:#2ed15a">
+  <a href="/reviews/no-66-resident-evil-requiem.html"><img src="/images/reviews/66-resident-evil-requiem.webp" alt="Resident Evil Requiem" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 66</span><span class="np-score">4.5/5</span><span class="np-plat">Xbox Series X/S</span></div>
+    <h2 class="np-title">Resident Evil Requiem</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-66-resident-evil-requiem.html">Read review</a><a href="/game/resident-evil-requiem-xbox-series-x-s.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-65" data-n="65" data-t="2026-12-01T08:45" data-v="5.0" data-k="lego batman legacy of the dark knight" data-sys="Xbox Series X/S" style="--c:#2ed15a">
+  <a href="/reviews/no-65-lego-batman-legacy-of-the-dark-knight.html"><img src="/images/reviews/65-lego-batman-legacy-of-the-dark-knight.webp" alt="LEGO Batman: Legacy of the Dark Knight" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 65</span><span class="np-score">5/5</span><span class="np-plat">Xbox Series X/S</span></div>
+    <h2 class="np-title">LEGO Batman: Legacy of the Dark Knight</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-65-lego-batman-legacy-of-the-dark-knight.html">Read review</a><a href="/game/lego-batman-legacy-of-the-dark-knight-xbox-series-x-s.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-64" data-n="64" data-t="2026-11-19T14:57" data-v="5.0" data-k="legend of zelda ocarina of time" data-sys="Nintendo Switch 2" style="--c:#ff3c5f">
+  <a href="/reviews/no-64-legend-of-zelda-ocarina-of-time.html"><img src="/images/reviews/64-legend-of-zelda-ocarina-of-time.webp" alt="Legend of Zelda: Ocarina of Time" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 64</span><span class="np-score">5/5</span><span class="np-plat">Nintendo Switch 2</span></div>
+    <h2 class="np-title">Legend of Zelda: Ocarina of Time</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-64-legend-of-zelda-ocarina-of-time.html">Read review</a><a href="/game/legend-of-zelda-ocarina-of-time-nintendo-switch-2.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-62" data-n="62" data-t="2026-11-09T12:02" data-v="5.0" data-k="halo 2" data-sys="Xbox" style="--c:#8ec63f">
+  <a href="/reviews/no-62-halo-2.html"><img src="/images/reviews/62-halo-2.webp" alt="Halo 2" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 62</span><span class="np-score">5/5</span><span class="np-plat">Xbox</span></div>
+    <h2 class="np-title">Halo 2</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-62-halo-2.html">Read review</a><a href="/game/halo-2-xbox.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-60" data-n="60" data-t="2026-10-26T13:00" data-v="4.5" data-k="sony playstation 2" data-sys="PlayStation 2" style="--c:#3b6fd4">
+  <a href="/reviews/no-60-sony-playstation-2.html"><img src="/images/reviews/60-sony-playstation-2.webp" alt="Sony PlayStation 2" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 60</span><span class="np-score">4.5/5</span><span class="np-plat">PlayStation 2</span></div>
+    <h2 class="np-title">Sony PlayStation 2</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-60-sony-playstation-2.html">Read review</a><a href="/console/playstation-2.html">Console hub</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-59" data-n="59" data-t="2026-10-25T13:22" data-v="4.5" data-k="max payne 3" data-sys="Xbox 360" style="--c:#5fbf3a">
+  <a href="/reviews/no-59-max-payne-3.html"><img src="/images/reviews/59-max-payne-3.webp" alt="Max Payne 3" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 59</span><span class="np-score">4.5/5</span><span class="np-plat">Xbox 360</span></div>
+    <h2 class="np-title">Max Payne 3</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-59-max-payne-3.html">Read review</a><a href="/game/max-payne-3-xbox-360.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-58" data-n="58" data-t="2026-10-08T16:26" data-v="5.0" data-k="disney epic mickey rebrushed" data-sys="Xbox One" style="--c:#3aa832">
+  <a href="/reviews/no-58-disney-epic-mickey-rebrushed.html"><img src="/images/reviews/58-disney-epic-mickey-rebrushed.webp" alt="Disney Epic Mickey: Rebrushed" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 58</span><span class="np-score">5/5</span><span class="np-plat">Xbox One</span></div>
+    <h2 class="np-title">Disney Epic Mickey: Rebrushed</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-58-disney-epic-mickey-rebrushed.html">Read review</a><a href="/game/epic-mickey-rebrushed-xbox-one.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-57" data-n="57" data-t="2026-10-06T16:46" data-v="4.5" data-k="michael jordan chaos in the windy city" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-57-michael-jordan-chaos-in-the-windy-city.html"><img src="/images/reviews/57-michael-jordan-chaos-in-the-windy-city.webp" alt="Michael Jordan: Chaos in the Windy City" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 57</span><span class="np-score">4.5/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Michael Jordan: Chaos in the Windy City</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-57-michael-jordan-chaos-in-the-windy-city.html">Read review</a><a href="/game/michael-jordan-chaos-in-the-windy-city-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-56" data-n="56" data-t="2026-10-05T16:20" data-v="4.5" data-k="teenage mutant ninja turtles tournament fighters" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-56-teenage-mutant-ninja-turtles-tournament-fighters.html"><img src="/images/reviews/56-teenage-mutant-ninja-turtles-tournament-fighters.webp" alt="Teenage Mutant Ninja Turtles: Tournament Fighters" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 56</span><span class="np-score">4.5/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Teenage Mutant Ninja Turtles: Tournament Fighters</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-56-teenage-mutant-ninja-turtles-tournament-fighters.html">Read review</a><a href="/game/teenage-mutant-ninja-turtles-tournament-fighters-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-55" data-n="55" data-t="2026-10-04T17:22" data-v="3.5" data-k="fable ii" data-sys="Xbox 360" style="--c:#5fbf3a">
+  <a href="/reviews/no-55-fable-ii.html"><img src="/images/reviews/55-fable-ii.webp" alt="Fable II" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 55</span><span class="np-score">3.5/5</span><span class="np-plat">Xbox 360</span></div>
+    <h2 class="np-title">Fable II</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-55-fable-ii.html">Read review</a><a href="/game/fable-ii-xbox-360.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-54" data-n="54" data-t="2026-09-30T13:29" data-v="4.5" data-k="contra" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-54-contra.html"><img src="/images/reviews/54-contra.webp" alt="Contra" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 54</span><span class="np-score">4.5/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Contra</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-54-contra.html">Read review</a><a href="/game/contra-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-53" data-n="53" data-t="2026-09-29T15:05" data-v="4.5" data-k="nintendo 64" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-53-nintendo-64.html"><img src="/images/reviews/53-nintendo-64.webp" alt="Nintendo 64" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 53</span><span class="np-score">4.5/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">Nintendo 64</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-53-nintendo-64.html">Read review</a><a href="/console/nintendo-64.html">Console hub</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-52" data-n="52" data-t="2026-09-28T10:57" data-v="4.0" data-k="gears of war" data-sys="Xbox 360" style="--c:#5fbf3a">
+  <a href="/reviews/no-52-gears-of-war.html"><img src="/images/reviews/52-gears-of-war.webp" alt="Gears of War" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 52</span><span class="np-score">4/5</span><span class="np-plat">Xbox 360</span></div>
+    <h2 class="np-title">Gears of War</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-52-gears-of-war.html">Read review</a><a href="/game/gears-of-war-xbox-360.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-51" data-n="51" data-t="2026-09-26T18:04" data-v="4.5" data-k="pilotwings 64" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-51-pilotwings-64.html"><img src="/images/reviews/51-pilotwings-64.webp" alt="Pilotwings 64" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 51</span><span class="np-score">4.5/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">Pilotwings 64</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-51-pilotwings-64.html">Read review</a><a href="/game/pilotwings-64-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-50" data-n="50" data-t="2026-09-25T14:04" data-v="5.0" data-k="street fighter ii turbo" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-50-street-fighter-ii-turbo.html"><img src="/images/reviews/50-street-fighter-ii-turbo.webp" alt="Street Fighter II Turbo" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 50</span><span class="np-score">5/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Street Fighter II Turbo</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-50-street-fighter-ii-turbo.html">Read review</a><a href="/game/street-fighter-ii-turbo-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-49" data-n="49" data-t="2026-09-24T13:43" data-v="4.5" data-k="batman returns" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-49-batman-returns.html"><img src="/images/reviews/49-batman-returns.webp" alt="Batman Returns" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 49</span><span class="np-score">4.5/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Batman Returns</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-49-batman-returns.html">Read review</a><a href="/game/batman-returns-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-48" data-n="48" data-t="2026-09-23T17:44" data-v="4.5" data-k="super mario bros 2" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-48-super-mario-bros-2.html"><img src="/images/reviews/48-super-mario-bros-2.webp" alt="Super Mario Bros. 2" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 48</span><span class="np-score">4.5/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Super Mario Bros. 2</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-48-super-mario-bros-2.html">Read review</a><a href="/game/super-mario-bros-2-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-47" data-n="47" data-t="2026-09-22" data-v="4.0" data-k="mario kart double dash" data-sys="GameCube" style="--c:#6f68c9">
+  <a href="/reviews/no-47-mario-kart-double-dash.html"><img src="/images/reviews/47-mario-kart-double-dash.webp" alt="Mario Kart: Double Dash!!" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 47</span><span class="np-score">4/5</span><span class="np-plat">GameCube</span></div>
+    <h2 class="np-title">Mario Kart: Double Dash!!</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-47-mario-kart-double-dash.html">Read review</a><a href="/game/mario-kart-double-dash-gamecube.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-46" data-n="46" data-t="2026-09-21T11:15" data-v="5.0" data-k="halo combat evolved" data-sys="Xbox" style="--c:#8ec63f">
+  <a href="/reviews/no-46-halo-combat-evolved.html"><img src="/images/reviews/46-halo-combat-evolved.webp" alt="Halo: Combat Evolved" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 46</span><span class="np-score">5/5</span><span class="np-plat">Xbox</span></div>
+    <h2 class="np-title">Halo: Combat Evolved</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-46-halo-combat-evolved.html">Read review</a><a href="/game/halo-combat-evolved-xbox.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-45" data-n="45" data-t="2026-09-18T16:45" data-v="5.0" data-k="star fox" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-45-star-fox.html"><img src="/images/reviews/45-star-fox.webp" alt="Star Fox" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 45</span><span class="np-score">5/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Star Fox</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-45-star-fox.html">Read review</a><a href="/game/star-fox-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-44" data-n="44" data-t="2026-09-17T16:41" data-v="5.0" data-k="streets of rage 2" data-sys="Sega Genesis" style="--c:#e04a3c">
+  <a href="/reviews/no-44-streets-of-rage-2.html"><img src="/images/reviews/44-streets-of-rage-2.webp" alt="Streets of Rage 2" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 44</span><span class="np-score">5/5</span><span class="np-plat">Sega Genesis</span></div>
+    <h2 class="np-title">Streets of Rage 2</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-44-streets-of-rage-2.html">Read review</a><a href="/game/streets-of-rage-2-sega-genesis.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-43" data-n="43" data-t="2026-09-16T16:20" data-v="5.0" data-k="perfect dark" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-43-perfect-dark.html"><img src="/images/reviews/43-perfect-dark.webp" alt="Perfect Dark" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 43</span><span class="np-score">5/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">Perfect Dark</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-43-perfect-dark.html">Read review</a><a href="/game/perfect-dark-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-42" data-n="42" data-t="2026-09-15T15:40" data-v="4.0" data-k="diddy kong racing" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-42-diddy-kong-racing.html"><img src="/images/reviews/42-diddy-kong-racing.webp" alt="Diddy Kong Racing" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 42</span><span class="np-score">4/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">Diddy Kong Racing</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-42-diddy-kong-racing.html">Read review</a><a href="/game/diddy-kong-racing-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-41" data-n="41" data-t="2026-09-14T08:30" data-v="4.5" data-k="halo reach" data-sys="Xbox 360" style="--c:#5fbf3a">
+  <a href="/reviews/no-41-halo-reach.html"><img src="/images/reviews/41-halo-reach.webp" alt="Halo: Reach" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 41</span><span class="np-score">4.5/5</span><span class="np-plat">Xbox 360</span></div>
+    <h2 class="np-title">Halo: Reach</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-41-halo-reach.html">Read review</a><a href="/game/halo-reach-with-recon-helmet-dlc-xbox-360.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-40" data-n="40" data-t="2026-09-09T11:00" data-v="4.0" data-k="sony playstation" data-sys="PlayStation 1" style="--c:#a9b0c4">
+  <a href="/reviews/no-40-sony-playstation.html"><img src="/images/reviews/40-sony-playstation.webp" alt="Sony PlayStation" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 40</span><span class="np-score">4/5</span><span class="np-plat">PlayStation 1</span></div>
+    <h2 class="np-title">Sony PlayStation</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-40-sony-playstation.html">Read review</a><a href="/console/playstation-1.html">Console hub</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-39" data-n="39" data-t="2026-09-08T17:25" data-v="4.5" data-k="the legend of zelda majora s mask" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-39-the-legend-of-zelda-majora-s-mask.html"><img src="/images/reviews/39-the-legend-of-zelda-majora-s-mask.webp" alt="The Legend of Zelda: Majora&#x27;s Mask" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 39</span><span class="np-score">4.5/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">The Legend of Zelda: Majora&#x27;s Mask</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-39-the-legend-of-zelda-majora-s-mask.html">Read review</a><a href="/game/legend-of-zelda-majora-s-mask-collector-s-edition-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-38" data-n="38" data-t="2026-09-07T17:53" data-v="4.5" data-k="x men origins wolverine" data-sys="Xbox 360|PlayStation 3" style="--c:#5fbf3a">
+  <a href="/reviews/no-38-x-men-origins-wolverine.html"><img src="/images/reviews/38-x-men-origins-wolverine.webp" alt="X-Men Origins: Wolverine" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 38</span><span class="np-score">4.5/5</span><span class="np-plat">Xbox 360 / PlayStation 3</span></div>
+    <h2 class="np-title">X-Men Origins: Wolverine</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-38-x-men-origins-wolverine.html">Read review</a><a href="/game/x-men-origins-wolverine-xbox-360.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-37" data-n="37" data-t="2026-09-06T13:41" data-v="4.5" data-k="x men legends" data-sys="Xbox" style="--c:#8ec63f">
+  <a href="/reviews/no-37-x-men-legends.html"><img src="/images/reviews/37-x-men-legends.webp" alt="X-Men Legends" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 37</span><span class="np-score">4.5/5</span><span class="np-plat">Xbox</span></div>
+    <h2 class="np-title">X-Men Legends</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-37-x-men-legends.html">Read review</a><a href="/game/x-men-legends-xbox.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-36" data-n="36" data-t="2026-09-05T17:49" data-v="5.0" data-k="tetris" data-sys="Game Boy" style="--c:#9bbc0f">
+  <a href="/reviews/no-36-tetris.html"><img src="/images/reviews/36-tetris.webp" alt="Tetris" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 36</span><span class="np-score">5/5</span><span class="np-plat">Game Boy</span></div>
+    <h2 class="np-title">Tetris</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-36-tetris.html">Read review</a><a href="/game/tetris-game-boy.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-35" data-n="35" data-t="2026-09-04T16:21" data-v="4.0" data-k="007 tomorrow never dies" data-sys="PlayStation 1" style="--c:#a9b0c4">
+  <a href="/reviews/no-35-007-tomorrow-never-dies.html"><img src="/images/reviews/35-007-tomorrow-never-dies.webp" alt="007 Tomorrow Never Dies" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 35</span><span class="np-score">4/5</span><span class="np-plat">PlayStation 1</span></div>
+    <h2 class="np-title">007 Tomorrow Never Dies</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-35-007-tomorrow-never-dies.html">Read review</a><a href="/game/007-tomorrow-never-dies-playstation-1.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-34" data-n="34" data-t="2026-09-03T13:25" data-v="5.0" data-k="metal gear solid 4 guns of the patriots" data-sys="PlayStation 3" style="--c:#c9a94a">
+  <a href="/reviews/no-34-metal-gear-solid-4-guns-of-the-patriots.html"><img src="/images/reviews/34-metal-gear-solid-4-guns-of-the-patriots.webp" alt="Metal Gear Solid 4: Guns of the Patriots" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 34</span><span class="np-score">5/5</span><span class="np-plat">PlayStation 3</span></div>
+    <h2 class="np-title">Metal Gear Solid 4: Guns of the Patriots</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-34-metal-gear-solid-4-guns-of-the-patriots.html">Read review</a><a href="/game/metal-gear-solid-4-guns-of-the-patriots-playstation-3.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-33" data-n="33" data-t="2026-09-02T15:20" data-v="4.5" data-k="star wars episode i racer" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-33-star-wars-episode-i-racer.html"><img src="/images/reviews/33-star-wars-episode-i-racer.webp" alt="Star Wars Episode I: Racer" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 33</span><span class="np-score">4.5/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">Star Wars Episode I: Racer</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-33-star-wars-episode-i-racer.html">Read review</a><a href="/game/star-wars-episode-i-racer-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-32" data-n="32" data-t="2026-09-01T12:45" data-v="4.5" data-k="star fox adventures" data-sys="GameCube" style="--c:#6f68c9">
+  <a href="/reviews/no-32-star-fox-adventures.html"><img src="/images/reviews/32-star-fox-adventures.webp" alt="Star Fox Adventures" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 32</span><span class="np-score">4.5/5</span><span class="np-plat">GameCube</span></div>
+    <h2 class="np-title">Star Fox Adventures</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-32-star-fox-adventures.html">Read review</a><a href="/game/star-fox-adventures-gamecube.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-31" data-n="31" data-t="2026-08-31T11:31" data-v="5.0" data-k="sega dreamcast" data-sys="Sega Dreamcast" style="--c:#f2793f">
+  <a href="/reviews/no-31-sega-dreamcast.html"><img src="/images/reviews/31-sega-dreamcast.webp" alt="Sega Dreamcast" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 31</span><span class="np-score">5/5</span><span class="np-plat">Sega Dreamcast</span></div>
+    <h2 class="np-title">Sega Dreamcast</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-31-sega-dreamcast.html">Read review</a><a href="/console/sega-dreamcast.html">Console hub</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-30" data-n="30" data-t="2026-08-30T11:40" data-v="4.5" data-k="killer instinct" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-30-killer-instinct.html"><img src="/images/reviews/30-killer-instinct.webp" alt="Killer Instinct" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 30</span><span class="np-score">4.5/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Killer Instinct</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-30-killer-instinct.html">Read review</a><a href="/game/killer-instinct-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-29" data-n="29" data-t="2026-08-28T11:09" data-v="5.0" data-k="metal gear solid" data-sys="PlayStation 1" style="--c:#a9b0c4">
+  <a href="/reviews/no-29-metal-gear-solid.html"><img src="/images/reviews/29-metal-gear-solid.webp" alt="Metal Gear Solid" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 29</span><span class="np-score">5/5</span><span class="np-plat">PlayStation 1</span></div>
+    <h2 class="np-title">Metal Gear Solid</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-29-metal-gear-solid.html">Read review</a><a href="/game/metal-gear-solid-greatest-hits-playstation-1.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-28" data-n="28" data-t="2026-08-27T12:31" data-v="4.0" data-k="gun" data-sys="Xbox" style="--c:#8ec63f">
+  <a href="/reviews/no-28-gun.html"><img src="/images/reviews/28-gun.webp" alt="Gun" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 28</span><span class="np-score">4/5</span><span class="np-plat">Xbox</span></div>
+    <h2 class="np-title">Gun</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-28-gun.html">Read review</a><a href="/game/gun-xbox.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-27" data-n="27" data-t="2026-08-26T14:23" data-v="4.0" data-k="popeye" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-27-popeye.html"><img src="/images/reviews/27-popeye.webp" alt="Popeye" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 27</span><span class="np-score">4/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Popeye</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-27-popeye.html">Read review</a><a href="/game/popeye-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-26" data-n="26" data-t="2026-08-25T12:46" data-v="4.5" data-k="goldeneye 007" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-26-goldeneye-007.html"><img src="/images/reviews/26-goldeneye-007.webp" alt="GoldenEye 007" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 26</span><span class="np-score">4.5/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">GoldenEye 007</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-26-goldeneye-007.html">Read review</a><a href="/game/goldeneye-007-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-25" data-n="25" data-t="2026-08-24T16:01" data-v="4.5" data-k="galaga demons of death" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-25-galaga-demons-of-death.html"><img src="/images/reviews/25-galaga-demons-of-death.webp" alt="Galaga: Demons of Death" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 25</span><span class="np-score">4.5/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Galaga: Demons of Death</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-25-galaga-demons-of-death.html">Read review</a><a href="/game/galaga-demons-of-death-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-24" data-n="24" data-t="2026-08-23T11:28" data-v="4.5" data-k="paperboy" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-24-paperboy.html"><img src="/images/reviews/24-paperboy.webp" alt="Paperboy" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 24</span><span class="np-score">4.5/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Paperboy</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-24-paperboy.html">Read review</a><a href="/game/paperboy-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-23" data-n="23" data-t="2026-08-21T19:32" data-v="4.0" data-k="mario kart 64" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-23-mario-kart-64.html"><img src="/images/reviews/23-mario-kart-64.webp" alt="Mario Kart 64" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 23</span><span class="np-score">4/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">Mario Kart 64</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-23-mario-kart-64.html">Read review</a><a href="/game/mario-kart-64-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-22" data-n="22" data-t="2026-08-20T12:22" data-v="4.0" data-k="captain america and the avengers" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-22-captain-america-and-the-avengers.html"><img src="/images/reviews/22-captain-america-and-the-avengers.webp" alt="Captain America and the Avengers" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 22</span><span class="np-score">4/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Captain America and the Avengers</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-22-captain-america-and-the-avengers.html">Read review</a><a href="/game/captain-america-and-the-avengers-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-21" data-n="21" data-t="2026-08-17T13:13" data-v="4.5" data-k="gran turismo" data-sys="PlayStation 1" style="--c:#a9b0c4">
+  <a href="/reviews/no-21-gran-turismo.html"><img src="/images/reviews/21-gran-turismo.webp" alt="Gran Turismo" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 21</span><span class="np-score">4.5/5</span><span class="np-plat">PlayStation 1</span></div>
+    <h2 class="np-title">Gran Turismo</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-21-gran-turismo.html">Read review</a><a href="/game/gran-turismo-playstation-1.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-20" data-n="20" data-t="2026-08-14T15:46" data-v="4.5" data-k="mega man legends" data-sys="PlayStation 1" style="--c:#a9b0c4">
+  <a href="/reviews/no-20-mega-man-legends.html"><img src="/images/reviews/20-mega-man-legends.webp" alt="Mega Man Legends" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 20</span><span class="np-score">4.5/5</span><span class="np-plat">PlayStation 1</span></div>
+    <h2 class="np-title">Mega Man Legends</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-20-mega-man-legends.html">Read review</a><a href="/game/mega-man-legends-playstation-1.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-19" data-n="19" data-t="2026-08-13T13:18" data-v="5.0" data-k="super mario world" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-19-super-mario-world.html"><img src="/images/reviews/19-super-mario-world.webp" alt="Super Mario World" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 19</span><span class="np-score">5/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Super Mario World</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-19-super-mario-world.html">Read review</a><a href="/game/super-mario-world-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-18" data-n="18" data-t="2026-08-12T14:42" data-v="4.0" data-k="super mario 64" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-18-super-mario-64.html"><img src="/images/reviews/18-super-mario-64.webp" alt="Super Mario 64" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 18</span><span class="np-score">4/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">Super Mario 64</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-18-super-mario-64.html">Read review</a><a href="/game/super-mario-64-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-17" data-n="17" data-t="2026-08-11T14:15" data-v="5.0" data-k="wave race 64" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-17-wave-race-64.html"><img src="/images/reviews/17-wave-race-64.webp" alt="Wave Race 64" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 17</span><span class="np-score">5/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">Wave Race 64</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-17-wave-race-64.html">Read review</a><a href="/game/wave-race-64-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-16" data-n="16" data-t="2026-08-10T15:38" data-v="4.5" data-k="zelda ii the adventure of link" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-16-zelda-ii-the-adventure-of-link.html"><img src="/images/reviews/16-zelda-ii-the-adventure-of-link.webp" alt="Zelda II: The Adventure of Link" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 16</span><span class="np-score">4.5/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Zelda II: The Adventure of Link</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-16-zelda-ii-the-adventure-of-link.html">Read review</a><a href="/game/zelda-ii-the-adventure-of-link-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-15" data-n="15" data-t="2026-08-08T12:50" data-v="3.0" data-k="final fantasy vii" data-sys="PlayStation 1" style="--c:#a9b0c4">
+  <a href="/reviews/no-15-final-fantasy-vii.html"><img src="/images/reviews/15-final-fantasy-vii.webp" alt="Final Fantasy VII" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 15</span><span class="np-score">3/5</span><span class="np-plat">PlayStation 1</span></div>
+    <h2 class="np-title">Final Fantasy VII</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-15-final-fantasy-vii.html">Read review</a><a href="/game/final-fantasy-vii-playstation-1.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-14" data-n="14" data-t="2026-08-07T12:07" data-v="5.0" data-k="mvp baseball 2005" data-sys="GameCube" style="--c:#6f68c9">
+  <a href="/reviews/no-14-mvp-baseball-2005.html"><img src="/images/reviews/14-mvp-baseball-2005.webp" alt="MVP Baseball 2005" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 14</span><span class="np-score">5/5</span><span class="np-plat">GameCube</span></div>
+    <h2 class="np-title">MVP Baseball 2005</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-14-mvp-baseball-2005.html">Read review</a><a href="/game/mvp-baseball-2005-gamecube.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-13" data-n="13" data-t="2026-08-06T13:39" data-v="4.5" data-k="metroid prime" data-sys="GameCube" style="--c:#6f68c9">
+  <a href="/reviews/no-13-metroid-prime.html"><img src="/images/reviews/13-metroid-prime.webp" alt="Metroid Prime" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 13</span><span class="np-score">4.5/5</span><span class="np-plat">GameCube</span></div>
+    <h2 class="np-title">Metroid Prime</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-13-metroid-prime.html">Read review</a><a href="/game/metroid-prime-gamecube.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-12" data-n="12" data-t="2026-08-05T12:06" data-v="4.0" data-k="super mario kart" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-12-super-mario-kart.html"><img src="/images/reviews/12-super-mario-kart.webp" alt="Super Mario Kart" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 12</span><span class="np-score">4/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Super Mario Kart</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-12-super-mario-kart.html">Read review</a><a href="/game/super-mario-kart-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-11" data-n="11" data-t="2026-08-04T09:42" data-v="4.0" data-k="the legend of zelda ocarina of time" data-sys="Nintendo 64" style="--c:#3fa65b">
+  <a href="/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html"><img src="/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp" alt="The Legend of Zelda: Ocarina of Time" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 11</span><span class="np-score">4/5</span><span class="np-plat">Nintendo 64</span></div>
+    <h2 class="np-title">The Legend of Zelda: Ocarina of Time</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html">Read review</a><a href="/game/legend-of-zelda-ocarina-of-time-nintendo-64.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-10" data-n="10" data-t="2026-08-02T10:35" data-v="5.0" data-k="super mario world 2 yoshi s island" data-sys="SNES" style="--c:#8f6fd6">
+  <a href="/reviews/no-10-super-mario-world-2-yoshi-s-island.html"><img src="/images/reviews/10-super-mario-world-2-yoshi-s-island.webp" alt="Super Mario World 2: Yoshi&#x27;s Island" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 10</span><span class="np-score">5/5</span><span class="np-plat">SNES</span></div>
+    <h2 class="np-title">Super Mario World 2: Yoshi&#x27;s Island</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-10-super-mario-world-2-yoshi-s-island.html">Read review</a><a href="/game/super-mario-world-2-yoshi-s-island-snes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-9" data-n="9" data-t="2026-07-15T20:15" data-v="1.0" data-k="predator" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-9-predator.html"><img src="/images/reviews/09-predator.webp" alt="Predator" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 9</span><span class="np-score">1/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Predator</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-9-predator.html">Read review</a><a href="/game/predator-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-8" data-n="8" data-t="2026-07-14T19:54" data-v="1.0" data-k="bill ted s excellent video game adventure" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-8-bill-ted-s-excellent-video-game-adventure.html"><img src="/images/reviews/08-bill-ted-s-excellent-video-game-adventure.webp" alt="Bill &amp; Ted&#x27;s Excellent Video Game Adventure" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 8</span><span class="np-score">1/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Bill &amp; Ted&#x27;s Excellent Video Game Adventure</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-8-bill-ted-s-excellent-video-game-adventure.html">Read review</a><a href="/game/bill-ted-s-excellent-video-game-adventure-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-7" data-n="7" data-t="2026-07-13T20:24" data-v="4.0" data-k="r c pro am" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-7-r-c-pro-am.html"><img src="/images/reviews/07-r-c-pro-am.webp" alt="R.C. Pro-Am" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 7</span><span class="np-score">4/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">R.C. Pro-Am</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-7-r-c-pro-am.html">Read review</a><a href="/game/r-c-pro-am-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-6" data-n="6" data-t="2026-07-02T13:19" data-v="3.0" data-k="mega man 2" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-6-mega-man-2.html"><img src="/images/reviews/06-mega-man-2.webp" alt="Mega Man 2" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 6</span><span class="np-score">3/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Mega Man 2</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-6-mega-man-2.html">Read review</a><a href="/game/mega-man-2-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-5" data-n="5" data-t="2026-07-01T14:42" data-v="4.0" data-k="the legend of zelda" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-5-the-legend-of-zelda.html"><img src="/images/reviews/05-the-legend-of-zelda.webp" alt="The Legend of Zelda" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 5</span><span class="np-score">4/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">The Legend of Zelda</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-5-the-legend-of-zelda.html">Read review</a><a href="/game/legend-of-zelda-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-4" data-n="4" data-t="2026-06-30T12:03" data-v="4.0" data-k="batman the video game" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-4-batman-the-video-game.html"><img src="/images/reviews/04-batman-the-video-game.webp" alt="Batman: The Video Game" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 4</span><span class="np-score">4/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Batman: The Video Game</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-4-batman-the-video-game.html">Read review</a><a href="/game/batman-the-video-game-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-3" data-n="3" data-t="2026-06-29T13:34" data-v="1.0" data-k="the adventures of gilligan s island" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-3-the-adventures-of-gilligan-s-island.html"><img src="/images/reviews/03-the-adventures-of-gilligan-s-island.webp" alt="The Adventures of Gilligan&#x27;s Island" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 3</span><span class="np-score">1/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">The Adventures of Gilligan&#x27;s Island</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-3-the-adventures-of-gilligan-s-island.html">Read review</a><a href="/game/adventures-of-gilligan-s-island-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-2" data-n="2" data-t="2026-06-28T13:03" data-v="1.0" data-k="adventures of dino riki" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-2-adventures-of-dino-riki.html"><img src="/images/reviews/02-adventures-of-dino-riki.webp" alt="Adventures of Dino Riki" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 2</span><span class="np-score">1/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Adventures of Dino Riki</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-2-adventures-of-dino-riki.html">Read review</a><a href="/game/adventures-of-dino-riki-nes.html">Game page</a></div>
+  </div>
+</article>
+<article class="np-card" id="r-1" data-n="1" data-t="2026-06-27T18:16" data-v="4.0" data-k="adventure island" data-sys="NES" style="--c:#d3d0c8">
+  <a href="/reviews/no-1-adventure-island.html"><img src="/images/reviews/01-adventure-island.webp" alt="Adventure Island" width="600" height="797" loading="lazy" decoding="async"></a>
+  <div class="np-card-body">
+    <div class="np-meta"><span class="np-badge">No. 1</span><span class="np-score">4/5</span><span class="np-plat">NES</span></div>
+    <h2 class="np-title">Adventure Island</h2>
+    <p class="np-excerpt"></p>
+    <div class="np-card-actions"><a href="/reviews/no-1-adventure-island.html">Read review</a><a href="/game/adventure-island-nes.html">Game page</a></div>
+  </div>
+</article>
 </div>
+<p class="np-empty" id="empty" hidden>Nothing reviewed on that one yet.</p>
+<p class="np-note">Each card opens the full review, copied from my post. Scores are out of five.</p>
+<footer>
+  <div class="elsewhere">
+    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="https://www.tiktok.com/@rc.the.nostalgia.pro" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/thenostalgiapro/" target="_blank" rel="me noopener">Instagram</a>
+    <a href="https://club.com/nostalgiapro" target="_blank" rel="me noopener">Club</a>
+    <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
+    <a class="applink" data-np-applink hidden href="https://play.google.com/store/apps/details?id=com.thenostalgiapro.shelf" target="_blank" rel="noopener">Get the Android app</a>
+    <a class="applink" data-np-applink hidden href="https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360" target="_blank" rel="noopener">Get the iOS app</a>
+    <a href="/">The shelf</a>
+    <a href="/reviews.html">Reviews</a>
+    <a href="/consoles.html">Consoles</a>
+    <a href="/stats.html">Stats</a>
+    <a href="/movies.html">Movies</a>
+    <a href="/tv.html">TV</a>
+    <a href="/music.html">Music</a>
+    <a href="/news/">News</a>
+    <a href="/media.html">Partnerships</a>
+  </div>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
+</footer>
+</div>
+<script src="/js/reviews-hub.js?v=250"></script>
 <script>
-/* Sort, filter by console, search titles, and jump to the review a link points at. */
-(function(){
-  var list = document.getElementById("list"), items = [].slice.call(list.children);
-  var sys = "all", sort = "new", q = "";
-  var empty = document.getElementById("empty");
-  var find = document.getElementById("find");
-  function draw(){
-    var rows = items.slice();
-    var k = function(li, a){ return li.dataset[a]; };
-    if (sort === "new")  rows.sort(function(a,b){ return k(b,"t").localeCompare(k(a,"t")); });
-    if (sort === "num")  rows.sort(function(a,b){ return a.dataset.n - b.dataset.n; });
-    if (sort === "high") rows.sort(function(a,b){ return (b.dataset.v||-1) - (a.dataset.v||-1) || b.dataset.n - a.dataset.n; });
-    if (sort === "low")  rows.sort(function(a,b){ return (a.dataset.v||99) - (b.dataset.v||99) || b.dataset.n - a.dataset.n; });
-    if (sort === "az")   rows.sort(function(a,b){ return k(a,"k").localeCompare(k(b,"k")); });
-    var shown = 0;
-    rows.forEach(function(li){
-      var on = sys === "all" || li.dataset.sys.split("|").indexOf(sys) > -1;
-      if (on && q) on = (li.dataset.k + " " + li.dataset.n).indexOf(q) > -1;
-      li.hidden = !on; if (on) shown++;
-      list.appendChild(li);
-    });
-    empty.hidden = shown > 0;
-  }
-  function chips(id, key, set){
-    document.getElementById(id).addEventListener("click", function(e){
-      var b = e.target.closest(".chip"); if (!b) return;
-      set(b.dataset[key]);
-      [].forEach.call(this.querySelectorAll(".chip"), function(c){ c.setAttribute("aria-pressed", c === b); });
-      draw();
-    });
-  }
-  chips("sysChips", "sys", function(v){ sys = v; });
-  chips("sortChips", "sort", function(v){ sort = v; });
-  if (find) find.addEventListener("input", function(){
-    q = find.value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-    draw();
-  });
-  function hash(){
-    var m = location.hash.match(/^#r-(\d+)$/); if (!m) return;
-    var li = document.getElementById("r-" + m[1]); if (!li) return;
-    if (li.hidden) {
-      document.querySelector('#sysChips [data-sys="all"]').click();
-      if (find) { find.value = ""; q = ""; draw(); }
-    }
-    li.scrollIntoView();
-  }
-  addEventListener("hashchange", hash);
-  hash();
-})();
-</script>
-<script>
-/* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)
   addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
 </script>
 <script>
-/* Back to top. Appears once you've scrolled far enough to want it. */
 (function(){
   var b = document.createElement("button");
   b.id = "totop";
@@ -567,7 +814,6 @@ if ("serviceWorker" in navigator)
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
   document.body.appendChild(b);
-
   function check(){ b.classList.toggle("on", window.scrollY > 600); }
   addEventListener("scroll", check, { passive: true });
   check();

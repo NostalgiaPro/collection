@@ -19,11 +19,11 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Every console on my shelf: 30 systems I own, what I have for each one, how much of it is complete in box, and when each system launched.">
+<meta name="description" content="Every console on my shelf: 24 systems I own, what I have for each one, how much of it is complete in box, and when each system launched.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
 <meta property="og:title" content="Retro Game Consoles I Collect | The Nostalgia Pro">
-<meta property="og:description" content="Every console on my shelf: 30 systems I own, what I have for each one, how much of it is complete in box, and when each system launched.">
+<meta property="og:description" content="Every console on my shelf: 24 systems I own, what I have for each one, how much of it is complete in box, and when each system launched.">
 <meta property="og:url" content="https://thenostalgiapro.com/consoles.html">
 <meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="Retro Game Consoles I Collect | The Nostalgia Pro">
-<meta name="twitter:description" content="Every console on my shelf: 30 systems I own, what I have for each one, how much of it is complete in box, and when each system launched.">
+<meta name="twitter:description" content="Every console on my shelf: 24 systems I own, what I have for each one, how much of it is complete in box, and when each system launched.">
 <meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
 <link rel="canonical" href="https://thenostalgiapro.com/consoles.html">
 <title>Retro Game Consoles I Collect | The Nostalgia Pro</title>
@@ -42,7 +42,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/site-header.css?v=250">
+<link rel="stylesheet" href="/css/inner-pages.css?v=250">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -62,92 +63,53 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:0 22px 90px}
-  header{padding:44px 0 0}
-  .wordmark{margin:0 0 18px;line-height:0}.wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}.wordmark img{display:block;width:min(240px,72vw);height:auto}
-  h1{font-family:"Righteous",sans-serif;font-size:clamp(15px,3vw,28px);line-height:1.55;margin:0}
-  .standfirst{color:var(--dim);font-size:15px;margin:14px 0 0;max-width:60ch}
-  .navrow{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
-  .navbtn{
-    display:inline-flex;align-items:center;border:2px solid var(--line);color:var(--dim);
-    text-decoration:none;    font-family:"Righteous",sans-serif;font-size:12px;
-    letter-spacing:.05em;padding:9px 14px;border-radius:2px;
-  }
-  .navbtn:hover{border-color:var(--hot);color:var(--hot)}
-  .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;margin:36px 0 0}
-  .card{
-    background:var(--bg2);border:1px solid var(--line);
-    border-top:4px solid var(--c);border-radius:2px;
-    display:flex;flex-direction:column;text-decoration:none;color:inherit;
-  }
-  .card:hover{border-color:var(--c)}
-  .cardmain{display:flex;flex-direction:column;text-decoration:none;color:inherit;flex:1}
-  .more{display:block;margin:0 18px 16px;padding:8px 10px;border:1px solid var(--line);border-radius:2px;
-    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:#d5d8e2;text-decoration:none}
-  .more:hover{border-color:var(--c);color:var(--c)}
-  .shot{
-    height:150px;background:var(--panel) center/cover no-repeat;
-    display:flex;align-items:center;justify-content:center;
-    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
-    color:var(--dim);text-align:center;padding:12px;
-    border-bottom:1px solid var(--line);
-  }
-  .body{padding:16px 18px 18px}
-  .body h2{
-    font-family:"Titillium Web",sans-serif;font-size:21px;font-weight:700;
-    margin:0;color:var(--c);letter-spacing:-.005em;
-  }
-  .launch{
-    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;
-    color:var(--dim);margin:8px 0 0;
-  }
-  .launch b{color:var(--text);font-weight:400}
-  .bar{display:flex;height:8px;border-radius:1px;overflow:hidden;background:var(--panel);margin:14px 0 0}
-  .bar i{display:block;height:100%}
-  .nums{display:flex;gap:16px;margin:11px 0 0;flex-wrap:wrap}
-  .nums div b{
-    display:block;font-family:"Righteous",sans-serif;font-size:14px;line-height:1;
-  }
-  .nums div span{
-    display:block;margin-top:6px;font-family:"Righteous",sans-serif;
-    font-size:12px;letter-spacing:.07em;color:var(--dim);
-  }
-  .key{display:flex;flex-wrap:wrap;gap:18px;margin:26px 0 0;font-size:14px;color:var(--dim)}
-  .key span{display:flex;align-items:center;gap:7px}
-  .key i{width:11px;height:11px;border-radius:1px;display:block}
-  .note{font-size:14px;color:var(--dim);margin-top:32px;max-width:64ch}
-  footer{margin:56px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
-  footer .elsewhere{display:flex;flex-wrap:wrap;gap:10px}
-  footer .elsewhere a{color:#d5d8e2;text-decoration:none;border:1px solid var(--line);font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;padding:8px 12px;border-radius:2px}
-  footer .elsewhere a:hover{border-color:var(--hot);color:var(--hot)}
-  footer p{margin:16px 0 0;color:var(--dim);font-size:14px}
-  footer p a{color:var(--text)}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px 90px}
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 </head>
-<body>
+<body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js"></script>
+<script src="/js/site-header.js?v=250"></script>
 <div class="wrap">
-
 <header>
-<h1>The consoles</h1>
-  <p class="standfirst">Every console on my shelf: 24 systems I own, what I have for each one, and how much of it is complete in box. Counts come from the same 870-game shelf list as the rest of the site.</p>
+  <p class="np-kicker">Owned hardware museum</p>
+  <h1>The consoles</h1>
+  <p class="np-standfirst">Every console on my shelf: 24 systems I own, what I have for each one, and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> game shelf list as the rest of the site (<a href="/data/shelf-games.json">shelf-games.json</a>).</p>
 </header>
-
-<div class="key">
+<div class="np-legend">
   <span><i style="background:#3fbf6a"></i>Complete in box</span>
   <span><i style="background:#c9c34a"></i>Missing a piece</span>
   <span><i style="background:#6b7185"></i>Loose</span>
 </div>
-
-<div class="grid" id="grid"><p class="note">Loading <b data-count="games">870</b> games across the consoles I own.</p></div>
-
-<p class="note">Launch dates are North American where there was one. Photos I haven't taken yet use a stand-in (<a href="credits.html">image credits</a>).</p>
-
+<div class="np-toolbar">
+  <div>
+    <p class="np-barlabel">Generation</p>
+    <div class="np-pills" id="genChips">
+      <button type="button" data-gen="all" aria-pressed="true">All</button>
+      <button type="button" data-gen="8-bit" aria-pressed="false">8-Bit</button>
+      <button type="button" data-gen="16-bit" aria-pressed="false">16-Bit</button>
+      <button type="button" data-gen="32-64" aria-pressed="false">32/64-Bit</button>
+      <button type="button" data-gen="6th" aria-pressed="false">6th Gen</button>
+      <button type="button" data-gen="7th" aria-pressed="false">7th Gen</button>
+      <button type="button" data-gen="modern" aria-pressed="false">Modern</button>
+      <button type="button" data-gen="handheld" aria-pressed="false">Handhelds</button>
+    </div>
+  </div>
+  <div>
+    <label for="sortConsoles">Sort</label>
+    <select id="sortConsoles">
+      <option value="games">Most Games</option>
+      <option value="tier">Tier</option>
+      <option value="year">Release Year</option>
+      <option value="az">A–Z</option>
+    </select>
+  </div>
+</div>
+<p class="np-countline" id="shownCount">24 consoles</p>
+<div class="np-grid consoles" id="grid"><p class="np-note">Loading <b data-count="games">870</b> games across the consoles I own.</p></div>
+<p class="np-empty" id="empty" hidden>No owned consoles in that generation.</p>
+<p class="np-note">Launch dates are North American where there was one. Photos I haven't taken yet use a stand-in (<a href="credits.html">image credits</a>). Game Boy, PSP, Sega Master System, Intellivision, Game &amp; Watch, and Arcade1Up copies stay on the shelf, but that hardware is not in this owned-console list.</p>
 <footer>
   <div class="elsewhere">
     <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
@@ -159,159 +121,25 @@
     <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Merch</a>
     <a class="applink" data-np-applink hidden href="https://play.google.com/store/apps/details?id=com.thenostalgiapro.shelf" target="_blank" rel="noopener">Get the Android app</a>
     <a class="applink" data-np-applink hidden href="https://apps.apple.com/us/app/nostalgia-pro-retro-arcade/id6842320360" target="_blank" rel="noopener">Get the iOS app</a>
+    <a href="/">The shelf</a>
+    <a href="/reviews.html">Reviews</a>
+    <a href="/consoles.html">Consoles</a>
+    <a href="/stats.html">Stats</a>
+    <a href="/movies.html">Movies</a>
+    <a href="/tv.html">TV</a>
+    <a href="/music.html">Music</a>
     <a href="/news/">News</a>
     <a href="/media.html">Partnerships</a>
   </div>
   <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
 </footer>
-
 </div>
-
+<script src="/js/consoles-museum.js?v=250"></script>
 <script>
-/* Game counts come from data/shelf-games.json, built from the RAW block in
-   index.html. This page does not keep its own copy of the shelf. */
-const FALLBACK_GAMES = 870;
-const COLORS = {
-  "NES":"#d3d0c8","Famicom":"#d1553f","SNES":"#8f6fd6","Nintendo 64":"#3fa65b",
-  "GameCube":"#6f68c9","Game Boy Color":"#3fb8b0","Nintendo DS":"#5aa2e0",
-  "Nintendo 3DS":"#e0466f","Wii":"#7fd4f5","Nintendo Switch":"#f0413f",
-  "Nintendo Switch 2":"#ff3c5f","PlayStation 1":"#a9b0c4","PlayStation 2":"#3b6fd4",
-  "PlayStation 3":"#c9a94a","PlayStation 4":"#2b8ce0","Xbox":"#8ec63f",
-  "Xbox 360":"#5fbf3a","Xbox One":"#3aa832","Xbox Series X/S":"#2ed15a",
-  "Sega Genesis":"#e04a3c","Sega Dreamcast":"#f2793f","Sega Saturn":"#4a63c9",
-  "Atari 7800+":"#e07a35","PC":"#9aa3b5"
-};
-/* Owned hardware only. Game Boy, PSP, Master System, Intellivision,
-   Game & Watch and Arcade1Up stay off this list: those copies are on the
-   shelf, but that hardware is not. Xbox One and Xbox Series X|S each get
-   one card so a library is never counted twice. */
-const OWNED = [
-  {name:"Nintendo Entertainment System", shelf:"NES", photo:"/images/thumbs/nintendo-entertainment-system-console.webp"},
-  {name:"Famicom", shelf:"Famicom", photo:"/images/thumbs/famicom-console.webp"},
-  {name:"Super Nintendo", shelf:"SNES", photo:"/images/thumbs/super-nintendo-console.webp"},
-  {name:"Nintendo 64", shelf:"Nintendo 64", photo:"/images/thumbs/nintendo-64-console.webp"},
-  {name:"Nintendo GameCube", shelf:"GameCube", photo:"/images/thumbs/nintendo-gamecube-console.webp"},
-  {name:"Game Boy Color", shelf:"Game Boy Color", photo:"/images/thumbs/game-boy-color-console.webp"},
-  {name:"Nintendo DS", shelf:"Nintendo DS", photo:"/images/thumbs/nintendo-ds-console.webp"},
-  {name:"Nintendo 3DS", shelf:"Nintendo 3DS", photo:"/images/thumbs/nintendo-3ds-console.webp"},
-  {name:"Nintendo Wii", shelf:"Wii", photo:"/images/thumbs/nintendo-wii-console.webp"},
-  {name:"Nintendo Switch", shelf:"Nintendo Switch", photo:"/images/thumbs/nintendo-switch-console.webp"},
-  {name:"Nintendo Switch 2", shelf:"Nintendo Switch 2"},
-  {name:"Sony PlayStation", shelf:"PlayStation 1", photo:"/images/thumbs/sony-playstation-console.webp"},
-  {name:"PlayStation 2", shelf:"PlayStation 2", photo:"/images/thumbs/playstation-2-console.webp"},
-  {name:"PlayStation 3", shelf:"PlayStation 3", photo:"/images/thumbs/playstation-3-console.webp"},
-  {name:"PlayStation 4", shelf:"PlayStation 4", photo:"/images/thumbs/playstation-4-console.webp"},
-  {name:"Xbox", shelf:"Xbox", photo:"/images/thumbs/xbox-console.webp"},
-  {name:"Xbox 360", shelf:"Xbox 360", photo:"/images/thumbs/xbox-360-console.webp"},
-  {name:"Xbox One", shelf:"Xbox One", photo:"/images/thumbs/xbox-one-x-console.webp", note:"Xbox One X hardware"},
-  {name:"Xbox Series X|S", shelf:"Xbox Series X/S", photo:"/images/thumbs/xbox-series-x-console.webp", note:"Series X and Series S hardware"},
-  {name:"Sega Genesis", shelf:"Sega Genesis", photo:"/images/thumbs/sega-genesis-console.webp"},
-  {name:"Sega Dreamcast", shelf:"Sega Dreamcast", photo:"/images/thumbs/sega-dreamcast-console.webp"},
-  {name:"Sega Saturn", shelf:"Sega Saturn", photo:"/images/thumbs/sega-saturn-console.webp"},
-  {name:"Atari 7800+", shelf:"Atari 7800+", photo:"/images/thumbs/atari-7800-console.webp"},
-  {name:"PC", shelf:"PC"}
-];
-const HW = {
-  "NES":[10,18,1985],"SNES":[8,23,1991],"Nintendo 64":[9,29,1996],"GameCube":[11,18,2001],
-  "Game Boy Color":[11,18,1998],"Nintendo DS":[11,21,2004],"Nintendo 3DS":[3,27,2011],
-  "Wii":[11,19,2006],"Nintendo Switch":[3,3,2017],"Nintendo Switch 2":[6,5,2025],
-  "PlayStation 1":[9,9,1995],"PlayStation 2":[10,26,2000],"PlayStation 3":[11,17,2006],
-  "PlayStation 4":[11,15,2013],"Xbox":[11,15,2001],"Xbox 360":[11,22,2005],
-  "Xbox One":[11,22,2013],"Xbox Series X/S":[11,10,2020],"Sega Genesis":[8,14,1989],
-  "Sega Dreamcast":[9,9,1999],"Sega Saturn":[5,11,1995],"Famicom":[7,15,1983]
-};
-const MONTH=["January","February","March","April","May","June","July",
-  "August","September","October","November","December"];
-const TINT={cib:"#3fbf6a",part:"#c9c34a",loose:"#6b7185"};
-
-function condCls(c){
-  c = String(c||"unknown").toLowerCase();
-  if (c==="cib"||c==="cib+"||c==="sealed") return "cib";
-  if (c.startsWith("missing")||c==="partial"||c==="manual only") return "part";
-  return "loose";
-}
-function sysId(name){
-  return name.toLowerCase().replace(/[^a-z0-9]+/g,"-");
-}
-const now=new Date();
-const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-function ageLine(shelf, note){
-  const bits=[];
-  if (note) bits.push(note);
-  const h=HW[shelf];
-  if(h){
-    const [m,d,y]=h;
-    let when=new Date(today.getFullYear(),m-1,d);
-    if(when<today) when=new Date(today.getFullYear()+1,m-1,d);
-    const age=when.getFullYear()-y;
-    const days=Math.round((when-today)/86400000);
-    const soon = days<=60
-      ? `turns ${age} in ${days} day${days===1?"":"s"}`
-      : `${age-1} years old`;
-    bits.push(`${MONTH[m-1]} ${d}, ${y} &middot; ${soon}`);
-  }
-  return bits.join(" &middot; ");
-}
-
-function render(data){
-  const byShelf = {};
-  data.systems.forEach((s,i) => { byShelf[s.n] = {name:s.n, color:s.c, games:[]}; });
-  data.games.forEach(g => {
-    const sys = data.systems[g.s];
-    if (!sys) return;
-    byShelf[sys.n].games.push({cls: condCls(g.c)});
-  });
-  const cards = OWNED.map(hw => {
-    const s = byShelf[hw.shelf] || {games:[], color: COLORS[hw.shelf] || "#7b8294"};
-    return Object.assign({}, hw, {games:s.games, color:s.color || COLORS[hw.shelf] || "#7b8294",
-      id: sysId(hw.shelf)});
-  }).sort((a,b)=>b.games.length-a.games.length);
-
-  document.getElementById("grid").innerHTML = cards.map(s => {
-    const n=s.games.length;
-    const cib=s.games.filter(g=>g.cls==="cib").length;
-    const href = `/console/${s.id}.html`;
-    const seg=n?["cib","part","loose"].map(k=>{
-      const c=s.games.filter(g=>g.cls===k).length;
-      return c?`<i style="width:${c/n*100}%;background:${TINT[k]}"></i>`:"";
-    }).join(""):"";
-    const line=ageLine(s.shelf, s.note);
-    const moreLabel = ["sega-genesis","snes","nintendo-64"].includes(s.id) ? "The library goes deeper"
-      : (n === 1 ? "The game on the shelf" : "All " + n + " games, A to Z");
-    const more = n >= 1 ? `<a class="more" href="${href}">${moreLabel} &rarr;</a>` : "";
-    const shot = s.photo
-      ? `<div class="shot" style="background-image:url('${s.photo}')" role="img" aria-label="${s.name}"></div>`
-      : `<div class="shot" aria-hidden="true">${s.name}</div>`;
-    return `<div class="card" style="--c:${s.color}"><a class="cardmain" href="${href}">
-      ${shot}
-      <div class="body">
-        <h2>${s.name}</h2>
-        ${line?`<p class="launch">${line}</p>`:""}
-        <div class="bar">${seg}</div>
-        <div class="nums">
-          <div><b>${n}</b><span>games</span></div>
-          <div><b>${cib}</b><span>complete</span></div>
-          <div><b>${n?Math.round(cib/n*100):0}%</b><span>in box</span></div>
-        </div>
-      </div></a>${more}</div>`;
-  }).join("");
-}
-
-fetch("/data/shelf-games.json").then(r => {
-  if (!r.ok) throw new Error("shelf-games.json " + r.status);
-  return r.json();
-}).then(render).catch(() => {
-  document.getElementById("grid").innerHTML =
-    `<p class="note">The console list needs JavaScript and <a href="/data/shelf-games.json">the shelf data</a>. The collection is <b data-count="games">${FALLBACK_GAMES}</b> games.</p>`;
-});
-</script>
-<script>
-/* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)
   addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
 </script>
 <script>
-/* Back to top. Appears once you've scrolled far enough to want it. */
 (function(){
   var b = document.createElement("button");
   b.id = "totop";
@@ -322,7 +150,6 @@ if ("serviceWorker" in navigator)
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
   document.body.appendChild(b);
-
   function check(){ b.classList.toggle("on", window.scrollY > 600); }
   addEventListener("scroll", check, { passive: true });
   check();
