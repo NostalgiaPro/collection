@@ -37,6 +37,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thenostalgiapro.com/games.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thenostalgiapro.com/timeline.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -44,7 +50,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/reviews.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -921,6 +927,14 @@
     <image:image>
       <image:loc>https://thenostalgiapro.com/images/reviews/73-star-fox.webp</image:loc>
       <image:title>Star Fox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-74-retro-fighters-brawler64-pro-controller.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/74-retro-fighters-brawler64-pro-controller.webp</image:loc>
+      <image:title>Retro Fighters Brawler64 Pro Controller</image:title>
     </image:image>
   </url>
   <!-- /review pages -->

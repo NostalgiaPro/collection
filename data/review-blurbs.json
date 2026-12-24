@@ -869,5 +869,19 @@
       "date": "2026-10-26"
     }
   },
-  "count": 71
+  "count": 72,
+  "hardware": {
+    "retro-fighters-brawler64-pro-controller": {
+      "n": 74,
+      "title": "Retro Fighters Brawler64 Pro Controller",
+      "score": 4.5,
+      "kind": "console",
+      "systems": [
+        "Nintendo 64"
+      ],
+      "href": "/reviews/no-74-retro-fighters-brawler64-pro-controller.html",
+      "blurb": "Retro Fighters Brawler64 Pro Controller Retro Fighters sent this 3rd party Nintendo 64 controller over for me to review, and let me start off by saying that this controller is a massive upgrade over the original N64 controller. The original N64 controller is one of the most poorly designed controllers...",
+      "date": "2026-12-24"
+    }
+  }
 }

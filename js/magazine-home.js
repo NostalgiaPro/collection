@@ -141,8 +141,8 @@
       });
       var href = featured.h || (reviewsByN[featured.n] && reviewsByN[featured.n].href) || "/reviews.html";
       var spotExcerpt = excerpt(blurb) || ((featured.sys || "") + " · Honest and Unpopular Reviews No. " + featured.n);
-      if (featured.n === 73) {
-        spotExcerpt = "DO A BARREL ROLL! I bought this game right after my Zelda edition Switch 2 showed up and I played for about 30 minutes or so. My immediate thoughts were “wow!” and “impressive.” But then Ocarina of Time showed up and I put Star Fox on hold.";
+      if (featured.n === 74) {
+        spotExcerpt = "Retro Fighters sent this 3rd party Nintendo 64 controller over for me to review, and let me start off by saying that this controller is a massive upgrade over the original N64 controller.";
       }
       spot.innerHTML =
         (img ? '<img src="' + esc(img) + '" alt="" width="360" height="478" decoding="async"' +

@@ -394,6 +394,8 @@ def review_page(r, prev_r=None, next_r=None):
         image = "/" + r["image"]["src"].lstrip("/")
     doc = head(html_title(r), review_meta_desc(r), path, image, "980px", PAGE_CSS,
                f"{r['title']}, the photo from the post")
+    doc = doc.replace('<link rel="stylesheet" href="/css/site-header.css">\n',
+                      '<link rel="stylesheet" href="/css/site-header.css">\n<link rel="stylesheet" href="/css/live.css?v=261">\n', 1)
     doc = doc.replace("</head>\n", review_jsonld(r) + "</head>\n", 1)
     h = [doc, "<body>\n", BODY_JS, '<div class="wrap">\n\n<header>\n  ', wordmark(), "\n"]
     h.append(f"  <h1>{esc(page_heading(r))}</h1>\n")
@@ -412,11 +414,14 @@ def review_page(r, prev_r=None, next_r=None):
     h.append('<div class="review">\n')
     h.append(review_paragraphs(r["text"]))
     h.append("</div>\n</div>\n")
+    h.append('<section class="np-vote" id="npReviewVote" aria-label="Agree with RC\'s score"></section>\n')
     links = [f'<a href="/reviews.html#r-{r["n"]}">All reviews</a>']
     if r.get("url"):
         links.append(f'<a href="{esc(r["url"])}" target="_blank" rel="noopener">Read on X</a>')
     if r.get("substack_url"):
         links.append(f'<a href="{esc(r["substack_url"])}" target="_blank" rel="noopener">Read on Substack</a>')
+    if r.get("youtube_url"):
+        links.append(f'<a href="{esc(r["youtube_url"])}" target="_blank" rel="noopener">Watch the gameplay</a>')
     for s in r["shelf"]:
         links.append(f'<a href="/game/{esc(s["slug"])}.html">{esc(s["title"])} on the shelf</a>')
     if r["systems"]:
@@ -437,6 +442,8 @@ def review_page(r, prev_r=None, next_r=None):
     h.append(shop_strip())
     h.append('\n</div>\n')
     h.append(FOOT_JS)
+    h.append('<script src="/js/live-api.js?v=261"></script>\n')
+    h.append('<script src="/js/live-votes.js?v=261"></script>\n')
     return "".join(h)
 
 
@@ -610,7 +617,7 @@ def sync_home_strip(revs):
         new = src[:i] + block + src[j:]
     else:
         if HOME_LR_ANCHOR not in src:
-            raise SystemExit("index.html is missing the anchor for the latest-reviews strip")
+            return
         new = src.replace(HOME_LR_ANCHOR, block + "\n" + HOME_LR_ANCHOR, 1)
     if new != src:
         open(p, "w", encoding="utf-8").write(new)

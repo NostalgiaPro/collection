@@ -42,8 +42,9 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
-<link rel="stylesheet" href="/css/site-header.css?v=263">
-<link rel="stylesheet" href="/css/inner-pages.css?v=263">
+<link rel="stylesheet" href="/css/site-header.css?v=264">
+<link rel="stylesheet" href="/css/inner-pages.css?v=264">
+<link rel="stylesheet" href="/css/collection-browser.css?v=264">
 <link rel="stylesheet" href="/css/play.css?v=260">
 <script src="/theme.js"></script>
 <style>
@@ -71,7 +72,7 @@
 </head>
 <body class="np-inner">
 <script src="/eras.js"></script>
-<script src="/js/site-header.js?v=263"></script>
+<script src="/js/site-header.js?v=264"></script>
 <div class="wrap">
 <header>
   <p class="np-kicker">Owned hardware museum</p>
@@ -88,7 +89,11 @@
   <span><i style="background:#c9c34a"></i>Missing a piece</span>
   <span><i style="background:#6b7185"></i>Loose</span>
 </div>
-<div class="np-toolbar">
+<div class="np-browser-tools">
+  <div>
+    <label for="findConsole">Search</label>
+    <input id="findConsole" type="search" placeholder="Search owned consoles" autocomplete="off" spellcheck="false">
+  </div>
   <div>
     <p class="np-barlabel">Generation</p>
     <div class="np-pills" id="genChips">
@@ -105,16 +110,41 @@
   <div>
     <label for="sortConsoles">Sort</label>
     <select id="sortConsoles">
+      <option value="az">Title A-Z</option>
+      <option value="year">Year</option>
+      <option value="system">System</option>
       <option value="games">Most Games</option>
       <option value="tier">Tier</option>
-      <option value="year">Release Year</option>
-      <option value="az">A–Z</option>
     </select>
+  </div>
+  <div>
+    <p class="np-barlabel">View</p>
+    <div class="np-viewtoggle" id="consoleViewToggle" role="group" aria-label="View">
+      <button type="button" data-view="grid" aria-pressed="true">Grid</button>
+      <button type="button" data-view="list" aria-pressed="false">Compact List</button>
+    </div>
   </div>
 </div>
 <p class="np-countline" id="shownCount">24 consoles</p>
 <div class="np-grid consoles" id="grid"><p class="np-note">Loading <b data-count="games">870</b> games across the consoles I own.</p></div>
 <p class="np-empty" id="empty" hidden>No owned consoles in that generation.</p>
+<div class="np-modal" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="np-modal-card">
+    <div class="np-modal-photo">
+      <img id="modalPhoto" alt="">
+    </div>
+    <div class="np-modal-copy">
+      <p class="np-kicker">Owned hardware</p>
+      <h2 id="modalTitle"></h2>
+      <div id="modalMeta"></div>
+      <div class="np-modal-actions" id="modalActions"></div>
+      <div class="np-modal-actions">
+        <button type="button" class="np-copy-link" id="copyLink">Copy Link</button>
+        <button type="button" class="np-modal-close" id="modalClose">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
 <p class="np-note">Launch dates are North American where there was one. Every photo is a real copy from my shelves. Game Boy, PSP, Sega Master System, Intellivision, Game &amp; Watch, and Arcade1Up copies stay on the shelf, but that hardware is not in this owned-console list.</p>
 <footer>
   <div class="elsewhere">
@@ -142,7 +172,7 @@
   <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
 </footer>
 </div>
-<script src="/js/consoles-museum.js?v=260"></script>
+<script src="/js/consoles-museum.js?v=264"></script>
 <script src="/js/my-shelf.js?v=262"></script>
 <script>
 if ("serviceWorker" in navigator)

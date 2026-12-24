@@ -97,6 +97,29 @@ body.np-magazine .shophero .standfirst,
   font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.08em;
   color:var(--np-gold);line-height:1.45;
 }
+body.np-magazine .np-hero-search{
+  width:100%;
+  margin:16px 0 0;
+}
+body.np-magazine .np-hero-search .np-results{
+  position:absolute;
+  left:0;right:0;top:100%;
+  z-index:30;
+  max-height:min(36vh, 280px);
+}
+body.np-magazine .mag-spot-main,
+body.np-magazine .mag-spot-card,
+body.np-magazine .np-card,
+body.np-magazine .np-home-play a{
+  box-shadow:0 10px 28px rgba(0,0,0,.22);
+  transition:transform .16s ease, border-color .16s ease, box-shadow .16s ease;
+}
+body.np-magazine .mag-spot-main:hover,
+body.np-magazine .mag-spot-card:hover,
+body.np-magazine .np-home-play a:hover{
+  transform:translateY(-2px);
+  box-shadow:0 16px 34px rgba(0,0,0,.32);
+}
 @media (max-width:480px){
   .np-hero-stats{letter-spacing:.04em;font-size:11px}
 }
