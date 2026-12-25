@@ -69,21 +69,28 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
+<link rel="stylesheet" href="/css/collector-room.css?v=267">
+<link rel="stylesheet" href="/css/standout.css?v=267">
 </head>
-<body class="np-inner">
+<body class="np-inner np-collector">
 <script src="/eras.js"></script>
 <script src="/js/site-header.js?v=266"></script>
 <div class="wrap">
 <header>
   <p class="np-kicker">Owned hardware museum</p>
   <h1>The consoles</h1>
-  <p class="np-standfirst">The 24 consoles I own, what I have for each one, and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> physical games across 30 systems (<a href="/data/shelf-games.json">shelf list</a>).</p>
+  <p class="np-standfirst">The 24 consoles I own, what I have for each one, and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> physical games across 30 systems (<a href="/data/shelf-games.json">shelf list</a>). Open any console for its System Spotlight.</p>
+  <div class="np-console-views" id="npConsolePageView" role="group" aria-label="Console view">
+    <button type="button" data-pageview="gallery" aria-pressed="true">Gallery</button>
+    <button type="button" data-pageview="tiers" aria-pressed="false">Official Tier List</button>
+  </div>
   <div class="np-play-links">
     <a class="hot" href="/wars.html">Console Wars</a>
     <a href="/compare.html">Game vs. Game</a>
     <a href="/rankings.html#challenge-tiers">Challenge my tiers</a>
   </div>
 </header>
+<div class="np-console-gallery" id="npConsoleGallery">
 <div class="np-legend">
   <span><i style="background:#3fbf6a"></i>Complete in box</span>
   <span><i style="background:#c9c34a"></i>Missing a piece</span>
@@ -128,6 +135,21 @@
 <p class="np-countline" id="shownCount">24 consoles</p>
 <div class="np-grid consoles" id="grid"><p class="np-note">Loading <b data-count="games">870</b> games across the consoles I own.</p></div>
 <p class="np-empty" id="empty" hidden>No owned consoles in that generation.</p>
+</div>
+<div class="np-console-tiers" id="npConsoleTiers" hidden>
+  <section class="np-standout" id="npTiers" aria-labelledby="npTiersH">
+    <p class="np-kicker">Official list · Dec 23, 2026</p>
+    <h2 id="npTiersH">Console Tier List</h2>
+    <p class="np-standout-lead">S through C with real hardware photos. Click any console to open its System Spotlight.</p>
+    <div class="np-tierboard" id="npTierBoard"></div>
+  </section>
+  <section class="np-standout" id="npN64" aria-labelledby="npN64H">
+    <p class="np-kicker">Official list · Dec 22, 2026</p>
+    <h2 id="npN64H">Top 11 N64 Exclusives</h2>
+    <p class="np-standout-lead">Numbered 1 to 11 from the photographed Nintendo 64 shelf. Click a game to open its Collector Dossier.</p>
+    <div class="np-n64rail" id="npN64Rail"></div>
+  </section>
+</div>
 <div class="np-modal" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
   <div class="np-modal-card np-dossier">
     <div class="np-modal-photo">
@@ -137,7 +159,7 @@
       <p class="np-photo-hint">Click the photo to zoom</p>
     </div>
     <div class="np-modal-copy">
-      <p class="np-kicker">Owned hardware dossier</p>
+      <p class="np-kicker">System Spotlight</p>
       <h2 id="modalTitle"></h2>
       <div id="modalMeta"></div>
       <div id="modalRank" class="np-dossier-rank"></div>
@@ -182,7 +204,25 @@
   <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
 </footer>
 </div>
-<script src="/js/consoles-museum.js?v=266"></script>
+<script src="/js/consoles-museum.js?v=267"></script>
+<script src="/js/standout.js?v=267"></script>
+<div class="np-modal" id="npGameModal" role="dialog" aria-modal="true" aria-labelledby="npGameTitle" aria-hidden="true">
+  <div class="np-modal-card">
+    <div class="np-modal-photo">
+      <img id="npGamePhoto" alt="">
+    </div>
+    <div class="np-modal-copy">
+      <p class="np-kicker">Collector Dossier</p>
+      <h2 id="npGameTitle"></h2>
+      <div id="npGameMeta"></div>
+      <div id="npGameReview" hidden></div>
+      <div class="np-modal-bar">
+        <a id="npGamePage" href="/games.html">Open game page</a>
+        <button type="button" id="npGameClose">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
 <script src="/js/my-shelf.js?v=262"></script>
 <script>
 if ("serviceWorker" in navigator)

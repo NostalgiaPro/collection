@@ -371,6 +371,17 @@
       });
     });
     fillSystems(data.systems || []);
+    var wantSys = "";
+    try { wantSys = new URLSearchParams(location.search).get("sys") || ""; } catch (e) { wantSys = ""; }
+    if (wantSys) {
+      sys = wantSys;
+      var sysRoot = document.getElementById("sysChips");
+      if (sysRoot) {
+        sysRoot.querySelectorAll("button").forEach(function (b) {
+          b.setAttribute("aria-pressed", b.getAttribute("data-sys") === sys ? "true" : "false");
+        });
+      }
+    }
     items = (data.games || []).map(function (g) {
       var sysName = (data.systems[g.s] && data.systems[g.s].n) || "";
       var extra = rankBySlug[g.k] || {};
