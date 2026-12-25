@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T21:24:40Z",
+  "generated": "2026-12-25T21:25:37Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -104,12 +104,7 @@
       "also": [],
       "shelf": [],
       "game": "Holiday Edition",
-      "trailer": {
-        "id": "ouaG3VrtpTU",
-        "title": "The Sims™ 2 Holiday Edition Official Trailer",
-        "channel": "Electronic Arts",
-        "url": "https://www.youtube.com/watch?v=ouaG3VrtpTU"
-      }
+      "trailer": null
     },
     {
       "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
@@ -264,10 +259,10 @@
       ],
       "game": "The Simpsons Hit & Run",
       "trailer": {
-        "id": "fQPzGObO_pY",
-        "title": "The Simpsons: Hit & Run - Announce Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=fQPzGObO_pY"
+        "id": "HP-hCIYw_9M",
+        "title": "The Simpsons: Hit & Run – Announce Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=HP-hCIYw_9M"
       }
     },
     {
