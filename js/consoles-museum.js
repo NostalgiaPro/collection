@@ -57,7 +57,7 @@
       "<h2>" + esc(card.name) + "</h2>" +
       (card.note ? "<p>" + esc(card.note) + "</p>" : "") +
       '<div class="pr-bar">' + seg + "</div>" +
-      '<div class="pr-plate-nums"><span>' + n + " games</span><span>" + card.cib + " complete</span><span>" + Math.round(n ? card.cib / n * 100 : 0) + "% CIB</span></div>" +
+      '<div class="pr-plate-nums"><span>' + (n === 1 ? "1 game" : n + " games") + "</span><span>" + card.cib + " complete</span><span>" + Math.round(n ? card.cib / n * 100 : 0) + "% CIB</span></div>" +
       "</div></button>";
   }
 
@@ -71,7 +71,7 @@
           '<img src="' + esc(hw.photo) + '" alt="' + esc(hw.name || name) + '" width="92" height="92" loading="lazy" decoding="async">' +
           "<span>" + esc(name) + "</span></a>";
       }).join("");
-      return '<div class="pr-tier-row"><h3>' + tier + '</h3><div class="pr-tier-photos">' + photos + "</div></div>";
+      return '<div class="pr-tier-row sz-tier-block ' + tier.toLowerCase() + '"><h3>TIER ' + tier + '</h3><div class="pr-tier-photos">' + photos + "</div></div>";
     }).join("");
   }
 

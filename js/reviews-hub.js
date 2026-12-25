@@ -28,7 +28,9 @@
     if (score === "5") return v === 5;
     if (score === "4.5") return v === 4.5;
     if (score === "4") return v === 4;
-    if (score === "low") return v <= 3.5;
+    if (score === "3.5") return v === 3.5;
+    if (score === "3") return v === 3;
+    if (score === "low") return v < 3;
     return true;
   }
 
@@ -76,8 +78,22 @@
     var labels = [["5", "5 / 5"], ["4.5", "4.5"], ["4", "4"], ["3.5", "3.5"], ["3", "3"], ["low", "Under 3"]];
     root.innerHTML = labels.map(function (row) {
       var n = buckets[row[0]];
-      return '<div class="pr-dist-row"><b>' + row[1] + '</b><div class="pr-dist-track"><i style="width:' + (n / max * 100) + '%"></i></div><span>' + n + "</span></div>";
+      return '<button type="button" class="pr-dist-row" data-score="' + row[0] + '"><b>' + row[1] + '</b><div class="pr-dist-track"><i style="width:' + (n / max * 100) + '%"></i></div><span>' + n + "</span></button>";
     }).join("");
+    root.querySelectorAll("button[data-score]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        score = btn.getAttribute("data-score");
+        var chips = document.getElementById("scoreChips");
+        if (chips) {
+          chips.querySelectorAll("button").forEach(function (c) {
+            var val = c.getAttribute("data-score");
+            var on = (score === "low" && val === "low") || val === score;
+            c.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+        }
+        draw();
+      });
+    });
   }
 
   function paintLinks() {
@@ -92,6 +108,12 @@
       if (row.youtube_url) extra += '<a href="' + row.youtube_url + '" target="_blank" rel="noopener">YouTube</a>';
       if (extra && actions.innerHTML.indexOf(">X<") === -1) actions.insertAdjacentHTML("beforeend", extra);
       if (row.kind) card.dataset.kind = row.kind;
+      if (!card.querySelector(".sz-seal")) {
+        var seal = document.createElement("span");
+        seal.className = "sz-seal";
+        seal.innerHTML = card.dataset.v + "<small>/ 5</small>";
+        card.appendChild(seal);
+      }
     });
   }
 
@@ -130,6 +152,13 @@
     });
   }
 
+  cards.forEach(function (card) {
+    if (card.querySelector(".sz-seal")) return;
+    var seal = document.createElement("span");
+    seal.className = "sz-seal";
+    seal.innerHTML = card.dataset.v + "<small>/ 5</small>";
+    card.appendChild(seal);
+  });
   fillSystems();
   paintDist();
   bindPills("sysChips", "data-sys", function (v) { sys = v; });

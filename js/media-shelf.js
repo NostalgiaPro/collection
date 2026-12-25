@@ -95,10 +95,15 @@
       items.filter(function (x) { return x.f === "4K Ultra HD" && x.img && x.img.indexOf("placeholders") === -1; })[0] ||
       items[0];
     if (!pick) return;
-    feature.innerHTML = '<img src="' + esc(pick.img) + '" alt="' + esc(pick.t) + '" width="280" height="420" decoding="async">' +
-      "<div><p class=\"pr-kicker\">Featured from the cinema shelf</p><h2 class=\"pr-display\" style=\"font-size:clamp(2rem,4vw,3.2rem)\">" + esc(pick.t) + "</h2>" +
+    var tally = {};
+    items.forEach(function (x) { tally[x.f] = (tally[x.f] || 0) + 1; });
+    feature.classList.add("sz-film-banner");
+    feature.innerHTML = '<div class="sz-film-blur" style="background-image:url(\'' + esc(pick.img) + '\')"></div>' +
+      '<img src="' + esc(pick.img) + '" alt="' + esc(pick.t) + '" width="180" height="250" decoding="async">' +
+      "<div><p class=\"pr-kicker\">Featured film</p><h2 class=\"pr-display\" style=\"font-size:clamp(1.8rem,3vw,2.8rem)\">" + esc(pick.t) + "</h2>" +
       "<p class=\"pr-lead\">" + esc(pick.f) + (pick.y ? " · " + pick.y : "") + ". Photographed from the physical collection.</p>" +
-      '<p style="margin-top:16px"><button type="button" class="pr-btn" id="filmFeatureOpen">Open dossier</button></p></div>';
+      '<div class="sz-index"><span><b>' + (tally["4K Ultra HD"] || 0) + "</b> 4K</span><span><b>" + (tally["Blu-ray"] || 0) + "</b> Blu-ray</span><span><b>" + (tally.DVD || 0) + "</b> DVD</span><span><b>" + (tally.VHS || 0) + "</b> VHS</span></div>" +
+      '<p style="margin-top:12px"><button type="button" class="pr-btn" id="filmFeatureOpen">Open dossier</button></p></div>';
     var btn = document.getElementById("filmFeatureOpen");
     if (btn) btn.addEventListener("click", function () { openDossier(pick); });
   }
