@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:55:57Z",
+  "generated": "2026-12-25T18:56:58Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -98,7 +98,12 @@
       "also": [],
       "shelf": [],
       "game": "Holiday Edition",
-      "trailer": null
+      "trailer": {
+        "id": "ouaG3VrtpTU",
+        "title": "The Sims™ 2 Holiday Edition Official Trailer",
+        "channel": "Electronic Arts",
+        "url": "https://www.youtube.com/watch?v=ouaG3VrtpTU"
+      }
     },
     {
       "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
