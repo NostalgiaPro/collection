@@ -6,6 +6,7 @@
   "use strict";
 
   var BASE = "https://api.thenostalgiapro.com";
+  var CLIENT_KEY = "np_client_id";
   var TAG_KEY = "npPlayerTag";
   var VOTE_KEY = "npVote.";
   var MYSTERY_KEY = "npMysteryPosted.";
@@ -232,6 +233,59 @@
     if (!total) return 0;
     return Math.round((Number(part) || 0) * 1000 / total) / 10;
   }
+  function makeClientId() {
+    var raw = "";
+    try {
+      if (root.crypto && crypto.randomUUID) raw = crypto.randomUUID();
+    } catch (e) {}
+    if (!raw) {
+      raw = "np" + Date.now().toString(36) + Math.random().toString(36).slice(2, 12);
+    }
+    return String(raw).replace(/[^A-Za-z0-9._:-]/g, "").slice(0, 80);
+  }
+  function getClientId() {
+    var id = "";
+    try { id = String(localStorage.getItem(CLIENT_KEY) || ""); } catch (e) { id = ""; }
+    if (!/^[A-Za-z0-9][A-Za-z0-9._:-]{7,79}$/.test(id)) {
+      id = makeClientId();
+      wr(CLIENT_KEY, id);
+    }
+    try {
+      if (root.NPPassport && NPPassport.rememberClientId) NPPassport.rememberClientId(id);
+    } catch (e) {}
+    return id;
+  }
+  function reviewsRatingsGet() {
+    return request("/api/reviews/ratings");
+  }
+  function reviewsRatingsPost(payload) {
+    payload = payload || {};
+    return request("/api/reviews/ratings", {
+      method: "POST",
+      body: {
+        reviewId: String(payload.reviewId || ""),
+        score: Number(payload.score),
+        clientId: payload.clientId || getClientId()
+      }
+    });
+  }
+  function showdownVotesGet() {
+    return request("/api/showdown/votes");
+  }
+  function showdownVotesPost(payload) {
+    payload = payload || {};
+    return request("/api/showdown/votes", {
+      method: "POST",
+      body: {
+        matchupId: String(payload.matchupId || ""),
+        side: payload.side === "b" ? "b" : "a",
+        clientId: payload.clientId || getClientId()
+      }
+    });
+  }
+  function championshipGet() {
+    return request("/api/arcade/championship");
+  }
 
   root.NPLive = {
     BASE: BASE,
@@ -255,6 +309,12 @@
     sortedPair: sortedPair,
     sortedJoin: sortedJoin,
     pct: pct,
+    getClientId: getClientId,
+    reviewsRatingsGet: reviewsRatingsGet,
+    reviewsRatingsPost: reviewsRatingsPost,
+    showdownVotesGet: showdownVotesGet,
+    showdownVotesPost: showdownVotesPost,
+    championshipGet: championshipGet,
     health: health,
     leaderboard: leaderboard,
     submitScore: submitScore,

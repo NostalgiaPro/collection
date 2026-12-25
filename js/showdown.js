@@ -82,7 +82,10 @@
     at: 0,
     match: FLAGSHIPS[0],
     pick: "",
-    data: load()
+    data: load(),
+    global: {},
+    liveOk: false,
+    posting: false
   };
 
   function load() {
@@ -122,6 +125,41 @@
     var row = state.data.votes[id] || { a: 0, b: 0, pick: "" };
     return row;
   }
+  function globalOf(id) {
+    var row = state.global[id] || { a: 0, b: 0, total: 0 };
+    var a = Number(row.a) || 0;
+    var b = Number(row.b) || 0;
+    var total = Number(row.total);
+    if (!isFinite(total)) total = a + b;
+    return { a: a, b: b, total: total };
+  }
+  function clientId() {
+    if (window.NPLive && NPLive.getClientId) return NPLive.getClientId();
+    try {
+      var id = localStorage.getItem("np_client_id");
+      if (id) return id;
+    } catch (e) {}
+    return "";
+  }
+  function loadGlobal() {
+    var req = window.NPLive && NPLive.showdownVotesGet
+      ? NPLive.showdownVotesGet()
+      : fetch("https://api.thenostalgiapro.com/api/showdown/votes", { cache: "no-store" })
+          .then(function (r) { return r.json(); })
+          .catch(function () { return { ok: false }; });
+    return req.then(function (res) {
+      if (res && res.ok && res.matchups && typeof res.matchups === "object") {
+        state.global = res.matchups;
+        state.liveOk = true;
+      } else {
+        state.liveOk = false;
+      }
+      hosts.forEach(paint);
+    }).catch(function () {
+      state.liveOk = false;
+      hosts.forEach(paint);
+    });
+  }
 
   function endlessMatch(a, b) {
     var winner = "tie";
@@ -155,14 +193,18 @@
   function paint(host) {
     var match = current();
     var row = tally(match.id);
-    var total = (row.a || 0) + (row.b || 0);
-    var aPct = total ? Math.round((row.a * 100) / total) : 50;
-    var bPct = total ? 100 - aPct : 50;
+    var live = globalOf(match.id);
+    var total = live.total;
+    var aPct = total ? Math.round((live.a * 100) / total) : 0;
+    var bPct = total ? 100 - aPct : 0;
     var voted = !!row.pick;
+    var liveLine = state.liveOk
+      ? ("Global votes: <b>" + aPct + "% vs " + bPct + "%</b> · <b>" + total + "</b> total")
+      : "Global votes: live board offline";
     host.innerHTML =
       '<p class="np-kicker">Nostalgia Pro Showdown</p>' +
       "<h2>NOSTALGIA PRO SHOWDOWN</h2>" +
-      '<p class="np-flagship-lead">Head-to-head debates from RC\'s published reviews, Top 11 N64 Exclusives, and Official Console Tier List. Cast a vote, then see RC\'s official verdict.</p>' +
+      '<p class="np-flagship-lead">Head-to-head debates from RC\'s published reviews, Top 11 N64 Exclusives, and Official Console Tier List. Cast a vote, watch the live global bars, then see RC\'s official verdict.</p>' +
       '<div class="np-show-tabs np-pills">' +
         '<button type="button" data-mode="flagship" aria-pressed="' + (state.mode === "flagship") + '">Flagship debates</button>' +
         '<button type="button" data-mode="endless" aria-pressed="' + (state.mode === "endless") + '">Endless Review Showdown</button>' +
@@ -177,9 +219,10 @@
         '<div class="np-show-vs">VS</div>' +
         sideHTML(match.b, "b", voted, row.pick) +
       "</div>" +
-      '<div class="np-show-bar" aria-hidden="true"><i class="a" style="width:' + (voted ? aPct : 0) + '%"></i><i class="b" style="width:' + (voted ? bPct : 0) + '%"></i></div>' +
+      '<div class="np-show-bar" aria-hidden="true"><i class="a" style="width:' + aPct + '%"></i><i class="b" style="width:' + bPct + '%"></i></div>' +
       '<div class="np-show-meta">' +
-        "<span>Votes: <b>" + (row.a || 0) + "</b> to <b>" + (row.b || 0) + "</b></span>" +
+        "<span>" + liveLine + "</span>" +
+        "<span>A <b>" + live.a + "</b> · B <b>" + live.b + "</b></span>" +
         "<span>Session streak: <b>" + (state.data.streak || 0) + "</b></span>" +
         "<span>Agree With RC: <b>" + agreePct() + "%</b></span>" +
       "</div>" +
@@ -238,7 +281,8 @@
   function vote(side) {
     var match = current();
     var row = tally(match.id);
-    if (row.pick) return;
+    if (row.pick || state.posting) return;
+    if (side !== "a" && side !== "b") return;
     row.pick = side;
     row[side] = (row[side] || 0) + 1;
     state.data.votes[match.id] = row;
@@ -257,6 +301,10 @@
       state.data.streak += 1;
     }
     save();
+    var live = globalOf(match.id);
+    live[side] += 1;
+    live.total += 1;
+    state.global[match.id] = live;
     if (window.NPPassport && NPPassport.trackShowdown) {
       NPPassport.trackShowdown({
         agreed: agreed,
@@ -267,6 +315,35 @@
       });
     }
     hosts.forEach(paint);
+    state.posting = true;
+    var payload = { matchupId: match.id, side: side, clientId: clientId() };
+    var req = window.NPLive && NPLive.showdownVotesPost
+      ? NPLive.showdownVotesPost(payload)
+      : fetch("https://api.thenostalgiapro.com/api/showdown/votes", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        }).then(function (r) { return r.json(); }).catch(function () { return { ok: false }; });
+    req.then(function (res) {
+      state.posting = false;
+      if (res && res.ok) {
+        state.liveOk = true;
+        state.global[match.id] = {
+          a: Number(res.a) || 0,
+          b: Number(res.b) || 0,
+          total: Number(res.total) || 0
+        };
+        if (res.userSide === "a" || res.userSide === "b") {
+          row.pick = res.userSide;
+          state.data.votes[match.id] = row;
+          save();
+        }
+      }
+      hosts.forEach(paint);
+    }).catch(function () {
+      state.posting = false;
+      hosts.forEach(paint);
+    });
   }
 
   function loadImage(src) {
@@ -336,10 +413,14 @@
       ctx.fillStyle = "#eceae2";
       ctx.font = "22px Titillium Web, sans-serif";
       var pickName = row.pick === "a" ? match.a.title : row.pick === "b" ? match.b.title : "No pick yet";
+      var live = globalOf(match.id);
+      var aPct = live.total ? Math.round((live.a * 100) / live.total) : 0;
+      var bPct = live.total ? 100 - aPct : 0;
       ctx.fillText("Your pick: " + pickName, 370, 180);
       ctx.fillText("Agree With RC: " + agreePct() + "%", 370, 216);
+      ctx.fillText("Global: " + aPct + "% vs " + bPct + "% · " + live.total + " votes", 370, 248);
       ctx.fillStyle = "#8e93a2";
-      wrapText(ctx, match.verdict, 370, 270, 460, 28);
+      wrapText(ctx, match.verdict, 370, 286, 460, 28);
       ctx.fillStyle = "#eceae2";
       ctx.font = "18px Titillium Web, sans-serif";
       ctx.fillText("Honest and Unpopular Reviews · Free Arcade · thenostalgiapro.com", 40, 650);
@@ -410,8 +491,10 @@
   }).then(function (rows) {
     reviews = (rows || []).filter(function (r) { return r && r.title && r.image && r.href; });
     setMatch(FLAGSHIPS[0]);
+    loadGlobal();
   }).catch(function () {
     reviews = [];
     setMatch(FLAGSHIPS[0]);
+    loadGlobal();
   });
 })();
