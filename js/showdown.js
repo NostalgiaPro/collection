@@ -7,8 +7,8 @@
   var FLAGSHIPS = [
     {
       id: "mgs-oot-1998",
-      a: { title: "Metal Gear Solid", photo: "/images/reviews/29-metal-gear-solid.webp", meta: "Review No. 29 · 5/5 · PlayStation", href: "/reviews/no-29-metal-gear-solid.html" },
-      b: { title: "The Legend of Zelda: Ocarina of Time", photo: "/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp", meta: "Review No. 11 · 4/5 · Nintendo 64", href: "/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html" },
+      a: { title: "Metal Gear Solid", photo: "/images/reviews/29-metal-gear-solid.webp", meta: "Review No. 29 · PlayStation", href: "/reviews/no-29-metal-gear-solid.html" },
+      b: { title: "The Legend of Zelda: Ocarina of Time", photo: "/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp", meta: "Review No. 11 · Nintendo 64", href: "/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html" },
       winner: "a",
       verdict: "Metal Gear Solid beats Ocarina of Time in 1998. RC scored Metal Gear Solid 5/5 and the N64 Ocarina of Time review 4/5.",
       links: [
@@ -18,8 +18,8 @@
     },
     {
       id: "mm-oot-n64",
-      a: { title: "The Legend of Zelda: Majora's Mask", photo: "/images/reviews/39-the-legend-of-zelda-majora-s-mask.webp", meta: "Review No. 39 · 4.5/5 · N64 exclusive #10", href: "/reviews/no-39-the-legend-of-zelda-majora-s-mask.html" },
-      b: { title: "The Legend of Zelda: Ocarina of Time", photo: "/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp", meta: "Review No. 11 · 4/5 · N64 exclusive #11", href: "/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html" },
+      a: { title: "The Legend of Zelda: Majora's Mask", photo: "/images/reviews/39-the-legend-of-zelda-majora-s-mask.webp", meta: "Review No. 39 · N64 exclusive", href: "/reviews/no-39-the-legend-of-zelda-majora-s-mask.html" },
+      b: { title: "The Legend of Zelda: Ocarina of Time", photo: "/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp", meta: "Review No. 11 · N64 exclusive", href: "/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html" },
       winner: "a",
       verdict: "Majora's Mask ranks #10 on RC's Top 11 N64 Exclusives, ahead of Ocarina of Time at #11. Review scores: Majora's Mask 4.5/5, Ocarina of Time 4/5.",
       links: [
@@ -29,8 +29,8 @@
     },
     {
       id: "wr64-sm64",
-      a: { title: "Wave Race 64", photo: "/images/reviews/17-wave-race-64.webp", meta: "Review No. 17 · 5/5 · N64 exclusive #1", href: "/reviews/no-17-wave-race-64.html" },
-      b: { title: "Super Mario 64", photo: "/images/reviews/18-super-mario-64.webp", meta: "Review No. 18 · 4/5 · N64 exclusive #9", href: "/reviews/no-18-super-mario-64.html" },
+      a: { title: "Wave Race 64", photo: "/images/reviews/17-wave-race-64.webp", meta: "Review No. 17 · N64 exclusive", href: "/reviews/no-17-wave-race-64.html" },
+      b: { title: "Super Mario 64", photo: "/images/reviews/18-super-mario-64.webp", meta: "Review No. 18 · N64 exclusive", href: "/reviews/no-18-super-mario-64.html" },
       winner: "a",
       verdict: "Wave Race 64 is RC's #1 N64 exclusive. Super Mario 64 sits at #9. Review scores: Wave Race 64 5/5, Super Mario 64 4/5.",
       links: [
@@ -40,8 +40,8 @@
     },
     {
       id: "pd-ge",
-      a: { title: "Perfect Dark", photo: "/images/reviews/43-perfect-dark.webp", meta: "Review No. 43 · 5/5 · N64 exclusive #2", href: "/reviews/no-43-perfect-dark.html" },
-      b: { title: "GoldenEye 007", photo: "/images/reviews/26-goldeneye-007.webp", meta: "Review No. 26 · 4.5/5 · N64 exclusive #4", href: "/reviews/no-26-goldeneye-007.html" },
+      a: { title: "Perfect Dark", photo: "/images/reviews/43-perfect-dark.webp", meta: "Review No. 43 · N64 exclusive", href: "/reviews/no-43-perfect-dark.html" },
+      b: { title: "GoldenEye 007", photo: "/images/reviews/26-goldeneye-007.webp", meta: "Review No. 26 · N64 exclusive", href: "/reviews/no-26-goldeneye-007.html" },
       winner: "a",
       verdict: "Perfect Dark ranks #2 on RC's Top 11 N64 Exclusives. GoldenEye 007 ranks #4. Review scores: Perfect Dark 5/5, GoldenEye 007 4.5/5.",
       links: [
@@ -51,8 +51,8 @@
     },
     {
       id: "dc-ps2",
-      a: { title: "Sega Dreamcast", photo: "/images/reviews/31-sega-dreamcast.webp", meta: "Review No. 31 · 5/5 · S-Tier", href: "/reviews/no-31-sega-dreamcast.html" },
-      b: { title: "PlayStation 2", photo: "/images/reviews/60-sony-playstation-2.webp", meta: "Review No. 60 · 4.5/5 · S-Tier", href: "/reviews/no-60-sony-playstation-2.html" },
+      a: { title: "Sega Dreamcast", photo: "/images/reviews/31-sega-dreamcast.webp", meta: "Review No. 31", href: "/reviews/no-31-sega-dreamcast.html" },
+      b: { title: "PlayStation 2", photo: "/images/reviews/60-sony-playstation-2.webp", meta: "Review No. 60", href: "/reviews/no-60-sony-playstation-2.html" },
       winner: "tie",
       verdict: "Sega Dreamcast and PlayStation 2 are both S-Tier on RC's Official Console Tier List. Dreamcast review 5/5. PlayStation 2 review 4.5/5.",
       links: [
@@ -62,8 +62,8 @@
     },
     {
       id: "snes-gen",
-      a: { title: "SNES", photo: "/images/super-nintendo-console.webp", meta: "Official Console Tier List · S-Tier", href: "/console/snes.html" },
-      b: { title: "Sega Genesis", photo: "/images/sega-genesis-console.webp", meta: "Official Console Tier List · A-Tier", href: "/console/sega-genesis.html" },
+      a: { title: "SNES", photo: "/images/super-nintendo-console.webp", meta: "Official Console Tier List", href: "/console/snes.html" },
+      b: { title: "Sega Genesis", photo: "/images/sega-genesis-console.webp", meta: "Official Console Tier List", href: "/console/sega-genesis.html" },
       winner: "a",
       verdict: "SNES is S-Tier and Sega Genesis is A-Tier on RC's Official Console Tier List.",
       links: [
@@ -77,6 +77,13 @@
   if (!hosts.length) return;
 
   var reviews = [];
+  var HARDWARE = {
+    "retro fighters brawler64 pro controller": 1,
+    "sony playstation 2": 1,
+    "nintendo 64": 1,
+    "sony playstation": 1,
+    "sega dreamcast": 1
+  };
   var state = {
     mode: "flagship",
     at: 0,
@@ -110,6 +117,16 @@
     return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
     });
+  }
+  function fold(s) {
+    return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  }
+  function isGameReview(r) {
+    if (!r || !r.title || !r.image || !r.href) return false;
+    var key = fold(r.title);
+    if (HARDWARE[key]) return false;
+    if (/\b(controller|accessory|accessories|hardware)\b/.test(key)) return false;
+    return true;
   }
   function scoreLabel(n) {
     if (n == null || n === "") return "";
@@ -175,8 +192,8 @@
     }
     return {
       id: "rev-" + [a.n, b.n].sort(function (x, y) { return x - y; }).join("-"),
-      a: { title: a.title, photo: a.image, meta: "Review No. " + a.n + " · " + scoreLabel(a.score), href: a.href },
-      b: { title: b.title, photo: b.image, meta: "Review No. " + b.n + " · " + scoreLabel(b.score), href: b.href },
+      a: { title: a.title, photo: a.image, meta: "Review No. " + a.n, href: a.href },
+      b: { title: b.title, photo: b.image, meta: "Review No. " + b.n, href: b.href },
       winner: winner,
       verdict: verdict,
       links: [
@@ -256,7 +273,7 @@
     var right = host.querySelector("select[id$='-right']");
     if (!left || !right || !reviews.length) return;
     var opts = reviews.map(function (r) {
-      return '<option value="' + r.n + '">' + esc(r.title) + " · " + esc(scoreLabel(r.score)) + "</option>";
+      return '<option value="' + r.n + '">' + esc(r.title) + " (Review No. " + r.n + ")</option>";
     }).join("");
     left.innerHTML = opts;
     right.innerHTML = opts;
@@ -489,7 +506,7 @@
     if (!r.ok) throw new Error("reviews");
     return r.json();
   }).then(function (rows) {
-    reviews = (rows || []).filter(function (r) { return r && r.title && r.image && r.href; });
+    reviews = (rows || []).filter(isGameReview);
     setMatch(FLAGSHIPS[0]);
     loadGlobal();
   }).catch(function () {
