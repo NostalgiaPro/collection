@@ -51,6 +51,7 @@
   var cards = [];
   var reviews = [];
   var gen = "all";
+  var tier = "all";
   var sort = "az";
   var view = "grid";
   var pageView = "gallery";
@@ -85,6 +86,7 @@
     var q = query.toLowerCase();
     rows.forEach(function (card) {
       var on = gen === "all" || card.gen === gen;
+      if (on && tier !== "all") on = card.tier === tier;
       if (on && q) on = (card.name + " " + card.shelf).toLowerCase().indexOf(q) > -1;
       card.el.hidden = !on;
       if (on) shown++;
@@ -167,6 +169,18 @@
       apply();
     });
   }
+  var tierPills = document.getElementById("tierChips");
+  if (tierPills) {
+    tierPills.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      tier = b.getAttribute("data-tier") || "all";
+      tierPills.querySelectorAll("button").forEach(function (c) {
+        c.setAttribute("aria-pressed", c === b ? "true" : "false");
+      });
+      apply();
+    });
+  }
   var sortEl = document.getElementById("sortConsoles");
   if (sortEl) {
     sort = sortEl.value || "az";
@@ -204,6 +218,7 @@
     document.getElementById("modalTitle").textContent = card.name;
     document.getElementById("modalPhoto").src = card.photo;
     document.getElementById("modalPhoto").alt = card.name;
+    document.getElementById("modalPhoto").hidden = false;
     document.getElementById("modalMeta").innerHTML =
       '<div class="np-meta"><span class="np-plat">' + (GEN_LABEL[card.gen] || card.gen) + "</span>" +
       (card.year ? '<span class="np-badge">' + card.year + "</span>" : "") +
@@ -270,6 +285,7 @@
     if (!lightbox || !photo || !shot) return;
     shot.src = photo.src;
     shot.alt = photo.alt;
+    shot.hidden = false;
     lightbox.hidden = false;
     lightbox.classList.add("on");
   }

@@ -46,6 +46,7 @@
 <link rel="stylesheet" href="/css/inner-pages.css?v=266">
 <link rel="stylesheet" href="/css/collection-browser.css?v=266">
 <link rel="stylesheet" href="/css/play.css?v=260">
+<link rel="stylesheet" href="/css/premier.css?v=273">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -69,26 +70,30 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<link rel="stylesheet" href="/css/standout.css?v=269">
+<link rel="stylesheet" href="/css/standout.css?v=273">
 </head>
-<body class="np-inner">
+<body class="np-inner np-premier">
 <script src="/eras.js"></script>
 <script src="/js/site-header.js?v=266"></script>
 <div class="wrap">
-<header>
-  <p class="np-kicker">Owned hardware museum</p>
-  <h1>The consoles</h1>
-  <p class="np-standfirst">The 24 consoles I own, what I have for each one, and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> physical games across 30 systems (<a href="/data/shelf-games.json">shelf list</a>). Open any console for its System Spotlight.</p>
-  <div class="np-console-views" id="npConsolePageView" role="group" aria-label="Console view">
-    <button type="button" data-pageview="gallery" aria-pressed="true">Gallery</button>
-    <button type="button" data-pageview="tiers" aria-pressed="false">Official Tier List</button>
+<section class="np-museum-hero">
+  <div class="np-museum-inner">
+    <header>
+      <p class="np-kicker">The Hardware · 24-console museum</p>
+      <h1>Owned hardware</h1>
+      <p class="np-standfirst">The 24 consoles I own, photographed from the vault, with the games on the shelf for each one and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> physical games across 30 systems (<a href="/data/shelf-games.json">shelf list</a>). Open any console for its System Spotlight, verdict, and tier rank.</p>
+      <div class="np-console-views" id="npConsolePageView" role="group" aria-label="Console view">
+        <button type="button" data-pageview="gallery" aria-pressed="true">Gallery</button>
+        <button type="button" data-pageview="tiers" aria-pressed="false">Official Tier List</button>
+      </div>
+      <div class="np-play-links">
+        <a class="hot" href="/wars.html">Console Wars</a>
+        <a href="/compare.html">Game vs. Game</a>
+        <a href="/rankings.html#challenge-tiers">Challenge my tiers</a>
+      </div>
+    </header>
   </div>
-  <div class="np-play-links">
-    <a class="hot" href="/wars.html">Console Wars</a>
-    <a href="/compare.html">Game vs. Game</a>
-    <a href="/rankings.html#challenge-tiers">Challenge my tiers</a>
-  </div>
-</header>
+</section>
 <div class="np-console-gallery" id="npConsoleGallery">
 <div class="np-legend">
   <span><i style="background:#3fbf6a"></i>Complete in box</span>
@@ -111,6 +116,16 @@
       <button type="button" data-gen="7th" aria-pressed="false">7th Gen</button>
       <button type="button" data-gen="modern" aria-pressed="false">Modern</button>
       <button type="button" data-gen="handheld" aria-pressed="false">Handhelds</button>
+    </div>
+  </div>
+  <div>
+    <p class="np-barlabel">Official tier</p>
+    <div class="np-pills" id="tierChips">
+      <button type="button" data-tier="all" aria-pressed="true">All tiers</button>
+      <button type="button" data-tier="S" aria-pressed="false">S</button>
+      <button type="button" data-tier="A" aria-pressed="false">A</button>
+      <button type="button" data-tier="B" aria-pressed="false">B</button>
+      <button type="button" data-tier="C" aria-pressed="false">C</button>
     </div>
   </div>
   <div>
@@ -153,7 +168,7 @@
   <div class="np-modal-card np-dossier">
     <div class="np-modal-photo">
       <button type="button" class="np-photo-zoom" id="photoZoom" aria-label="Zoom photo">
-        <img id="modalPhoto" alt="">
+        <img id="modalPhoto" alt="" hidden>
       </button>
       <p class="np-photo-hint">Click the photo to zoom</p>
     </div>
@@ -173,7 +188,7 @@
   </div>
 </div>
 <div class="np-lightbox" id="photoLightbox" hidden>
-  <img id="lightboxPhoto" alt="">
+  <img id="lightboxPhoto" alt="" hidden>
   <p>Click anywhere to close</p>
 </div>
 <p class="np-note">Launch dates are North American where there was one. Every photo is a real copy from my shelves. Game Boy, PSP, Sega Master System, Intellivision, Game &amp; Watch, and Arcade1Up copies stay on the shelf, but that hardware is not in this owned-console list.</p>
@@ -203,12 +218,12 @@
   <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/stats.html">The numbers</a> &middot; <a href="/credits.html">Image credits</a></p>
 </footer>
 </div>
-<script src="/js/consoles-museum.js?v=267"></script>
-<script src="/js/standout.js?v=269"></script>
+<script src="/js/consoles-museum.js?v=273"></script>
+<script src="/js/standout.js?v=273"></script>
 <div class="np-modal" id="npGameModal" role="dialog" aria-modal="true" aria-labelledby="npGameTitle" aria-hidden="true">
   <div class="np-modal-card">
     <div class="np-modal-photo">
-      <img id="npGamePhoto" alt="">
+      <img id="npGamePhoto" alt="" hidden>
     </div>
     <div class="np-modal-copy">
       <p class="np-kicker">Collector Dossier</p>

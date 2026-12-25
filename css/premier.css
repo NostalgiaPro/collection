@@ -1,0 +1,990 @@
+/* Premier editorial layout for the homepage, reviews desk, and hardware museum.
+   Colors stay on main's tokens: --bg #101219, --text #eceae2, --hot #ff4b3e.
+   Drama comes from scale, full-bleed photography, hairlines, and section rhythm. */
+
+body.np-magazine,
+body.np-premier{
+  background:var(--bg, #101219);
+  color:var(--text, #eceae2);
+}
+
+body.np-magazine .wrap,
+body.np-premier .wrap{
+  max-width:1400px;
+  padding-left:28px;
+  padding-right:28px;
+}
+
+.np-bleed{
+  width:100vw;
+  margin-left:calc(50% - 50vw);
+  margin-right:calc(50% - 50vw);
+}
+
+.np-kicker,
+.np-issue,
+.np-mast{
+  font-family:"Righteous",sans-serif;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+}
+
+/* Kill the stacked rounded card look on the three flagship pages. */
+body.np-magazine .np-standout,
+body.np-magazine .np-flagship,
+body.np-magazine .np-latest-desk,
+body.np-magazine .np-console-shelf,
+body.np-magazine .np-arcade-floor,
+body.np-magazine .np-pulse,
+body.np-magazine .hp-memoriam,
+body.np-magazine .mag-rail-wrap,
+body.np-magazine .mag-merch,
+body.np-magazine .mag-shelf,
+body.np-magazine .hp-fullshelf,
+body.np-magazine .lv,
+body.np-premier .np-standout,
+body.np-premier .np-flagship,
+body.np-premier .np-spot,
+body.np-premier .np-toolbar,
+body.np-premier header{
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+
+body.np-magazine .np-standout,
+body.np-magazine .np-flagship,
+body.np-magazine .np-latest-desk,
+body.np-magazine .np-console-shelf,
+body.np-magazine .np-arcade-floor,
+body.np-magazine .np-pulse,
+body.np-magazine .hp-memoriam,
+body.np-magazine .mag-rail-wrap,
+body.np-magazine .np-home-play,
+body.np-premier .np-standout,
+body.np-premier .np-flagship{
+  margin:0;
+  padding:42px 0 18px;
+  border-top:1px solid var(--line, #2c3040);
+}
+
+body.np-magazine .np-standout h2,
+body.np-magazine .np-flagship h2,
+body.np-premier .np-standout h2,
+body.np-premier .np-flagship h2,
+body.np-premier h1{
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  letter-spacing:.01em;
+  line-height:1.05;
+}
+
+body.np-magazine .np-standout h2,
+body.np-magazine .np-flagship h2{
+  font-size:clamp(32px,4.4vw,64px);
+}
+
+/* ---------- Cover hero ---------- */
+.np-cover{
+  position:relative;
+  margin:0 calc(50% - 50vw);
+  padding:12px 28px 0;
+  background:
+    radial-gradient(ellipse at 18% 0%, rgba(255,75,62,.16), transparent 42%),
+    linear-gradient(180deg, #0c0e14 0%, var(--bg, #101219) 100%);
+  border-bottom:1px solid var(--line, #2c3040);
+}
+
+.np-cover-railhead{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:16px;
+  max-width:1400px;
+  margin:0 auto 10px;
+  padding-bottom:8px;
+  border-bottom:1px solid var(--line, #2c3040);
+}
+
+.np-mast{
+  margin:0;
+  font-size:clamp(18px,2vw,28px);
+  color:var(--text, #eceae2);
+}
+
+.np-issue{
+  margin:0;
+  font-size:12px;
+  color:var(--hot, #ff4b3e);
+}
+
+.np-cover-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.55fr) minmax(280px,.7fr);
+  gap:28px;
+  max-width:1400px;
+  margin:0 auto;
+  min-height:0;
+}
+
+.np-cover-story{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(240px,.95fr);
+  gap:22px;
+  min-width:0;
+  align-items:stretch;
+}
+
+.np-cover-photo{
+  position:relative;
+  display:block;
+  min-height:400px;
+  max-height:430px;
+  overflow:hidden;
+  background:#0a0c11;
+  color:inherit;
+  text-decoration:none;
+}
+
+.np-cover-photo img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 28%;
+  filter:saturate(1.04) contrast(1.04);
+}
+
+.np-cover-scrim{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(180deg, rgba(16,18,25,.08) 0%, rgba(16,18,25,.18) 48%, rgba(16,18,25,.78) 100%),
+    linear-gradient(90deg, rgba(16,18,25,.18), transparent 36%);
+}
+
+.np-score-stamp{
+  position:absolute;
+  right:16px;
+  bottom:16px;
+  z-index:2;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  padding:10px 12px 8px;
+  background:var(--hot, #ff4b3e);
+  color:#12070a;
+  font-family:"Righteous",sans-serif;
+  line-height:.9;
+  box-shadow:0 12px 28px rgba(0,0,0,.45);
+}
+
+.np-score-stamp b{
+  font-size:clamp(34px,4vw,56px);
+  font-weight:400;
+}
+
+.np-score-stamp span{
+  margin-top:4px;
+  font-size:12px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+
+.np-cover-copy{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  min-width:0;
+  padding:8px 0 18px;
+}
+
+.np-cover-copy h1{
+  margin:0;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  font-size:clamp(30px,3.6vw,48px);
+  line-height:.96;
+  color:var(--text, #eceae2);
+}
+
+.np-pull{
+  margin:16px 0 0;
+  max-width:34ch;
+  color:var(--text, #eceae2);
+  font-size:clamp(16px,1.4vw,20px);
+  line-height:1.35;
+  border-left:2px solid var(--hot, #ff4b3e);
+  padding-left:14px;
+}
+
+.np-cover-actions,
+.np-cover-nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:18px 0 0;
+}
+
+.np-cover-actions a,
+.np-cover-nav a,
+.np-cta-hot,
+.np-cta-ghost{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  padding:0 16px;
+  text-decoration:none;
+  font-family:"Righteous",sans-serif;
+  font-size:13px;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+}
+
+.np-cta-hot,
+.np-cover-actions .np-cta-hot{
+  background:var(--hot, #ff4b3e);
+  color:#12070a;
+  border:1px solid var(--hot, #ff4b3e);
+}
+
+.np-cta-ghost,
+.np-cover-actions .np-cta-ghost,
+.np-cover-nav a{
+  background:transparent;
+  color:var(--text, #eceae2);
+  border:1px solid var(--line, #2c3040);
+}
+
+.np-cover-nav{
+  max-width:1400px;
+  margin:10px auto 0;
+  padding:8px 0 12px;
+  border-top:1px solid var(--line, #2c3040);
+}
+
+.np-cover-nav a:hover,
+.np-cta-ghost:hover{
+  border-color:var(--hot, #ff4b3e);
+  color:var(--hot, #ff4b3e);
+}
+
+.np-hero-counters{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px 22px;
+  margin:18px 0 0;
+}
+
+.np-hero-counters div{
+  min-width:72px;
+}
+
+.np-hero-counters b{
+  display:block;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  font-size:22px;
+  color:var(--text, #eceae2);
+}
+
+.np-hero-counters span{
+  color:var(--dim, #8e93a2);
+  font-size:12px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.np-dispatches{
+  min-width:0;
+  padding:0 0 12px 22px;
+  border-left:1px solid var(--line, #2c3040);
+}
+
+.np-dispatches h2{
+  margin:0 0 8px;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  font-size:22px;
+}
+
+.np-dispatch{
+  display:grid;
+  grid-template-columns:72px minmax(0,1fr) auto;
+  gap:12px;
+  align-items:center;
+  padding:12px 0;
+  border-top:1px solid var(--line, #2c3040);
+  color:inherit;
+  text-decoration:none;
+}
+
+.np-dispatch:first-of-type{border-top:0}
+
+.np-dispatch img{
+  display:block;
+  width:72px;
+  height:92px;
+  object-fit:cover;
+  background:#0a0c11;
+}
+
+.np-dispatch h3{
+  margin:0;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  font-size:16px;
+  line-height:1.2;
+}
+
+.np-dispatch p{
+  margin:4px 0 0;
+  color:var(--dim, #8e93a2);
+  font-size:13px;
+}
+
+.np-dispatch-score{
+  font-family:"Righteous",sans-serif;
+  color:var(--hot, #ff4b3e);
+  font-size:18px;
+  white-space:nowrap;
+}
+
+/* ---------- Showdown poster ---------- */
+body.np-magazine #npShowdownHome,
+body.np-premier [data-np-showdown]{
+  padding-top:28px;
+}
+
+body.np-magazine #npShowdownHome{
+  margin-left:calc(50% - 50vw);
+  margin-right:calc(50% - 50vw);
+  padding-left:28px;
+  padding-right:28px;
+  background:
+    linear-gradient(180deg, rgba(255,75,62,.08), transparent 28%),
+    var(--bg2, #171a23);
+}
+
+.np-show-poster-kicker{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  align-items:end;
+}
+
+.np-show-arena{
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) !important;
+  gap:18px !important;
+  margin-top:22px !important;
+  align-items:end !important;
+}
+
+.np-show-side{
+  display:grid !important;
+  grid-template-rows:auto auto auto !important;
+  gap:12px !important;
+  padding:0 !important;
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+}
+
+.np-show-side img{
+  width:100% !important;
+  height:min(38vh, 300px) !important;
+  max-height:300px !important;
+  object-fit:contain !important;
+  object-position:center bottom !important;
+  background:transparent !important;
+  border-radius:0 !important;
+  filter:drop-shadow(0 18px 28px rgba(0,0,0,.45));
+}
+
+.np-show-side h3{
+  font-size:clamp(22px,2.6vw,40px) !important;
+  line-height:1.05 !important;
+}
+
+.np-show-vs{
+  align-self:center !important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:84px;
+  height:84px;
+  border:1px solid var(--hot, #ff4b3e);
+  color:var(--hot, #ff4b3e) !important;
+  font-size:28px !important;
+  letter-spacing:.08em;
+}
+
+.np-show-bar{
+  height:14px !important;
+  margin-top:22px !important;
+  border-radius:0 !important;
+  border:0 !important;
+  background:var(--panel, #1d2029) !important;
+}
+
+.np-show-pick{
+  border-radius:0 !important;
+}
+
+/* ---------- Arcade marquee ---------- */
+body.np-magazine #npArcadeStage{
+  margin-left:calc(50% - 50vw);
+  margin-right:calc(50% - 50vw);
+  padding:36px 28px 28px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255,75,62,.18), transparent 46%),
+    #0c0e14;
+  border-top:1px solid var(--hot, #ff4b3e);
+  border-bottom:1px solid var(--line, #2c3040);
+}
+
+.np-marquee-head{
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  align-items:end;
+  max-width:1400px;
+  margin:0 auto 18px;
+}
+
+.np-champ{
+  max-width:1400px;
+  margin:0 auto 22px !important;
+  padding:0 0 22px !important;
+  border-bottom:1px solid var(--line, #2c3040) !important;
+}
+
+.np-champ-spot,
+.np-stage-spot{
+  display:grid !important;
+  grid-template-columns:minmax(180px,280px) minmax(0,1fr) !important;
+  gap:28px !important;
+  align-items:stretch !important;
+}
+
+.np-champ-spot .np-stage-art,
+.np-stage-art{
+  border:0 !important;
+  border-radius:0 !important;
+  background:#090b10 !important;
+  min-height:280px;
+}
+
+.np-champ-spot .np-stage-art img,
+.np-stage-art img{
+  width:100% !important;
+  height:100% !important;
+  max-height:none !important;
+  object-fit:contain !important;
+  aspect-ratio:auto !important;
+}
+
+.np-champ-clock{
+  margin:16px 0 0 !important;
+  padding:0 !important;
+  background:transparent !important;
+  border:0 !important;
+}
+
+.np-champ-clock b{
+  font-size:clamp(28px,3.2vw,48px) !important;
+  letter-spacing:.08em;
+  white-space:nowrap;
+  text-shadow:0 0 18px rgba(255,75,62,.45);
+}
+
+.np-stage-picks{
+  display:grid !important;
+  grid-template-columns:repeat(6,minmax(0,1fr)) !important;
+  gap:10px !important;
+  max-width:1400px;
+  margin:18px auto 0 !important;
+}
+
+.np-stage-picks button{
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  border-top:1px solid var(--line, #2c3040) !important;
+}
+
+.np-stage-picks button[aria-pressed="true"]{
+  border-top-color:var(--hot, #ff4b3e) !important;
+}
+
+.np-stage-picks img{
+  height:168px !important;
+  object-fit:contain !important;
+  background:#090b10;
+}
+
+.np-ticker{
+  max-width:1400px;
+  margin:18px auto 0 !important;
+  border:0 !important;
+  border-top:1px solid var(--line, #2c3040) !important;
+  border-radius:0 !important;
+  background:transparent !important;
+}
+
+.np-challenge-banner{
+  max-width:1400px;
+  margin:0 auto 18px !important;
+  border-radius:0 !important;
+  background:rgba(255,75,62,.08) !important;
+}
+
+.np-champ-table,
+.np-champ-empty,
+.np-stage-score{
+  border-radius:0 !important;
+  background:transparent !important;
+}
+
+/* ---------- Hardware gallery and tiers ---------- */
+.np-hardware-lead{
+  display:grid;
+  grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  gap:24px;
+  align-items:end;
+  margin:0 0 22px;
+}
+
+.np-hardware-photos{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;
+}
+
+.np-hardware-photos a{
+  display:block;
+  color:inherit;
+  text-decoration:none;
+}
+
+.np-hardware-photos img{
+  display:block;
+  width:100%;
+  height:150px;
+  object-fit:contain;
+  background:#0a0c11;
+}
+
+.np-hardware-photos span{
+  display:block;
+  margin-top:6px;
+  font-family:"Righteous",sans-serif;
+  font-size:12px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.np-tierrow{
+  grid-template-columns:96px minmax(0,1fr) !important;
+  gap:16px !important;
+  padding:14px 0;
+  border-top:1px solid var(--line, #2c3040);
+}
+
+.np-tierlabel{
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  font-size:clamp(42px,5vw,72px) !important;
+  justify-content:flex-start !important;
+}
+
+.np-tiercard,
+.np-n64card{
+  width:auto !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+}
+
+.np-tiercard{
+  width:132px !important;
+}
+
+.np-tiercard img{
+  height:96px !important;
+  object-fit:contain !important;
+  background:transparent !important;
+}
+
+.np-n64rail{
+  display:grid !important;
+  grid-template-columns:repeat(11,minmax(0,1fr)) !important;
+  gap:8px !important;
+}
+
+.np-n64card{
+  position:relative;
+  min-width:0;
+}
+
+.np-n64card b{
+  display:block;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  font-size:clamp(28px,3vw,48px);
+  line-height:.9;
+  color:var(--hot, #ff4b3e);
+}
+
+.np-n64card img{
+  height:168px !important;
+  object-fit:contain !important;
+  background:transparent !important;
+}
+
+.np-theater{
+  display:grid;
+  grid-template-columns:minmax(0,1.6fr) minmax(240px,.7fr);
+  gap:18px;
+}
+
+.np-theater-screen{
+  min-height:320px;
+  background:#090b10;
+}
+
+.np-theater-screen img,
+.np-theater-screen iframe{
+  width:100%;
+  height:100%;
+  min-height:320px;
+  object-fit:cover;
+  border:0;
+}
+
+.np-theater-list button{
+  border-radius:0 !important;
+  border:0 !important;
+  border-bottom:1px solid var(--line, #2c3040) !important;
+  background:transparent !important;
+}
+
+/* ---------- Reviews desk ---------- */
+body.np-premier .np-review-desk{
+  margin:0 calc(50% - 50vw) 0;
+  padding:22px 28px 28px;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(255,75,62,.14), transparent 40%),
+    #0c0e14;
+  border-bottom:1px solid var(--line, #2c3040);
+}
+
+.np-review-desk-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(280px,.75fr);
+  gap:28px;
+  max-width:1400px;
+  margin:0 auto;
+}
+
+body.np-premier .np-spot-flagship{
+  display:grid !important;
+  grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr) !important;
+  gap:22px;
+  margin:0 !important;
+  overflow:visible !important;
+}
+
+body.np-premier .np-spot-flagship .np-spot-frame{
+  position:relative;
+  min-height:280px;
+  max-height:360px;
+  background:#090b10;
+  overflow:hidden;
+}
+
+body.np-premier .np-spot-flagship .np-spot-photo{
+  width:100%;
+  height:100%;
+  max-height:360px !important;
+  object-fit:cover !important;
+  object-position:center 24%;
+}
+
+body.np-premier .np-review-desk .np-kpis{
+  margin-bottom:18px;
+}
+
+body.np-premier .np-spot-flagship h2{
+  margin:8px 0 0;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  font-size:clamp(28px,3.4vw,48px);
+  line-height:1.02;
+}
+
+body.np-premier .np-score-hero{
+  display:inline-block;
+  padding:6px 10px;
+  background:var(--hot, #ff4b3e);
+  color:#12070a !important;
+  font-size:22px;
+}
+
+body.np-premier #npRcWorldBoard{
+  padding-top:8px !important;
+  border-top:0 !important;
+}
+
+body.np-premier .np-gap-list{
+  display:flex !important;
+  gap:0 !important;
+  overflow-x:auto;
+  padding-bottom:8px;
+}
+
+body.np-premier .np-gap-list li{
+  flex:0 0 260px;
+  display:grid !important;
+  grid-template-columns:auto minmax(0,1fr) !important;
+  gap:10px;
+  padding:12px 16px 12px 0 !important;
+  margin-right:16px;
+  background:transparent !important;
+  border:0 !important;
+  border-right:1px solid var(--line, #2c3040) !important;
+  border-radius:0 !important;
+}
+
+body.np-premier .np-gap-list .np-rate-jump{
+  grid-column:1 / -1;
+}
+
+body.np-premier .np-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:28px 22px;
+}
+
+body.np-premier .np-card{
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  overflow:visible !important;
+}
+
+body.np-premier .np-card img{
+  width:100%;
+  height:280px;
+  object-fit:contain;
+  background:#0a0c11;
+}
+
+body.np-premier .np-card-body{
+  padding:12px 0 0 !important;
+}
+
+body.np-premier .np-rc-world{
+  margin-top:12px !important;
+  padding:10px 0 0 !important;
+  background:transparent !important;
+  border:0 !important;
+  border-top:1px solid var(--line, #2c3040) !important;
+  border-radius:0 !important;
+}
+
+body.np-premier .np-rate-pills button{
+  border-radius:0 !important;
+  min-width:36px;
+}
+
+body.np-premier .np-toolbar,
+body.np-premier .np-browser-tools,
+body.np-premier .np-kpis,
+body.np-premier .np-kpi{
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+  padding-left:0 !important;
+  padding-right:0 !important;
+}
+
+body.np-premier .np-kpis{
+  border-top:1px solid var(--line, #2c3040) !important;
+  border-bottom:1px solid var(--line, #2c3040) !important;
+  padding:14px 0 !important;
+}
+
+/* ---------- Hardware museum ---------- */
+body.np-premier .np-museum-hero{
+  margin:0 calc(50% - 50vw);
+  padding:28px 28px 22px;
+  background:
+    linear-gradient(180deg, #0c0e14, var(--bg, #101219));
+  border-bottom:1px solid var(--line, #2c3040);
+}
+
+body.np-premier .np-museum-hero .np-museum-inner{
+  max-width:1400px;
+  margin:0 auto;
+}
+
+body.np-premier .np-museum-hero h1{
+  font-size:clamp(40px,6vw,84px);
+}
+
+body.np-premier .np-grid.consoles{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:32px 22px;
+}
+
+body.np-premier .np-card.console{
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+}
+
+body.np-premier .np-card.console .np-inspect img,
+body.np-premier .np-card.console img{
+  width:100%;
+  height:240px;
+  object-fit:contain;
+  background:#0a0c11;
+}
+
+body.np-premier .np-tier{
+  font-family:"Righteous",sans-serif;
+  color:var(--hot, #ff4b3e);
+  letter-spacing:.08em;
+}
+
+body.np-premier .np-console-views button,
+body.np-premier .np-pills button,
+body.np-magazine .np-show-tabs button{
+  border-radius:0 !important;
+}
+
+body.np-premier .np-modal-card,
+body.np-magazine .np-modal-card{
+  border-radius:0;
+}
+
+/* Remaining homepage bands keep a quieter magazine rhythm. */
+body.np-magazine .np-latest-grid,
+body.np-magazine .np-home-play{
+  display:grid;
+  gap:18px;
+}
+
+body.np-magazine .np-latest-card,
+body.np-magazine .np-home-play a,
+body.np-magazine .mag-merch-rail a{
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}
+
+body.np-magazine .hp-news-item{
+  background:transparent !important;
+  border:0 !important;
+  border-top:1px solid var(--line, #2c3040) !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}
+
+@media (max-width:1100px){
+  .np-cover-grid,
+  .np-cover-story,
+  .np-review-desk-grid,
+  .np-hardware-lead,
+  .np-theater,
+  body.np-premier .np-spot-flagship{
+    grid-template-columns:minmax(0,1fr) !important;
+  }
+  .np-dispatches{
+    padding:18px 0 0;
+    border-left:0;
+    border-top:1px solid var(--line, #2c3040);
+  }
+  .np-n64rail{
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+  }
+  body.np-premier .np-grid,
+  body.np-premier .np-grid.consoles{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media (max-width:899px){
+  body.np-magazine .wrap,
+  body.np-premier .wrap{
+    padding-left:16px;
+    padding-right:16px;
+  }
+  .np-cover,
+  body.np-magazine #npShowdownHome,
+  body.np-magazine #npArcadeStage,
+  body.np-premier .np-review-desk,
+  body.np-premier .np-museum-hero{
+    padding-left:16px;
+    padding-right:16px;
+  }
+  .np-cover-photo{
+    min-height:280px;
+    max-height:360px;
+  }
+  .np-champ-clock b{
+    white-space:normal;
+  }
+  .np-show-arena,
+  .np-champ-spot,
+  .np-stage-spot{
+    grid-template-columns:minmax(0,1fr) !important;
+  }
+  .np-show-vs{
+    width:64px;
+    height:64px;
+    margin:0 auto;
+  }
+  .np-show-side img{
+    height:280px !important;
+  }
+  .np-stage-picks{
+    grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+  }
+  .np-hardware-photos{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .np-n64rail{
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  }
+  body.np-premier .np-grid,
+  body.np-premier .np-grid.consoles{
+    grid-template-columns:minmax(0,1fr);
+  }
+  .np-cover-railhead,
+  .np-marquee-head{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+
+@media (max-width:560px){
+  .np-dispatch{
+    grid-template-columns:64px minmax(0,1fr);
+  }
+  .np-dispatch-score{
+    grid-column:2;
+  }
+  .np-stage-picks img{
+    height:120px !important;
+  }
+}

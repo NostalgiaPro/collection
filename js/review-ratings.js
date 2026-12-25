@@ -132,8 +132,8 @@
       var html = blockHTML(id, rcScoreOf(spot) || 4.5);
       if (old) old.outerHTML = html;
       else {
-        var meta = copy.querySelector(".np-meta");
-        if (meta) meta.insertAdjacentHTML("afterend", html);
+        var heading = copy.querySelector("h2");
+        if (heading) heading.insertAdjacentHTML("afterend", html);
         else copy.insertAdjacentHTML("beforeend", html);
       }
     }
@@ -172,8 +172,8 @@
     var rows = ratedRows();
     var few = rows.length < 3;
     var html =
-      '<p class="np-kicker">Live community scoreboard</p>' +
-      '<h2 id="npRcWorldH">RC VS. THE WORLD: BIGGEST DISAGREEMENTS</h2>' +
+      '<p class="np-kicker">RC vs. The World</p>' +
+      '<h2 id="npRcWorldH">Biggest Disagreements</h2>' +
       '<p class="np-flagship-lead">Every Honest and Unpopular Review now shows RC\'s score next to The World\'s live average. This board ranks the widest gaps in real time.</p>';
     if (liveOk === null) {
       html += '<p class="np-rate-empty">Loading live community ratings.</p>';

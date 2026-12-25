@@ -202,7 +202,7 @@
       ? ("Global votes: <b>" + aPct + "% vs " + bPct + "%</b> · <b>" + total + "</b> total")
       : "Global votes: live board offline";
     host.innerHTML =
-      '<p class="np-kicker">Nostalgia Pro Showdown</p>' +
+      '<div class="np-show-poster-kicker"><p class="np-kicker">The Showdown · Fight Night</p><p class="np-kicker">Live global votes</p></div>' +
       "<h2>NOSTALGIA PRO SHOWDOWN</h2>" +
       '<p class="np-flagship-lead">Head-to-head debates from RC\'s published reviews, Top 11 N64 Exclusives, and Official Console Tier List. Cast a vote, watch the live global bars, then see RC\'s official verdict.</p>' +
       '<div class="np-show-tabs np-pills">' +
