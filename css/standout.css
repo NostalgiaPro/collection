@@ -3,10 +3,10 @@
 .np-standout{
   margin:28px 0 0;
   padding:18px;
-  background:linear-gradient(180deg, rgba(48,40,104,.88), rgba(24,20,58,.94));
-  border:1px solid #5a4ea0;
+  background:#181a20;
+  border:1px solid #2c313c;
   border-radius:16px;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 14px 30px rgba(8,6,24,.32);
+  box-shadow:0 14px 30px rgba(0,0,0,.28);
 }
 
 .np-standout h2{
@@ -14,12 +14,12 @@
   font-family:"Righteous",sans-serif;
   font-weight:400;
   font-size:clamp(22px,2.6vw,32px);
-  color:#fff6d8;
+  color:#f5f2eb;
 }
 
 .np-standout-lead{
   margin:8px 0 0;
-  color:#d9d3ee;
+  color:#9ca3af;
   max-width:68ch;
 }
 
@@ -39,7 +39,7 @@
   font-size:11px;
   letter-spacing:.1em;
   text-transform:uppercase;
-  color:#f4c430;
+  color:#9ca3af;
 }
 
 .np-standout-tools select,
@@ -53,9 +53,9 @@
   min-height:44px;
   padding:0 14px;
   border-radius:10px;
-  border:1px solid #5a4ea0;
-  background:#1c1848;
-  color:#f4efe4;
+  border:1px solid #2c313c;
+  background:#111216;
+  color:#f5f2eb;
   cursor:pointer;
   font-family:"Righteous",sans-serif;
   font-size:13px;
@@ -68,9 +68,9 @@
 .np-review-tabs button[aria-pressed="true"],
 .np-console-views button[aria-pressed="true"],
 .np-scoreboard button[aria-pressed="true"]{
-  background:linear-gradient(180deg, #ffe27a, #f4c430);
-  border-color:#fff1b0;
-  color:#1a1020;
+  background:#c82832;
+  border-color:#c82832;
+  color:#f5f2eb;
 }
 
 .np-pull-stage{
@@ -93,10 +93,10 @@
   transform-style:preserve-3d;
   transition:transform .12s ease;
   border-radius:14px;
-  background:#120f2e;
-  border:1px solid #6a5cb8;
+  background:#111216;
+  border:1px solid #2c313c;
   overflow:hidden;
-  box-shadow:0 18px 34px rgba(8,6,24,.4);
+  box-shadow:0 18px 34px rgba(0,0,0,.34);
 }
 
 .np-tilt-card img{
@@ -104,7 +104,7 @@
   width:100%;
   height:100%;
   object-fit:contain;
-  background:#120f2e;
+  background:#111216;
 }
 
 .np-tilt-empty{
@@ -112,7 +112,7 @@
   align-items:center;
   justify-content:center;
   min-height:320px;
-  color:#c3bdd8;
+  color:#9ca3af;
   text-align:center;
   padding:20px;
 }
@@ -129,7 +129,7 @@
   font-family:"Righteous",sans-serif;
   font-weight:400;
   font-size:clamp(22px,2.4vw,30px);
-  color:#fff;
+  color:#f5f2eb;
 }
 
 .np-pull-meta{
@@ -144,16 +144,17 @@
   min-height:28px;
   padding:0 10px;
   border-radius:999px;
-  border:1px solid #5a4ea0;
-  background:#1c1848;
+  border:1px solid #2c313c;
+  background:#111216;
+  color:#f5f2eb;
   font-family:"Righteous",sans-serif;
   font-size:12px;
 }
 
-.np-chip.cib{color:#7dff8a;border-color:#2f8a4a}
-.np-chip.part{color:#f4c430;border-color:#8a7420}
-.np-chip.loose{color:#c3bdd8}
-.np-chip.score{color:#1a1020;background:#f4c430;border-color:#f4c430}
+.np-chip.cib{color:#f5f2eb;border-color:#3fbf6a}
+.np-chip.part{color:#e5b84b;border-color:#8a7420}
+.np-chip.loose{color:#9ca3af}
+.np-chip.score{color:#111216;background:#e5b84b;border-color:#e5b84b}
 
 .np-pull-actions{
   display:flex;
@@ -182,13 +183,13 @@
   border-radius:12px;
   font-family:"Righteous",sans-serif;
   font-size:28px;
-  color:#1a1020;
+  color:#111216;
 }
 
-.np-tierrow.s .np-tierlabel{background:linear-gradient(180deg,#ffe27a,#f4c430)}
-.np-tierrow.a .np-tierlabel{background:linear-gradient(180deg,#9dffb0,#3fbf6a);color:#102016}
-.np-tierrow.b .np-tierlabel{background:linear-gradient(180deg,#8aeeff,#3ec6e0);color:#082028}
-.np-tierrow.c .np-tierlabel{background:linear-gradient(180deg,#ffc48a,#e0913a);color:#241408}
+.np-tierrow.s .np-tierlabel{background:#e5b84b;color:#111216}
+.np-tierrow.a .np-tierlabel{background:#c82832;color:#f5f2eb}
+.np-tierrow.b .np-tierlabel{background:#5b7c99;color:#f5f2eb}
+.np-tierrow.c .np-tierlabel{background:#8d7a62;color:#f5f2eb}
 
 .np-tiercards{
   display:flex;
@@ -201,10 +202,10 @@
   appearance:none;
   width:108px;
   padding:0;
-  border:1px solid #5a4ea0;
+  border:1px solid #2c313c;
   border-radius:12px;
-  background:#1c1848;
-  color:#f4efe4;
+  background:#111216;
+  color:#f5f2eb;
   cursor:pointer;
   overflow:hidden;
   text-align:left;
@@ -216,7 +217,7 @@
   width:100%;
   height:78px;
   object-fit:cover;
-  background:#120f2e;
+  background:#111216;
 }
 
 .np-n64card img{height:132px;object-fit:contain}
@@ -241,7 +242,7 @@
 .np-n64card b{
   display:block;
   padding:6px 8px 0;
-  color:#f4c430;
+  color:#e5b84b;
   font-family:"Righteous",sans-serif;
   font-size:12px;
 }
@@ -258,8 +259,8 @@
   min-height:280px;
   border-radius:14px;
   overflow:hidden;
-  background:#120f2e;
-  border:1px solid #5a4ea0;
+  background:#111216;
+  border:1px solid #2c313c;
 }
 
 .np-theater-screen iframe,
@@ -301,8 +302,8 @@
 }
 
 .np-theater-list button[aria-pressed="true"]{
-  border-color:#f4c430;
-  box-shadow:0 0 0 1px #f4c430;
+  border-color:#c82832;
+  box-shadow:0 0 0 1px #c82832;
 }
 
 .np-scoreboard{
@@ -324,14 +325,14 @@
   display:block;
   height:12px;
   border-radius:999px;
-  background:#120f2e;
+  background:#111216;
   overflow:hidden;
 }
 
 .np-scorebar i{
   display:block;
   height:100%;
-  background:linear-gradient(90deg,#3ee0d0,#f4c430,#ff4d6d);
+  background:linear-gradient(90deg,#c82832,#e5b84b);
 }
 
 .np-review-tabs,
@@ -366,7 +367,7 @@
   height:112px;
   object-fit:cover;
   border-radius:8px;
-  background:#120f2e;
+  background:#111216;
 }
 
 .np-spot-strip span{
@@ -390,7 +391,7 @@
   align-items:center;
   justify-content:center;
   padding:16px;
-  background:rgba(12,10,32,.88);
+  background:rgba(8,9,12,.88);
 }
 #npGameModal.on{display:flex}
 #npGameModal .np-modal-card{
@@ -399,8 +400,8 @@
   overflow:auto;
   display:grid;
   grid-template-columns:minmax(0,1fr);
-  background:linear-gradient(180deg,#2a2460,#1c1848);
-  border:1px solid #5a4ea0;
+  background:#181a20;
+  border:1px solid #2c313c;
   border-radius:14px;
 }
 #npGameModal .np-modal-photo img{
@@ -408,7 +409,7 @@
   width:100%;
   max-height:52vh;
   object-fit:contain;
-  background:#120f2e;
+  background:#111216;
 }
 #npGameModal .np-modal-copy{padding:18px}
 #npGameModal .np-modal-bar{
@@ -423,9 +424,9 @@
   min-height:40px;
   padding:0 12px;
   border-radius:999px;
-  border:1px solid #5a4ea0;
-  background:#1c1848;
-  color:#f4efe4;
+  border:1px solid #2c313c;
+  background:#111216;
+  color:#f5f2eb;
   text-decoration:none;
   cursor:pointer;
   font-family:"Righteous",sans-serif;

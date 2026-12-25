@@ -1,27 +1,27 @@
-/* Collector game-room look for the photographed vault pages.
+/* Collector vault look for photographed pages.
+   Uses the Nostalgia Pro charcoal, crimson, cream, and gold palette.
    Arcade stays on its own Candystand theme and does not load this file. */
 
-body.np-collector{
-  --bg:#16133a;
-  --bg2:#221c52;
-  --panel:#2a2460;
-  --text:#f4efe4;
-  --dim:#c3bdd8;
-  --line:#4a4180;
-  --hot:#ff4d6d;
-  --gold:#f4c430;
-  --cyan:#3ee0d0;
-  --lime:#7dff8a;
-  --np-head-bg:#120f2e;
-  --np-head-line:#4a4180;
-  --np-head-hot:#ff4d6d;
-  --np-head-panel:#1c1844;
-  background:
-    radial-gradient(ellipse at 12% -8%, rgba(255,77,109,.28), transparent 42%),
-    radial-gradient(ellipse at 88% 4%, rgba(62,224,208,.22), transparent 38%),
-    radial-gradient(ellipse at 50% 110%, rgba(244,196,48,.16), transparent 46%),
-    linear-gradient(180deg, #1b1748 0%, #14112f 48%, #1a1540 100%);
-  color:var(--text);
+body.np-collector,
+body.np-collector.np-has-head,
+body.np-collector.np-magazine{
+  --bg:#111216;
+  --bg2:#181a20;
+  --panel:#1d2028;
+  --text:#f5f2eb;
+  --dim:#9ca3af;
+  --line:#2c313c;
+  --hot:#c82832;
+  --hot2:#e03131;
+  --gold:#e5b84b;
+  --np-head-bg:#111216;
+  --np-head-line:#2c313c;
+  --np-head-hot:#c82832;
+  --np-head-panel:#181a20;
+  --np-head-text:#f5f2eb;
+  --np-head-dim:#9ca3af;
+  background:#111216 !important;
+  color:#f5f2eb !important;
 }
 
 body.np-collector::before{
@@ -31,9 +31,8 @@ body.np-collector::before{
   pointer-events:none;
   z-index:0;
   background:
-    repeating-linear-gradient(to bottom, rgba(255,255,255,.035) 0 1px, transparent 1px 4px),
-    repeating-linear-gradient(90deg, rgba(62,224,208,.04) 0 1px, transparent 1px 28px),
-    radial-gradient(circle at 50% 0%, rgba(244,196,48,.12), transparent 55%);
+    radial-gradient(circle at 50% 0%, rgba(200,40,50,.10), transparent 58%),
+    repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
 }
 
 body.np-collector .wrap,
@@ -43,26 +42,26 @@ body.np-collector .np-sitehead{
 }
 
 body.np-collector .np-sitehead{
-  background:linear-gradient(180deg, #1a1644, #120f2e);
-  border-bottom:2px solid #f4c430;
-  box-shadow:0 8px 24px rgba(18,12,40,.45), 0 0 18px rgba(62,224,208,.18);
+  background:#111216;
+  border-bottom:1px solid #2c313c;
+  box-shadow:0 1px 0 rgba(200,40,50,.35);
 }
 
 body.np-collector h1,
 body.np-collector .mag-head h2,
-body.np-collector .np-standfirst,
 body.np-collector header h1{
-  text-shadow:0 2px 0 rgba(10,8,28,.55);
+  color:#f5f2eb;
 }
 
-body.np-collector h1{
-  color:#fff6d8;
+body.np-collector .np-standfirst,
+body.np-collector .standfirst{
+  color:#9ca3af;
 }
 
 body.np-collector .np-kicker,
 body.np-collector .mag-kicker,
 body.np-collector .np-hero-kicker{
-  color:var(--gold);
+  color:#e5b84b;
 }
 
 body.np-collector .np-kpi,
@@ -76,21 +75,16 @@ body.np-collector .np-home-play a,
 body.np-collector .np-latest-card,
 body.np-collector .np-hero-review,
 body.np-collector .np-pulse a{
-  background:linear-gradient(180deg, rgba(48,40,104,.92), rgba(28,24,68,.94));
-  border-color:#5a4ea0;
-  box-shadow:
-    inset 0 1px 0 rgba(255,255,255,.12),
-    0 10px 24px rgba(8,6,24,.35);
+  background:#181a20;
+  border-color:#2c313c;
+  box-shadow:0 10px 24px rgba(0,0,0,.28);
 }
 
 body.np-collector .np-card:hover,
 body.np-collector .np-home-play a:hover,
 body.np-collector .np-latest-card:hover{
-  border-color:var(--cyan);
-  box-shadow:
-    inset 0 1px 0 rgba(255,255,255,.16),
-    0 16px 30px rgba(8,6,24,.42),
-    0 0 18px rgba(62,224,208,.18);
+  border-color:#c82832;
+  box-shadow:0 14px 28px rgba(0,0,0,.34);
 }
 
 body.np-collector .np-toolbar-compact .np-pills{
@@ -103,65 +97,66 @@ body.np-collector .np-pills button,
 body.np-collector .np-viewtoggle button,
 body.np-collector .np-play-links a,
 body.np-collector .np-cta-ghost{
-  background:#1c1848;
-  border-color:#5a4ea0;
-  color:#f4efe4;
+  background:#181a20;
+  border-color:#2c313c;
+  color:#f5f2eb;
 }
 
 body.np-collector .np-pills button[aria-pressed="true"],
 body.np-collector .np-viewtoggle button[aria-pressed="true"],
 body.np-collector .np-cta-hot,
 body.np-collector .np-play-links a.hot{
-  background:linear-gradient(180deg, #ff6b81, #ff4d6d);
-  border-color:#ffd36a;
-  color:#1a1020;
-  box-shadow:0 0 16px rgba(255,77,109,.4);
+  background:#c82832;
+  border-color:#c82832;
+  color:#f5f2eb;
+  box-shadow:none;
+}
+
+body.np-collector .np-cta-hot:hover,
+body.np-collector .np-pills button[aria-pressed="true"]:hover{
+  background:#e03131;
+  border-color:#e03131;
 }
 
 body.np-collector input[type="search"],
 body.np-collector select{
-  background:#120f2e;
-  border-color:#5a4ea0;
-  color:#f4efe4;
+  background:#111216;
+  border-color:#2c313c;
+  color:#f5f2eb;
 }
 
 body.np-collector.np-magazine{
-  background:
-    radial-gradient(ellipse at 12% -8%, rgba(255,77,109,.28), transparent 42%),
-    radial-gradient(ellipse at 88% 4%, rgba(62,224,208,.22), transparent 38%),
-    radial-gradient(ellipse at 50% 110%, rgba(244,196,48,.16), transparent 46%),
-    linear-gradient(180deg, #1b1748 0%, #14112f 48%, #1a1540 100%);
+  background:#111216 !important;
 }
 
 body.np-collector.np-magazine::before{
   background:
-    repeating-linear-gradient(to bottom, rgba(255,255,255,.035) 0 1px, transparent 1px 4px),
-    repeating-linear-gradient(90deg, rgba(62,224,208,.04) 0 1px, transparent 1px 28px),
-    radial-gradient(circle at 50% 0%, rgba(244,196,48,.12), transparent 55%);
+    radial-gradient(circle at 50% 0%, rgba(200,40,50,.10), transparent 58%),
+    repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
 }
 
 body.np-collector.np-magazine .shophero{
-  background:
-    radial-gradient(ellipse at 20% 20%, rgba(255,77,109,.28), transparent 42%),
-    radial-gradient(ellipse at 80% 10%, rgba(62,224,208,.2), transparent 40%),
-    #16133a;
-  border-bottom:3px solid #f4c430;
+  background:#111216;
+  border-bottom:3px solid #c82832;
 }
 
 body.np-collector.np-magazine .shophero-shade{
   background:
-    radial-gradient(ellipse at 28% 40%, rgba(255,77,109,.2), transparent 46%),
-    radial-gradient(ellipse at 78% 30%, rgba(62,224,208,.14), transparent 40%),
-    linear-gradient(180deg, rgba(22,19,58,.28), rgba(22,19,58,.72) 42%, rgba(20,17,47,.92)),
-    repeating-linear-gradient(to bottom, rgba(0,0,0,.18) 0 1px, transparent 1px 3px);
+    linear-gradient(180deg, rgba(17,18,22,.42), rgba(17,18,22,.78) 38%, rgba(17,18,22,.94)),
+    repeating-linear-gradient(to bottom, rgba(0,0,0,.22) 0 1px, transparent 1px 3px);
 }
 
 body.np-collector .np-hero-copy h1{
-  color:#fff6d8;
-  text-shadow:0 3px 0 #120f2e, 0 0 28px rgba(255,77,109,.4);
+  color:#f5f2eb;
+  text-shadow:0 3px 0 #0b0c0f;
 }
+
+body.np-collector .np-tier.s{color:#e5b84b}
+body.np-collector .np-tier.a{color:#e03131}
+body.np-collector .np-tier.b{color:#5b7c99}
+body.np-collector .np-tier.c{color:#a89070}
 
 body.np-collector footer,
 body.np-collector .elsewhere a{
-  color:#d9d3ee;
+  color:#9ca3af;
 }
