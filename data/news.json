@@ -1,7 +1,110 @@
 {
-  "generated": "2026-12-25T10:57:48Z",
+  "generated": "2026-12-25T18:54:41Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "What free games are on Epic Games Store today (Dec. 23)?",
+      "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
+      "outlet": "Polygon",
+      "published": "2026-12-25T16:37:38Z",
+      "excerpt": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
+      "also": [],
+      "shelf": [],
+      "game": "free games",
+      "trailer": null
+    },
+    {
+      "headline": "The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished",
+      "url": "https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/",
+      "outlet": "Polygon",
+      "published": "2026-12-25T16:00:17Z",
+      "excerpt": "The Witcher 3: Wild Hunt won Best Ongoing Game at the 2026 Game Awards. CDPR tells Polygon how the studio approaches always-on development.",
+      "also": [],
+      "shelf": [],
+      "game": "The Witcher 3",
+      "trailer": {
+        "id": "XHrskkHf958",
+        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
+      }
+    },
+    {
+      "headline": "The 11 Best RPGs Under $20 in the Steam Winter Sale",
+      "url": "https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/",
+      "outlet": "Polygon",
+      "published": "2026-12-25T14:00:17Z",
+      "excerpt": "From Disco Elysium to Cyberpunk 2077, these 11 RPGs in the Steam Winter Sale cost under $20 and can fill your holiday break and then some",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+      "outlet": "VGC",
+      "published": "2026-12-25T14:00:07Z",
+      "excerpt": "2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans",
+      "also": [],
+      "shelf": [],
+      "game": "The Witcher 3",
+      "trailer": {
+        "id": "XHrskkHf958",
+        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
+      }
+    },
+    {
+      "headline": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
+      "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
+      "outlet": "Push Square",
+      "published": "2026-12-25T13:30:00Z",
+      "excerpt": "Worse than the winter flu. I’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer.",
+      "also": [],
+      "shelf": [],
+      "game": "This Disturbing PS5 Horror",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
+      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-25T13:00:00Z",
+      "excerpt": "A Christmas Miiracle. We've all seen that video of the excited child on Christmas morning opening a present and screaming, \"It's a Nintendo 64!!!\" For Christmas 2007, I had dreams of being the very same.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Feature: We Wish You a Very Merry Christmas",
+      "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+      "outlet": "Push Square",
+      "published": "2026-12-25T12:00:00Z",
+      "excerpt": "Compliments of the season to you. Merry Christmas !",
+      "also": [],
+      "shelf": [],
+      "game": "Feature: We Wish You a Very Merry Christmas",
+      "trailer": null
+    },
+    {
+      "headline": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+      "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-25T11:00:00Z",
+      "excerpt": "Issue #43 - December 2026. Ho ho ho, welcome, one and all!",
+      "also": [],
+      "shelf": [],
+      "game": "Holiday Edition",
+      "trailer": {
+        "id": "ouaG3VrtpTU",
+        "title": "The Sims™ 2 Holiday Edition Official Trailer",
+        "channel": "Electronic Arts",
+        "url": "https://www.youtube.com/watch?v=ouaG3VrtpTU"
+      }
+    },
     {
       "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
       "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
@@ -27,28 +130,6 @@
       "also": [],
       "shelf": [],
       "game": "we'll be playing this festive period - \"It",
-      "trailer": null
-    },
-    {
-      "headline": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
-      "url": "https://www.polygon.com/prison-of-husks-fyi/",
-      "outlet": "Polygon",
-      "published": "2026-12-25T02:00:17Z",
-      "excerpt": "Set to launch in January, Prison of Husks looks to shake up the Soulslike genre by taking it back to the PS2 era.",
-      "also": [],
-      "shelf": [],
-      "game": "Bloodborne 2",
-      "trailer": null
-    },
-    {
-      "headline": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
-      "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
-      "outlet": "Polygon",
-      "published": "2026-12-25T00:30:17Z",
-      "excerpt": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
-      "also": [],
-      "shelf": [],
-      "game": null,
       "trailer": null
     },
     {
@@ -278,82 +359,6 @@
       "outlet": "Eurogamer",
       "published": "2026-12-24T12:40:10Z",
       "excerpt": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Merry Christmas from VGC!",
-      "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
-      "outlet": "VGC",
-      "published": "2026-12-24T12:24:52Z",
-      "excerpt": "Look out for our 2027 features and regular Patreon videos",
-      "also": [],
-      "shelf": [],
-      "game": "Merry Christmas from VGC!",
-      "trailer": null
-    },
-    {
-      "headline": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival",
-      "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
-      "outlet": "Push Square",
-      "published": "2026-12-24T12:00:00Z",
-      "excerpt": "\"I feel really really good about it\". It's now been over three years since the initial announcement of Jurassic Park: Survival , and in all that time, we've not seen hide nor hair of the game.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away"
-        }
-      ],
-      "shelf": [],
-      "game": "We're Not Five Years Off Anymore': Saber CEO",
-      "trailer": null
-    },
-    {
-      "headline": "12 Xbox Games Are Now Getting Delisted In The Final Month Of 2026",
-      "url": "https://www.purexbox.com/news/2026/12/12-xbox-games-are-now-getting-delisted-in-the-final-month-of-2026",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-24T11:00:00Z",
-      "excerpt": "Including the sudden disappearance of LEGO: The Incredibles. This month has been pretty crazy for delisted games on Xbox, and the list continues to grow this week with two more games - one being a LEGO title that's suddenly disappeared across all platforms this morning.",
-      "also": [],
-      "shelf": [],
-      "game": "12 Xbox Games",
-      "trailer": null
-    },
-    {
-      "headline": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
-      "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-24T10:45:00Z",
-      "excerpt": "I COD believe it. Recent figures from analytics company Circana reveal that Call of Duty: Modern Warfare 4 is currently the fifth best-selling game of 2026, trailing GTA 6 , NBA 2K27 , Resident Evil Requiem , and The Legend of Zelda: Ocarina of Time .",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "outlet": "Eurogamer",
-      "published": "2026-12-24T10:00:50Z",
-      "excerpt": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online.",
-      "also": [],
-      "shelf": [],
-      "game": "Crimson Desert",
-      "trailer": {
-        "id": "YHhwdyWkwTQ",
-        "title": "Crimson Desert - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=YHhwdyWkwTQ"
-      }
-    },
-    {
-      "headline": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
-      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
-      "outlet": "Eurogamer",
-      "published": "2026-12-24T10:00:00Z",
-      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Fire Emblem: Fortune's Weave gets emotional, catching Dom by surprise.",
       "also": [],
       "shelf": [],
       "game": null,
