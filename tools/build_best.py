@@ -513,7 +513,7 @@ def build_hub(pages, total_owned):
         cards.append(
             f'<li><a class="card" href="{url}" style="--c:{info["color"]}">'
             f'{img}<div><h2>{esc(c["h1"])}</h2>'
-            f'<p>{info["count"]} picks. {info["owned"]} {esc(c["own"])} games on the shelf. '
+            f'<p>{info["count"]} picks. {info["owned"]} photographed {esc(c["own"])} games. '
             f'Number 1 is {esc(info["top"])}.</p></div></a></li>\n')
     data = {
         "@context": "https://schema.org",

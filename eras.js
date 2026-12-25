@@ -197,14 +197,14 @@
     b.innerHTML =
       '<div class="e04-card">' +
         '<img src="/icon-192.png" width="96" height="96" alt="">' +
-        '<div><h2>The Nostalgia Pro</h2><p class="e04-count">Games on the shelf</p><p>Last login: today</p><p class="e04-on">Online now</p></div>' +
+        '<div><h2>The Nostalgia Pro</h2><p class="e04-count">Photographed shelf games</p><p>Last login: today</p><p class="e04-on">Online now</p></div>' +
       "</div>" +
-      '<section class="e04-box e04-top8"><h2>Top 8 (from the shelf)</h2><p class="e04-why">Picked at random from the collection. New picks every day.</p><ol class="e04-grid"></ol></section>' +
+      '<section class="e04-box e04-top8"><h2>Top 8 (from the shelf)</h2><p class="e04-why">Picked at random from the photographed shelf catalog. New picks every day.</p><ol class="e04-grid"></ol></section>' +
       '<section class="e04-box e04-song"><h2>Song of the day</h2><p class="e04-album">Loading the music shelf</p></section>';
     addTop(b);
     getJSON("/data/shelf-games.json").then(function(d){
       if (my !== gen || !d) return;
-      b.querySelector(".e04-count").textContent = d.games.length + " games, " + d.systems.length + " systems";
+      b.querySelector(".e04-count").textContent = d.games.length + " photographed games, " + d.systems.length + " systems";
     });
     shelfGames().then(function(gs){
       if (my !== gen) return;
