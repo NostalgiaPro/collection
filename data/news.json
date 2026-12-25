@@ -1,7 +1,45 @@
 {
-  "generated": "2026-12-25T01:32:12Z",
+  "generated": "2026-12-25T10:55:05Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+      "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-25T09:00:00Z",
+      "excerpt": "And otherwise, natch. Feliz Navidad do-do-do-do-do-doo, Feliz Navidad do-do-do-do-do-doo...",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/merry-christmas-and-happy-holidays-from-your-friends-at-pure-xbox"
+        }
+      ],
+      "shelf": [],
+      "game": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+      "trailer": null
+    },
+    {
+      "headline": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+      "outlet": "Eurogamer",
+      "published": "2026-12-25T08:00:00Z",
+      "excerpt": "Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different.",
+      "also": [],
+      "shelf": [],
+      "game": "we'll be playing this festive period - \"It",
+      "trailer": null
+    },
+    {
+      "headline": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+      "url": "https://www.polygon.com/prison-of-husks-fyi/",
+      "outlet": "Polygon",
+      "published": "2026-12-25T02:00:17Z",
+      "excerpt": "Set to launch in January, Prison of Husks looks to shake up the Soulslike genre by taking it back to the PS2 era.",
+      "also": [],
+      "shelf": [],
+      "game": "Bloodborne 2",
+      "trailer": null
+    },
     {
       "headline": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
       "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
@@ -12,33 +50,6 @@
       "shelf": [],
       "game": null,
       "trailer": null
-    },
-    {
-      "headline": "10 Must-Play Co-Op Games for People With Real-Life Schedules",
-      "url": "https://www.polygon.com/low-commitment-co-op-games/",
-      "outlet": "Polygon",
-      "published": "2026-12-24T20:45:17Z",
-      "excerpt": "Short on time but ready to game? These 10 co-op games range from one-level sessions to month-long campaigns, from Overcooked! to Gears of War: E-Day.",
-      "also": [],
-      "shelf": [],
-      "game": "10 Must-Play Co-Op Games for People With Real-Life Schedules",
-      "trailer": null
-    },
-    {
-      "headline": "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
-      "url": "https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh/",
-      "outlet": "Polygon",
-      "published": "2026-12-24T20:00:17Z",
-      "excerpt": "In retrospect, one character seems like a natural fit for Final Fantasy Resonance, but he only made the cut late in the process.",
-      "also": [],
-      "shelf": [],
-      "game": "Final Fantasy Resonance",
-      "trailer": {
-        "id": "7AVB9Ejot8s",
-        "title": "FINAL FANTASY RESONANCE – Launch Trailer – Nintendo Switch 2",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=7AVB9Ejot8s"
-      }
     },
     {
       "headline": "Game of the Year: Best PS5 Open World Game of 2026",
@@ -346,17 +357,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-      "outlet": "Eurogamer",
-      "published": "2026-12-24T09:55:40Z",
-      "excerpt": "Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\".",
-      "also": [],
-      "shelf": [],
-      "game": "Some Fortnite players",
       "trailer": null
     }
   ]
