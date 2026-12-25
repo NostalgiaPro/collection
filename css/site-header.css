@@ -208,7 +208,8 @@ body.np-has-head {
 .np-iconbtn,
 .np-random,
 .np-burger,
-.np-search-launch {
+.np-search-launch,
+.np-passport-btn {
   appearance: none;
   display: inline-flex;
   align-items: center;
@@ -233,7 +234,8 @@ body.np-has-head {
 .np-random:hover,
 .np-iconbtn:hover,
 .np-burger:hover,
-.np-search-launch:hover {
+.np-search-launch:hover,
+.np-passport-btn:hover {
   border-color: var(--np-head-hot);
 }
 .np-random-label { display: none; }

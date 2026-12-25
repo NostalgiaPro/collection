@@ -74,6 +74,21 @@
       shelf.href = href("css/shelf.css?v=262");
       document.head.appendChild(shelf);
     }
+    if (!document.getElementById("npFlagshipLiveCSS") && !document.querySelector('link[href*="css/flagship-live.css"]')) {
+      var live = document.createElement("link");
+      live.id = "npFlagshipLiveCSS";
+      live.rel = "stylesheet";
+      live.href = href("css/flagship-live.css?v=270");
+      document.head.appendChild(live);
+    }
+  }
+
+  function loadPassport() {
+    if (window.NPPassport || document.getElementById("npPassportJS")) return;
+    var s = document.createElement("script");
+    s.id = "npPassportJS";
+    s.src = href("js/passport.js?v=270");
+    document.head.appendChild(s);
   }
 
   function loadShelfKit() {
@@ -154,6 +169,7 @@
               "</div>" +
             "</div>" +
             '<button type="button" class="np-search-launch" aria-label="Search">Search</button>' +
+            '<button type="button" class="np-passport-btn" data-passport="1" aria-label="Player Passport">Passport</button>' +
             '<button type="button" class="np-random" aria-label="Random Game">' +
               '<span aria-hidden="true">⚄</span><span class="np-random-label">Random Game</span>' +
             "</button>" +
@@ -195,6 +211,7 @@
           "<h2>Store</h2>" +
           '<a href="' + STORE + '" target="_blank" rel="noopener">Merch store</a>' +
           "<h2>More</h2>" +
+          '<button type="button" class="np-passport-btn np-random-drawer" data-passport="1">Passport</button>' +
           '<button type="button" class="np-random-drawer">Random Game</button>' +
           link("Time Machine", "time-machine.html") +
         "</div>" +
@@ -226,6 +243,7 @@
     document.body.insertAdjacentHTML("afterbegin", headerHTML());
     bind();
     loadShelfKit();
+    loadPassport();
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", injectGameCompare);
     else injectGameCompare();
     function applyFind() {
