@@ -224,6 +224,7 @@
   width:100%;
   height:78px;
   object-fit:cover;
+  object-position:center;
   background:var(--bg);
 }
 

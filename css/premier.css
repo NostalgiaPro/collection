@@ -551,43 +551,6 @@ body.np-magazine #npArcadeStage{
 }
 
 /* ---------- Hardware gallery and tiers ---------- */
-.np-hardware-lead{
-  display:grid;
-  grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
-  gap:24px;
-  align-items:end;
-  margin:0 0 22px;
-}
-
-.np-hardware-photos{
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:10px;
-}
-
-.np-hardware-photos a{
-  display:block;
-  color:inherit;
-  text-decoration:none;
-}
-
-.np-hardware-photos img{
-  display:block;
-  width:100%;
-  height:150px;
-  object-fit:contain;
-  background:#0a0c11;
-}
-
-.np-hardware-photos span{
-  display:block;
-  margin-top:6px;
-  font-family:"Righteous",sans-serif;
-  font-size:12px;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-}
-
 .np-tierrow{
   grid-template-columns:96px minmax(0,1fr) !important;
   gap:16px !important;
@@ -613,11 +576,16 @@ body.np-magazine #npArcadeStage{
 
 .np-tiercard{
   width:132px !important;
+  overflow:hidden;
 }
 
 .np-tiercard img{
-  height:96px !important;
-  object-fit:contain !important;
+  display:block;
+  width:100% !important;
+  height:auto !important;
+  aspect-ratio:4/3;
+  object-fit:cover !important;
+  object-position:center !important;
   background:transparent !important;
 }
 
@@ -854,8 +822,10 @@ body.np-premier .np-card.console{
 body.np-premier .np-card.console .np-inspect img,
 body.np-premier .np-card.console img{
   width:100%;
-  height:240px;
-  object-fit:contain;
+  height:auto;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  object-position:center;
   background:#0a0c11;
 }
 
@@ -904,7 +874,6 @@ body.np-magazine .hp-news-item{
   .np-cover-grid,
   .np-cover-story,
   .np-review-desk-grid,
-  .np-hardware-lead,
   .np-theater,
   body.np-premier .np-spot-flagship{
     grid-template-columns:minmax(0,1fr) !important;
@@ -959,9 +928,6 @@ body.np-magazine .hp-news-item{
   }
   .np-stage-picks{
     grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-  }
-  .np-hardware-photos{
-    grid-template-columns:repeat(2,minmax(0,1fr));
   }
   .np-n64rail{
     grid-template-columns:repeat(2,minmax(0,1fr)) !important;
