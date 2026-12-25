@@ -23,7 +23,9 @@
       reviews: {},
       arcade: {},
       hardware: false,
-      trophies: {}
+      trophies: {},
+      clientId: "",
+      ratings: 0
     };
   }
 
@@ -115,6 +117,18 @@
     unlock();
     paint();
   }
+  function rememberClientId(id) {
+    id = String(id || "").trim();
+    if (!id) return data.clientId || "";
+    data.clientId = id;
+    save(data);
+    return data.clientId;
+  }
+  function trackRating() {
+    data.ratings = (data.ratings || 0) + 1;
+    unlock();
+    paint();
+  }
   function setHandle(raw) {
     var h = cleanHandle(raw);
     if (!HANDLE_RE.test(h)) return "";
@@ -187,7 +201,8 @@
         "<div><b>" + (data.votes || 0) + "</b><span>Showdown votes</span></div>" +
         "<div><b>" + agreePct() + "%</b><span>Agree With RC</span></div>" +
         "<div><b>" + reviewCount() + "</b><span>Reviews read</span></div>" +
-        "<div><b>" + arcadeCount() + "</b><span>Arcade cabinets launched</span></div>";
+        "<div><b>" + arcadeCount() + "</b><span>Arcade cabinets launched</span></div>" +
+        "<div><b>" + (data.ratings || 0) + "</b><span>Community ratings cast</span></div>";
     }
     if (trophies) {
       trophies.innerHTML = TROPHIES.map(function (t) {
@@ -305,6 +320,9 @@
     trackReview: trackReview,
     trackArcade: trackArcade,
     trackHardware: trackHardware,
+    trackRating: trackRating,
+    rememberClientId: rememberClientId,
+    clientId: function () { return data.clientId || ""; },
     rank: rankOf,
     data: function () { return data; }
   };

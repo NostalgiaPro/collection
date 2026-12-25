@@ -78,7 +78,7 @@
       var live = document.createElement("link");
       live.id = "npFlagshipLiveCSS";
       live.rel = "stylesheet";
-      live.href = href("css/flagship-live.css?v=271");
+      live.href = href("css/flagship-live.css?v=272");
       document.head.appendChild(live);
     }
   }
@@ -87,7 +87,7 @@
     if (window.NPPassport || document.getElementById("npPassportJS")) return;
     var s = document.createElement("script");
     s.id = "npPassportJS";
-    s.src = href("js/passport.js?v=270");
+    s.src = href("js/passport.js?v=272");
     document.head.appendChild(s);
   }
 

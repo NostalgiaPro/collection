@@ -438,6 +438,176 @@
   .np-stage-picks{grid-template-columns:repeat(3,minmax(0,1fr))}
   .np-passport-btn{padding:0 8px;font-size:11px}
 }
+.np-rc-world{
+  margin:12px 0 0;
+  padding:10px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+.np-rc-world-scores{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:8px;
+}
+.np-rc-world-scores span,
+.np-world-count,
+.np-rate-note,
+.np-champ-empty,
+.np-rate-empty{
+  display:block;
+  color:var(--dim);
+  font-size:13px;
+}
+.np-rc-world-scores b{
+  display:block;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  color:var(--hot);
+  font-size:18px;
+}
+.np-rate-pills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin:10px 0 0;
+}
+.np-rate-pills button,
+.np-rate-jump,
+.np-challenge-btn,
+#npChallengeDismiss{
+  appearance:none;
+  min-height:36px;
+  padding:0 10px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:var(--bg2);
+  color:var(--text);
+  cursor:pointer;
+  font-family:"Righteous",sans-serif;
+  font-size:12px;
+  letter-spacing:.03em;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+}
+.np-rate-pills button:hover,
+.np-rate-jump:hover,
+.np-challenge-btn:hover,
+#npChallengeDismiss:hover{
+  border-color:var(--hot);
+  color:var(--hot);
+}
+.np-rate-pills button[aria-pressed="true"]{
+  background:var(--hot);
+  border-color:var(--hot);
+  color:#12070a;
+}
+.np-rate-note{margin:8px 0 0}
+.np-rate-empty{
+  margin:12px 0 0;
+  padding:12px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+.np-rate-empty p{margin:0;color:var(--dim)}
+.np-gap-list{
+  list-style:none;
+  margin:14px 0 0;
+  padding:0;
+  display:grid;
+  gap:8px;
+}
+.np-gap-list li{
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  gap:10px;
+  align-items:center;
+  padding:10px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+.np-gap-rank{
+  font-family:"Righteous",sans-serif;
+  color:var(--hot);
+  font-size:18px;
+}
+.np-gap-list b{display:block}
+.np-gap-list span{color:var(--dim);font-size:13px}
+
+.np-challenge-banner{
+  margin:0 0 16px;
+  padding:14px;
+  background:var(--panel);
+  border:1px solid var(--hot);
+  border-radius:12px;
+}
+.np-challenge-banner[hidden]{display:none}
+.np-flagship.is-challenge{
+  outline:2px solid var(--hot);
+  outline-offset:3px;
+}
+.np-champ{
+  margin:0 0 18px;
+  padding:0 0 16px;
+  border-bottom:1px solid var(--line);
+}
+.np-champ-spot{
+  display:grid;
+  grid-template-columns:minmax(0,200px) minmax(0,1fr);
+  gap:16px;
+  margin:14px 0 0;
+}
+.np-champ-clock{
+  margin:10px 0 0;
+  padding:12px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+.np-champ-clock b{
+  display:block;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  color:var(--hot);
+  font-size:22px;
+}
+.np-champ-clock span{color:var(--dim);font-size:14px}
+.np-champ-table{
+  width:100%;
+  margin:12px 0 0;
+  border-collapse:collapse;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:10px;
+  overflow:hidden;
+}
+.np-champ-table th,
+.np-champ-table td{
+  padding:8px 10px;
+  text-align:left;
+  border-bottom:1px solid var(--line);
+  font-size:14px;
+}
+.np-champ-table th{color:var(--dim);font-weight:600}
+.np-champ-empty{
+  margin:12px 0 0;
+  padding:12px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+
+@media (max-width:899px){
+  .np-champ-spot,
+  .np-rc-world-scores,
+  .np-gap-list li{
+    grid-template-columns:minmax(0,1fr);
+  }
+}
 @media (prefers-reduced-motion:reduce){
   .np-ticker-track{animation:none}
   .np-show-bar i{transition:none}
