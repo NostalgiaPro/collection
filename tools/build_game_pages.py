@@ -652,7 +652,7 @@ def describe(g, cond, status, total, score, quote_sentence):
         lead += f", developed by {dev}"
     if not lead.endswith("."):   # names like "Mindscape, Inc." already end the sentence
         lead += "."
-    desc = f"{lead} {cond}. {status}{' (100%)' if g.get('completed') else ''}. 1 of {total} games I own."
+    desc = f"{lead} {cond}. {status}{' (100%)' if g.get('completed') else ''}. 1 of {total} photographed games in the shelf catalog."
     if quote_sentence:
         desc += f' "{quote_sentence}"'
     if score:
@@ -1064,7 +1064,7 @@ def page(g, total, photo, review, mentions, posts, pack, related, ranks=(), over
     h.append('<script src="/js/my-shelf.js?v=262"></script>\n')
     h.append("\n" + elsewhere("Watch my ASMR shorts, get the free weekly roundup, grab a shirt, or play the free arcade."))
     h.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/">The shelf</a> &middot; <a href="/games/">All '
-             + str(total) + ' games, A to Z</a> &middot; <a href="https://x.com/' + cfg.X_HANDLE +
+             + str(total) + ' photographed games, A to Z</a> &middot; <a href="https://x.com/' + cfg.X_HANDLE +
              '" target="_blank" rel="noopener">@' + cfg.X_HANDLE + ' on X</a></p>\n</footer>\n\n</div>\n')
     h.append("""<script>
 /* Tap the photo for a bigger look. */
@@ -1188,12 +1188,12 @@ def write_games_index(games):
   @media (max-width:640px){ .glist{columns:1} }
 """
     path = "/games/"
-    desc = f"All {len(games)} games in my collection, A to Z. Each one links to the page for my copy."
+    desc = f"The {len(games)} photographed games in the shelf catalog, A to Z. Each one links to the page for my copy."
     h = [head(f"All Games, A to Z | The Nostalgia Pro", desc, path, None, "980px", css + NAV_CSS + FOOT_CSS)]
     h.append('<body>\n' + BODY_JS + '<div class="wrap">\n\n<header>\n  ' + wordmark() + '\n')
     h.append(nav(collapse=True))
     h.append('  <p class="crumb"><a href="/">&larr; The shelf</a></p>\n')
-    h.append(f'  <h1>All games, A to Z</h1>\n  <p class="standfirst">{len(games)} games on the shelf. '
+    h.append(f'  <h1>All games, A to Z</h1>\n  <p class="standfirst">{len(games)} photographed games in the shelf catalog. '
              f'<a href="/consoles.html" style="color:inherit">Browse by console</a>.</p>\n</header>\n')
     order = ["#"] + [chr(c) for c in range(ord("A"), ord("Z") + 1)]
     h.append('<nav class="az" aria-label="Letters">\n')

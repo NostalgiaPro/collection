@@ -251,7 +251,7 @@
         '<ul class="mc-clues" data-mc-clues></ul>' +
         '<div class="mc-play" data-mc-play>' +
           '<form class="mc-form" data-mc-form autocomplete="off">' +
-            '<input data-mc-input type="text" placeholder="Guess a game from the 870-game shelf" aria-label="Guess a game" spellcheck="false">' +
+            '<input data-mc-input type="text" placeholder="Guess a game from the 870-game photographed catalog" aria-label="Guess a game" spellcheck="false">' +
             '<button class="mc-skip" type="button" data-mc-skip>Skip / Zoom Out</button>' +
             '<ul class="mc-suggest" data-mc-suggest hidden></ul>' +
           "</form>" +

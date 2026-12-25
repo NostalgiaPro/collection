@@ -18,7 +18,7 @@ import sitedata as sd
 PAGES = ["index.html", "stats.html", "consoles.html", "shelf.html"]
 # other hand-made pages: only the share-image text ("N games on the shelf")
 # in the <head> and any element marked data-count="games" in the body
-SHARE_ONLY = re.compile(r"(?<![\d,])\d{3,4}(?= games on the shelf\b)")
+SHARE_ONLY = re.compile(r"(?<![\d,])\d{3,4}(?= (?:photographed )?games (?:on the shelf|in the shelf catalog)\b)")
 SKIP_DIR = re.compile(r"^(?:[^/]*-test|preview|game|console|\.git|node_modules)(?:/|$)")
 
 
@@ -35,7 +35,8 @@ def main():
         # so game titles in the data are never touched
         h = src.index("</head>")
         head, body = src[:h], src[h:]
-        head = re.sub(r"(?<![\d,])\d{3,4}\+?(?= (?:physical )?[Gg]ames\b)", str(n), head)
+        head = re.sub(r"(?<![\d,])\d{3,4}\+?(?= (?:photographed |physical )?[Gg]ames\b)", str(n), head)
+        head = re.sub(r"(?<![\d,])\d{3,4}(?=-game\b)", str(n), head)
         # 24 owned consoles and 30 shelf systems are different counts.
         # Never rewrite "24 consoles" into the system total.
         head = re.sub(r"(?<![\d,])\d{1,2}(?= systems\b)", str(ns), head)

@@ -254,7 +254,7 @@ def build_page(sysinfo, games, thread, matcher):
     n = len(games)
     h = []
     games_txt = "1 game" if n == 1 else f"{n} games"
-    desc = f"My {name} collection: {games_txt} I own, with the condition of each copy" + (", and my thread on the rest of the {0} library.".format(name) if thread else ".")
+    desc = f"My {name} photographed shelf catalog: {games_txt}, with the condition of each copy" + (", and my thread on the rest of the {0} library.".format(name) if thread else ".")
     # share picture: the console's best-ranked game that has a photo (else the site card)
     pick = sorted((g for g in games if sd.photo_for(g["slug"])),
                   key=lambda g: (min((r[1] for r in g.get("ranks") or [] if isinstance(r[1], int)), default=999), g["title"]))
@@ -265,7 +265,7 @@ def build_page(sysinfo, games, thread, matcher):
         "@graph": [
             {
                 "@type": "CollectionPage",
-                "name": f"{name} Game Collection ({games_txt})",
+                "name": f"{name} Photographed Shelf Catalog ({games_txt})",
                 "url": page_url,
                 "description": desc,
                 "isPartOf": {"@type": "WebSite", "name": "The Nostalgia Pro", "url": cfg.SITE_URL + "/"},
@@ -281,7 +281,7 @@ def build_page(sysinfo, games, thread, matcher):
         ],
     }
     ld_tag = '<script type="application/ld+json">\n' + json.dumps(con_ld, ensure_ascii=False, indent=2).replace("<", "\\u003c") + '\n</script>\n'
-    page_head = head(f"{name} Game Collection ({games_txt}) | The Nostalgia Pro", desc, f"/console/{sid}.html", sd.photo_for(card["slug"]) if card else None,
+    page_head = head(f"{name} Photographed Shelf Catalog ({games_txt}) | The Nostalgia Pro", desc, f"/console/{sid}.html", sd.photo_for(card["slug"]) if card else None,
                   "1100px", CSS + NAV_CSS + FOOT_CSS,
                   image_alt=f"{card['title']}, one of my {name} games" if card else None).replace("</head>\n", ld_tag + "</head>\n", 1)
     page_head = page_head.replace("</head>",
@@ -307,11 +307,11 @@ def build_page(sysinfo, games, thread, matcher):
     else:
         h.append('<div></div>')
     h.append(f'<div><h1>{esc(name)}</h1>')
-    h.append(f'<p class="standfirst">{n} game{"s" if n != 1 else ""} on the shelf'
+    h.append(f'<p class="standfirst">{n} photographed game{"s" if n != 1 else ""} in the shelf catalog'
              + (f" · launched {year}" if year else "")
              + (f" · {era.split(' · ')[-1]} hardware" if era else "") + ".</p>")
     h.append('<div class="hub-stats">'
-             f'<span><b>{n}</b> owned</span>'
+             f'<span><b>{n}</b> photographed</span>'
              f'<span><b>{complete}</b> complete</span>'
              f'<span><b>{loose}</b> loose</span>'
              f'<span><b>{sealed}</b> sealed</span>'

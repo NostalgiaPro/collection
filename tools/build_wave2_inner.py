@@ -474,7 +474,7 @@ def build_reviews():
 
 
 def build_consoles():
-    desc = "The 24 consoles I own, with the games I have for each one, how much of it is complete in box, and when each system launched. 870 physical games across 30 systems."
+    desc = "The 24 consoles I own, with the photographed games in the shelf catalog for each one, how much of it is complete in box, and when each system launched. 870 photographed games across 30 systems."
     html = page_head(
         "Retro Game Consoles I Collect | The Nostalgia Pro",
         desc,
@@ -482,12 +482,12 @@ def build_consoles():
     )
     html = html.replace(
         'content="The Nostalgia Pro | Honest and Unpopular Reviews"',
-        'content="The Nostalgia Pro: 870 games on the shelf"',
+        'content="The Nostalgia Pro: 870 photographed games in the shelf catalog"',
     )
     html += f"""<header>
   <p class="np-kicker">Owned hardware museum</p>
   <h1>The consoles</h1>
-  <p class="np-standfirst">The 24 consoles I own, what I have for each one, and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> physical games across 30 systems (<a href="/data/shelf-games.json">shelf list</a>).</p>
+  <p class="np-standfirst">The 24 consoles I own, what I have for each one, and how much of it is complete in box. Counts come from the same <b data-count="games">870</b> photographed games across 30 systems (<a href="/data/shelf-games.json">shelf list</a>).</p>
 </header>
 <div class="np-legend">
   <span><i style="background:#3fbf6a"></i>Complete in box</span>
@@ -528,7 +528,7 @@ def build_consoles():
     # restore OG image alt that check_counts looks for
     html = html.replace(
         'og:image:alt" content="Retro Game Consoles I Collect | The Nostalgia Pro"',
-        'og:image:alt" content="The Nostalgia Pro: 870 games on the shelf"',
+        'og:image:alt" content="The Nostalgia Pro: 870 photographed games in the shelf catalog"',
     )
     html = html.replace(
         'twitter:image:alt',
@@ -540,17 +540,17 @@ def build_consoles():
 def build_stats():
     html = page_head(
         "The Nostalgia Pro | The numbers",
-        "The collection by the numbers. Games per system, complete vs loose, generation breakdown, and review scores.",
+        "The photographed shelf catalog by the numbers. Games per system, complete vs loose, generation breakdown, and review scores.",
         "https://thenostalgiapro.com/stats.html",
     )
     html = html.replace(
         'og:image:alt" content="The Nostalgia Pro | The numbers"',
-        'og:image:alt" content="The Nostalgia Pro: 870 games on the shelf"',
+        'og:image:alt" content="The Nostalgia Pro: 870 photographed games in the shelf catalog"',
     )
     html += f"""<header>
-  <p class="np-kicker">Collection analytics</p>
+  <p class="np-kicker">Photographed shelf catalog analytics</p>
   <h1>The numbers</h1>
-  <p class="np-standfirst">What <b data-count="games">870</b> games actually look like when you add them up. Totals update from the live shelf list.</p>
+  <p class="np-standfirst">What the <b data-count="games">870</b> photographed games in the shelf catalog look like when you add them up. Totals update from the live shelf list.</p>
   <div class="np-kpis" id="kpis">
     <div class="np-kpi"><b data-count="games">870</b><span>Games</span></div>
     <div class="np-kpi"><b>646</b><span>Complete</span></div>
@@ -641,7 +641,7 @@ def build_media(page, title, heading, kicker, standfirst, kind, wiki, music=Fals
     html = page_head(title, standfirst, f"https://thenostalgiapro.com/{page}")
     html = html.replace(
         f'og:image:alt" content="{escape(title)}"',
-        'og:image:alt" content="The Nostalgia Pro: 870 games on the shelf"',
+        'og:image:alt" content="The Nostalgia Pro: 870 photographed games in the shelf catalog"',
     )
     html += f"""<header>
   <p class="np-kicker">{kicker}</p>

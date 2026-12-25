@@ -90,7 +90,7 @@
       : "";
     return C.drawWars(els.canvas, {
       title: title,
-      kicker: "RC's real collection · 870 games · 24 owned consoles",
+      kicker: "Photographed shelf catalog · 870 games · 24 owned consoles",
       winner: winner,
       sides: rows.map(function (r) {
         return {

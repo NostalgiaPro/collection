@@ -81,9 +81,9 @@ def parse_json():
 
 
 def fallback_counts(src, label):
-    """OG / no-JS fallbacks that state the whole-shelf size."""
+    """OG / no-JS fallbacks that state the photographed shelf catalog size."""
     found = []
-    for m in re.finditer(r"(\d{3,4}) games on the shelf", src):
+    for m in re.finditer(r"(\d{3,4}) (?:photographed )?games (?:on the shelf|in the shelf catalog)", src):
         found.append(int(m.group(1)))
     for m in re.finditer(r'data-count="games"[^>]*>\s*(\d+)', src):
         found.append(int(m.group(1)))
@@ -98,7 +98,7 @@ def page_reads_json(src):
 
 def best_counts():
     hub = read("best/index.html")
-    hub_m = re.search(r"I own (\d+) games across these consoles", hub)
+    hub_m = re.search(r"photographed shelf catalog has (\d+) games across these consoles", hub)
     cards = {
         BEST_SYSTEMS[slug]: int(n)
         for slug, n in re.findall(
@@ -109,9 +109,9 @@ def best_counts():
     pages = {}
     for slug, system in BEST_SYSTEMS.items():
         src = read(f"best/{slug}")
-        m = re.search(r"I own (\d+)", src)
+        m = re.search(r"shelf catalog has (\d+) games", src)
         pages[system] = int(m.group(1)) if m else None
-        meta = re.search(r"from (\d+) I own", src)
+        meta = re.search(r"from (\d+) photographed", src)
         if meta:
             pages[system + " meta"] = int(meta.group(1))
     return {
