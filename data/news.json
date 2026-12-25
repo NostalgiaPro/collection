@@ -1,380 +1,362 @@
 {
-  "generated": "2026-12-24T02:53:22Z",
+  "generated": "2026-12-25T01:30:13Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
-      "headline": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster",
-      "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-24T01:55:00Z",
-      "excerpt": "Link's live-action debut. Alongside the first trailer for The Legend of Zelda movie this week, Nintendo and Sony have also shared the first promotional poster.",
-      "also": [],
-      "shelf": [],
-      "game": "ICYMI: Here's A Look At The Legend Of Zelda",
-      "trailer": null
-    },
-    {
-      "headline": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
-      "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
-      "outlet": "IGN",
-      "published": "2026-12-24T01:35:01Z",
-      "excerpt": "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.",
-      "also": [],
-      "shelf": [],
-      "game": "LEGO Racers Just Got New Tracks",
-      "trailer": null
-    },
-    {
-      "headline": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-24T00:55:00Z",
-      "excerpt": "Cosmic Shake & Battle for Bikini Bottom resurface. Two of SpongeBob's Switch games will be resurfacing on the Switch 2 in 2027 .",
-      "also": [],
-      "shelf": [],
-      "game": "SpongeBob SquarePants Games On Switch 2",
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
-      "outlet": "Push Square",
-      "published": "2026-12-24T00:30:00Z",
-      "excerpt": "Burn this shhh down.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video"
-        }
-      ],
-      "shelf": [],
-      "game": "GTA 6",
-      "trailer": null
-    },
-    {
-      "headline": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
-      "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
-      "outlet": "Push Square",
-      "published": "2026-12-24T00:00:00Z",
-      "excerpt": "Not-so incredible. There’s much to criticise about our impending digital future , but one thing that really grinds my gears is sudden delistings.",
-      "also": [],
-      "shelf": [],
-      "game": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
-      "trailer": null
-    },
-    {
-      "headline": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
-      "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
-      "outlet": "IGN",
-      "published": "2026-12-23T23:15:34Z",
-      "excerpt": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
-      "also": [],
-      "shelf": [],
-      "game": "So... Is the Franchise Actually Failing?",
-      "trailer": null
-    },
-    {
-      "headline": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
-      "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
-      "outlet": "IGN",
-      "published": "2026-12-23T22:49:53Z",
-      "excerpt": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-      "outlet": "Eurogamer",
-      "published": "2026-12-23T20:58:00Z",
-      "excerpt": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs.",
-      "also": [],
-      "shelf": [],
-      "game": "Final Fantasy 7",
-      "trailer": {
-        "id": "T5qF29xPdNY",
-        "title": "FINAL FANTASY VII REVELATION Trailer #4 | The Battle for the Planet",
-        "channel": "スクウェア・エニックス",
-        "url": "https://www.youtube.com/watch?v=T5qF29xPdNY"
-      }
-    },
-    {
-      "headline": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
-      "url": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
-      "outlet": "IGN",
-      "published": "2026-12-23T20:56:22Z",
-      "excerpt": "Even though Blizzard has delayed World of Warcraft Midnight's final season, the best guilds in the world are actively preparing for the Race to World First. Ahead of the season start, Team Liquid's raid leader has described how the team is using AI to prepare for the next raid.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
-      "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
-      "outlet": "IGN",
-      "published": "2026-12-23T20:45:25Z",
-      "excerpt": "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-and-true fan-favorite like Chris or Leon.",
-      "also": [],
-      "shelf": [],
-      "game": "Spencer",
-      "trailer": null
-    },
-    {
-      "headline": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
-      "url": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+      "headline": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
+      "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
       "outlet": "Polygon",
-      "published": "2026-12-23T20:39:12Z",
-      "excerpt": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
+      "published": "2026-12-25T00:30:17Z",
+      "excerpt": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
       "also": [],
       "shelf": [],
-      "game": "The Lord of the Rings",
+      "game": null,
       "trailer": null
     },
     {
-      "headline": "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
-      "url": "https://www.polygon.com/cairn-original-prototype/",
+      "headline": "10 Must-Play Co-Op Games for People With Real-Life Schedules",
+      "url": "https://www.polygon.com/low-commitment-co-op-games/",
       "outlet": "Polygon",
-      "published": "2026-12-23T20:30:17Z",
-      "excerpt": "The Game Bakers know how lucky they are to have made Cairn on their own terms.",
+      "published": "2026-12-24T20:45:17Z",
+      "excerpt": "Short on time but ready to game? These 10 co-op games range from one-level sessions to month-long campaigns, from Overcooked! to Gears of War: E-Day.",
       "also": [],
       "shelf": [],
-      "game": null,
+      "game": "10 Must-Play Co-Op Games for People With Real-Life Schedules",
       "trailer": null
     },
     {
-      "headline": "Game of the Year: Best PS5 Indie Game of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
-      "outlet": "Push Square",
-      "published": "2026-12-23T20:00:00Z",
-      "excerpt": "Give it up for the little guys. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
+      "headline": "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
+      "url": "https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh/",
+      "outlet": "Polygon",
+      "published": "2026-12-24T20:00:17Z",
+      "excerpt": "In retrospect, one character seems like a natural fit for Final Fantasy Resonance, but he only made the cut late in the process.",
       "also": [],
       "shelf": [],
-      "game": "Game of the Year: Best PS5 Indie Game of 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Silver Palace Quick Review",
-      "url": "https://www.ign.com/articles/silver-palace-quick-review",
-      "outlet": "IGN",
-      "published": "2026-12-23T19:00:00Z",
-      "excerpt": "Though the detective work is light, Silver Palace's lovely Victorian-inspired open world elevates familiar action RPG and gacha mechanics.",
-      "also": [],
-      "shelf": [],
-      "game": "Silver Palace Quick",
-      "trailer": null
-    },
-    {
-      "headline": "BioShock Creator Gives His Thoughts On The Future Of Xbox Series X|S & PS5",
-      "url": "https://www.purexbox.com/news/2026/12/bioshock-creator-gives-his-thoughts-on-the-future-of-xbox-series-xs-and-ps5",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-23T19:00:00Z",
-      "excerpt": "\"I think it's been under tapped, this power of these machines\". We're now six years into the lifespan of the Xbox Series X, Xbox Series S and PS5, and with Project Helix and PS6 definitely at least in the works, it's safe to say we're closer to the end of this console generation than the start of it.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
-      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-      "outlet": "Eurogamer",
-      "published": "2026-12-23T18:53:00Z",
-      "excerpt": "Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC. It's called Steelslayer, and it'll also be totally free for all players.",
-      "also": [
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/hollow-knight-silksong-steelslayer-announced-new-free-dlc-coming-2027"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/hollow-knight-silksong-announces-steelslayer"
-        },
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027"
-        }
-      ],
-      "shelf": [],
-      "game": "Hollow Knight: Silksong",
+      "game": "Final Fantasy Resonance",
       "trailer": {
-        "id": "CEJm5_Rj8VY",
-        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-        "channel": "Team Cherry",
-        "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
-      }
-    },
-    {
-      "headline": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It 'Has to Blow People Away'",
-      "url": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
-      "outlet": "IGN",
-      "published": "2026-12-23T18:17:30Z",
-      "excerpt": "Jurassic Park: Survival was announced three years ago at The Game Awards, and we've hardly had any updates since (save for an internal Q&A released six months later in June 2024).",
-      "also": [],
-      "shelf": [],
-      "game": "Jurassic Park: Survival",
-      "trailer": {
-        "id": "YrlaQfHRjjo",
-        "title": "Jurassic Park: Survival - Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=YrlaQfHRjjo"
-      }
-    },
-    {
-      "headline": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
-      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-      "outlet": "Eurogamer",
-      "published": "2026-12-23T18:09:30Z",
-      "excerpt": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian's Star Wars: Knights of the Old Republic 2.",
-      "also": [
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo"
-        }
-      ],
-      "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic",
-      "trailer": {
-        "id": "DQkzaW_jhP0",
-        "title": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
+        "id": "7AVB9Ejot8s",
+        "title": "FINAL FANTASY RESONANCE – Launch Trailer – Nintendo Switch 2",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0"
+        "url": "https://www.youtube.com/watch?v=7AVB9Ejot8s"
       }
     },
     {
-      "headline": "Can Final Fantasy 7 Revelation Do the Great Original Story Justice?",
-      "url": "https://www.ign.com/articles/can-final-fantasy-7-revelation-do-the-great-original-story-justice",
-      "outlet": "IGN",
-      "published": "2026-12-23T18:00:00Z",
-      "excerpt": "Expectations are high for part three of the Final Fantasy 7 remake trilogy, and whether or not Revelation can pull it off in the end is something we can't wait for in 2027.",
-      "also": [],
-      "shelf": [],
-      "game": "Can Final Fantasy 7",
-      "trailer": null
-    },
-    {
-      "headline": "'Thank You for Your Admirable Patience': Truck Simulator Devs Give Update on PS5 Ports",
-      "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
+      "headline": "Game of the Year: Best PS5 Open World Game of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
       "outlet": "Push Square",
-      "published": "2026-12-23T17:00:00Z",
-      "excerpt": "Keep on truckin'. We're nearly a year and a half removed from the official announcement of PS5 ports for popular PC haulage sims, American Truck Simulator and Euro Truck Simulator 2 .",
+      "published": "2026-12-24T20:00:00Z",
+      "excerpt": "Take a wild guess. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
       "also": [],
       "shelf": [],
-      "game": "Thank You for Your Admirable Patience': Truck Simulator Devs Give",
+      "game": "Game of the Year: Best PS5 Open World Game of 2026",
       "trailer": null
     },
     {
-      "headline": "Xbox Tops Multiple Categories In 'Year In Numbers' 2026 Roundup",
-      "url": "https://www.purexbox.com/news/2026/12/xbox-tops-multiple-categories-in-year-in-numbers-2026-roundup",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-23T17:00:00Z",
-      "excerpt": "Revenue, wishlists, most viewed & more! The good folks over at GamesIndustry.biz have just prepared their annual Year in Numbers roundup for 2026, and looking through the massive infographic they've put together, Xbox comes out on top in quite a few categories!",
+      "headline": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
+      "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+      "outlet": "IGN",
+      "published": "2026-12-24T18:26:12Z",
+      "excerpt": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Massive Path of Exile 2 Patch Fixes One of the Game's Most Annoying Bugs",
-      "url": "https://www.ign.com/articles/path-of-exile-2-patch-notes-published-early-and-immediately-pulled-but-it-seems-like-they-fix-one-of-the-games-most-annoying-bugs",
-      "outlet": "IGN",
-      "published": "2026-12-23T16:55:05Z",
-      "excerpt": "Path of Exile 2 is still riding an incredibly successful launch, but now that we're about two weeks into the new league, a new update is on the way. However, it seems the patch notes were accidentally published early.",
+      "headline": "Poll: What Kind Of Review Scores Are You Predicting For Fable?",
+      "url": "https://www.purexbox.com/features/poll-what-kind-of-review-scores-are-you-predicting-for-fable",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-24T18:00:00Z",
+      "excerpt": "We're just a few weeks away now! Can you believe we're just a few weeks away from Fable ?!",
       "also": [],
       "shelf": [],
-      "game": "Exile 2",
-      "trailer": {
-        "id": "QpbGfihd0_Q",
-        "title": "Path of Exile 2 - Official Opening Cinematic Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=QpbGfihd0_Q"
-      }
+      "game": null,
+      "trailer": null
     },
     {
-      "headline": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
+      "headline": "Pokémon Winds and Waves Could Completely Revitalize the Franchise in 2027",
+      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027",
+      "outlet": "IGN",
+      "published": "2026-12-24T16:00:00Z",
+      "excerpt": "With potentially hundreds of new Pokémon and the freedom to evolve battles in exciting new ways, Pokémon Winds and Waves could be the start of a very special 10th generation.",
+      "also": [],
+      "shelf": [],
+      "game": "Pokémon Winds and Waves",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY",
+      "url": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty",
       "outlet": "Nintendo Life",
-      "published": "2026-12-23T16:45:00Z",
-      "excerpt": "Pharloom and Away. If the news of Hollow Knight: Silksong 's next expansion wasn't exciting enough, Team Cherry has now released a new update to make sure that the DLC's predecessor, Sea of Sorrow , is all running as intended.",
+      "published": "2026-12-24T16:00:00Z",
+      "excerpt": "Sure as eggs is eggs. *knock knock knock knock* It’s midnight once again in Village in the Shade , and I wake from my light slumber. What awaits me on this moonlit night, I wonder?",
       "also": [],
       "shelf": [],
-      "game": "Hollow Knight: Silksong",
+      "game": "The Dark Horse Of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
+      "outlet": "Push Square",
+      "published": "2026-12-24T16:00:00Z",
+      "excerpt": "Escape will make me God. Bungie has a way of subverting expectations.",
+      "also": [],
+      "shelf": [],
+      "game": "Game of the Year: #8 - Marathon",
+      "trailer": null
+    },
+    {
+      "headline": "Xbox Fan Goes Viral With Custom Dynamic Backgrounds For Series X|S",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-fan-goes-viral-with-custom-dynamic-backgrounds-for-series-xs",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-24T16:00:00Z",
+      "excerpt": "Getting creative ahead of the full rollout. Back on December 9th, Xbox rolled out a new update for Alpha and Alpha Skip-Ahead Xbox Insiders that included a bunch of new features, highlighted by the ability to create your own custom dynamic backgrounds for Xbox Series X|S.",
+      "also": [],
+      "shelf": [],
+      "game": "Xbox Fan",
+      "trailer": null
+    },
+    {
+      "headline": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
+      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-24T15:00:00Z",
+      "excerpt": "Rhythm Heaven Groove is back on top. Famitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of Steam sliding down the top ten, Rhythm Heaven Groove has returned to pole position.",
+      "also": [],
+      "shelf": [],
+      "game": "Japanese Charts: Nintendo",
+      "trailer": null
+    },
+    {
+      "headline": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video",
+      "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
+      "outlet": "Push Square",
+      "published": "2026-12-24T15:00:00Z",
+      "excerpt": "Song of wings. Die-hard fans of Ace Combat will tell you the series has some of the best original soundtracks in video games, and speaking as a die-hard fan, it's hard to argue.",
+      "also": [],
+      "shelf": [],
+      "game": "Ace Combat",
+      "trailer": null
+    },
+    {
+      "headline": "Talking Point: Where Does FH6 Rank In Your List Of The Best Forza Horizon Games Ever?",
+      "url": "https://www.purexbox.com/features/talking-point-where-does-fh6-rank-in-your-list-of-the-best-forza-horizon-games-ever",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-24T14:55:00Z",
+      "excerpt": "Is it up there, or are you struggling to get on with it? There's been a really interesting and somewhat shifting vibe around Forza Horizon 6 this year.",
+      "also": [],
+      "shelf": [],
+      "game": "Talking Point",
+      "trailer": null
+    },
+    {
+      "headline": "Guide: All PS Plus Games Available Now",
+      "url": "https://www.pushsquare.com/guides/ps-plus-games",
+      "outlet": "Push Square",
+      "published": "2026-12-24T14:15:00Z",
+      "excerpt": "Every PS Plus game, updated in one place. On this page, we're tracking every PS Plus game available now, including the Monthly Games in PS Plus Essential , Game Catalog games in PS Plus Extra , and Classic Games in PS Plus Premium .",
+      "also": [],
+      "shelf": [],
+      "game": "Guide: All PS Plus Games Available",
+      "trailer": null
+    },
+    {
+      "headline": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?",
+      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
+      "outlet": "VGC",
+      "published": "2026-12-24T14:00:44Z",
+      "excerpt": "2027 Preview: A lot has changed in 20+ years, but will Activision and Beenox bear this in mind?",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Simpsons: Hit & Run",
+          "system": "GameCube",
+          "href": "/game/simpsons-hit-run-gamecube.html"
+        }
+      ],
+      "game": "The Simpsons Hit & Run",
       "trailer": {
-        "id": "6XGeJwsUP9c",
-        "title": "Hollow Knight: Silksong - Release Trailer",
-        "channel": "Team Cherry",
-        "url": "https://www.youtube.com/watch?v=6XGeJwsUP9c"
+        "id": "HP-hCIYw_9M",
+        "title": "The Simpsons: Hit & Run – Announce Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=HP-hCIYw_9M"
       }
     },
     {
-      "headline": "Star Wars: Knights of the Old Republic Remake Dev Would 'Love To' Make Its Own Mass Effect Game",
-      "url": "https://www.ign.com/articles/new-mass-effect-game-saber-interactive",
-      "outlet": "IGN",
-      "published": "2026-12-23T16:40:17Z",
-      "excerpt": "Saber CEO Matt Karch says the company has already discussed making a Mass Effect game, as long as it respects BioWare.",
+      "headline": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
+      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-24T13:45:00Z",
+      "excerpt": "Like the old days? A new gameplay video for Tomb Raider: Legacy of Atlantis has been getting mixed reception from viewers ahead of the game's expected release on 12th February 2027 .",
+      "also": [],
+      "shelf": [],
+      "game": "But It Looks Cool",
+      "trailer": null
+    },
+    {
+      "headline": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
+      "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+      "outlet": "Push Square",
+      "published": "2026-12-24T13:30:00Z",
+      "excerpt": "Modern Bore-fare? Last year’s Call of Duty: Black Ops 7 was a bit of a disaster for Activision, but the franchise remains eternally popular, so plenty of hopes were pinned on this year’s Modern Warfare 4 .",
       "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/activision-issues-official-statement-in-response-to-modern-warfare-4-sales-report"
+        },
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing"
+        },
         {
           "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak"
+          "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz"
         }
       ],
       "shelf": [],
-      "game": "Star Wars: Knights of the Old Republic Remake Dev Would",
-      "trailer": null
+      "game": "Modern Warfare 4",
+      "trailer": {
+        "id": "A1rhKIdDTto",
+        "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation Asia",
+        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
+      }
     },
     {
-      "headline": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics",
+      "headline": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
+      "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-24T13:00:00Z",
+      "excerpt": "Etude of Jam. Ever since Ocarina of Time returned, we've been tinkering with the titular instrument one way or another.",
+      "also": [],
+      "shelf": [],
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "trailer": {
+        "id": "T4Eh0M-Sh_g",
+        "title": "The Legend of Zelda: Ocarina of Time – Launch Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=T4Eh0M-Sh_g"
+      }
+    },
+    {
+      "headline": "'I Recreated It': Gran Turismo Creator Under Fire for AI Slop Anniversary Post",
+      "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post",
       "outlet": "Push Square",
-      "published": "2026-12-23T16:00:00Z",
-      "excerpt": "A Hugh-ge achievement. In what has been a barnstorming year for Capcom, Pragmata is, in some ways, its most impressive achievement of 2026.",
+      "published": "2026-12-24T13:00:00Z",
+      "excerpt": "Whoops. ’Tis the season of goodwill, but Gran Turismo creator Kaz Yamauchi is getting nothing but bah humbugs after posting an AI generated anniversary image.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Guide: All PS5, PS4 Games with Mouse & Keyboard Controls",
-      "url": "https://www.pushsquare.com/guides/ps5-games-with-mouse-and-keyboard-controls",
-      "outlet": "Push Square",
-      "published": "2026-12-23T15:45:00Z",
-      "excerpt": "Point and click. If you’re playing on the PS5 and PS4, then you’ll already be familiar with the DualSense and DualShock 4 as your primary control options.",
+      "headline": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+      "outlet": "Eurogamer",
+      "published": "2026-12-24T12:41:10Z",
+      "excerpt": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games.",
       "also": [],
       "shelf": [],
-      "game": "PS4 Games with Mouse & Keyboard Controls",
+      "game": null,
       "trailer": null
     },
     {
-      "headline": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay",
-      "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
-      "outlet": "Push Square",
-      "published": "2026-12-23T15:30:00Z",
-      "excerpt": "It looks fine. I’m still not sure about Tomb Raider: Legacy of Atlantis , the new PS5 remake of Core’s PS1 classic.",
+      "headline": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "outlet": "Eurogamer",
+      "published": "2026-12-24T12:40:10Z",
+      "excerpt": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair.",
       "also": [],
       "shelf": [],
-      "game": "Jury's Still Out in This New Tomb Raider PS5 Greece",
+      "game": null,
       "trailer": null
     },
     {
-      "headline": "Euro / American Truck Simulator Dev Shares New Update On Xbox Release",
-      "url": "https://www.purexbox.com/news/2026/12/euro-american-truck-simulator-dev-shares-new-update-on-xbox-release",
+      "headline": "Merry Christmas from VGC!",
+      "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
+      "outlet": "VGC",
+      "published": "2026-12-24T12:24:52Z",
+      "excerpt": "Look out for our 2027 features and regular Patreon videos",
+      "also": [],
+      "shelf": [],
+      "game": "Merry Christmas from VGC!",
+      "trailer": null
+    },
+    {
+      "headline": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival",
+      "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
+      "outlet": "Push Square",
+      "published": "2026-12-24T12:00:00Z",
+      "excerpt": "\"I feel really really good about it\". It's now been over three years since the initial announcement of Jurassic Park: Survival , and in all that time, we've not seen hide nor hair of the game.",
+      "also": [
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away"
+        }
+      ],
+      "shelf": [],
+      "game": "We're Not Five Years Off Anymore': Saber CEO",
+      "trailer": null
+    },
+    {
+      "headline": "12 Xbox Games Are Now Getting Delisted In The Final Month Of 2026",
+      "url": "https://www.purexbox.com/news/2026/12/12-xbox-games-are-now-getting-delisted-in-the-final-month-of-2026",
       "outlet": "Pure Xbox",
-      "published": "2026-12-23T15:30:00Z",
-      "excerpt": "\"Thank you all for your admirable patience\". It was all the way back in August of 2025 that both American Truck Simulator and Euro Truck Simulator 2 were first announced for Xbox Series X|S (and PS5), and since then there's still been no sign of an imminent release for them.",
+      "published": "2026-12-24T11:00:00Z",
+      "excerpt": "Including the sudden disappearance of LEGO: The Incredibles. This month has been pretty crazy for delisted games on Xbox, and the list continues to grow this week with two more games - one being a LEGO title that's suddenly disappeared across all platforms this morning.",
       "also": [],
       "shelf": [],
-      "game": "Euro / American Truck Simulator",
+      "game": "12 Xbox Games",
+      "trailer": null
+    },
+    {
+      "headline": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
+      "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-24T10:45:00Z",
+      "excerpt": "I COD believe it. Recent figures from analytics company Circana reveal that Call of Duty: Modern Warfare 4 is currently the fifth best-selling game of 2026, trailing GTA 6 , NBA 2K27 , Resident Evil Requiem , and The Legend of Zelda: Ocarina of Time .",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "outlet": "Eurogamer",
+      "published": "2026-12-24T10:00:50Z",
+      "excerpt": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online.",
+      "also": [],
+      "shelf": [],
+      "game": "Crimson Desert",
+      "trailer": {
+        "id": "YHhwdyWkwTQ",
+        "title": "Crimson Desert - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=YHhwdyWkwTQ"
+      }
+    },
+    {
+      "headline": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
+      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+      "outlet": "Eurogamer",
+      "published": "2026-12-24T10:00:00Z",
+      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Fire Emblem: Fortune's Weave gets emotional, catching Dom by surprise.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+      "outlet": "Eurogamer",
+      "published": "2026-12-24T09:55:40Z",
+      "excerpt": "Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\".",
+      "also": [],
+      "shelf": [],
+      "game": "Some Fortnite players",
       "trailer": null
     }
   ]
