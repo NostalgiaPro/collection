@@ -266,8 +266,9 @@
     root.innerHTML = N64.map(function (row) {
       var g = itemBySlug(row.slug);
       var src = g ? photoOf(g) : "/images/" + row.slug + ".webp";
+      var num = (row.rank < 10 ? "0" : "") + row.rank;
       return '<button type="button" class="np-n64card" data-game="' + esc(row.slug) + '">' +
-        "<b>#" + row.rank + "</b>" +
+        "<b>" + num + "</b>" +
         '<img src="' + esc(src) + '" alt="' + esc(row.title) + ', photographed copy" width="216" height="264" loading="lazy" decoding="async">' +
         "<span>" + esc(row.title) + "</span></button>";
     }).join("");
@@ -288,7 +289,7 @@
         screen.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(active.id) + '?autoplay=1" title="' + esc(active.title) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
       } else {
         screen.innerHTML =
-          '<img class="np-theater-poster" src="' + esc(active.photo) + '" alt="' + esc(active.title) + '" width="720" height="405">' +
+          '<img class="np-theater-poster" src="https://i.ytimg.com/vi/' + esc(active.id) + '/hqdefault.jpg" alt="' + esc(active.title) + '" width="720" height="405" onerror="this.onerror=null;this.src=\'' + esc(active.photo) + '\'">' +
           '<button type="button" class="np-theater-play hot" id="npTheaterPlay">Play video</button>';
         var playBtn = document.getElementById("npTheaterPlay");
         if (playBtn) playBtn.addEventListener("click", function () { paint(true); });
@@ -299,7 +300,7 @@
     }
     list.innerHTML = VIDEOS.map(function (v) {
       return '<button type="button" data-id="' + esc(v.id) + '" aria-pressed="false">' +
-        '<img src="' + esc(v.photo) + '" alt="" width="64" height="52" loading="lazy" decoding="async">' +
+        '<img src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg" alt="" width="64" height="52" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\'' + esc(v.photo) + '\'">' +
         "<span>" + esc(v.title) + "</span></button>";
     }).join("");
     list.addEventListener("click", function (e) {
@@ -332,6 +333,7 @@
     document.getElementById("npGameTitle").textContent = g.t;
     document.getElementById("npGamePhoto").src = photoOf(g);
     document.getElementById("npGamePhoto").alt = g.t;
+    document.getElementById("npGamePhoto").hidden = false;
     document.getElementById("npGameMeta").innerHTML =
       '<div class="np-pull-meta">' +
         '<span class="np-chip">' + esc(g.sys) + "</span>" +

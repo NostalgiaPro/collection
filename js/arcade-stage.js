@@ -229,7 +229,7 @@
     var m = Math.floor((sec % 3600) / 60);
     var s = sec % 60;
     function pad(n) { return (n < 10 ? "0" : "") + n; }
-    return d + "d " + pad(h) + "h " + pad(m) + "m " + pad(s) + "s";
+    return d + "D : " + pad(h) + "H : " + pad(m) + "M";
   }
 
   function standingsHTML(rows, emptyText) {
@@ -281,8 +281,9 @@
     var fameRows = data.allTimeTop10 || [];
     var showingWeek = state.champTab !== "fame";
     box.innerHTML =
-      '<p class="np-kicker">Official Weekly Arcade Championship · ' + esc(data.weekKey || "") + "</p>" +
-      "<h2>OFFICIAL WEEKLY CHAMPIONSHIP</h2>" +
+      '<div class="np-marquee-head"><div><p class="np-kicker">The Arcade · Official Weekly Arcade Championship · ' + esc(data.weekKey || "") + "</p>" +
+      "<h2>OFFICIAL WEEKLY CHAMPIONSHIP</h2></div>" +
+      '<div class="np-champ-clock"><b id="npChampClock">' + esc(countdownText(data.endsAt)) + "</b><span>Until Monday 12:00 AM MST</span></div></div>" +
       '<p class="np-flagship-lead">This week\'s featured cabinet is live. The board resets Monday at 12:00 AM MST.</p>' +
       '<div class="np-champ-spot">' +
         '<a class="np-stage-art" href="' + esc(cab.href) + '"><img src="' + esc(cab.cover) + '" alt="' + esc(cab.title) + ' championship cabinet" width="360" height="480" decoding="async"></a>' +
@@ -290,9 +291,8 @@
           '<p class="np-kicker">' + esc(cab.kind) + " · featured cabinet</p>" +
           "<h3>" + esc(cab.title) + "</h3>" +
           "<p>" + esc(cab.desc) + "</p>" +
-          '<div class="np-champ-clock"><b id="npChampClock">' + esc(countdownText(data.endsAt)) + "</b><span>Until Monday 12:00 AM MST</span></div>" +
           '<div class="np-flagship-actions">' +
-            '<a class="np-cab-play" id="npChampPlay" href="' + esc(cab.href) + '">Play Championship Cabinet</a>' +
+            '<a class="np-cab-play" id="npChampPlay" href="' + esc(cab.href) + '">Play Now</a>' +
             '<button type="button" class="np-challenge-btn" data-challenge="' + esc(cab.slug) + '">Challenge a Friend</button>' +
           "</div>" +
         "</div>" +
@@ -428,8 +428,8 @@
   host.innerHTML =
     '<div class="np-challenge-banner" id="npChallengeBanner" hidden></div>' +
     '<div class="np-champ" id="npChampionship"></div>' +
-    '<p class="np-kicker">Live Free Arcade Stage</p>' +
-    '<h2 id="npArcadeStageH">LIVE FREE ARCADE STAGE</h2>' +
+    '<p class="np-kicker">The Arcade · Live Free Arcade Stage</p>' +
+    '<h2 id="npArcadeStageH">CABINET POSTER STRIP</h2>' +
     '<p class="np-flagship-lead">Twenty-seven original Nostalgia Pro cabinets. Real cabinet art, live global #1 scores, and a 1-click Play Now launch. No ads. No login.</p>' +
     '<div class="np-stage-spot">' +
       '<a class="np-stage-art" id="npStageArt" href="/arcade/paintball-blitz/"></a>' +
