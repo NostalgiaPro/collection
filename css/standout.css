@@ -1,12 +1,12 @@
-/* Interactive collector features: pull shelf, tiers, N64 list, theater, score bars. */
+/* Layout for the new interactive features.
+   Colors come only from main's existing site variables and tier tokens. */
 
 .np-standout{
   margin:28px 0 0;
   padding:18px;
-  background:#181a20;
-  border:1px solid #2c313c;
+  background:var(--bg2);
+  border:1px solid var(--line);
   border-radius:16px;
-  box-shadow:0 14px 30px rgba(0,0,0,.28);
 }
 
 .np-standout h2{
@@ -14,12 +14,12 @@
   font-family:"Righteous",sans-serif;
   font-weight:400;
   font-size:clamp(22px,2.6vw,32px);
-  color:#f5f2eb;
+  color:var(--text);
 }
 
 .np-standout-lead{
   margin:8px 0 0;
-  color:#9ca3af;
+  color:var(--dim);
   max-width:68ch;
 }
 
@@ -39,7 +39,7 @@
   font-size:11px;
   letter-spacing:.1em;
   text-transform:uppercase;
-  color:#9ca3af;
+  color:var(--dim);
 }
 
 .np-standout-tools select,
@@ -53,9 +53,9 @@
   min-height:44px;
   padding:0 14px;
   border-radius:10px;
-  border:1px solid #2c313c;
-  background:#111216;
-  color:#f5f2eb;
+  border:1px solid var(--line);
+  background:var(--panel);
+  color:var(--text);
   cursor:pointer;
   font-family:"Righteous",sans-serif;
   font-size:13px;
@@ -68,9 +68,16 @@
 .np-review-tabs button[aria-pressed="true"],
 .np-console-views button[aria-pressed="true"],
 .np-scoreboard button[aria-pressed="true"]{
-  background:#c82832;
-  border-color:#c82832;
-  color:#f5f2eb;
+  background:var(--hot);
+  border-color:var(--hot);
+  color:#12070a;
+}
+
+.np-toolbar.np-toolbar-compact{
+  grid-template-columns:minmax(0,1fr);
+}
+.np-toolbar-compact .np-pills{
+  flex-wrap:wrap;
 }
 
 .np-pull-stage{
@@ -93,10 +100,9 @@
   transform-style:preserve-3d;
   transition:transform .12s ease;
   border-radius:14px;
-  background:#111216;
-  border:1px solid #2c313c;
+  background:var(--bg);
+  border:1px solid var(--line);
   overflow:hidden;
-  box-shadow:0 18px 34px rgba(0,0,0,.34);
 }
 
 .np-tilt-card img{
@@ -104,15 +110,15 @@
   width:100%;
   height:100%;
   object-fit:contain;
-  background:#111216;
+  background:var(--bg);
 }
 
 .np-tilt-empty{
   display:flex;
   align-items:center;
   justify-content:center;
-  min-height:320px;
-  color:#9ca3af;
+  min-height:260px;
+  color:var(--dim);
   text-align:center;
   padding:20px;
 }
@@ -129,7 +135,7 @@
   font-family:"Righteous",sans-serif;
   font-weight:400;
   font-size:clamp(22px,2.4vw,30px);
-  color:#f5f2eb;
+  color:var(--text);
 }
 
 .np-pull-meta{
@@ -144,17 +150,17 @@
   min-height:28px;
   padding:0 10px;
   border-radius:999px;
-  border:1px solid #2c313c;
-  background:#111216;
-  color:#f5f2eb;
+  border:1px solid var(--line);
+  background:var(--panel);
+  color:var(--text);
   font-family:"Righteous",sans-serif;
   font-size:12px;
 }
 
-.np-chip.cib{color:#f5f2eb;border-color:#3fbf6a}
-.np-chip.part{color:#e5b84b;border-color:#8a7420}
-.np-chip.loose{color:#9ca3af}
-.np-chip.score{color:#111216;background:#e5b84b;border-color:#e5b84b}
+.np-chip.cib{color:#3fbf6a;border-color:#3fbf6a}
+.np-chip.part{color:#c9c34a;border-color:#c9c34a}
+.np-chip.loose{color:var(--dim)}
+.np-chip.score{background:var(--hot);border-color:var(--hot);color:#12070a}
 
 .np-pull-actions{
   display:flex;
@@ -183,13 +189,14 @@
   border-radius:12px;
   font-family:"Righteous",sans-serif;
   font-size:28px;
-  color:#111216;
+  background:var(--panel);
+  border:1px solid currentColor;
 }
 
-.np-tierrow.s .np-tierlabel{background:#e5b84b;color:#111216}
-.np-tierrow.a .np-tierlabel{background:#c82832;color:#f5f2eb}
-.np-tierrow.b .np-tierlabel{background:#5b7c99;color:#f5f2eb}
-.np-tierrow.c .np-tierlabel{background:#8d7a62;color:#f5f2eb}
+.np-tierrow.s .np-tierlabel{color:#f2c94c}
+.np-tierrow.a .np-tierlabel{color:#3fbf6a}
+.np-tierrow.b .np-tierlabel{color:#5aa2e0}
+.np-tierrow.c .np-tierlabel{color:#e0913a}
 
 .np-tiercards{
   display:flex;
@@ -202,10 +209,10 @@
   appearance:none;
   width:108px;
   padding:0;
-  border:1px solid #2c313c;
+  border:1px solid var(--line);
   border-radius:12px;
-  background:#111216;
-  color:#f5f2eb;
+  background:var(--panel);
+  color:var(--text);
   cursor:pointer;
   overflow:hidden;
   text-align:left;
@@ -217,7 +224,7 @@
   width:100%;
   height:78px;
   object-fit:cover;
-  background:#111216;
+  background:var(--bg);
 }
 
 .np-n64card img{height:132px;object-fit:contain}
@@ -242,7 +249,7 @@
 .np-n64card b{
   display:block;
   padding:6px 8px 0;
-  color:#e5b84b;
+  color:var(--hot);
   font-family:"Righteous",sans-serif;
   font-size:12px;
 }
@@ -259,8 +266,8 @@
   min-height:280px;
   border-radius:14px;
   overflow:hidden;
-  background:#111216;
-  border:1px solid #2c313c;
+  background:var(--bg);
+  border:1px solid var(--line);
 }
 
 .np-theater-screen iframe,
@@ -302,8 +309,7 @@
 }
 
 .np-theater-list button[aria-pressed="true"]{
-  border-color:#c82832;
-  box-shadow:0 0 0 1px #c82832;
+  border-color:var(--hot);
 }
 
 .np-scoreboard{
@@ -325,14 +331,14 @@
   display:block;
   height:12px;
   border-radius:999px;
-  background:#111216;
+  background:var(--bg);
   overflow:hidden;
 }
 
 .np-scorebar i{
   display:block;
   height:100%;
-  background:linear-gradient(90deg,#c82832,#e5b84b);
+  background:var(--hot);
 }
 
 .np-review-tabs,
@@ -367,7 +373,7 @@
   height:112px;
   object-fit:cover;
   border-radius:8px;
-  background:#111216;
+  background:var(--bg);
 }
 
 .np-spot-strip span{
@@ -391,7 +397,7 @@
   align-items:center;
   justify-content:center;
   padding:16px;
-  background:rgba(8,9,12,.88);
+  background:rgba(6,7,11,.88);
 }
 #npGameModal.on{display:flex}
 #npGameModal .np-modal-card{
@@ -400,8 +406,8 @@
   overflow:auto;
   display:grid;
   grid-template-columns:minmax(0,1fr);
-  background:#181a20;
-  border:1px solid #2c313c;
+  background:var(--bg2);
+  border:1px solid var(--line);
   border-radius:14px;
 }
 #npGameModal .np-modal-photo img{
@@ -409,7 +415,7 @@
   width:100%;
   max-height:52vh;
   object-fit:contain;
-  background:#111216;
+  background:var(--bg);
 }
 #npGameModal .np-modal-copy{padding:18px}
 #npGameModal .np-modal-bar{
@@ -424,9 +430,9 @@
   min-height:40px;
   padding:0 12px;
   border-radius:999px;
-  border:1px solid #2c313c;
-  background:#111216;
-  color:#f5f2eb;
+  border:1px solid var(--line);
+  background:var(--panel);
+  color:var(--text);
   text-decoration:none;
   cursor:pointer;
   font-family:"Righteous",sans-serif;
