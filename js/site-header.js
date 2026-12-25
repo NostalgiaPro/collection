@@ -78,7 +78,7 @@
       var live = document.createElement("link");
       live.id = "npFlagshipLiveCSS";
       live.rel = "stylesheet";
-      live.href = href("css/flagship-live.css?v=270");
+      live.href = href("css/flagship-live.css?v=271");
       document.head.appendChild(live);
     }
   }

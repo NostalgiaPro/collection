@@ -163,7 +163,7 @@
       '<p class="np-kicker">Nostalgia Pro Showdown</p>' +
       "<h2>NOSTALGIA PRO SHOWDOWN</h2>" +
       '<p class="np-flagship-lead">Head-to-head debates from RC\'s published reviews, Top 11 N64 Exclusives, and Official Console Tier List. Cast a vote, then see RC\'s official verdict.</p>' +
-      '<div class="np-show-tabs">' +
+      '<div class="np-show-tabs np-pills">' +
         '<button type="button" data-mode="flagship" aria-pressed="' + (state.mode === "flagship") + '">Flagship debates</button>' +
         '<button type="button" data-mode="endless" aria-pressed="' + (state.mode === "endless") + '">Endless Review Showdown</button>' +
       "</div>" +
