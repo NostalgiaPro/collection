@@ -245,15 +245,12 @@ def shelf_game_count():
 
 
 def refresh_collection_counts(text, n=None):
-    """Standing lines that state the size of the whole collection follow the shelf.
-    The tweet archive keeps the number from the day it was posted; published
-    pages and the homepage feed do not."""
-    if n is None:
-        if not _COLLECTION_OF.search(text) and not _TOTAL_OWNED.search(text):
-            return text
-        n = shelf_game_count()
-    text = _COLLECTION_OF.sub(rf"\g<1>{n}\g<2>", text)
-    text = _TOTAL_OWNED.sub(rf"\g<1>{n}", text)
+    """Leave posted collection-size lines as written.
+
+    The photographed shelf catalog count is not the size of the whole
+    collection, so published pages and the homepage feed must not rewrite
+    those lines to the current shelf total. The tweet archive already keeps
+    the number from the day it was posted."""
     return text
 
 

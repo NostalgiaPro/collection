@@ -394,7 +394,7 @@ def list_intro(c, groups, owned, missing):
         order = (f'Numbers {a_items[0]["n"]} through {a_items[-1]["n"]} are my top {len(a_items)} '
                  f'from {nice_date(a["date"])}. Numbers {b_items[0]["n"]} through {b_items[-1]["n"]} '
                  f'are the follow-up I posted on {nice_date(b["date"])}.')
-    own = f'I own {owned} <a href="/console/{c["console_id"]}.html">{esc(c["own"])}</a> games.'
+    own = f'The photographed <a href="/console/{c["console_id"]}.html">{esc(c["own"])}</a> shelf catalog has {owned} games.'
     extra = ""
     if missing:
         verb = "is" if len(missing) == 1 else "are"
@@ -406,19 +406,19 @@ def list_desc(c, groups, owned, entries=None):
     top = [e["name"] for e in (entries or [])[:3]]
     top_txt = ""
     if len(top) == 3:
-        top_txt = f" Ranked from {owned} {c['own']} games I own, led by {top[0]}, {top[1]}, and {top[2]}."
+        top_txt = f" Ranked from {owned} photographed {c['own']} games, led by {top[0]}, {top[1]}, and {top[2]}."
     elif top:
-        top_txt = f" Ranked from {owned} {c['own']} games I own, starting with {top[0]}."
+        top_txt = f" Ranked from {owned} photographed {c['own']} games, starting with {top[0]}."
     count = sum(len(its) for _, its in groups)
     base = f'My top {count} {c["menu"]} games, ranked from my personal collection.'
     desc = (base + top_txt).strip()
     if len(desc) > 160:
         if len(top) >= 2:
-            desc = f'My top {count} {c["menu"]} games from {owned} I own, led by {top[0]} and {top[1]}.'
+            desc = f'My top {count} {c["menu"]} games from {owned} photographed games, led by {top[0]} and {top[1]}.'
         if len(desc) > 160 and top:
-            desc = f'My top {count} {c["menu"]} games from {owned} I own, with {top[0]} at #1.'
+            desc = f'My top {count} {c["menu"]} games from {owned} photographed games, with {top[0]} at #1.'
         if len(desc) > 160:
-            desc = f'My top {count} {c["menu"]} games, ranked from the {owned} {c["own"]} games I own.'
+            desc = f'My top {count} {c["menu"]} games, ranked from the {owned} photographed {c["own"]} games.'
     return desc
 
 
@@ -495,9 +495,9 @@ def build_list_page(c, groups, entries, owned, color):
 def build_hub(pages, total_owned):
     title = "Best Games by Console: My Top Picks From My Collection | The Nostalgia Pro"
     names = ", ".join(c["menu"] for c in CONSOLES[:-1]) + f', and {CONSOLES[-1]["menu"]}'
-    desc = f"My best-of lists for {names}, in the order I ranked them, from the games I own."
+    desc = f"My best-of lists for {names}, in the order I ranked them, from the photographed shelf catalog."
     if len(desc) > 170:
-        desc = "My best-of lists by console, in the order I ranked them, from the games I own."
+        desc = "My best-of lists by console, in the order I ranked them, from the photographed shelf catalog."
     html = head(title, desc, "/best/", None, "980px", CSS + NAV_CSS + FOOT_CSS)
     elements = []
     cards = []
@@ -513,7 +513,7 @@ def build_hub(pages, total_owned):
         cards.append(
             f'<li><a class="card" href="{url}" style="--c:{info["color"]}">'
             f'{img}<div><h2>{esc(c["h1"])}</h2>'
-            f'<p>{info["count"]} picks. {info["owned"]} {esc(c["own"])} games on the shelf. '
+            f'<p>{info["count"]} picks. {info["owned"]} photographed {esc(c["own"])} games. '
             f'Number 1 is {esc(info["top"])}.</p></div></a></li>\n')
     data = {
         "@context": "https://schema.org",
@@ -537,7 +537,7 @@ def build_hub(pages, total_owned):
         ],
     }
     html = finish_head(html, data)
-    intro = (f"I own {total_owned} games across these consoles. "
+    intro = (f"The photographed shelf catalog has {total_owned} games across these consoles. "
              "Each page is a ranking I posted, in that order. "
              "The line under a game is quoted from that ranking, or from the review when the ranking has no line. "
              "A score is included only when I reviewed that game.")

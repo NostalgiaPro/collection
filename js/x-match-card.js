@@ -139,7 +139,7 @@
     var ctx = paintCanvas(canvas);
     var a = payload.a, b = payload.b;
     return readyFonts().then(function () {
-      frame(ctx, "Head-to-head · games I actually own", payload.title || "Game vs. Game");
+      frame(ctx, "Head-to-head · photographed shelf games", payload.title || "Game vs. Game");
       return Promise.all([loadImage(a.cover), loadImage(b.cover)]).then(function (imgs) {
         function side(g, img, x) {
           drawCover(ctx, img, x, 160, 210, 280);
@@ -222,7 +222,7 @@
     var ctx = paintCanvas(canvas);
     var thumbs = payload.thumbs || [];
     return readyFonts().then(function () {
-      frame(ctx, payload.kicker || "Shelf Trivia · 10 rounds from the real collection", payload.title || "Shelf Trivia");
+      frame(ctx, payload.kicker || "Shelf Trivia · 10 rounds from the photographed shelf catalog", payload.title || "Shelf Trivia");
       ctx.fillStyle = "#f2c94c";
       ctx.font = "400 22px Righteous, sans-serif";
       ctx.fillText(payload.rank || "Shelf Regular", 56, 176);

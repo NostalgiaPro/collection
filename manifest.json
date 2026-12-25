@@ -1,7 +1,7 @@
 {
   "name": "Nostalgia Pro",
   "short_name": "Nostalgia Pro",
-  "description": "Every physical game, film, show and record I own. Searchable, and it works with no signal.",
+  "description": "The photographed shelf catalog of games, plus films, shows and records. Searchable, and it works with no signal.",
   "start_url": "/index.html",
   "scope": "/",
   "display": "standalone",

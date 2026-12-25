@@ -372,6 +372,6 @@
     setPageView(location.hash === "#tiers" ? "tiers" : "gallery");
     hashOpen();
   }).catch(function () {
-    grid.innerHTML = '<p class="np-note">The console list needs JavaScript and <a href="/data/shelf-games.json">the shelf data</a>. The collection is <b data-count="games">' + FALLBACK_GAMES + "</b> games.</p>";
+    grid.innerHTML = '<p class="np-note">The console list needs JavaScript and <a href="/data/shelf-games.json">the shelf data</a>. The photographed shelf catalog is <b data-count="games">' + FALLBACK_GAMES + "</b> games.</p>";
   });
 })();

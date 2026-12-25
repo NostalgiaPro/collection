@@ -202,7 +202,7 @@
   <div class="score" id="score">
     <div class="scorein">
       <span class="pct" id="pct">0%</span>
-      <span class="pctlbl"><b id="cnt">0</b> of <b id="tot">0</b> games<br>you share with me</span>
+      <span class="pctlbl"><b id="cnt">0</b> of <b id="tot">0</b> photographed games<br>you share with me</span>
       <span class="meter" aria-hidden="true"><i id="bar"></i></span>
       <a class="sbtn hot" href="#card" id="toCard">Make my card</a>
     </div>
@@ -218,7 +218,7 @@
     </div>
     <button type="button" class="sbtn" id="reset">Clear all</button>
   </div>
-  <p class="hintline" id="hintline">Own every game I have for a console? Tick "Own all". Tap a console to open its list.</p>
+  <p class="hintline" id="hintline">Have every photographed game in the shelf catalog for a console? Tick "Own all". Tap a console to open its list.</p>
 
   <div id="systems"></div>
 
@@ -322,8 +322,8 @@
     mode = m;
     document.querySelectorAll(".toggle button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === m)));
     $("hintline").textContent = m === "quick"
-      ? 'Own every game I have for a console? Tick "Own all". Tap a console to open its list.'
-      : "Every game I own, console by console. Tick the ones on your shelf.";
+      ? 'Have every photographed game in the shelf catalog for a console? Tick "Own all". Tap a console to open its list.'
+      : "Every photographed game in the shelf catalog, console by console. Tick the ones on your shelf.";
     filter();
   }
   $("q").addEventListener("input", filter);

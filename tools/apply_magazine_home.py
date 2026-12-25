@@ -98,7 +98,7 @@ AFTER_VIDEOS = r'''
     <section class="mag-shelf" aria-labelledby="theshelf">
       <div class="mag-head">
         <h2 id="theshelf">The shelf, one console at a time</h2>
-        <a class="mag-more" href="#results">Browse Full 870-Game Shelf -&gt;</a>
+        <a class="mag-more" href="/games.html">Browse the 870-game photographed catalog -&gt;</a>
       </div>
       <div class="mag-tabs" id="magShelfTabs" role="tablist" aria-label="Consoles"></div>
       <div class="mag-shelf-grid" id="magShelfGrid"></div>

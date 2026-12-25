@@ -595,7 +595,7 @@
 
     var html = "";
     if (games.length) {
-      html += '<p class="np-group">Games · 870 on the shelf</p>' + games.map(function (x) { return gameHit(x.g); }).join("");
+      html += '<p class="np-group">Games · 870 photographed</p>' + games.map(function (x) { return gameHit(x.g); }).join("");
     }
     if (consoles.length) {
       html += '<p class="np-group">Owned consoles</p>' + consoles.map(function (x) {

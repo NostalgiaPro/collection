@@ -1,4 +1,4 @@
-/* Visitor shelf vs RC's 870-game collection. No login. State lives in localStorage. */
+/* Visitor shelf vs RC's 870-game photographed shelf catalog. No login. State lives in localStorage. */
 (function (root) {
   "use strict";
 
@@ -376,7 +376,7 @@
       '<button type="button" class="np-shelf-close" id="npShelfClose">Close</button>' +
       '<p class="np-shelf-kicker">No login needed</p>' +
       "<h2>My Shelf vs. RC</h2>" +
-      '<p class="np-shelf-lead">Mark the games and consoles you own. Overlap is counted against RC\'s 870 physical games and 24 owned consoles.</p>' +
+      '<p class="np-shelf-lead">Mark the games and consoles you own. Overlap is counted against RC\'s 870 photographed shelf games and 24 owned consoles.</p>' +
       '<div class="np-shelf-kpis">' +
         "<div><b>" + games + " / " + TOTAL_GAMES + "</b><span>games · " + overlap + "% overlap</span></div>" +
         "<div><b>" + consoles + " / " + OWNED_CONSOLES + "</b><span>owned consoles</span></div>" +
@@ -521,7 +521,7 @@
     box.innerHTML =
       '<p class="np-shelf-kicker">Visitor tracker</p>' +
       "<h2>My Shelf vs. RC</h2>" +
-      '<p class="np-shelf-lead">Open the header panel to compare your shelf with RC\'s 870 games and 24 consoles.</p>' +
+      '<p class="np-shelf-lead">Open the header panel to compare your shelf with RC\'s 870 photographed shelf games and 24 consoles.</p>' +
       '<div class="np-shelf-actions"><button type="button" class="hot" id="npStatsOpenShelf">Open My Shelf vs. RC</button></div>';
     host.parentNode.insertBefore(box, host.nextSibling);
     document.getElementById("npStatsOpenShelf").addEventListener("click", openDrawer);

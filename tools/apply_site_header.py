@@ -125,8 +125,8 @@ def patch_home(src):
     src = src.replace(
         '<button class="btn" id="whatnext" type="button">What should I play?</button>',
         '<label class="np-hero-search-label" for="npHeroSearch">Search the collection</label>\n'
-        '        <input id="npHeroSearch" type="search" placeholder="Search 870 games, reviews, consoles, movies..." '
-        'autocomplete="off" spellcheck="false" aria-label="Search 870 games, reviews, consoles, movies">\n'
+        '        <input id="npHeroSearch" type="search" placeholder="Search 870 photographed games, reviews, consoles, movies..." '
+        'autocomplete="off" spellcheck="false" aria-label="Search 870 photographed games, reviews, consoles, movies">\n'
         '        <div class="np-results" id="npResultsHero" hidden></div>',
     )
     src = src.replace('class="searchbar"', 'class="searchbar np-hero-search"', 1)
