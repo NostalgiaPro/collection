@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-25T18:56:58Z",
+  "generated": "2026-12-25T21:22:43Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Game of the Year: Best PS5 Art Direction of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-25T20:00:00Z",
+      "excerpt": "Artfully done. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
+      "also": [],
+      "shelf": [],
+      "game": "Game of the Year: Best PS5 Art Direction of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "The 7 Best James Bond Games of All Time, Ranked Once and For All",
+      "url": "https://www.polygon.com/best-james-bond-games-ranked/",
+      "outlet": "Polygon",
+      "published": "2026-12-25T19:31:17Z",
+      "excerpt": "From an N64 classic to IOI’s 2026 GOTY contender, these are the best James Bond games ever.",
+      "also": [],
+      "shelf": [],
+      "game": "The 7",
+      "trailer": null
+    },
+    {
+      "headline": "Even 2026's Gentlest Video Game Had to Kill Its Darlings",
+      "url": "https://www.polygon.com/toem-2-fourth-region/",
+      "outlet": "Polygon",
+      "published": "2026-12-25T19:01:20Z",
+      "excerpt": "Toem 2 built on the hit original with a jump button and climbing. But a level dedicated to the mechanic had to go.",
+      "also": [],
+      "shelf": [],
+      "game": "Even 2026",
+      "trailer": null
+    },
     {
       "headline": "What free games are on Epic Games Store today (Dec. 23)?",
       "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
@@ -11,33 +44,6 @@
       "also": [],
       "shelf": [],
       "game": "free games",
-      "trailer": null
-    },
-    {
-      "headline": "The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished",
-      "url": "https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/",
-      "outlet": "Polygon",
-      "published": "2026-12-25T16:00:17Z",
-      "excerpt": "The Witcher 3: Wild Hunt won Best Ongoing Game at the 2026 Game Awards. CDPR tells Polygon how the studio approaches always-on development.",
-      "also": [],
-      "shelf": [],
-      "game": "The Witcher 3",
-      "trailer": {
-        "id": "XHrskkHf958",
-        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
-      }
-    },
-    {
-      "headline": "The 11 Best RPGs Under $20 in the Steam Winter Sale",
-      "url": "https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/",
-      "outlet": "Polygon",
-      "published": "2026-12-25T14:00:17Z",
-      "excerpt": "From Disco Elysium to Cyberpunk 2077, these 11 RPGs in the Steam Winter Sale cost under $20 and can fill your holiday break and then some",
-      "also": [],
-      "shelf": [],
-      "game": null,
       "trailer": null
     },
     {
@@ -98,12 +104,7 @@
       "also": [],
       "shelf": [],
       "game": "Holiday Edition",
-      "trailer": {
-        "id": "ouaG3VrtpTU",
-        "title": "The Sims™ 2 Holiday Edition Official Trailer",
-        "channel": "Electronic Arts",
-        "url": "https://www.youtube.com/watch?v=ouaG3VrtpTU"
-      }
+      "trailer": null
     },
     {
       "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
@@ -130,17 +131,6 @@
       "also": [],
       "shelf": [],
       "game": "we'll be playing this festive period - \"It",
-      "trailer": null
-    },
-    {
-      "headline": "Game of the Year: Best PS5 Open World Game of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
-      "outlet": "Push Square",
-      "published": "2026-12-24T20:00:00Z",
-      "excerpt": "Take a wild guess. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
-      "also": [],
-      "shelf": [],
-      "game": "Game of the Year: Best PS5 Open World Game of 2026",
       "trailer": null
     },
     {
