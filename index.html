@@ -94,6 +94,7 @@
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <link rel="stylesheet" href="/css/home-pop.css?v=266">
+<link rel="stylesheet" href="/css/standout.css?v=269">
 
 </head>
 <body class="np-magazine">
@@ -174,12 +175,72 @@
             <a class="np-cta-hot" href="/reviews/no-74-retro-fighters-brawler64-pro-controller.html">Read the review</a>
             <a class="np-cta-ghost" href="https://nostalgiapro.substack.com/p/honest-and-unpopular-reviews-no-74" target="_blank" rel="noopener">Substack</a>
             <a class="np-cta-ghost" href="https://x.com/NostalgiaPro/status/2136217247740055641" target="_blank" rel="noopener">X</a>
-            <a class="np-cta-ghost" href="https://youtu.be/JmTZEbmclXQ" target="_blank" rel="noopener">Watch gameplay</a>
+            <a class="np-cta-ghost" href="#npTheater">Watch gameplay</a>
           </div>
         </div>
       </aside>
     </div>
   </section>
+
+    <section class="np-standout" id="npPull" aria-labelledby="npPullH">
+      <p class="np-kicker">Interactive shelf</p>
+      <h2 id="npPullH">Pull From The Shelf</h2>
+      <p class="np-standout-lead">Reach into the 870-game vault and pull a real photographed copy. Filter by system, decade, or reviewed games, then tilt the case and open the Collector Dossier.</p>
+      <div class="np-standout-tools">
+        <div>
+          <label for="npPullSys">System</label>
+          <select id="npPullSys"><option value="all">All systems</option></select>
+        </div>
+        <div>
+          <label for="npPullDecade">Decade</label>
+          <select id="npPullDecade">
+            <option value="all">All decades</option>
+            <option value="1980">1980s</option>
+            <option value="1990">1990s</option>
+            <option value="2000">2000s</option>
+            <option value="2010">2010s</option>
+            <option value="2020">2020s</option>
+          </select>
+        </div>
+        <button type="button" id="npPullReviewed" aria-pressed="false">Reviewed Only</button>
+        <button type="button" class="hot" id="npPullBtn">Pull a random game</button>
+      </div>
+      <div class="np-pull-stage">
+        <div class="np-tilt" id="npPullTilt">
+          <div class="np-tilt-card" id="npPullCard"><div class="np-tilt-empty">Pull a game to see a photographed copy.</div></div>
+        </div>
+        <div class="np-pull-copy" id="npPullCopy">
+          <p>Every pull uses a real photo from the shelf.</p>
+          <div class="np-pull-actions">
+            <button type="button" id="npPullFlip" hidden>Flip to back</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="np-standout" id="npTiers" aria-labelledby="npTiersH">
+      <p class="np-kicker">Official list · Dec 23, 2026</p>
+      <h2 id="npTiersH">Console Tier List</h2>
+      <p class="np-standout-lead">S through C, using the owned hardware photos. Click any console to open its System Spotlight.</p>
+      <div class="np-tierboard" id="npTierBoard"></div>
+    </section>
+
+    <section class="np-standout" id="npN64" aria-labelledby="npN64H">
+      <p class="np-kicker">Official list · Dec 22, 2026</p>
+      <h2 id="npN64H">Top 11 N64 Exclusives</h2>
+      <p class="np-standout-lead">Numbered 1 to 11 from the photographed Nintendo 64 shelf. Click a game to open its Collector Dossier.</p>
+      <div class="np-n64rail" id="npN64Rail"></div>
+    </section>
+
+    <section class="np-standout" id="npTheater" aria-labelledby="npTheaterH">
+      <p class="np-kicker">Gameplay and reviews</p>
+      <h2 id="npTheaterH">YouTube Gameplay Theater</h2>
+      <p class="np-standout-lead">Verified public videos from the channel, starting with Review No. 74 Mario Kart 64 gameplay on the Brawler64 Pro.</p>
+      <div class="np-theater">
+        <div class="np-theater-screen" id="npTheaterScreen"></div>
+        <div class="np-theater-list" id="npTheaterList"></div>
+      </div>
+    </section>
 
     <section class="np-latest-desk" aria-labelledby="npLatestH">
       <div class="mag-head">
@@ -508,6 +569,24 @@
 
 </div>
 
+<div class="np-modal" id="npGameModal" role="dialog" aria-modal="true" aria-labelledby="npGameTitle" aria-hidden="true">
+  <div class="np-modal-card">
+    <div class="np-modal-photo">
+      <img id="npGamePhoto" alt="">
+    </div>
+    <div class="np-modal-copy">
+      <p class="np-kicker">Collector Dossier</p>
+      <h2 id="npGameTitle"></h2>
+      <div id="npGameMeta"></div>
+      <div id="npGameReview" hidden></div>
+      <div class="np-modal-bar">
+        <a id="npGamePage" href="/games.html">Open game page</a>
+        <button type="button" id="npGameClose">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- ============================================================================
      LIVE DATA + APP SCRIPT IS PASTED BELOW.
      The single <script> from the live index.html (the one that starts with
@@ -712,6 +791,7 @@ if ("serviceWorker" in navigator)
 <script src="/growth.js" data-rate="visit"></script>
 <script src="/js/magazine-home.js?v=266"></script>
 <script src="/js/home-flagship.js?v=266"></script>
+<script src="/js/standout.js?v=269"></script>
 <script src="/js/x-match-card.js?v=260"></script>
 <script src="/js/live-api.js?v=262"></script>
 <script src="/js/home-pulse.js?v=265"></script>

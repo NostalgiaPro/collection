@@ -1,0 +1,452 @@
+/* Layout for the new interactive features.
+   Colors come only from main's existing site variables and tier tokens. */
+
+.np-standout{
+  margin:28px 0 0;
+  padding:18px;
+  background:var(--bg2);
+  border:1px solid var(--line);
+  border-radius:16px;
+}
+
+.np-standout h2{
+  margin:0;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  font-size:clamp(22px,2.6vw,32px);
+  color:var(--text);
+}
+
+.np-standout-lead{
+  margin:8px 0 0;
+  color:var(--dim);
+  max-width:68ch;
+}
+
+.np-standout-tools{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:end;
+  margin:16px 0 0;
+}
+
+.np-standout-tools label,
+.np-standout .np-barlabel{
+  display:block;
+  margin:0 0 6px;
+  font-family:"Righteous",sans-serif;
+  font-size:11px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--dim);
+}
+
+.np-standout-tools select,
+.np-standout-tools button,
+.np-pull-actions button,
+.np-theater-list button,
+.np-scoreboard button,
+.np-review-tabs button,
+.np-console-views button{
+  appearance:none;
+  min-height:44px;
+  padding:0 14px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  background:var(--panel);
+  color:var(--text);
+  cursor:pointer;
+  font-family:"Righteous",sans-serif;
+  font-size:13px;
+  letter-spacing:.03em;
+}
+
+.np-standout-tools button.hot,
+.np-pull-actions button.hot,
+.np-theater-play.hot,
+.np-review-tabs button[aria-pressed="true"],
+.np-console-views button[aria-pressed="true"],
+.np-scoreboard button[aria-pressed="true"]{
+  background:var(--hot);
+  border-color:var(--hot);
+  color:#12070a;
+}
+
+.np-toolbar.np-toolbar-compact{
+  grid-template-columns:minmax(0,1fr);
+}
+.np-toolbar-compact .np-pills{
+  flex-wrap:wrap;
+}
+
+.np-pull-stage{
+  display:grid;
+  grid-template-columns:minmax(0,280px) minmax(0,1fr);
+  gap:18px;
+  margin:18px 0 0;
+  align-items:stretch;
+}
+
+.np-tilt{
+  perspective:900px;
+  min-height:260px;
+}
+
+.np-tilt-card{
+  position:relative;
+  height:100%;
+  min-height:260px;
+  transform-style:preserve-3d;
+  transition:transform .12s ease;
+  border-radius:14px;
+  background:var(--bg);
+  border:1px solid var(--line);
+  overflow:hidden;
+}
+
+.np-tilt-card img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  background:var(--bg);
+}
+
+.np-tilt-empty{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:260px;
+  color:var(--dim);
+  text-align:center;
+  padding:20px;
+}
+
+.np-pull-copy{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.np-pull-copy h3{
+  margin:0;
+  font-family:"Righteous",sans-serif;
+  font-weight:400;
+  font-size:clamp(22px,2.4vw,30px);
+  color:var(--text);
+}
+
+.np-pull-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.np-chip{
+  display:inline-flex;
+  align-items:center;
+  min-height:28px;
+  padding:0 10px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:var(--panel);
+  color:var(--text);
+  font-family:"Righteous",sans-serif;
+  font-size:12px;
+}
+
+.np-chip.cib{color:#3fbf6a;border-color:#3fbf6a}
+.np-chip.part{color:#c9c34a;border-color:#c9c34a}
+.np-chip.loose{color:var(--dim)}
+.np-chip.score{background:var(--hot);border-color:var(--hot);color:#12070a}
+
+.np-pull-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:auto;
+}
+
+.np-tierboard{
+  display:grid;
+  gap:12px;
+  margin:16px 0 0;
+}
+
+.np-tierrow{
+  display:grid;
+  grid-template-columns:72px minmax(0,1fr);
+  gap:10px;
+  align-items:stretch;
+}
+
+.np-tierlabel{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:12px;
+  font-family:"Righteous",sans-serif;
+  font-size:28px;
+  background:var(--panel);
+  border:1px solid currentColor;
+}
+
+.np-tierrow.s .np-tierlabel{color:#f2c94c}
+.np-tierrow.a .np-tierlabel{color:#3fbf6a}
+.np-tierrow.b .np-tierlabel{color:#5aa2e0}
+.np-tierrow.c .np-tierlabel{color:#e0913a}
+
+.np-tiercards{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.np-tiercard,
+.np-n64card{
+  appearance:none;
+  width:108px;
+  padding:0;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--panel);
+  color:var(--text);
+  cursor:pointer;
+  overflow:hidden;
+  text-align:left;
+}
+
+.np-tiercard img,
+.np-n64card img{
+  display:block;
+  width:100%;
+  height:78px;
+  object-fit:cover;
+  background:var(--bg);
+}
+
+.np-n64card img{height:132px;object-fit:contain}
+
+.np-tiercard span,
+.np-n64card span{
+  display:block;
+  padding:6px 8px 8px;
+  font-family:"Righteous",sans-serif;
+  font-size:11px;
+  line-height:1.25;
+}
+
+.np-n64rail{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(108px,1fr));
+  gap:10px;
+  margin:16px 0 0;
+}
+
+.np-n64card{width:auto}
+.np-n64card b{
+  display:block;
+  padding:6px 8px 0;
+  color:var(--hot);
+  font-family:"Righteous",sans-serif;
+  font-size:12px;
+}
+
+.np-theater{
+  display:grid;
+  grid-template-columns:minmax(0,1.4fr) minmax(220px,.8fr);
+  gap:14px;
+  margin:16px 0 0;
+}
+
+.np-theater-screen{
+  position:relative;
+  min-height:280px;
+  border-radius:14px;
+  overflow:hidden;
+  background:var(--bg);
+  border:1px solid var(--line);
+}
+
+.np-theater-screen iframe,
+.np-theater-poster{
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:280px;
+  border:0;
+  object-fit:cover;
+}
+
+.np-theater-play{
+  position:absolute;
+  inset:auto 16px 16px auto;
+}
+
+.np-theater-list{
+  display:grid;
+  gap:8px;
+  align-content:start;
+}
+
+.np-theater-list button{
+  display:grid;
+  grid-template-columns:64px minmax(0,1fr);
+  gap:8px;
+  align-items:center;
+  min-height:64px;
+  padding:6px;
+  text-align:left;
+}
+
+.np-theater-list img{
+  width:64px;
+  height:52px;
+  object-fit:cover;
+  border-radius:8px;
+}
+
+.np-theater-list button[aria-pressed="true"]{
+  border-color:var(--hot);
+}
+
+.np-scoreboard{
+  display:grid;
+  gap:8px;
+  margin:16px 0 0;
+}
+
+.np-scoreboard button{
+  display:grid;
+  grid-template-columns:88px minmax(0,1fr) 42px;
+  gap:10px;
+  align-items:center;
+  width:100%;
+  text-align:left;
+}
+
+.np-scorebar{
+  display:block;
+  height:12px;
+  border-radius:999px;
+  background:var(--bg);
+  overflow:hidden;
+}
+
+.np-scorebar i{
+  display:block;
+  height:100%;
+  background:var(--hot);
+}
+
+.np-review-tabs,
+.np-console-views{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:14px 0 0;
+}
+
+.np-spot-strip{
+  display:flex;
+  gap:8px;
+  overflow:auto;
+  padding:4px 0;
+}
+
+.np-spot-strip a,
+.np-spot-strip button{
+  flex:0 0 84px;
+  color:inherit;
+  text-decoration:none;
+  background:transparent;
+  border:0;
+  padding:0;
+  cursor:pointer;
+}
+
+.np-spot-strip img{
+  display:block;
+  width:84px;
+  height:112px;
+  object-fit:cover;
+  border-radius:8px;
+  background:var(--bg);
+}
+
+.np-spot-strip span{
+  display:block;
+  margin-top:4px;
+  font-size:11px;
+  line-height:1.25;
+}
+
+.np-console-gallery[hidden],
+.np-console-tiers[hidden],
+.np-pull-flip[hidden]{
+  display:none !important;
+}
+
+#npGameModal{
+  position:fixed;
+  inset:0;
+  z-index:1400;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+  background:rgba(6,7,11,.88);
+}
+#npGameModal.on{display:flex}
+#npGameModal .np-modal-card{
+  width:min(920px,100%);
+  max-height:min(92vh,860px);
+  overflow:auto;
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  background:var(--bg2);
+  border:1px solid var(--line);
+  border-radius:14px;
+}
+#npGameModal .np-modal-photo img{
+  display:block;
+  width:100%;
+  max-height:52vh;
+  object-fit:contain;
+  background:var(--bg);
+}
+#npGameModal .np-modal-copy{padding:18px}
+#npGameModal .np-modal-bar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+#npGameModal .np-modal-bar a,
+#npGameModal .np-modal-bar button{
+  display:inline-flex;
+  align-items:center;
+  min-height:40px;
+  padding:0 12px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:var(--panel);
+  color:var(--text);
+  text-decoration:none;
+  cursor:pointer;
+  font-family:"Righteous",sans-serif;
+  font-size:12px;
+}
+@media (min-width:800px){
+  #npGameModal .np-modal-card{grid-template-columns:minmax(0,320px) minmax(0,1fr)}
+}
+
+@media (max-width:820px){
+  .np-pull-stage,
+  .np-theater,
+  .np-tierrow{
+    grid-template-columns:minmax(0,1fr);
+  }
+  .np-tierlabel{min-height:48px}
+}

@@ -17,7 +17,7 @@
      Photos are RC's real /images/*-console.webp shots. Stock thumbs stay unused. */
   var OWNED = [
     { name: "Nintendo Entertainment System", shelf: "NES", photo: "/images/nintendo-entertainment-system-console.webp", gen: "8-bit", year: 1985, slug: "nes", best: "/best/nes-games.html", tier: "A" },
-    { name: "Famicom", shelf: "Famicom", photo: "/images/famicom-console.webp", gen: "8-bit", year: 1983, slug: "famicom", tier: "A" },
+    { name: "AV Famicom", shelf: "Famicom", photo: "/images/famicom-console.webp", gen: "8-bit", year: 1983, slug: "famicom", tier: "A" },
     { name: "Super Nintendo", shelf: "SNES", photo: "/images/super-nintendo-console.webp", gen: "16-bit", year: 1991, slug: "snes", best: "/best/snes-games.html", tier: "S" },
     { name: "Nintendo 64", shelf: "Nintendo 64", photo: "/images/nintendo-64-console.webp", gen: "32-64", year: 1996, slug: "nintendo-64", best: "/best/n64-games.html", tier: "B" },
     { name: "Nintendo GameCube", shelf: "GameCube", photo: "/images/nintendo-gamecube-console.webp", gen: "6th", year: 2001, slug: "gamecube", best: "/best/gamecube-games.html", tier: "B" },
@@ -33,8 +33,8 @@
     { name: "PlayStation 4", shelf: "PlayStation 4", photo: "/images/playstation-4-console.webp", gen: "modern", year: 2013, slug: "playstation-4", tier: "C" },
     { name: "Xbox", shelf: "Xbox", photo: "/images/xbox-console.webp", gen: "6th", year: 2001, slug: "xbox", best: "/best/original-xbox-games.html", tier: "A" },
     { name: "Xbox 360", shelf: "Xbox 360", photo: "/images/xbox-360-console.webp", gen: "7th", year: 2005, slug: "xbox-360", best: "/best/xbox-360-games.html", tier: "S" },
-    { name: "Xbox One", shelf: "Xbox One", photo: "/images/xbox-one-x-console.webp", gen: "modern", year: 2013, slug: "xbox-one", note: "Xbox One X hardware", tier: "A", tierLabel: "A · One X" },
-    { name: "Xbox Series X|S", shelf: "Xbox Series X/S", photo: "/images/xbox-series-x-console.webp", gen: "modern", year: 2020, slug: "xbox-series-x-s", note: "Series X and Series S hardware", tier: "A", tierLabel: "X: A · S: B" },
+    { name: "Xbox One X", shelf: "Xbox One", photo: "/images/xbox-one-x-console.webp", gen: "modern", year: 2013, slug: "xbox-one", note: "Xbox One X hardware", tier: "A", tierLabel: "A · One X" },
+    { name: "Xbox Series X|S", shelf: "Xbox Series X/S", photo: "/images/xbox-series-x-console.webp", gen: "modern", year: 2020, slug: "xbox-series-x-s", note: "Series X is A tier. Series S is B tier.", tier: "A", tierLabel: "X: A · S: B" },
     { name: "Sega Genesis", shelf: "Sega Genesis", photo: "/images/sega-genesis-console.webp", gen: "16-bit", year: 1989, slug: "sega-genesis", best: "/best/sega-genesis-games.html", tier: "A" },
     { name: "Sega Dreamcast", shelf: "Sega Dreamcast", photo: "/images/sega-dreamcast-console.webp", gen: "6th", year: 1999, slug: "sega-dreamcast", tier: "S" },
     { name: "Sega Saturn", shelf: "Sega Saturn", photo: "/images/sega-saturn-console.webp", gen: "32-64", year: 1995, slug: "sega-saturn", tier: "B" },
@@ -49,13 +49,19 @@
   var empty = document.getElementById("empty");
   var countEl = document.getElementById("shownCount");
   var cards = [];
+  var reviews = [];
   var gen = "all";
   var sort = "az";
   var view = "grid";
+  var pageView = "gallery";
   var query = "";
   var active = null;
   var lastFocus = null;
   var modal = document.getElementById("itemModal");
+
+  function gameWord(n) {
+    return n + " game" + (n === 1 ? "" : "s");
+  }
 
   function condCls(c) {
     c = String(c || "unknown").toLowerCase();
@@ -131,7 +137,7 @@
           (hw.note ? '<p>' + hw.note + "</p>" : "") +
           '<div class="np-bar">' + seg + "</div>" +
           '<div class="np-nums">' +
-            "<div><b>" + n + "</b><span>games</span></div>" +
+            "<div><b>" + n + "</b><span>" + (n === 1 ? "game" : "games") + "</span></div>" +
             "<div><b>" + cib + "</b><span>complete</span></div>" +
             "<div><b>" + loose + "</b><span>loose</span></div>" +
           "</div>" +
@@ -201,37 +207,45 @@
     document.getElementById("modalMeta").innerHTML =
       '<div class="np-meta"><span class="np-plat">' + (GEN_LABEL[card.gen] || card.gen) + "</span>" +
       (card.year ? '<span class="np-badge">' + card.year + "</span>" : "") +
-      '<span class="np-badge">' + card.n + " games</span>" +
+      '<span class="np-badge">' + gameWord(card.n) + "</span>" +
       (card.tier ? '<span class="np-tier ' + card.tier.toLowerCase() + '">Tier ' + card.tier + "</span>" : "") +
       "</div>" +
       (card.note ? "<p>" + card.note + "</p>" : "");
     var rank = document.getElementById("modalRank");
     if (rank) {
-      rank.innerHTML = '<p class="np-barlabel">Shelf mix</p><div class="np-meta">' +
+      rank.innerHTML = '<p class="np-barlabel">Owned copies</p><div class="np-meta">' +
         '<span class="np-cond cib">' + card.cib + " complete</span>" +
         '<span class="np-cond part">' + (card.part || 0) + " missing a piece</span>" +
         '<span class="np-cond loose">' + card.loose + " loose</span></div>";
     }
     var pieces = document.getElementById("modalPieces");
     if (pieces) {
-      pieces.innerHTML = '<p class="np-barlabel">Collection view</p><p class="np-note">Open the console hub for every photographed copy on this system.</p>';
+      var sysReviews = reviews.filter(function (r) {
+        return (r.systems || []).indexOf(card.shelf) > -1 || (r.systems || []).indexOf(card.name) > -1;
+      });
+      pieces.innerHTML = sysReviews.length
+        ? '<p class="np-barlabel">Reviews for this system</p><div class="np-spot-strip">' +
+          sysReviews.map(function (r) {
+            return '<a href="' + r.href + '"><img src="' + r.image + '" alt="' + r.title + '" width="84" height="112" loading="lazy" decoding="async"><span>' + r.title + " · " + r.score + "/5</span></a>";
+          }).join("") + "</div>"
+        : '<p class="np-barlabel">Reviews for this system</p><p class="np-note">No posted reviews for this system yet.</p>';
     }
     var related = document.getElementById("modalRelated");
     if (related) {
-      var rows = (card.games || []).slice(0, 4);
+      var rows = (card.games || []).slice(0, 8);
       related.innerHTML = rows.length
-        ? '<p class="np-barlabel">From this system</p><div class="np-related-strip">' +
+        ? '<p class="np-barlabel">Photographed games on this system</p><div class="np-spot-strip">' +
           rows.map(function (g) {
-            return '<a class="np-related-card" href="/game/' + g.k + '.html">' +
-              '<img src="' + photoOf(g) + '" alt="' + g.t + '" width="96" height="128" loading="lazy" decoding="async">' +
+            return '<a href="/games.html?sys=' + encodeURIComponent(card.shelf) + "#item=" + encodeURIComponent(g.k) + '">' +
+              '<img src="' + photoOf(g) + '" alt="' + g.t + '" width="84" height="112" loading="lazy" decoding="async">' +
               "<span>" + g.t + "</span></a>";
           }).join("") + "</div>"
         : "";
     }
     var hub = document.getElementById("openGamePage");
     if (hub) {
-      hub.href = card.href;
-      hub.textContent = "Open console hub";
+      hub.href = "/games.html?sys=" + encodeURIComponent(card.shelf);
+      hub.textContent = "Browse this system";
     }
     modal.classList.add("on");
     modal.setAttribute("aria-hidden", "false");
@@ -302,11 +316,44 @@
   });
   addEventListener("hashchange", hashOpen);
 
-  fetch("/data/shelf-games.json").then(function (r) {
-    if (!r.ok) throw new Error("shelf-games.json " + r.status);
-    return r.json();
-  }).then(function (data) {
-    render(data);
+  function setPageView(next) {
+    pageView = next === "tiers" ? "tiers" : "gallery";
+    var gallery = document.getElementById("npConsoleGallery");
+    var tiers = document.getElementById("npConsoleTiers");
+    if (gallery) gallery.hidden = pageView !== "gallery";
+    if (tiers) tiers.hidden = pageView !== "tiers";
+    var toggle = document.getElementById("npConsolePageView");
+    if (toggle) {
+      toggle.querySelectorAll("button").forEach(function (b) {
+        b.setAttribute("aria-pressed", b.getAttribute("data-pageview") === pageView ? "true" : "false");
+      });
+    }
+  }
+
+  var pageToggle = document.getElementById("npConsolePageView");
+  if (pageToggle) {
+    pageToggle.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      setPageView(b.getAttribute("data-pageview"));
+    });
+  }
+
+  window.NPOpenConsole = function (slug) {
+    setPageView("gallery");
+    openItem(slug);
+  };
+
+  Promise.all([
+    fetch("/data/shelf-games.json").then(function (r) {
+      if (!r.ok) throw new Error("shelf-games.json " + r.status);
+      return r.json();
+    }),
+    fetch("/data/reviews-index.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+  ]).then(function (pack) {
+    reviews = pack[1] || [];
+    render(pack[0]);
+    setPageView(location.hash === "#tiers" ? "tiers" : "gallery");
     hashOpen();
   }).catch(function () {
     grid.innerHTML = '<p class="np-note">The console list needs JavaScript and <a href="/data/shelf-games.json">the shelf data</a>. The collection is <b data-count="games">' + FALLBACK_GAMES + "</b> games.</p>";
