@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:26:11Z",
+  "generated": "2026-12-26T10:27:10Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -59,10 +59,10 @@
       "shelf": [],
       "game": "The 25",
       "trailer": {
-        "id": "id5nUf_86HE",
-        "title": "EA SPORTS FC 25 – Reveal Trailer – Nintendo Switch",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=id5nUf_86HE"
+        "id": "j15KC2yznVU",
+        "title": "Madden 25 - Reveal Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation Canada",
+        "url": "https://www.youtube.com/watch?v=j15KC2yznVU"
       }
     },
     {
@@ -134,12 +134,7 @@
       "also": [],
       "shelf": [],
       "game": "Holiday Edition",
-      "trailer": {
-        "id": "ouaG3VrtpTU",
-        "title": "The Sims™ 2 Holiday Edition Official Trailer",
-        "channel": "Electronic Arts",
-        "url": "https://www.youtube.com/watch?v=ouaG3VrtpTU"
-      }
+      "trailer": null
     },
     {
       "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
@@ -294,10 +289,10 @@
       ],
       "game": "The Simpsons Hit & Run",
       "trailer": {
-        "id": "HP-hCIYw_9M",
-        "title": "The Simpsons: Hit & Run – Announce Trailer – Nintendo Switch 2",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=HP-hCIYw_9M"
+        "id": "fQPzGObO_pY",
+        "title": "The Simpsons: Hit & Run - Announce Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=fQPzGObO_pY"
       }
     },
     {
