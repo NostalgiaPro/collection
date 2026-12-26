@@ -1,7 +1,50 @@
 {
-  "generated": "2026-12-25T21:30:38Z",
+  "generated": "2026-12-26T01:27:23Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "6 Upcoming Steam Games to Wishlist After Christmas",
+      "url": "https://www.polygon.com/wishlister-dec-25/",
+      "outlet": "Polygon",
+      "published": "2026-12-26T00:30:16Z",
+      "excerpt": "Now that your holiday shopping is done, it's time to window shop for upcoming Steam games that you can add to your wishlist today.",
+      "also": [],
+      "shelf": [],
+      "game": "6 Upcoming Steam Games to Wishlist After Christmas",
+      "trailer": null
+    },
+    {
+      "headline": "The 25 Best Switch 2 Games",
+      "url": "https://www.polygon.com/best-switch-2-games-december-2026/",
+      "outlet": "Polygon",
+      "published": "2026-12-26T00:24:56Z",
+      "excerpt": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more.",
+      "also": [],
+      "shelf": [],
+      "game": "The 25",
+      "trailer": {
+        "id": "id5nUf_86HE",
+        "title": "EA SPORTS FC 25 – Reveal Trailer – Nintendo Switch",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=id5nUf_86HE"
+      }
+    },
+    {
+      "headline": "Talking Point: What Are You Playing This Weekend? - Issue 664",
+      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
+      "outlet": "Push Square",
+      "published": "2026-12-26T00:00:00Z",
+      "excerpt": "Box clever. That’s Christmas done and dusted now!",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
+        }
+      ],
+      "shelf": [],
+      "game": "Talking Point",
+      "trailer": null
+    },
     {
       "headline": "Game of the Year: Best PS5 Art Direction of 2026",
       "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
@@ -11,39 +54,6 @@
       "also": [],
       "shelf": [],
       "game": "Game of the Year: Best PS5 Art Direction of 2026",
-      "trailer": null
-    },
-    {
-      "headline": "The 7 Best James Bond Games of All Time, Ranked Once and For All",
-      "url": "https://www.polygon.com/best-james-bond-games-ranked/",
-      "outlet": "Polygon",
-      "published": "2026-12-25T19:31:17Z",
-      "excerpt": "From an N64 classic to IOI’s 2026 GOTY contender, these are the best James Bond games ever.",
-      "also": [],
-      "shelf": [],
-      "game": "The 7",
-      "trailer": null
-    },
-    {
-      "headline": "Even 2026's Gentlest Video Game Had to Kill Its Darlings",
-      "url": "https://www.polygon.com/toem-2-fourth-region/",
-      "outlet": "Polygon",
-      "published": "2026-12-25T19:01:20Z",
-      "excerpt": "Toem 2 built on the hit original with a jump button and climbing. But a level dedicated to the mechanic had to go.",
-      "also": [],
-      "shelf": [],
-      "game": "Even 2026",
-      "trailer": null
-    },
-    {
-      "headline": "What free games are on Epic Games Store today (Dec. 23)?",
-      "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
-      "outlet": "Polygon",
-      "published": "2026-12-25T16:37:38Z",
-      "excerpt": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
-      "also": [],
-      "shelf": [],
-      "game": "free games",
       "trailer": null
     },
     {
@@ -104,12 +114,7 @@
       "also": [],
       "shelf": [],
       "game": "Holiday Edition",
-      "trailer": {
-        "id": "ouaG3VrtpTU",
-        "title": "The Sims™ 2 Holiday Edition Official Trailer",
-        "channel": "Electronic Arts",
-        "url": "https://www.youtube.com/watch?v=ouaG3VrtpTU"
-      }
+      "trailer": null
     },
     {
       "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
@@ -304,10 +309,10 @@
       "shelf": [],
       "game": "Modern Warfare 4",
       "trailer": {
-        "id": "A1rhKIdDTto",
-        "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation Asia",
-        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
+        "id": "ACCEWVw8h3g",
+        "title": "Call of Duty: Modern Warfare 4 - Official PC Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=ACCEWVw8h3g"
       }
     },
     {
