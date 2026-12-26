@@ -91,7 +91,10 @@ wait_loaded() {
 }
 
 shot() {
-  xcrun simctl io "$UDID" screenshot "$OUT/$1"
+  if ! xcrun simctl io "$UDID" screenshot "$OUT/$1"; then
+    # Dual-display simulators such as iPhone Duo need an explicit display.
+    xcrun simctl io "$UDID" screenshot --display=1 "$OUT/$1"
+  fi
   echo "saved $1"
 }
 

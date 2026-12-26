@@ -114,44 +114,57 @@ jobs:
           APP="$(find ios/build/Build/Products -name 'App.app' -type d | head -1)"
           echo "Available simulator devices:"
           xcrun simctl list devices available
-          # Prefer the newest installed iOS runtime. On the current xcode-27 image,
-          # booting iOS 27.0 can overload the runner and stall screenshot capture.
-          RUNTIME_ID="$(xcrun simctl list runtimes available -j | python3 -c '
-          import json, sys
-          data = json.load(sys.stdin)
+          # Prefer iPhone 17 on the newest standard iOS runtime. The xcode-27 image
+          # also ships a second iOS 27.2 runtime that only has iPhone Duo, and
+          # booting iOS 27.0 can overload the runner.
+          UDID="$(python3 - <<'PY'
+          import json, subprocess
+
+          def simctl(*args):
+              return json.loads(subprocess.check_output(["xcrun", "simctl", *args, "-j"]))
+
+          def version_tuple(value):
+              parts = []
+              for piece in str(value).split("."):
+                  parts.append(int(piece) if piece.isdigit() else 0)
+              return tuple(parts)
+
           runtimes = [
-              r for r in data.get("runtimes", [])
-              if r.get("isAvailable") and str(r.get("name", "")).startswith("iOS")
+              runtime for runtime in simctl("list", "runtimes", "available").get("runtimes", [])
+              if runtime.get("isAvailable") and str(runtime.get("name", "")).startswith("iOS")
           ]
-          runtimes.sort(key=lambda r: [int(p) for p in str(r.get("version", "0")).split(".")])
-          print(runtimes[-1]["identifier"] if runtimes else "")
-          ')"
-          echo "Using runtime $RUNTIME_ID"
-          test -n "$RUNTIME_ID"
-          pick() {
-            xcrun simctl list devices available -j | python3 -c '
-          import json, sys
-          name, runtime = sys.argv[1], sys.argv[2]
-          data = json.load(sys.stdin)
-          for device in data.get("devices", {}).get(runtime, []):
-              if device.get("isAvailable") and device.get("name") == name:
-                  print(device.get("udid", ""))
-                  break
-          ' "$1" "$RUNTIME_ID"
-          }
-          UDID="$(pick "iPhone 17")"
-          if [ -z "$UDID" ]; then UDID="$(pick "iPhone 16")"; fi
-          if [ -z "$UDID" ]; then
-            UDID="$(xcrun simctl list devices available -j | python3 -c '
-          import json, sys
-          runtime = sys.argv[1]
-          data = json.load(sys.stdin)
-          for device in data.get("devices", {}).get(runtime, []):
-              if device.get("isAvailable") and "iPhone" in device.get("name", ""):
-                  print(device.get("udid", ""))
-                  break
-          ' "$RUNTIME_ID")"
-          fi
+          devices = simctl("list", "devices", "available").get("devices", {})
+          candidates = []
+          for runtime in runtimes:
+              ident = runtime.get("identifier")
+              for device in devices.get(ident, []):
+                  if device.get("isAvailable") and device.get("udid"):
+                      candidates.append((
+                          version_tuple(runtime.get("version", "0")),
+                          device.get("name", ""),
+                          device.get("udid"),
+                          ident,
+                      ))
+
+          def pick(predicate):
+              matches = [item for item in candidates if predicate(item[1])]
+              if not matches:
+                  return None
+              matches.sort()
+              return matches[-1]
+
+          chosen = (
+              pick(lambda name: name == "iPhone 17")
+              or pick(lambda name: name == "iPhone 16")
+              or pick(lambda name: "iPhone" in name and name != "iPhone Duo")
+              or pick(lambda name: "iPhone" in name)
+          )
+          if not chosen:
+              raise SystemExit("No available iPhone simulator found")
+          print(chosen[2])
+          print(f"Using runtime {chosen[3]} device {chosen[1]}", file=__import__("sys").stderr)
+          PY
+          )"
           echo "Using device $UDID"
           test -n "$UDID"
           bash scripts/simulator-capture.sh "$UDID" "$APP" "$RUNNER_TEMP/simulator-media"
