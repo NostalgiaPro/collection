@@ -1,7 +1,62 @@
 {
-  "generated": "2026-12-26T17:47:03Z",
+  "generated": "2026-12-26T20:12:06Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
+      "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-26T20:00:00Z",
+      "excerpt": "And other legendary adventures. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 .",
+      "also": [],
+      "shelf": [],
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "trailer": {
+        "id": "T4Eh0M-Sh_g",
+        "title": "The Legend of Zelda: Ocarina of Time – Launch Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=T4Eh0M-Sh_g"
+      }
+    },
+    {
+      "headline": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
+      "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+      "outlet": "Push Square",
+      "published": "2026-12-26T20:00:00Z",
+      "excerpt": "But I did. Platinum Trophy #42: Sonic Frontiers Date Earned: 25th November 2022 Read the full article on pushsquare.com",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Sonic Frontiers",
+          "system": "Xbox One",
+          "href": "/game/sonic-frontiers-xbox-one.html"
+        }
+      ],
+      "game": "Going Platinum: I Don't Really Know Why I Bothered",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
+      "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-26T18:00:00Z",
+      "excerpt": "The Adventure of Link cables. About this time last year, the Nintendo Life team unleashed their 2026 predictions into the world, and under ‘Switch Online Additions’ Gavin offered up the following: “I can see Zelda: Four Swords Adventure coming to a Switch 2 near you…” Read the full article on nintendolife.com",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "What to Expect From Nintendo in 2027",
+      "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+      "outlet": "IGN",
+      "published": "2026-12-26T17:00:00Z",
+      "excerpt": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
+      "also": [],
+      "shelf": [],
+      "game": "to Expect From Nintendo in 2027",
+      "trailer": null
+    },
     {
       "headline": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
       "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
@@ -46,39 +101,6 @@
       "outlet": "Polygon",
       "published": "2026-12-26T15:30:17Z",
       "excerpt": "From scholarly body-snatchers to killer clowns, games turned out a bumper crop of eccentric characters this year",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Every Free Game on Steam Right Now (Dec. 25-Jan. 1)",
-      "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/",
-      "outlet": "Polygon",
-      "published": "2026-12-26T15:20:33Z",
-      "excerpt": "Check out the free games you can try out this week across all digital platforms.",
-      "also": [],
-      "shelf": [],
-      "game": "Every Free Game on Steam Right Now (Dec. 25-Jan. 1)",
-      "trailer": null
-    },
-    {
-      "headline": "Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends",
-      "url": "https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/",
-      "outlet": "Polygon",
-      "published": "2026-12-26T15:18:54Z",
-      "excerpt": "While AI has become a common tool in entertainment, consumers are starting to reject it.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Fortnite Officially Announces Lord of the Rings Crossover with Epic Trailer",
-      "url": "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/",
-      "outlet": "Polygon",
-      "published": "2026-12-26T15:13:35Z",
-      "excerpt": "Fans can get a first look at the upcoming Lord of the Rings x Fortnite collaboration in the first official teaser.",
       "also": [],
       "shelf": [],
       "game": null,
@@ -331,17 +353,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Pokémon Winds and Waves Could Completely Revitalize the Franchise in 2027",
-      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027",
-      "outlet": "IGN",
-      "published": "2026-12-24T16:00:00Z",
-      "excerpt": "With potentially hundreds of new Pokémon and the freedom to evolve battles in exciting new ways, Pokémon Winds and Waves could be the start of a very special 10th generation.",
-      "also": [],
-      "shelf": [],
-      "game": "Pokémon Winds and Waves",
       "trailer": null
     }
   ]
