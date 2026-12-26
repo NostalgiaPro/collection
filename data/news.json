@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T01:27:23Z",
+  "generated": "2026-12-26T01:28:25Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -114,7 +114,12 @@
       "also": [],
       "shelf": [],
       "game": "Holiday Edition",
-      "trailer": null
+      "trailer": {
+        "id": "ouaG3VrtpTU",
+        "title": "The Sims™ 2 Holiday Edition Official Trailer",
+        "channel": "Electronic Arts",
+        "url": "https://www.youtube.com/watch?v=ouaG3VrtpTU"
+      }
     },
     {
       "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
@@ -309,10 +314,10 @@
       "shelf": [],
       "game": "Modern Warfare 4",
       "trailer": {
-        "id": "ACCEWVw8h3g",
-        "title": "Call of Duty: Modern Warfare 4 - Official PC Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=ACCEWVw8h3g"
+        "id": "A1rhKIdDTto",
+        "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation Asia",
+        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
       }
     },
     {
