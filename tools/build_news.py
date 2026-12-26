@@ -289,7 +289,7 @@ def render(data):
 <meta property="og:title" content="%s">
 <meta property="og:description" content="%s">
 <meta property="og:url" content="%s/news/">
-<meta property="og:image" content="%s/og-image.png">
+<meta property="og:image" content="%s/og-image.png?v=870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Nostalgia Pro">
@@ -297,7 +297,7 @@ def render(data):
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="%s">
 <meta name="twitter:description" content="%s">
-<meta name="twitter:image" content="%s/og-image.png">
+<meta name="twitter:image" content="%s/og-image.png?v=870">
 <link rel="canonical" href="%s/news/">
 <title>%s</title>
 <link rel="stylesheet" href="/fonts/site.css">
@@ -308,16 +308,16 @@ def render(data):
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
 <link rel="stylesheet" href="/news.css">
+<link rel="stylesheet" href="/css/site-header.css">
 <link rel="preconnect" href="https://www.youtube-nocookie.com">
 <script src="/theme.js"></script>
-<script src="/site-chrome.js" defer></script>
 %s
 </head>
 <body>
 <script src="/eras.js"></script>
+<script src="/js/site-header.js"></script>
 <div class="wrap news-wrap">
 <header>
-  <p class="wordmark"><a href="/"><img src="/images/np-script.webp" width="1800" height="748" alt="The Nostalgia Pro"></a></p>
   <p class="news-kicker">The Nostalgia Pro</p>
   <h1>Gaming News</h1>
   <p class="standfirst">%s</p>
@@ -400,7 +400,7 @@ def home_block(stories):
         "          <p class=\"hp-news-text\">The newest stories from the gaming outlets. Each headline links to the original article.</p>\n"
         "        </div>\n"
         "        <div class=\"hp-news-acts\">\n"
-        "          <a class=\"hp-news-cta\" href=\"/news/\">All gaming news <span aria-hidden=\"true\">&#8599;</span></a>\n"
+        "          <a class=\"hp-news-cta\" href=\"/news/\">All gaming news -&gt;</a>\n"
         "        </div>\n"
         "        <ul class=\"hp-news-updates\" aria-label=\"Latest headlines\">\n"
         + "\n".join(rows) + "\n"

@@ -40,6 +40,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/live.css?v=261">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -59,7 +61,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 22px 90px}
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}
   .wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}
@@ -70,13 +72,13 @@
   .navbtn{
     display:inline-flex;align-items:center;text-decoration:none;
     border:2px solid var(--line);color:var(--dim);
-    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
     padding:9px 14px;border-radius:2px;
   }
   .navbtn:hover{border-color:var(--hot);color:var(--hot)}
   .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-  .barlabel{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
-  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
+  .barlabel{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
+  .note{font-size:14px;color:var(--dim);margin-top:34px;max-width:64ch}
   .xpost{
     margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);
     border-left:4px solid var(--c,var(--hot));border-radius:2px;padding:14px 18px;
@@ -84,15 +86,20 @@
   .xpost blockquote{margin:0;white-space:pre-line;font-size:15px}
   .xpost .meta{
     display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0;
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:var(--dim);
   }
-  .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
+  .xpost .meta a{color:#d5d8e2;text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
   .dek{color:var(--dim);font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;margin:12px 0 0}
-  .review{margin:22px 0 0;max-width:68ch}
+  .review-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:22px 0 0}
+  .review{margin:0;max-width:68ch}
   .review p{margin:0 0 1em;font-size:17px;line-height:1.65}
-  .shot{margin:22px 0 0;max-width:360px}
-  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#0a0c11}
+  .shot{margin:0;max-width:420px}
+  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#0a0c11}
+  @media (min-width:860px){
+    .review-hero{grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:start;gap:28px}
+    .shot{max-width:none}
+  }
   .links{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
   .links a{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
     border:1px solid var(--line);border-radius:2px;padding:6px 10px}
@@ -109,65 +116,79 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<script src="/site-chrome.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Review",
-  "url": "https://thenostalgiapro.com/reviews/no-67-clive-barker-s-hellraiser-revival.html",
-  "name": "Clive Barker's Hellraiser: Revival (Xbox Series X/S) Review - 4/5",
-  "datePublished": "2026-12-08",
-  "author": {
-    "@type": "Organization",
-    "name": "The Nostalgia Pro"
-  },
-  "itemReviewed": {
-    "@type": "VideoGame",
-    "name": "Clive Barker's Hellraiser: Revival",
-    "gamePlatform": "Xbox Series X/S",
-    "image": "https://thenostalgiapro.com/images/reviews/67-clive-barker-s-hellraiser-revival.webp"
-  },
-  "reviewBody": "Honest and Unpopular Reviews No. 67\n\nClive Barker's Hellraiser Revival (XBOX Series X)\n\nI'm just going to say it: this is the most effed up game I've ever played. The amount of gore, torture, gruesome acts in this game, I was not expecting it.\n\nI'm somewhat familiar with the old 80s horror franchise and I don't recall it being anything like what this game is. It reminded me more of the Hostel movie from the mid-2000s than a 1980s Hellraiser movie.\n\nThe original movie hinted at the whole pain and pleasure thing, but this game takes it way further than the movie ever did.\n\nThe game itself: the gameplay is mostly fine. It's almost identical to how Resident Evil Requiem plays. Same mechanics, same clunky slow reacting controls... It was fine.\n\nSaber Interactive and Mad Head Games get an A+ for the immersive horror environment they created in this game. The game's atmosphere is intense throughout and it becomes a bit too much at times. But they just did an incredible job with the game's environment.\n\nIf you ever decide to play this, please know what you're getting into. If you have a weak stomach, this game is not for you.\n\nLet's talk about bugs in this game. I encountered several and a few of them were almost gamebreaking. I had to reload and restart the game to fix the glitches I was caught in.\n\nOne of the biggest was at the cabin in the woods. My character got knocked out of the cabin by the zombies and couldn't get back in. Stuck on the outside. Outside of the attack zone of the zombies. Had to reload my last save.\n\nI won't mention any others due to spoilers, but it got annoying as these bugs were happening at inopportune times.\n\nMy biggest gripe with Hellraiser Revival is that it's about 2 or 3 hours too long. You could feel the game winding down, you're thinking this is it, you've finally reached the final boss, and then something else happens and you have another ridiculous mission to go do.\n\nThe final boss fight also gets an A+ from me and ironically, this was the least intense part of the game.\n\nIf you're super into horror, grotesque images, extreme gore, this game is for you.\n\nI rate Hellraiser Revival 4.0 out of 5.",
-  "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": 4.0,
-    "bestRating": 5,
-    "worstRating": 1
-  },
-  "image": "https://thenostalgiapro.com/images/reviews/67-clive-barker-s-hellraiser-revival.webp"
+  "@graph": [
+    {
+      "@type": "Review",
+      "url": "https://thenostalgiapro.com/reviews/no-67-clive-barker-s-hellraiser-revival.html",
+      "mainEntityOfPage": "https://thenostalgiapro.com/reviews/no-67-clive-barker-s-hellraiser-revival.html",
+      "name": "Clive Barker's Hellraiser: Revival (Xbox Series X/S) Review - 4/5",
+      "datePublished": "2026-12-08",
+      "author": {
+        "@type": "Person",
+        "name": "RC"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Nostalgia Pro",
+        "url": "https://thenostalgiapro.com/"
+      },
+      "itemReviewed": {
+        "@type": "VideoGame",
+        "name": "Clive Barker's Hellraiser: Revival",
+        "gamePlatform": "Xbox Series X/S",
+        "image": "https://thenostalgiapro.com/images/reviews/67-clive-barker-s-hellraiser-revival.webp"
+      },
+      "reviewBody": "Honest and Unpopular Reviews No. 67\n\nClive Barker's Hellraiser Revival (XBOX Series X)\n\nI'm just going to say it: this is the most effed up game I've ever played. The amount of gore, torture, gruesome acts in this game, I was not expecting it.\n\nI'm somewhat familiar with the old 80s horror franchise and I don't recall it being anything like what this game is. It reminded me more of the Hostel movie from the mid-2000s than a 1980s Hellraiser movie.\n\nThe original movie hinted at the whole pain and pleasure thing, but this game takes it way further than the movie ever did.\n\nThe game itself: the gameplay is mostly fine. It's almost identical to how Resident Evil Requiem plays. Same mechanics, same clunky slow reacting controls... It was fine.\n\nSaber Interactive and Mad Head Games get an A+ for the immersive horror environment they created in this game. The game's atmosphere is intense throughout and it becomes a bit too much at times. But they just did an incredible job with the game's environment.\n\nIf you ever decide to play this, please know what you're getting into. If you have a weak stomach, this game is not for you.\n\nLet's talk about bugs in this game. I encountered several and a few of them were almost gamebreaking. I had to reload and restart the game to fix the glitches I was caught in.\n\nOne of the biggest was at the cabin in the woods. My character got knocked out of the cabin by the zombies and couldn't get back in. Stuck on the outside. Outside of the attack zone of the zombies. Had to reload my last save.\n\nI won't mention any others due to spoilers, but it got annoying as these bugs were happening at inopportune times.\n\nMy biggest gripe with Hellraiser Revival is that it's about 2 or 3 hours too long. You could feel the game winding down, you're thinking this is it, you've finally reached the final boss, and then something else happens and you have another ridiculous mission to go do.\n\nThe final boss fight also gets an A+ from me and ironically, this was the least intense part of the game.\n\nIf you're super into horror, grotesque images, extreme gore, this game is for you.\n\nI rate Hellraiser Revival 4.0 out of 5.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 4.0,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "image": "https://thenostalgiapro.com/images/reviews/67-clive-barker-s-hellraiser-revival.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thenostalgiapro.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reviews",
+          "item": "https://thenostalgiapro.com/reviews.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Clive Barker's Hellraiser: Revival (Xbox Series X/S) Review - 4/5",
+          "item": "https://thenostalgiapro.com/reviews/no-67-clive-barker-s-hellraiser-revival.html"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
 <body>
 <script src="/eras.js"></script>
+<script src="/js/site-header.js"></script>
 <div class="wrap">
 
 <header>
-  <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1200" height="498" alt="The Nostalgia Pro"></a></p>
+  
   <h1>Clive Barker's Hellraiser: Revival (Xbox Series X/S) Review - 4/5</h1>
   <p class="dek">Xbox Series X/S &middot; <time datetime="2026-12-08">Dec 8, 2026</time></p>
-  <div class="navrow">
-    <a class="navbtn" href="/">The shelf</a>
-    <a class="navbtn" href="/digital.html">Digital</a>
-    <a class="navbtn here" href="/reviews.html">Reviews</a>
-    <a class="navbtn" href="/lists.html">Lists</a>
-    <a class="navbtn" href="/rankings.html">Rankings</a>
-    <a class="navbtn" href="/best/">Best games</a>
-    <a class="navbtn" href="/overrated.html">Overrated</a>
-    <a class="navbtn" href="/rank.html">Rank games</a>
-    <a class="navbtn" href="/match.html">Shelf vs. Mine</a>
-    <a class="navbtn" href="/first.html">Which Came First?</a>
-    <a class="navbtn" href="/streaks.html">Streaks &amp; badges</a>
-    <a class="navbtn" href="/spines.html">Spine shelf</a>
-    <a class="navbtn" href="/tonight.html">Play tonight</a>
-    <a class="navbtn" href="/anniversaries.html">Anniversaries</a>
-    <a class="navbtn" href="/onthisday.html">On this day</a>
-    <a class="navbtn" href="/consoles.html">Consoles</a>
-    <a class="navbtn" href="/gaps.html">The gaps</a>
-    <a class="navbtn" href="/stats.html">The numbers</a>
-  </div>
 </header>
 
+<div class="review-hero">
 <figure class="shot"><img src="/images/reviews/67-clive-barker-s-hellraiser-revival.webp" width="600" height="798" alt="Clive Barker's Hellraiser: Revival, the photo from the post"></figure>
 <div class="review">
 <p>Honest and Unpopular Reviews No. 67</p>
@@ -186,7 +207,9 @@
 <p>If you're super into horror, grotesque images, extreme gore, this game is for you.</p>
 <p>I rate Hellraiser Revival 4.0 out of 5.</p>
 </div>
-<p class="links"><a href="/reviews.html#r-67">All reviews</a><a href="https://x.com/NostalgiaPro/status/2130331580652744984" target="_blank" rel="noopener">Read on X</a><a href="https://nostalgiapro.substack.com/p/honest-and-unpopular-reviews-no-67" target="_blank" rel="noopener">Read on Substack</a><a href="/game/clive-barker-s-hellraiser-revival-xbox-series-x-s.html">Clive Barker's Hellraiser: Revival on the shelf</a></p>
+</div>
+<section class="np-vote" id="npReviewVote" aria-label="Agree with RC's score"></section>
+<p class="links"><a href="/reviews.html#r-67">All reviews</a><a href="https://x.com/NostalgiaPro/status/2130331580652744984" target="_blank" rel="noopener">Read on X</a><a href="https://nostalgiapro.substack.com/p/honest-and-unpopular-reviews-no-67" target="_blank" rel="noopener">Read on Substack</a><a href="/game/clive-barker-s-hellraiser-revival-xbox-series-x-s.html">Clive Barker's Hellraiser: Revival on the shelf</a><a href="/console/xbox-series-x-s.html">Xbox Series X/S collection</a><a href="/reviews/no-66-resident-evil-requiem.html">&larr; No. 66: Resident Evil Requiem</a><a href="/reviews/no-68-pragmata.html">No. 68: Pragmata &rarr;</a></p>
 <aside class="shopstrip" aria-label="Merch">
   <p>Shop the merch<small>Tees, hats, caps and desk stuff.</small></p>
   <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop the merch &rarr;</a>
@@ -216,6 +239,8 @@ if ("serviceWorker" in navigator)
   check();
 })();
 </script>
+<script src="/js/live-api.js?v=261"></script>
+<script src="/js/live-votes.js?v=261"></script>
 <script src="/growth.js"></script>
 </body>
 </html>

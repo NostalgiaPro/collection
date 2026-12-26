@@ -37,8 +37,6 @@ def page():
     with sync_playwright() as p:
         b = p.chromium.launch()
         ctx = b.new_context(viewport={"width": 1300, "height": 900})
-        # no CRT intro, no service worker in the way
-        ctx.add_init_script("try{localStorage.setItem('np-intro-seen','1')}catch(e){}")
         pg = ctx.new_page()
         try:
             yield pg

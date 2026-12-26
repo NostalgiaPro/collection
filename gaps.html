@@ -25,15 +25,15 @@
 <meta property="og:title" content="The Nostalgia Pro | The gaps">
 <meta property="og:description" content="What is missing from the series I collect. The sequels I do not own yet.">
 <meta property="og:url" content="https://thenostalgiapro.com/gaps.html">
-<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
+<meta property="og:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Nostalgia Pro: 865 games on the shelf">
+<meta property="og:image:alt" content="The Nostalgia Pro: 870 photographed games in the shelf catalog">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="The Nostalgia Pro | The gaps">
 <meta name="twitter:description" content="What is missing from the series I collect. The sequels I do not own yet.">
-<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
+<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <link rel="canonical" href="https://thenostalgiapro.com/gaps.html">
 <title>The Nostalgia Pro | The gaps</title>
 <link rel="stylesheet" href="/fonts/site.css">
@@ -42,6 +42,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css?v=263">
+<link rel="stylesheet" href="/css/inner-pages.css?v=263">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -61,7 +63,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 22px 90px}
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}.wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}.wordmark img{display:block;width:min(240px,72vw);height:auto}
   h1{font-family:"Righteous",sans-serif;font-size:clamp(15px,3vw,28px);line-height:1.55;margin:0}
@@ -130,6 +132,7 @@
   }
   .lightbox.on{display:flex}
   .lightbox img{max-width:100%;max-height:86vh;border:2px solid var(--line);border-radius:2px}
+  .lightbox.on img{display:block!important}
   .lightbox p{
     position:absolute;bottom:20px;left:0;right:0;text-align:center;
     color:var(--dim);font-family:"Righteous",sans-serif;font-size:12px;margin:0;
@@ -190,35 +193,16 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<script src="/site-chrome.js" defer></script>
 </head>
-<body>
+<body class="np-inner">
 <script src="/eras.js"></script>
+<script src="/js/site-header.js?v=263"></script>
 <div class="wrap">
 <header>
-  <p class="wordmark"><img src="/images/np-script-games.webp" width="1800" height="748" alt="The Nostalgia Pro"></p>
+<p class="np-kicker">Series gaps</p>
   <h1>The gaps</h1>
   <p class="standfirst">Series where I own some of the run but not all of it. What to look for next time I'm in a shop.</p>
-  <div class="navrow">
-    <a class="navbtn" href="/">The shelf</a>
-    <a class="navbtn" href="digital.html">Digital</a>
-    <a class="navbtn" href="reviews.html">Reviews</a>
-    <a class="navbtn" href="lists.html">Lists</a>
-    <a class="navbtn" href="rankings.html">Rankings</a>
-    <a class="navbtn" href="overrated.html">Overrated</a>
-    <a class="navbtn" href="rank.html">Rank games</a>
-    <a class="navbtn" href="match.html">Shelf vs. Mine</a>
-    <a class="navbtn" href="first.html">Which Came First?</a>
-    <a class="navbtn" href="streaks.html">Streaks &amp; badges</a>
-    <a class="navbtn" href="spines.html">Spine shelf</a>
-    <a class="navbtn" href="tonight.html">Play tonight</a>
-    <a class="navbtn" href="anniversaries.html">Anniversaries</a>
-    <a class="navbtn" href="onthisday.html">On this day</a>
-    <a class="navbtn" href="consoles.html">Consoles</a>
-    <a class="navbtn here" href="#">The gaps</a>
-    <a class="navbtn" href="stats.html">The numbers</a>
-  </div>
-  <div class="scores">
+<div class="scores">
     <div class="score"><b>11</b><span>series</span></div>
     <div class="score"><b>14</b><span>games missing</span></div>
     <div class="score"><b>34</b><span>on the shelf</span></div>
@@ -296,6 +280,27 @@ won't show up here. Final Fantasy II and III here are the North American SNES re
       Best viewed at 800x600
     </p>
 </div>
+<script>
+fetch("/data/shelf-games.json").then(r => r.json()).then(shelf => {
+  const fold = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  document.querySelectorAll(".gap").forEach(gap => {
+    const names = [...gap.querySelectorAll(".titles b")].map(b => fold(b.textContent.replace(/\s*\[[^\]]*\]/g, "")));
+    const shots = [];
+    names.forEach(name => {
+      const hit = shelf.games.find(g => fold(g.t) === name || fold(g.d) === name);
+      if (hit && hit.i && String(hit.i).indexOf("placeholders/") === -1) shots.push(hit);
+    });
+    if (!shots.length) return;
+    const row = document.createElement("div");
+    row.className = "np-gap-shots";
+    row.innerHTML = shots.slice(0, 8).map(g =>
+      `<img src="/${String(g.i).replace(/^\//, "")}" alt="${g.t.replace(/"/g, "&quot;")}" width="56" height="74" loading="lazy">`
+    ).join("");
+    const titles = gap.querySelector(".titles");
+    if (titles) titles.after(row);
+  });
+}).catch(() => {});
+</script>
 <script>
 /* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)

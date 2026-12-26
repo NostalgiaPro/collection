@@ -194,7 +194,7 @@ def rankings_links_html():
         f'    <a class="navbtn" href="/best/{c["slug"]}.html">{esc(c["menu"])}</a>\n' for c in CONSOLES)
     return (
         "  <!-- best-games -->\n"
-        "  <p class=\"standfirst\">Best games by console, in the order I ranked them.</p>\n"
+        "  <p class=\"standfirst\">Best games by system, in the order I ranked them.</p>\n"
         "  <div class=\"navrow\">\n" + links + "  </div>\n"
         "  <!-- /best-games -->\n"
     )
@@ -231,6 +231,13 @@ def patch_existing_pages():
     _upsert(rankings, rankings_links_html(), anchor, before=False)
     for c in CONSOLES:
         path = os.path.join(sd.ROOT, "console", c["console_id"] + ".html")
+        src = open(path, encoding="utf-8").read()
+        # Console hubs already link the ranking from the hero and the Best Games strip.
+        if 'class="hub-banner"' in src:
+            cleaned = MARKER.sub("", src)
+            if cleaned != src:
+                open(path, "w", encoding="utf-8").write(cleaned)
+            continue
         _upsert(path, console_best_block(c["system"]), "</header>", before=True)
 
 
@@ -387,7 +394,7 @@ def list_intro(c, groups, owned, missing):
         order = (f'Numbers {a_items[0]["n"]} through {a_items[-1]["n"]} are my top {len(a_items)} '
                  f'from {nice_date(a["date"])}. Numbers {b_items[0]["n"]} through {b_items[-1]["n"]} '
                  f'are the follow-up I posted on {nice_date(b["date"])}.')
-    own = f'I own {owned} <a href="/console/{c["console_id"]}.html">{esc(c["own"])}</a> games.'
+    own = f'The photographed <a href="/console/{c["console_id"]}.html">{esc(c["own"])}</a> shelf catalog has {owned} games.'
     extra = ""
     if missing:
         verb = "is" if len(missing) == 1 else "are"
@@ -395,16 +402,23 @@ def list_intro(c, groups, owned, missing):
     return f"{own} {order}{extra}"
 
 
-def list_desc(c, groups, owned):
-    if len(groups) == 1:
-        e, items = groups[0]
-        desc = (f'My top {len(items)} {c["menu"]} games, in the order I posted on {nice_date(e["date"])}. '
-                f'I own {owned} {c["own"]} games.')
-    else:
-        desc = (f'My top 20 {c["menu"]} games, in the order I posted them. '
-                f'I own {owned} {c["own"]} games.')
+def list_desc(c, groups, owned, entries=None):
+    top = [e["name"] for e in (entries or [])[:3]]
+    top_txt = ""
+    if len(top) == 3:
+        top_txt = f" Ranked from {owned} photographed {c['own']} games, led by {top[0]}, {top[1]}, and {top[2]}."
+    elif top:
+        top_txt = f" Ranked from {owned} photographed {c['own']} games, starting with {top[0]}."
+    count = sum(len(its) for _, its in groups)
+    base = f'My top {count} {c["menu"]} games, ranked from my personal collection.'
+    desc = (base + top_txt).strip()
     if len(desc) > 160:
-        sys.exit(f"meta description too long ({len(desc)}): {desc}")
+        if len(top) >= 2:
+            desc = f'My top {count} {c["menu"]} games from {owned} photographed games, led by {top[0]} and {top[1]}.'
+        if len(desc) > 160 and top:
+            desc = f'My top {count} {c["menu"]} games from {owned} photographed games, with {top[0]} at #1.'
+        if len(desc) > 160:
+            desc = f'My top {count} {c["menu"]} games, ranked from the {owned} photographed {c["own"]} games.'
     return desc
 
 
@@ -412,10 +426,13 @@ def build_list_page(c, groups, entries, owned, color):
     items = [e for _, its in groups for e in its]
     missing = [e["name"] for e in entries if not e["on_shelf"]]
     title = f'{c["h1"]}: My Top Picks From My Collection | The Nostalgia Pro'
-    desc = list_desc(c, groups, owned)
+    desc = list_desc(c, groups, owned, entries)
     card = next((e["photo"][0] for e in entries if e["photo"]), None)
-    html = head(title, desc, f'/best/{c["slug"]}.html', card, "980px", CSS + NAV_CSS + FOOT_CSS,
+    html = head(title, desc, f'/best/{c["slug"]}.html', card, "980px",
+                CSS + NAV_CSS + FOOT_CSS + "\n",
                 image_alt=entries[0]["name"] if entries else None)
+    html = html.replace("</head>",
+                        '<link rel="stylesheet" href="/css/challenge-card.css">\n</head>', 1)
     elements = []
     for e in entries:
         el = {"@type": "ListItem", "position": e["n"], "name": e["name"]}
@@ -424,14 +441,28 @@ def build_list_page(c, groups, entries, owned, color):
         if e["photo"]:
             el["image"] = cfg.SITE_URL + e["photo"][0]
         elements.append(el)
+    page_url = cfg.SITE_URL + f'/best/{c["slug"]}.html'
     data = {
         "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": c["h1"],
-        "description": desc,
-        "numberOfItems": len(entries),
-        "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "itemListElement": elements,
+        "@graph": [
+            {
+                "@type": "ItemList",
+                "name": c["h1"],
+                "description": desc,
+                "url": page_url,
+                "numberOfItems": len(entries),
+                "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                "itemListElement": elements,
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg.SITE_URL + "/"},
+                    {"@type": "ListItem", "position": 2, "name": "Best Games", "item": cfg.SITE_URL + "/best/"},
+                    {"@type": "ListItem", "position": 3, "name": c["h1"], "item": page_url},
+                ],
+            },
+        ],
     }
     html = finish_head(html, data)
     intro = list_intro(c, groups, owned, missing)
@@ -439,7 +470,9 @@ def build_list_page(c, groups, entries, owned, color):
              wordmark(), "\n", nav("/best/", collapse=True),
              '  <p class="crumb"><a href="/best/">&larr; Best games</a></p>\n',
              f'  <h1>{esc(c["h1"])}</h1>\n',
-             f'  <p class="standfirst">{intro}</p>\n</header>\n\n',
+             f'  <p class="standfirst">{intro}</p>\n'
+             '  <button type="button" class="np-challenge-launch" id="npChallengeLaunch">Share / Challenge My List</button>\n'
+             '</header>\n\n',
              '<ol class="best">\n', "".join(render_entry(e) for e in entries), "</ol>\n"]
     rank_links = ", ".join(
         f'<a href="/rankings.html#{esc(e["key"])}" style="color:inherit">{esc(e["heading"])}</a>'
@@ -449,6 +482,7 @@ def build_list_page(c, groups, entries, owned, color):
     parts.append(elsewhere())
     parts.append('\n<footer>\n  <p>The Nostalgia Pro. <a href="/best/">Best games</a> &middot; '
                  f'<a href="/rankings.html">Rankings</a></p>\n</footer>\n\n</div>\n')
+    parts.append('<script src="/js/challenge-card.js"></script>\n')
     parts.append(FOOT_JS)
     page = "".join(parts)
     if "noindex" in page:
@@ -461,9 +495,9 @@ def build_list_page(c, groups, entries, owned, color):
 def build_hub(pages, total_owned):
     title = "Best Games by Console: My Top Picks From My Collection | The Nostalgia Pro"
     names = ", ".join(c["menu"] for c in CONSOLES[:-1]) + f', and {CONSOLES[-1]["menu"]}'
-    desc = f"My best-of lists for {names}, in the order I ranked them, from the games I own."
+    desc = f"My best-of lists for {names}, in the order I ranked them, from the photographed shelf catalog."
     if len(desc) > 170:
-        desc = "My best-of lists by console, in the order I ranked them, from the games I own."
+        desc = "My best-of lists by console, in the order I ranked them, from the photographed shelf catalog."
     html = head(title, desc, "/best/", None, "980px", CSS + NAV_CSS + FOOT_CSS)
     elements = []
     cards = []
@@ -479,19 +513,31 @@ def build_hub(pages, total_owned):
         cards.append(
             f'<li><a class="card" href="{url}" style="--c:{info["color"]}">'
             f'{img}<div><h2>{esc(c["h1"])}</h2>'
-            f'<p>{info["count"]} picks. {info["owned"]} {esc(c["own"])} games on the shelf. '
+            f'<p>{info["count"]} picks. {info["owned"]} photographed {esc(c["own"])} games. '
             f'Number 1 is {esc(info["top"])}.</p></div></a></li>\n')
     data = {
         "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": "Best Games by Console",
-        "description": desc,
-        "numberOfItems": len(pages),
-        "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "itemListElement": elements,
+        "@graph": [
+            {
+                "@type": "ItemList",
+                "name": "Best Games by Console",
+                "description": desc,
+                "url": cfg.SITE_URL + "/best/",
+                "numberOfItems": len(pages),
+                "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                "itemListElement": elements,
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg.SITE_URL + "/"},
+                    {"@type": "ListItem", "position": 2, "name": "Best Games by Console", "item": cfg.SITE_URL + "/best/"},
+                ],
+            },
+        ],
     }
     html = finish_head(html, data)
-    intro = (f"I own {total_owned} games across these consoles. "
+    intro = (f"The photographed shelf catalog has {total_owned} games across these consoles. "
              "Each page is a ranking I posted, in that order. "
              "The line under a game is quoted from that ranking, or from the review when the ranking has no line. "
              "A score is included only when I reviewed that game.")
@@ -597,7 +643,7 @@ def main():
 
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(build_hub(pages, total))
     # Drop a page whose console fell out of CONSOLES.
-    keep = {c["slug"] + ".html" for c in CONSOLES} | {"index.html"}
+    keep = {c["slug"] + ".html" for c in CONSOLES} | {"index.html", "n64.html"}
     for f in os.listdir(OUT):
         if f.endswith(".html") and f not in keep:
             os.remove(os.path.join(OUT, f))

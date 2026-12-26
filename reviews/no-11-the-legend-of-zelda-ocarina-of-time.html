@@ -40,6 +40,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/live.css?v=261">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -59,7 +61,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 22px 90px}
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}
   .wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}
@@ -70,13 +72,13 @@
   .navbtn{
     display:inline-flex;align-items:center;text-decoration:none;
     border:2px solid var(--line);color:var(--dim);
-    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
     padding:9px 14px;border-radius:2px;
   }
   .navbtn:hover{border-color:var(--hot);color:var(--hot)}
   .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-  .barlabel{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
-  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
+  .barlabel{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
+  .note{font-size:14px;color:var(--dim);margin-top:34px;max-width:64ch}
   .xpost{
     margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);
     border-left:4px solid var(--c,var(--hot));border-radius:2px;padding:14px 18px;
@@ -84,15 +86,20 @@
   .xpost blockquote{margin:0;white-space:pre-line;font-size:15px}
   .xpost .meta{
     display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0;
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:var(--dim);
   }
-  .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
+  .xpost .meta a{color:#d5d8e2;text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
   .dek{color:var(--dim);font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;margin:12px 0 0}
-  .review{margin:22px 0 0;max-width:68ch}
+  .review-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:22px 0 0}
+  .review{margin:0;max-width:68ch}
   .review p{margin:0 0 1em;font-size:17px;line-height:1.65}
-  .shot{margin:22px 0 0;max-width:360px}
-  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#0a0c11}
+  .shot{margin:0;max-width:420px}
+  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#0a0c11}
+  @media (min-width:860px){
+    .review-hero{grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:start;gap:28px}
+    .shot{max-width:none}
+  }
   .links{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
   .links a{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
     border:1px solid var(--line);border-radius:2px;padding:6px 10px}
@@ -109,65 +116,79 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<script src="/site-chrome.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Review",
-  "url": "https://thenostalgiapro.com/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html",
-  "name": "The Legend of Zelda: Ocarina of Time (Nintendo 64) Review - 4/5",
-  "datePublished": "2026-08-04",
-  "author": {
-    "@type": "Organization",
-    "name": "The Nostalgia Pro"
-  },
-  "itemReviewed": {
-    "@type": "VideoGame",
-    "name": "The Legend of Zelda: Ocarina of Time",
-    "gamePlatform": "Nintendo 64",
-    "image": "https://thenostalgiapro.com/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp"
-  },
-  "reviewBody": "Honest and Unpopular Reviews No. 11\nThe Legend of Zelda: Ocarina of Time (N64)\n\nI'm just going to say it:\n\nThis is the most overrated game ever made.\n\nIt's a good game. I replayed it recently, start to finish, as an adult. That's where this review is coming from, because I don't think most of the people calling it the greatest game ever made have played it since they were kids.\n\nGo back to it now and the first thing that hits you is how much of this game is spent running across nothing. Hyrule Field is a big empty rectangle with a few Peahats and some holes in it, and you cross it constantly.\n\nAnd before you ever get out there you're stuck doing errands in Kokiri Forest with Navi talking the whole time, because you can't even get into the Deku Tree until you've got the sword and the shield.\n\nForest Temple is great. Fire Temple is hallways.\n\nThen there's the Water Temple. It isn't hard. The puzzles are fine. The problem is the iron boots, which you need to sink and walk underwater, are an equipment item buried in a pause menu, so the dungeon becomes pause, equip boots, walk, pause, unequip boots, swim, over and over for an hour. Even Nintendo admits this one. \n\nEiji Aonuma, who directed the dungeon and went on to run the entire Zelda series, publicly apologized for it years later, and the 3DS remake moved the boots to a touch screen button so you'd never have to open the menu. When the guy who built it says sorry, it's not just me being contrarian.\n\nThe story is thinner than people remember too. Ganondorf gets everything he wants the second you pull the Master Sword, and then he basically disappears for the entire adult half of the game while you work down a checklist of five sages, one per dungeon, until the game decides you're allowed to fight him. There's no real second act.\n\nWhat people are actually remembering is the music, and to be fair, the music deserves it. Gerudo Valley, Song of Storms, the Lost Woods. Koji Kondo put one of the best soundtracks ever made on that cartridge and I won't argue with anyone about that. But a great soundtrack wrapped around a thin story is still a thin story.\n\nWhat Ocarina actually earned is Z-targeting. Before this game, nobody had really figured out how to fight in 3D. Ocarina solved it by letting you lock onto an enemy so the camera holds on them while you circle, strafe, and block. \n\nThat system is basically in every 3D action game since. That's the real legacy, and it's a bigger one than the story or the world ever was.\n\nMajora's Mask is the better game and it isn't perfect either. Ocarina sits at number one because it got there first, and a perfect score from 1998 has been handed down ever since without anyone stopping to ask if it still holds up.\n\nI rate this one a 4 out of 5.",
-  "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": 4.0,
-    "bestRating": 5,
-    "worstRating": 1
-  },
-  "image": "https://thenostalgiapro.com/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp"
+  "@graph": [
+    {
+      "@type": "Review",
+      "url": "https://thenostalgiapro.com/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html",
+      "mainEntityOfPage": "https://thenostalgiapro.com/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html",
+      "name": "The Legend of Zelda: Ocarina of Time (Nintendo 64) Review - 4/5",
+      "datePublished": "2026-08-04",
+      "author": {
+        "@type": "Person",
+        "name": "RC"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Nostalgia Pro",
+        "url": "https://thenostalgiapro.com/"
+      },
+      "itemReviewed": {
+        "@type": "VideoGame",
+        "name": "The Legend of Zelda: Ocarina of Time",
+        "gamePlatform": "Nintendo 64",
+        "image": "https://thenostalgiapro.com/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp"
+      },
+      "reviewBody": "Honest and Unpopular Reviews No. 11\nThe Legend of Zelda: Ocarina of Time (N64)\n\nI'm just going to say it:\n\nThis is the most overrated game ever made.\n\nIt's a good game. I replayed it recently, start to finish, as an adult. That's where this review is coming from, because I don't think most of the people calling it the greatest game ever made have played it since they were kids.\n\nGo back to it now and the first thing that hits you is how much of this game is spent running across nothing. Hyrule Field is a big empty rectangle with a few Peahats and some holes in it, and you cross it constantly.\n\nAnd before you ever get out there you're stuck doing errands in Kokiri Forest with Navi talking the whole time, because you can't even get into the Deku Tree until you've got the sword and the shield.\n\nForest Temple is great. Fire Temple is hallways.\n\nThen there's the Water Temple. It isn't hard. The puzzles are fine. The problem is the iron boots, which you need to sink and walk underwater, are an equipment item buried in a pause menu, so the dungeon becomes pause, equip boots, walk, pause, unequip boots, swim, over and over for an hour. Even Nintendo admits this one. \n\nEiji Aonuma, who directed the dungeon and went on to run the entire Zelda series, publicly apologized for it years later, and the 3DS remake moved the boots to a touch screen button so you'd never have to open the menu. When the guy who built it says sorry, it's not just me being contrarian.\n\nThe story is thinner than people remember too. Ganondorf gets everything he wants the second you pull the Master Sword, and then he basically disappears for the entire adult half of the game while you work down a checklist of five sages, one per dungeon, until the game decides you're allowed to fight him. There's no real second act.\n\nWhat people are actually remembering is the music, and to be fair, the music deserves it. Gerudo Valley, Song of Storms, the Lost Woods. Koji Kondo put one of the best soundtracks ever made on that cartridge and I won't argue with anyone about that. But a great soundtrack wrapped around a thin story is still a thin story.\n\nWhat Ocarina actually earned is Z-targeting. Before this game, nobody had really figured out how to fight in 3D. Ocarina solved it by letting you lock onto an enemy so the camera holds on them while you circle, strafe, and block. \n\nThat system is basically in every 3D action game since. That's the real legacy, and it's a bigger one than the story or the world ever was.\n\nMajora's Mask is the better game and it isn't perfect either. Ocarina sits at number one because it got there first, and a perfect score from 1998 has been handed down ever since without anyone stopping to ask if it still holds up.\n\nI rate this one a 4 out of 5.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 4.0,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "image": "https://thenostalgiapro.com/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thenostalgiapro.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reviews",
+          "item": "https://thenostalgiapro.com/reviews.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Legend of Zelda: Ocarina of Time (Nintendo 64) Review - 4/5",
+          "item": "https://thenostalgiapro.com/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
 <body>
 <script src="/eras.js"></script>
+<script src="/js/site-header.js"></script>
 <div class="wrap">
 
 <header>
-  <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1200" height="498" alt="The Nostalgia Pro"></a></p>
+  
   <h1>The Legend of Zelda: Ocarina of Time (Nintendo 64) Review - 4/5</h1>
   <p class="dek">Nintendo 64 &middot; <time datetime="2026-08-04">Aug 4, 2026</time></p>
-  <div class="navrow">
-    <a class="navbtn" href="/">The shelf</a>
-    <a class="navbtn" href="/digital.html">Digital</a>
-    <a class="navbtn here" href="/reviews.html">Reviews</a>
-    <a class="navbtn" href="/lists.html">Lists</a>
-    <a class="navbtn" href="/rankings.html">Rankings</a>
-    <a class="navbtn" href="/best/">Best games</a>
-    <a class="navbtn" href="/overrated.html">Overrated</a>
-    <a class="navbtn" href="/rank.html">Rank games</a>
-    <a class="navbtn" href="/match.html">Shelf vs. Mine</a>
-    <a class="navbtn" href="/first.html">Which Came First?</a>
-    <a class="navbtn" href="/streaks.html">Streaks &amp; badges</a>
-    <a class="navbtn" href="/spines.html">Spine shelf</a>
-    <a class="navbtn" href="/tonight.html">Play tonight</a>
-    <a class="navbtn" href="/anniversaries.html">Anniversaries</a>
-    <a class="navbtn" href="/onthisday.html">On this day</a>
-    <a class="navbtn" href="/consoles.html">Consoles</a>
-    <a class="navbtn" href="/gaps.html">The gaps</a>
-    <a class="navbtn" href="/stats.html">The numbers</a>
-  </div>
 </header>
 
+<div class="review-hero">
 <figure class="shot"><img src="/images/reviews/11-the-legend-of-zelda-ocarina-of-time.webp" width="600" height="797" alt="The Legend of Zelda: Ocarina of Time, the photo from the post"></figure>
 <div class="review">
 <p>Honest and Unpopular Reviews No. 11<br>
@@ -187,7 +208,9 @@ The Legend of Zelda: Ocarina of Time (N64)</p>
 <p>Majora's Mask is the better game and it isn't perfect either. Ocarina sits at number one because it got there first, and a perfect score from 1998 has been handed down ever since without anyone stopping to ask if it still holds up.</p>
 <p>I rate this one a 4 out of 5.</p>
 </div>
-<p class="links"><a href="/reviews.html#r-11">All reviews</a><a href="https://x.com/NostalgiaPro/status/2084681420908446057" target="_blank" rel="noopener">Read on X</a><a href="/game/legend-of-zelda-ocarina-of-time-nintendo-64.html">Legend of Zelda: Ocarina of Time on the shelf</a></p>
+</div>
+<section class="np-vote" id="npReviewVote" aria-label="Agree with RC's score"></section>
+<p class="links"><a href="/reviews.html#r-11">All reviews</a><a href="https://x.com/NostalgiaPro/status/2084681420908446057" target="_blank" rel="noopener">Read on X</a><a href="/game/legend-of-zelda-ocarina-of-time-nintendo-64.html">Legend of Zelda: Ocarina of Time on the shelf</a><a href="/console/nintendo-64.html">Nintendo 64 collection</a><a href="/best/n64-games.html">Best N64 Games</a><a href="/reviews/no-10-super-mario-world-2-yoshi-s-island.html">&larr; No. 10: Super Mario World 2: Yoshi's Island</a><a href="/reviews/no-12-super-mario-kart.html">No. 12: Super Mario Kart &rarr;</a></p>
 <aside class="shopstrip" aria-label="Merch">
   <p>Shop the merch<small>Tees, hats, caps and desk stuff.</small></p>
   <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop the merch &rarr;</a>
@@ -217,6 +240,8 @@ if ("serviceWorker" in navigator)
   check();
 })();
 </script>
+<script src="/js/live-api.js?v=261"></script>
+<script src="/js/live-votes.js?v=261"></script>
 <script src="/growth.js"></script>
 </body>
 </html>

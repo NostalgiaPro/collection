@@ -14,6 +14,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:var(--link)}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:9;background:#fff;padding:6px 10px}
 .page{max-width:1080px;margin:0 auto;padding:0 14px 40px}
+.hub-title{margin:10px 0 0;text-align:center;font:700 22px/1.25 var(--round);color:#fff;text-shadow:2px 2px 0 #03154a}
 :focus-visible{outline:3px solid #ffe14a;outline-offset:2px}
 
 /* Header */

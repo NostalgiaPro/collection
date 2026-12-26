@@ -22,7 +22,7 @@ enum ShelfTab: Int, CaseIterable {
         switch self {
         case .arcade: return "/arcade/index.html"
         case .shelf: return "/index.html"
-        case .lists: return "/lists.html"
+        case .lists: return "/rankings.html"
         case .demo: return "/play/index.html"
         }
     }
@@ -31,7 +31,7 @@ enum ShelfTab: Int, CaseIterable {
         switch self {
         case .arcade: return "Arcade"
         case .shelf: return "Shelf"
-        case .lists: return "Lists"
+        case .lists: return "Rankings"
         case .demo: return "Demo"
         }
     }
@@ -72,7 +72,7 @@ enum ShelfRoutes {
         switch host {
         case "arcade": return "/arcade/index.html"
         case "shelf": return "/index.html"
-        case "lists": return "/lists.html"
+        case "lists": return "/rankings.html"
         case "demo": return "/play/index.html"
         case "anniversaries": return "/anniversaries.html"
         case "onthisday": return "/onthisday.html"

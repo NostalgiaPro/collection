@@ -17,13 +17,24 @@ def read(name):
 
 
 def _template(src, name):
-    m = re.search(r"const %s = `([\s\S]*?)`;" % name, src)
+    m = re.search(r"(?:const|var) %s = `([\s\S]*?)`;" % name, src)
     return m.group(1) if m else ""
 
 
 def _json_const(src, name):
-    m = re.search(r"const %s = (\{.*?\});\n" % name, src)
+    m = re.search(r"(?:const|var) %s = (\{.*?\});\n" % name, src)
     return json.loads(m.group(1)) if m else {}
+
+
+def catalog_src():
+    """Homepage shelf blobs live in data/catalog-home.js after the v262 split.
+    index.html and js/home-app.js stay in the search so older copies still load."""
+    chunks = []
+    for rel in ("data/catalog-home.js", "js/home-app.js", "index.html"):
+        path = os.path.join(ROOT, rel)
+        if os.path.exists(path):
+            chunks.append(read(rel))
+    return "\n".join(chunks)
 
 
 def fold(s):
@@ -104,7 +115,7 @@ def load_released_fills():
 
 
 def load_shelf():
-    src = read("index.html")
+    src = catalog_src()
     raw = _template(src, "RAW")
     beaten = {x.strip().lower() for x in _template(src, "BEATEN").split("\n") if x.strip()}
     endless = {x.strip().lower() for x in _template(src, "NO_ENDING").split("\n") if x.strip()}
@@ -115,9 +126,10 @@ def load_shelf():
     released = _json_const(src, "RELEASED")
     facts = load_facts()
     fills = load_released_fills()
-    m = re.search(r"const VIDEOS = \{([\s\S]*?)\n\};", src)
+    m = re.search(r"(?:const|var) VIDEOS = \{([\s\S]*?)\n\};", src)
     videos = dict(re.findall(r'"([^"]+)":"([^"]+)"', m.group(1))) if m else {}
-    colors = dict((k, v) for k, v in re.findall(r'"([^"]+)":\s*\["(#[0-9a-fA-F]+)"', src.split("const COLORS = {", 1)[1].split("};", 1)[0]))
+    color_src = src.split("COLORS = {", 1)[1].split("};", 1)[0] if "COLORS = {" in src else ""
+    colors = dict((k, v) for k, v in re.findall(r'"([^"]+)":\s*\["(#[0-9a-fA-F]+)"', color_src))
     systems, games, cur = [], [], None
     for line in raw.split("\n"):
         line = line.strip()
@@ -173,6 +185,25 @@ def photo_for(slug_):
     return None
 
 
+def thumb_for(path):
+    """Display-sized WebP under /images/thumbs/ when that file exists."""
+    if not path:
+        return path
+    rel = path[1:] if path.startswith("/") else path
+    # Always prefer a real photo over a leftover placeholder path.
+    if "/placeholders/" in rel.replace("\\", "/"):
+        stem = os.path.splitext(os.path.basename(rel))[0]
+        real = photo_for(stem)
+        if real and "/placeholders/" not in real:
+            rel = real[1:] if real.startswith("/") else real
+    base = os.path.basename(rel)
+    stem, _ext = os.path.splitext(base)
+    thumb = os.path.join("images", "thumbs", stem + ".webp")
+    if os.path.exists(os.path.join(ROOT, thumb)):
+        return "/" + thumb.replace(os.sep, "/")
+    return path if path.startswith("/") else "/" + rel
+
+
 def _js_to_json(s):
     """lists.html writes LISTS as a JS literal; make it JSON."""
     s = re.sub(r"/\*[\s\S]*?\*/", "", s)
@@ -183,6 +214,10 @@ def _js_to_json(s):
 
 
 def load_lists():
+    js_path = os.path.join(DATA, "lists.json")
+    if os.path.exists(js_path):
+        with open(js_path, encoding="utf-8") as f:
+            return json.load(f)
     src = read("lists.html")
     m = re.search(r"const LISTS = (\[[\s\S]*?\n\]);", src)
     return json.loads(_js_to_json(m.group(1)))

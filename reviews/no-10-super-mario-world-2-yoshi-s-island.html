@@ -40,6 +40,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/live.css?v=261">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -59,7 +61,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 22px 90px}
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}
   .wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}
@@ -70,13 +72,13 @@
   .navbtn{
     display:inline-flex;align-items:center;text-decoration:none;
     border:2px solid var(--line);color:var(--dim);
-    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
     padding:9px 14px;border-radius:2px;
   }
   .navbtn:hover{border-color:var(--hot);color:var(--hot)}
   .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-  .barlabel{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
-  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
+  .barlabel{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
+  .note{font-size:14px;color:var(--dim);margin-top:34px;max-width:64ch}
   .xpost{
     margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);
     border-left:4px solid var(--c,var(--hot));border-radius:2px;padding:14px 18px;
@@ -84,15 +86,20 @@
   .xpost blockquote{margin:0;white-space:pre-line;font-size:15px}
   .xpost .meta{
     display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0;
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:var(--dim);
   }
-  .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
+  .xpost .meta a{color:#d5d8e2;text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
   .dek{color:var(--dim);font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;margin:12px 0 0}
-  .review{margin:22px 0 0;max-width:68ch}
+  .review-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:22px 0 0}
+  .review{margin:0;max-width:68ch}
   .review p{margin:0 0 1em;font-size:17px;line-height:1.65}
-  .shot{margin:22px 0 0;max-width:360px}
-  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#0a0c11}
+  .shot{margin:0;max-width:420px}
+  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#0a0c11}
+  @media (min-width:860px){
+    .review-hero{grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:start;gap:28px}
+    .shot{max-width:none}
+  }
   .links{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
   .links a{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
     border:1px solid var(--line);border-radius:2px;padding:6px 10px}
@@ -109,65 +116,79 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<script src="/site-chrome.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Review",
-  "url": "https://thenostalgiapro.com/reviews/no-10-super-mario-world-2-yoshi-s-island.html",
-  "name": "Super Mario World 2: Yoshi's Island (SNES) Review - 5/5",
-  "datePublished": "2026-08-02",
-  "author": {
-    "@type": "Organization",
-    "name": "The Nostalgia Pro"
-  },
-  "itemReviewed": {
-    "@type": "VideoGame",
-    "name": "Super Mario World 2: Yoshi's Island",
-    "gamePlatform": "SNES",
-    "image": "https://thenostalgiapro.com/images/reviews/10-super-mario-world-2-yoshi-s-island.webp"
-  },
-  "reviewBody": "Honest and Unpopular Reviews No. 10\n\nSuper Mario World 2: Yoshi's Island (SNES)\n\nThis game never should have been called Super Mario World 2.\n\nNintendo put Mario's name on it because Mario sells, and thirty years later people are still measuring it against a game it wasn't trying to be. It's not a sequel. It's barely the same genre. \n\nTake the branding off and what you've got is one of the most original platformers of the decade.\n\nThe thing nobody gives it credit for is the baby. That crying is the health bar. You get hit, you've got ten seconds to get him back and the game is screaming at you the whole time you're trying. \n\nEvery other platformer on the system just took a heart away and moved on. This one makes you go get it.\n\nThe art took hits too. Crayon scribbles, looks like a kids game. That was 1995 and Donkey Kong Country had just convinced the whole industry that pre rendered plastic models were the future. Nintendo went the other way and drew a storybook by hand. One of those two games still looks good.\n\nEgg throwing doesn't get talked about enough either. You're holding a reticle that ricochets off the level while you're in the air trying to land a jump. That's aiming, in a platformer, in 1995, with no second stick on the controller. Every red coin you missed is sitting behind a shot you rushed.\n\nI'll say the rest of it plainly: This is one of my all time favorite games. My mom helped me beat every Mario game I owned before this one. Yoshi's Island is the first one I finished by myself.\n\nI rate this a 5 out of 5, and it's a better game than Donkey Kong Country.",
-  "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": 5.0,
-    "bestRating": 5,
-    "worstRating": 1
-  },
-  "image": "https://thenostalgiapro.com/images/reviews/10-super-mario-world-2-yoshi-s-island.webp"
+  "@graph": [
+    {
+      "@type": "Review",
+      "url": "https://thenostalgiapro.com/reviews/no-10-super-mario-world-2-yoshi-s-island.html",
+      "mainEntityOfPage": "https://thenostalgiapro.com/reviews/no-10-super-mario-world-2-yoshi-s-island.html",
+      "name": "Super Mario World 2: Yoshi's Island (SNES) Review - 5/5",
+      "datePublished": "2026-08-02",
+      "author": {
+        "@type": "Person",
+        "name": "RC"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Nostalgia Pro",
+        "url": "https://thenostalgiapro.com/"
+      },
+      "itemReviewed": {
+        "@type": "VideoGame",
+        "name": "Super Mario World 2: Yoshi's Island",
+        "gamePlatform": "SNES",
+        "image": "https://thenostalgiapro.com/images/reviews/10-super-mario-world-2-yoshi-s-island.webp"
+      },
+      "reviewBody": "Honest and Unpopular Reviews No. 10\n\nSuper Mario World 2: Yoshi's Island (SNES)\n\nThis game never should have been called Super Mario World 2.\n\nNintendo put Mario's name on it because Mario sells, and thirty years later people are still measuring it against a game it wasn't trying to be. It's not a sequel. It's barely the same genre. \n\nTake the branding off and what you've got is one of the most original platformers of the decade.\n\nThe thing nobody gives it credit for is the baby. That crying is the health bar. You get hit, you've got ten seconds to get him back and the game is screaming at you the whole time you're trying. \n\nEvery other platformer on the system just took a heart away and moved on. This one makes you go get it.\n\nThe art took hits too. Crayon scribbles, looks like a kids game. That was 1995 and Donkey Kong Country had just convinced the whole industry that pre rendered plastic models were the future. Nintendo went the other way and drew a storybook by hand. One of those two games still looks good.\n\nEgg throwing doesn't get talked about enough either. You're holding a reticle that ricochets off the level while you're in the air trying to land a jump. That's aiming, in a platformer, in 1995, with no second stick on the controller. Every red coin you missed is sitting behind a shot you rushed.\n\nI'll say the rest of it plainly: This is one of my all time favorite games. My mom helped me beat every Mario game I owned before this one. Yoshi's Island is the first one I finished by myself.\n\nI rate this a 5 out of 5, and it's a better game than Donkey Kong Country.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5.0,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "image": "https://thenostalgiapro.com/images/reviews/10-super-mario-world-2-yoshi-s-island.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thenostalgiapro.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reviews",
+          "item": "https://thenostalgiapro.com/reviews.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Super Mario World 2: Yoshi's Island (SNES) Review - 5/5",
+          "item": "https://thenostalgiapro.com/reviews/no-10-super-mario-world-2-yoshi-s-island.html"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
 <body>
 <script src="/eras.js"></script>
+<script src="/js/site-header.js"></script>
 <div class="wrap">
 
 <header>
-  <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1200" height="498" alt="The Nostalgia Pro"></a></p>
+  
   <h1>Super Mario World 2: Yoshi's Island (SNES) Review - 5/5</h1>
   <p class="dek">SNES &middot; <time datetime="2026-08-02">Aug 2, 2026</time></p>
-  <div class="navrow">
-    <a class="navbtn" href="/">The shelf</a>
-    <a class="navbtn" href="/digital.html">Digital</a>
-    <a class="navbtn here" href="/reviews.html">Reviews</a>
-    <a class="navbtn" href="/lists.html">Lists</a>
-    <a class="navbtn" href="/rankings.html">Rankings</a>
-    <a class="navbtn" href="/best/">Best games</a>
-    <a class="navbtn" href="/overrated.html">Overrated</a>
-    <a class="navbtn" href="/rank.html">Rank games</a>
-    <a class="navbtn" href="/match.html">Shelf vs. Mine</a>
-    <a class="navbtn" href="/first.html">Which Came First?</a>
-    <a class="navbtn" href="/streaks.html">Streaks &amp; badges</a>
-    <a class="navbtn" href="/spines.html">Spine shelf</a>
-    <a class="navbtn" href="/tonight.html">Play tonight</a>
-    <a class="navbtn" href="/anniversaries.html">Anniversaries</a>
-    <a class="navbtn" href="/onthisday.html">On this day</a>
-    <a class="navbtn" href="/consoles.html">Consoles</a>
-    <a class="navbtn" href="/gaps.html">The gaps</a>
-    <a class="navbtn" href="/stats.html">The numbers</a>
-  </div>
 </header>
 
+<div class="review-hero">
 <figure class="shot"><img src="/images/reviews/10-super-mario-world-2-yoshi-s-island.webp" width="600" height="452" alt="Super Mario World 2: Yoshi's Island, the photo from the post"></figure>
 <div class="review">
 <p>Honest and Unpopular Reviews No. 10</p>
@@ -182,7 +203,9 @@
 <p>I'll say the rest of it plainly: This is one of my all time favorite games. My mom helped me beat every Mario game I owned before this one. Yoshi's Island is the first one I finished by myself.</p>
 <p>I rate this a 5 out of 5, and it's a better game than Donkey Kong Country.</p>
 </div>
-<p class="links"><a href="/reviews.html#r-10">All reviews</a><a href="https://x.com/NostalgiaPro/status/2083970044791595321" target="_blank" rel="noopener">Read on X</a><a href="/game/super-mario-world-2-yoshi-s-island-snes.html">Super Mario World 2: Yoshi's Island on the shelf</a></p>
+</div>
+<section class="np-vote" id="npReviewVote" aria-label="Agree with RC's score"></section>
+<p class="links"><a href="/reviews.html#r-10">All reviews</a><a href="https://x.com/NostalgiaPro/status/2083970044791595321" target="_blank" rel="noopener">Read on X</a><a href="/game/super-mario-world-2-yoshi-s-island-snes.html">Super Mario World 2: Yoshi's Island on the shelf</a><a href="/console/snes.html">SNES collection</a><a href="/best/snes-games.html">Best SNES Games</a><a href="/reviews/no-9-predator.html">&larr; No. 9: Predator</a><a href="/reviews/no-11-the-legend-of-zelda-ocarina-of-time.html">No. 11: The Legend of Zelda: Ocarina of Time &rarr;</a></p>
 <aside class="shopstrip" aria-label="Merch">
   <p>Shop the merch<small>Tees, hats, caps and desk stuff.</small></p>
   <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop the merch &rarr;</a>
@@ -212,6 +235,8 @@ if ("serviceWorker" in navigator)
   check();
 })();
 </script>
+<script src="/js/live-api.js?v=261"></script>
+<script src="/js/live-votes.js?v=261"></script>
 <script src="/growth.js"></script>
 </body>
 </html>

@@ -33,6 +33,39 @@
 /* GoatCounter page view, same counter as /play/ (code "nostalgiapro"): one small image request, no cookies, no third-party script. */
 (function(){try{if(!/^https?:$/.test(location.protocol))return;var i=new Image();i.referrerPolicy="no-referrer";i.src="https://nostalgiapro.goatcounter.com/count?p="+encodeURIComponent(location.pathname)+"&t="+encodeURIComponent(document.title)+"&r="+encodeURIComponent(document.referrer||"")+"&rnd="+Math.random().toString(36).slice(2);}catch(e){}})();
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Vector Siege",
+  "headline": "Vector Siege — Free Browser Tower Defense Game",
+  "description": "Vector Siege is a free tower defense game in the browser. Thirty waves of vector raiders are marching on your master tape. Pick a tower in the dock, tap a glowing square, and tap again to build. Tap a tower to upgrade or sell it. On a keyboard, 1 to 5 pick a tower, arrows move, Space builds or selects, U upgrades, X sells, C changes color, W starts the next wave, and F changes speed. The board is a clean vector field: raiders follow the path, and your towers have to cover the bends. Spend too early and the later waves walk through. Hold too long and the first waves chew the tape. Your best score stays on this device. No ads, no login. Circuit Box and Gem Shop are nearby if you want a quieter puzzle after the last wave. Flea Fortress Flyby is close by for another shooter when you would rather fly than build.",
+  "url": "https://thenostalgiapro.com/arcade/vector-siege/",
+  "genre": "Tower defense",
+  "gamePlatform": "Web browser",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "playMode": "SinglePlayer",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Organization",
+    "name": "The Nostalgia Pro",
+    "url": "https://thenostalgiapro.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Nostalgia Pro",
+    "url": "https://thenostalgiapro.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/OnlineOnly"
+  },
+  "image": "https://thenostalgiapro.com/arcade/vector-siege/og.jpg"
+}
+</script>
 </head>
 <body>
 <noscript><p style="padding:24px;font-family:monospace;color:#eceae2;background:#101219">Vector Siege needs JavaScript turned on. <a href="../" style="color:#3ff0ff">Back to the arcade</a></p></noscript>
@@ -44,5 +77,12 @@
 <script src="../shared/hiscores.js"></script>
 <!-- game.js is an ES module: it imports the self-hosted three.js from ../shared/three.module.min.js -->
 <script type="module" src="game.js"></script>
+<!-- np-gameinfo -->
+<article class="np-gameinfo">
+  <h1>Vector Siege — Free Browser Tower Defense Game</h1>
+  <p>Vector Siege is a free tower defense game in the browser. Thirty waves of vector raiders are marching on your master tape. Pick a tower in the dock, tap a glowing square, and tap again to build. Tap a tower to upgrade or sell it. On a keyboard, 1 to 5 pick a tower, arrows move, Space builds or selects, U upgrades, X sells, C changes color, W starts the next wave, and F changes speed. The board is a clean vector field: raiders follow the path, and your towers have to cover the bends. Spend too early and the later waves walk through. Hold too long and the first waves chew the tape. Your best score stays on this device. No ads, no login. Circuit Box and Gem Shop are nearby if you want a quieter puzzle after the last wave. Flea Fortress Flyby is close by for another shooter when you would rather fly than build.</p>
+  <p class="np-gameinfo-nav">Play more free games in the <a href="/arcade/">Nostalgia Pro Arcade</a>. Related games: <a href="/arcade/circuit-box/">Circuit Box</a> <a href="/arcade/gem-shop/">Gem Shop</a> <a href="/arcade/flea-fortress-flyby/">Flea Fortress Flyby</a>.</p>
+</article>
+<!-- /np-gameinfo -->
 </body>
 </html>

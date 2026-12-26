@@ -181,7 +181,7 @@ body.y1996 .bestviewed a{color:#00ffff}
 #y1996btn{
   display:inline-flex;align-items:center;justify-content:center;
   border:2px solid var(--line);color:var(--dim);background:transparent;
-  font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.03em;
+  font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.03em;
   padding:8px 13px;border-radius:2px;cursor:pointer;
 }
 #y1996btn:hover{border-color:var(--hot);color:var(--hot)}

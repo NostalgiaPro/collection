@@ -25,7 +25,7 @@
 <meta property="og:title" content="Retro Game Rankings, Top 10s &amp; Tier Lists | The Nostalgia Pro">
 <meta property="og:description" content="Every ranking I've posted on X: top 10s, top 5s, tier lists, best and worst by year, and head-to-heads.">
 <meta property="og:url" content="https://thenostalgiapro.com/rankings.html">
-<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
+<meta property="og:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Retro Game Rankings, Top 10s &amp; Tier Lists | The Nostalgia Pro">
@@ -33,7 +33,7 @@
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="Retro Game Rankings, Top 10s &amp; Tier Lists | The Nostalgia Pro">
 <meta name="twitter:description" content="Every ranking I've posted on X: top 10s, top 5s, tier lists, best and worst by year, and head-to-heads.">
-<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
+<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <link rel="canonical" href="https://thenostalgiapro.com/rankings.html">
 <title>Retro Game Rankings, Top 10s &amp; Tier Lists | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
@@ -42,6 +42,11 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css?v=260">
+<link rel="stylesheet" href="/css/inner-pages.css?v=260">
+<link rel="stylesheet" href="/css/play.css?v=260">
+<link rel="stylesheet" href="/css/live.css?v=262">
+<link rel="stylesheet" href="/css/shelf.css?v=262">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -91,7 +96,17 @@
   .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
   .jump{margin:30px 0 0;border:2px solid var(--line);border-radius:2px;background:var(--bg2);padding:14px 18px}
-  .jump p{margin:0 0 10px;font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim)}
+  .jump p{margin:0 0 10px;font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--dim)}
+  .crosscut,.focusbar{margin:28px 0 0;padding:16px 18px;background:var(--bg2);border:1px solid var(--line);border-radius:2px}
+  .crosscut h2,.focusbar h2{margin:0 0 8px;font-family:"Righteous",sans-serif;font-size:16px;font-weight:400}
+  .crosscut .lead,.focusbar p{margin:0 0 10px;color:var(--dim);font-size:14px}
+  .crosscut a,.focusbar a{color:#d5d8e2}
+  #cc{display:flex;flex-wrap:wrap;gap:8px}
+  #cc a{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14px}
+  .focusbar{display:flex;justify-content:space-between;gap:12px;align-items:center}
+  .focusbar[hidden],.crosscut[hidden]{display:none}
+  .rk.dim{opacity:.38}
+  #focusClear{min-height:40px;padding:0 12px;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer}
   .jump ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 18px}
   .jump li a{font-size:14px;color:var(--text);text-decoration:none;border-bottom:1px solid transparent}
   .jump li a:hover{border-bottom-color:var(--hot)}
@@ -175,18 +190,23 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<script src="/site-chrome.js" defer></script>
 </head>
 <body>
 <script src="/eras.js"></script>
+<script src="/js/site-header.js?v=260"></script>
 <div class="wrap">
 
 <header>
-  <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1200" height="498" alt="The Nostalgia Pro"></a></p>
-  <h1>Rankings</h1>
+<h1>Rankings</h1>
   <p class="standfirst">Every ranking I've posted on X, word for word, with a link back to each post.</p>
+  <div class="np-play-links">
+    <a class="hot" href="#challenge-tiers">Challenge my console tiers</a>
+    <a href="/wars.html">Console Wars</a>
+    <a href="/compare.html">Game vs. Game</a>
+    <a href="/consoles.html">24 owned consoles</a>
+  </div>
   <!-- best-games -->
-  <p class="standfirst">Best games by console, in the order I ranked them.</p>
+  <p class="standfirst">Best games by system, in the order I ranked them.</p>
   <div class="navrow">
     <a class="navbtn" href="/best/nes-games.html">NES</a>
     <a class="navbtn" href="/best/snes-games.html">SNES</a>
@@ -198,27 +218,42 @@
     <a class="navbtn" href="/best/xbox-360-games.html">Xbox 360</a>
   </div>
   <!-- /best-games -->
-  <div class="navrow">
-    <a class="navbtn" href="/">The shelf</a>
-    <a class="navbtn" href="/digital.html">Digital</a>
-    <a class="navbtn" href="/reviews.html">Reviews</a>
-    <a class="navbtn" href="/lists.html">Lists</a>
-    <a class="navbtn here" href="/rankings.html">Rankings</a>
-    <a class="navbtn" href="/best/">Best games</a>
-    <a class="navbtn" href="/overrated.html">Overrated</a>
-    <a class="navbtn" href="/rank.html">Rank games</a>
-    <a class="navbtn" href="/match.html">Shelf vs. Mine</a>
-    <a class="navbtn" href="/first.html">Which Came First?</a>
-    <a class="navbtn" href="/streaks.html">Streaks &amp; badges</a>
-    <a class="navbtn" href="/spines.html">Spine shelf</a>
-    <a class="navbtn" href="/tonight.html">Play tonight</a>
-    <a class="navbtn" href="/anniversaries.html">Anniversaries</a>
-    <a class="navbtn" href="/onthisday.html">On this day</a>
-    <a class="navbtn" href="/consoles.html">Consoles</a>
-    <a class="navbtn" href="/gaps.html">The gaps</a>
-    <a class="navbtn" href="/stats.html">The numbers</a>
-  </div>
 </header>
+
+<section class="np-play" id="challenge-tiers">
+  <p class="np-kicker">December 23 owned-console tiers</p>
+  <h2>Challenge RC's Tiers</h2>
+  <p class="standfirst">These are the 24 consoles I own, pre-loaded with my December 23 tiers. Tap a console, then tap S / A / B / C / D. Works on a phone without dragging. PC was not on that list, so it starts unranked.</p>
+  <p class="np-matchline" id="tierMatch">24/24 match RC's list</p>
+  <div class="np-tier-move" id="tierMove">
+    <button type="button" data-tier="S">S</button>
+    <button type="button" data-tier="A">A</button>
+    <button type="button" data-tier="B">B</button>
+    <button type="button" data-tier="C">C</button>
+    <button type="button" data-tier="D">D</button>
+    <button type="button" data-tier="U">Unranked</button>
+  </div>
+  <div class="np-tier-board" id="tierBoard"><p class="np-note">Loading the 24 owned consoles.</p></div>
+  <div class="np-play-links">
+    <button type="button" class="np-play-btn" id="resetTiers">Reset to RC's tiers</button>
+    <button type="button" class="np-play-btn hot" id="downloadTiers">Save Share Card (PNG)</button>
+    <button type="button" class="np-play-btn" id="shareTiersX">Share on X</button>
+  </div>
+  <div class="np-card-stage">
+    <canvas id="tierCard" width="1200" height="675" hidden></canvas>
+    <img id="tierPreview" alt="Console tier card preview" width="1200" height="675">
+  </div>
+</section>
+
+<section class="crosscut" id="crosscut" hidden>
+  <h2>Games that keep showing up</h2>
+  <p class="lead">Ranked on more than one list.</p>
+  <div id="cc"></div>
+</section>
+<div class="focusbar" id="focusbar" hidden>
+  <div><h2 id="focusName"></h2><p id="focusSub"></p></div>
+  <button type="button" id="focusClear">Show all rankings</button>
+</div>
 
 <nav class="jump" aria-label="Jump to a list">
 <p>JUMP TO</p>
@@ -1999,7 +2034,28 @@ Which 1995 fighter did you like more?</blockquote></details>
 
 <p class="note">The most overrated games are on the <a href="/overrated.html" style="color:inherit">Overrated</a> page.</p>
 
+<footer>
+  <div class="elsewhere">
+    <a href="https://x.com/NostalgiaPro" target="_blank" rel="noopener">X / Twitter</a>
+    <a href="https://www.youtube.com/@TheNostalgiaPro?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://nostalgiapro.substack.com/" target="_blank" rel="noopener">Substack</a>
+    <a href="/">The shelf</a>
+    <a href="/wars.html">Console Wars</a>
+    <a href="/compare.html">Compare</a>
+    <a href="/consoles.html">Consoles</a>
+    <a href="/reviews.html">Reviews</a>
+    <a href="/stats.html">Stats</a>
+  </div>
+  <p>The Nostalgia Pro. <a href="/">The shelf</a> · <a href="/stats.html">The numbers</a></p>
+</footer>
+
 </div>
+<script src="/js/play-data.js?v=256"></script>
+<script src="/js/x-match-card.js?v=260"></script>
+<script src="/js/tier-maker.js?v=260"></script>
+<script src="/js/live-api.js?v=262"></script>
+<script src="/js/page-votes.js?v=262"></script>
+<script src="/js/my-shelf.js?v=262"></script>
 <script>
 /* Installable, and the whole collection works offline once you've opened it. */
 if ("serviceWorker" in navigator)
@@ -2024,5 +2080,77 @@ if ("serviceWorker" in navigator)
 })();
 </script>
 <script src="/growth.js"></script>
+<script>
+(function () {
+  function gameName() {
+    var h = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+    if (h.indexOf("game=") === 0) return h.slice(5);
+    return "";
+  }
+  function articles() {
+    return Array.prototype.slice.call(document.querySelectorAll("article.rk"));
+  }
+  function mentions(article, name) {
+    var want = name.toLowerCase();
+    var links = article.querySelectorAll('a[href^="/game/"]');
+    for (var i = 0; i < links.length; i++) {
+      if ((links[i].textContent || "").toLowerCase() === want) return true;
+    }
+    return (article.textContent || "").toLowerCase().indexOf(want) !== -1;
+  }
+  function applyFocus() {
+    var name = gameName();
+    var bar = document.getElementById("focusbar");
+    var list = articles();
+    list.forEach(function (a) { a.classList.remove("dim"); });
+    if (!name) {
+      if (bar) bar.hidden = true;
+      return;
+    }
+    var hits = list.filter(function (a) { return mentions(a, name); });
+    list.forEach(function (a) { if (hits.indexOf(a) === -1) a.classList.add("dim"); });
+    if (bar) {
+      bar.hidden = false;
+      document.getElementById("focusName").textContent = name;
+      document.getElementById("focusSub").textContent = hits.length
+        ? ("On " + hits.length + " ranking" + (hits.length === 1 ? "" : "s") + " on this page.")
+        : "No ranking on this page names that game.";
+    }
+    if (hits[0]) hits[0].scrollIntoView({ block: "start" });
+  }
+  function buildCrosscut() {
+    var counts = {};
+    articles().forEach(function (article) {
+      var seen = {};
+      article.querySelectorAll('a[href^="/game/"]').forEach(function (a) {
+        var title = (a.textContent || "").trim();
+        if (!title || seen[title]) return;
+        seen[title] = true;
+        counts[title] = (counts[title] || 0) + 1;
+      });
+    });
+    var rows = Object.keys(counts).filter(function (t) { return counts[t] > 1; })
+      .sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); })
+      .slice(0, 24);
+    var box = document.getElementById("cc");
+    var wrap = document.getElementById("crosscut");
+    if (!box || !wrap || !rows.length) return;
+    box.innerHTML = rows.map(function (t) {
+      return '<a href="#game=' + encodeURIComponent(t) + '">' + t.replace(/[&<>]/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c];
+      }) + " · " + counts[t] + "</a>";
+    }).join("");
+    wrap.hidden = false;
+  }
+  var clear = document.getElementById("focusClear");
+  if (clear) clear.addEventListener("click", function () {
+    history.replaceState(null, "", location.pathname + location.search);
+    applyFocus();
+  });
+  addEventListener("hashchange", applyFocus);
+  buildCrosscut();
+  applyFocus();
+})();
+</script>
 </body>
 </html>

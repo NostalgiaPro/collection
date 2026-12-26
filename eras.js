@@ -100,8 +100,8 @@
     return list.map(function(l){ return '<a href="' + l[1] + '">' + esc(l[0]) + "</a>"; }).join("");
   }
   var NAV = {
-    games:  [["Virtual shelf", "/shelf.html"], ["Consoles", "/consoles.html"], ["The gaps", "/gaps.html"], ["The numbers", "/stats.html"], ["Digital", "/digital.html"]],
-    words:  [["Reviews", "/reviews.html"], ["Lists", "/lists.html"], ["Rankings", "/rankings.html"], ["Overrated", "/overrated.html"]],
+    games:  [["Full Shelf", "/index.html#results"], ["Consoles", "/consoles.html"], ["The gaps", "/gaps.html"], ["The numbers", "/stats.html"], ["Digital", "/digital.html"]],
+    words:  [["Reviews", "/reviews.html"], ["Rankings", "/rankings.html"], ["Overrated", "/overrated.html"]],
     play:   [["Which came first?", "/first.html"], ["Shelf vs. Mine", "/match.html"], ["Arcade", "/arcade/"]],
     other:  [["Movies", "/movies.html"], ["TV", "/tv.html"], ["Music", "/music.html"], ["Board games", "/boardgames.html"], ["Comics & Books", "/comics.html"], ["On this day", "/onthisday.html"]]
   };
@@ -117,8 +117,8 @@
       "+------------------------------+</pre>" +
       '<p class="e84-sr">The Nostalgia Pro BBS</p>' +
       '<div class="e84-menu" role="navigation" aria-label="Main menu"><p>MAIN MENU</p><ul>' +
-      [["S", "Virtual shelf", "/shelf.html"], ["R", "Reviews", "/reviews.html"],
-       ["L", "Lists", "/lists.html"], ["A", "Arcade", "/arcade/"], ["M", "Music, movies, TV", "/music.html"]]
+      [["S", "Full Shelf", "/index.html#results"], ["R", "Reviews", "/reviews.html"],
+       ["L", "Rankings", "/rankings.html"], ["A", "Arcade", "/arcade/"], ["M", "Music, movies, TV", "/music.html"]]
         .map(function(m){ return '<li><a href="' + m[2] + '"><b>[' + m[0] + "]</b> " + esc(m[1]) + "</a></li>"; }).join("") +
       '</ul><p class="e84-prompt">COMMAND?<span class="e84-cur" aria-hidden="true"></span></p></div>';
     addTop(b);
@@ -197,14 +197,14 @@
     b.innerHTML =
       '<div class="e04-card">' +
         '<img src="/icon-192.png" width="96" height="96" alt="">' +
-        '<div><h2>The Nostalgia Pro</h2><p class="e04-count">Games on the shelf</p><p>Last login: today</p><p class="e04-on">Online now</p></div>' +
+        '<div><h2>The Nostalgia Pro</h2><p class="e04-count">Photographed shelf games</p><p>Last login: today</p><p class="e04-on">Online now</p></div>' +
       "</div>" +
-      '<section class="e04-box e04-top8"><h2>Top 8 (from the shelf)</h2><p class="e04-why">Picked at random from the collection. New picks every day.</p><ol class="e04-grid"></ol></section>' +
+      '<section class="e04-box e04-top8"><h2>Top 8 (from the shelf)</h2><p class="e04-why">Picked at random from the photographed shelf catalog. New picks every day.</p><ol class="e04-grid"></ol></section>' +
       '<section class="e04-box e04-song"><h2>Song of the day</h2><p class="e04-album">Loading the music shelf</p></section>';
     addTop(b);
     getJSON("/data/shelf-games.json").then(function(d){
       if (my !== gen || !d) return;
-      b.querySelector(".e04-count").textContent = d.games.length + " games, " + d.systems.length + " systems";
+      b.querySelector(".e04-count").textContent = d.games.length + " photographed games, " + d.systems.length + " systems";
     });
     shelfGames().then(function(gs){
       if (my !== gen) return;

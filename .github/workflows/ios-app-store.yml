@@ -21,6 +21,10 @@ name: iOS App Store
 on:
   workflow_dispatch:
     inputs:
+      marketing_version:
+        description: App version string (1.0.1 is live, so use a new one)
+        type: string
+        default: '1.0.2'
       upload:
         description: Upload the IPA to App Store Connect / TestFlight (does not submit for review)
         type: boolean
@@ -35,7 +39,7 @@ permissions:
 
 jobs:
   ios-app-store:
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 60
     env:
       APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
@@ -65,19 +69,30 @@ jobs:
             exit 1
           fi
 
-      - name: Select Xcode 26
+      - name: Select Xcode 27
         run: |
           set -euo pipefail
-          if [ -d /Applications/Xcode_26.6.app ]; then
-            sudo xcode-select -s /Applications/Xcode_26.6.app
-          elif [ -d /Applications/Xcode_26.app ]; then
-            sudo xcode-select -s /Applications/Xcode_26.app
+          # Prefer the latest stable Xcode 27 on the xcode-27 runner. Skip the 27.3 release candidate.
+          if [ -d /Applications/Xcode_27.2.app ]; then
+            sudo xcode-select -s /Applications/Xcode_27.2.app
+          elif [ -d /Applications/Xcode_27.1.app ]; then
+            sudo xcode-select -s /Applications/Xcode_27.1.app
+          elif [ -d /Applications/Xcode_27.app ]; then
+            sudo xcode-select -s /Applications/Xcode_27.app
           else
             sudo xcode-select -s /Applications/Xcode.app
           fi
+          echo "Image: ${ImageOS:-unknown} ${ImageVersion:-unknown}"
           xcodebuild -version > "$RUNNER_TEMP/xcode-version.txt"
           cat "$RUNNER_TEMP/xcode-version.txt"
-          grep -q "^Xcode 26" "$RUNNER_TEMP/xcode-version.txt"
+          grep -q "^Xcode 27" "$RUNNER_TEMP/xcode-version.txt"
+          SDK_VERSION="$(xcrun --sdk iphoneos --show-sdk-version)"
+          echo "iOS SDK $SDK_VERSION"
+          SDK_MAJOR="${SDK_VERSION%%.*}"
+          if [ "$SDK_MAJOR" -lt 27 ]; then
+            echo "Expected iOS 27 SDK or later, got $SDK_VERSION"
+            exit 1
+          fi
 
       - name: Use Node 24
         uses: actions/setup-node@v4
@@ -124,7 +139,7 @@ jobs:
           set -euo pipefail
           # Archive unsigned: a dev profile needs a registered device, which the team has none of.
           # The export step below signs with an App Store distribution profile instead.
-          # Unique build number so TestFlight accepts each run. Marketing version stays 1.0.
+          # Unique build number so TestFlight accepts each run. Marketing version comes from the workflow input.
           BUILD_NUMBER="${{ github.run_number }}"
           xcodebuild \
             -project App/App.xcodeproj \
@@ -137,7 +152,7 @@ jobs:
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
-            MARKETING_VERSION=1.0 \
+            MARKETING_VERSION="${{ inputs.marketing_version }}" \
             archive
           test -d "$PWD/build/NostalgiaPro.xcarchive"
 

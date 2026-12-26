@@ -40,7 +40,7 @@ wait_loaded "localhost/index.html"
 sleep 2
 adb exec-out screencap -p > android-media/02-shelf.png
 adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://lists" -p com.thenostalgiapro.shelf
-wait_loaded "/lists.html"
+wait_loaded "/rankings.html"
 sleep 2
 adb exec-out screencap -p > android-media/03-lists.png
 adb shell am start -a android.intent.action.VIEW -d "nostalgiapro://demo" -p com.thenostalgiapro.shelf

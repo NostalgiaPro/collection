@@ -176,7 +176,7 @@
     app.innerHTML =
       '<header class="np-bar">' +
         '<a class="np-back" href="' + HUB_URL + '"><span aria-hidden="true">&lt;</span> Arcade</a>' +
-        '<h1 class="np-title">' + esc(G.title) + '</h1>' +
+        '<p class="np-title">' + esc(G.title) + '</p>' +
         '<button class="np-icon" id="np-mute" type="button"></button>' +
         '<button class="np-icon" id="np-pause" type="button" aria-label="Pause">' + ICONS.pause + '</button>' +
       '</header>' +
@@ -229,6 +229,8 @@
         '</section>' +
       '</main>';
     document.body.appendChild(app);
+    var info = document.querySelector(".np-gameinfo");
+    if (info) document.body.appendChild(info);
 
     stage = document.getElementById("np-stage");
     canvas = document.getElementById("np-canvas");
@@ -442,6 +444,17 @@
     if (window.NPRewards) { try { window.NPRewards.over({ slug: G.slug, score: score, prev: prev, isNew: beat, fmt: fmt, stats: opts.stats || {} }); } catch (e) { console.error(e); } }
     // High score table (shared/hiscores.js, optional): top 10 with made-up seeds + initials entry.
     if (window.NPHiScores) { try { window.NPHiScores.over({ slug: G.slug, score: score, fmt: fmt, lower: !!G.lowerIsBetter }); } catch (e) { console.error(e); } }
+    try {
+      if (window.NPLiveSubmit) window.NPLiveSubmit.over({ slug: G.slug, score: score, lower: !!G.lowerIsBetter, fmt: fmt });
+      else {
+        var live = document.createElement("script");
+        live.src = "/arcade/shared/live-submit.js?v=261";
+        live.onload = function () {
+          try { if (window.NPLiveSubmit) window.NPLiveSubmit.over({ slug: G.slug, score: score, lower: !!G.lowerIsBetter, fmt: fmt }); } catch (err) {}
+        };
+        document.head.appendChild(live);
+      }
+    } catch (e) { /* local play still works if the live board is down */ }
     if (CFG.trackEvent) CFG.trackEvent("arcade/" + G.slug + "/game-over", G.title + " game over");
   }
 

@@ -23,7 +23,8 @@
       var who = li.querySelector(".who b"), sys = li.getAttribute("data-sys"), tm = li.querySelector("time"),
           img = li.querySelector("figure img"), v = li.getAttribute("data-v"), num = li.getAttribute("data-n");
       if (!who || !num) return;
-      card.href = "/reviews.html#" + li.id;
+      var page = li.querySelector("a.rv");
+      card.href = page && page.getAttribute("href") ? page.getAttribute("href") : "/reviews.html#" + li.id;
       card.querySelector(".ht-ch").textContent = who.textContent;
       card.querySelector(".ht-cs").textContent = (sys ? sys + ". " : "") + "I rate it a " + v + " out of 5.";
       $("htRevKick").textContent = "Review No. " + num + (tm ? " \u00b7 " + tm.textContent : "");

@@ -34,6 +34,39 @@
 /* GoatCounter page view, same counter as /play/ (code "nostalgiapro"): one small image request, no cookies, no third-party script. */
 (function(){try{if(!/^https?:$/.test(location.protocol))return;var i=new Image();i.referrerPolicy="no-referrer";i.src="https://nostalgiapro.goatcounter.com/count?p="+encodeURIComponent(location.pathname)+"&t="+encodeURIComponent(document.title)+"&r="+encodeURIComponent(document.referrer||"")+"&rnd="+Math.random().toString(36).slice(2);}catch(e){}})();
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Fourth and Collect",
+  "headline": "Fourth and Collect — Free 3D Browser Field Goal Game",
+  "description": "Fourth and Collect is a free field goal kicking game in the browser. You split the uprights from farther and farther back, and the wind flag tells you which way the ball will drift. Swipe up through the ball: a longer swipe kicks harder, and the angle of the swipe aims the kick. On a keyboard, left and right aim, holding Space charges power, and releasing Space kicks. The field is drawn in real 3D, with the posts shrinking as the line of scrimmage walks backward. Miss the window and the run ends. Make it and the next kick starts even farther out. Your best distance stays on this device. No ads, no login. Watch the flag before you swipe, because a clean swing into the wind still dies short. Bleacher Carts is the other timing sports game if you would rather swing than kick. Bargain Bin Buckets and Rink Rat Shootout are close by for another short sports round.",
+  "url": "https://thenostalgiapro.com/arcade/fourth-and-collect/",
+  "genre": "Field goal kicking",
+  "gamePlatform": "Web browser",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "playMode": "SinglePlayer",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Organization",
+    "name": "The Nostalgia Pro",
+    "url": "https://thenostalgiapro.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Nostalgia Pro",
+    "url": "https://thenostalgiapro.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/OnlineOnly"
+  },
+  "image": "https://thenostalgiapro.com/arcade/fourth-and-collect/og.jpg"
+}
+</script>
 </head>
 <body>
 <noscript><p style="padding:24px;font-family:monospace;color:#eceae2;background:#101219">Fourth and Collect needs JavaScript turned on. <a href="../" style="color:#3ff0ff">Back to the arcade</a></p></noscript>
@@ -46,5 +79,12 @@
 <!-- game.js is an ES module: it imports the self-hosted three.js from ../shared/three.module.min.js.
      If WebGL or three.js is unavailable it loads game-2d.js (the classic 2D game) instead. -->
 <script type="module" src="game.js"></script>
+<!-- np-gameinfo -->
+<article class="np-gameinfo">
+  <h1>Fourth and Collect — Free 3D Browser Field Goal Game</h1>
+  <p>Fourth and Collect is a free field goal kicking game in the browser. You split the uprights from farther and farther back, and the wind flag tells you which way the ball will drift. Swipe up through the ball: a longer swipe kicks harder, and the angle of the swipe aims the kick. On a keyboard, left and right aim, holding Space charges power, and releasing Space kicks. The field is drawn in real 3D, with the posts shrinking as the line of scrimmage walks backward. Miss the window and the run ends. Make it and the next kick starts even farther out. Your best distance stays on this device. No ads, no login. Watch the flag before you swipe, because a clean swing into the wind still dies short. Bleacher Carts is the other timing sports game if you would rather swing than kick. Bargain Bin Buckets and Rink Rat Shootout are close by for another short sports round.</p>
+  <p class="np-gameinfo-nav">Play more free games in the <a href="/arcade/">Nostalgia Pro Arcade</a>. Related games: <a href="/arcade/bleacher-carts/">Bleacher Carts</a> <a href="/arcade/bargain-bin-buckets/">Bargain Bin Buckets</a> <a href="/arcade/rink-rat-shootout/">Rink Rat Shootout</a>.</p>
+</article>
+<!-- /np-gameinfo -->
 </body>
 </html>

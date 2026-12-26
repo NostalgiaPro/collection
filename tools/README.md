@@ -15,7 +15,7 @@ else. Run them from the repo root.
 | Digital games beaten / 100% | `tools/data/digital_games.json` (title, platform, box art path + source, wiki link) |
 | Genre, release dates, ASMR videos | `GENRES`, `RELEASED`, `VIDEOS` in `index.html` |
 | Review scores | `R` in `reviews.html` |
-| Rankings | `LISTS` in `lists.html` |
+| Rankings lists (legacy compact data) | `tools/data/lists.json` (`lists.html` redirects to `rankings.html`) |
 | RC's X posts | `tools/data/x_posts.json` (id, created_at, text, reply_to) |
 | Rankings and overrated posts (word for word) | `tools/data/rankings.json` |
 
@@ -43,11 +43,12 @@ game, A to Z), and rewrites the console and A-to-Z section of `sitemap.xml`
 (between the `game pages` comments; the rest of the sitemap is left alone).
 Pages for games that left the shelf are deleted.
 
-Each `/game/<slug>.html` page gets `<meta name="robots" content="noindex, follow">`.
-Those pages stay live and linked from the shelf, consoles, reviews and lists.
-They are not listed in `sitemap.xml`. The block between the `game pages`
-comments lists the console pages and `/games/` only. Redirect stubs are not
-listed either. `sitemap.xml`'s `<urlset>` declares `xmlns:image` and
+A `/game/<slug>.html` page is indexable when RC's take, review, or ranking-reason
+text is at least 75 words. Those pages get `<meta name="robots" content="index, follow">`
+and are listed in `sitemap.xml`. Thinner stub pages stay
+`<meta name="robots" content="noindex, follow">` and stay out of the sitemap.
+The block between the `game pages` comments lists the console pages, `/games/`,
+and the indexable game pages. Redirect stubs are not listed. `sitemap.xml`'s `<urlset>` declares `xmlns:image` and
 `xmlns:video` (`http://www.google.com/schemas/sitemap-image/1.1` and
 `http://www.google.com/schemas/sitemap-video/1.1`) because review pages use
 image entries. The generated console and A-to-Z entries do not include
@@ -138,14 +139,14 @@ python3 tools/build_reviews.py && python3 tools/build_game_pages.py
 ```
 
 Builds `reviews.html` from `tools/data/reviews.json`: every numbered review
-with the full post text (word for word), the score, the date
-(America/Phoenix), the photo from the post (600px .webp in `images/reviews/`),
-a link to its own page at `/reviews/no-N-slug.html`, a "Read on X" link when
-the post is on X, and links to the game pages. Newest first, with sorting by
-number, rating or title and a console filter. It also rewrites `REVIEWED` in
-`index.html`, `REVIEWS` in `lists.html`, and the review-page block in
-`sitemap.xml`. Game pages read the same JSON, so re-run `build_game_pages.py`
-after it.
+as a card with the title, score, date (America/Phoenix) and a short 1–2
+sentence excerpt, linking to its own page at `/reviews/no-N-slug.html`.
+The full post text, photo, "Read on X" link and game-page links live on
+that review page, not on the index. Newest first, with sorting by
+number, rating or title, a console filter, and a title search. It also
+rewrites `REVIEWED` in `index.html`, `REVIEWS` in `lists.html`, and the
+review-page block in `sitemap.xml`. Game pages read the same JSON, so
+re-run `build_game_pages.py` after it.
 
 `sync_substack_reviews.py` fetches new "Honest and Unpopular Reviews No. N"
 posts from the Substack RSS feed (the archive API only if the feed cannot
@@ -332,13 +333,11 @@ page), straight from the `RAW` block in `index.html` via `sitedata.py`.
 `shelf-games.json` also has `rv`: the review number on `reviews.html`
 (`/reviews.html#r-N`) for games I've reviewed, else null.
 
-## Shelf vs. Mine, Which Came First? and the intro: where things live
+## Shelf vs. Mine and Which Came First?: where things live
 
 * `match.html`: Shelf vs. Mine. Ticks are saved in localStorage
   (`np-match-v1`); the share card is drawn on a canvas in the browser.
-* `index.html`: the CRT power-on intro (first visit only, flag
-  `np-intro-seen`; skipped for reduced motion and crawlers; "Replay intro" in
-  the footer) and the two tiles under the stats bar.
+* `index.html`: the two tiles under the stats bar.
 * `first.html`: Which Came First? (see below).
 * Both games are in the nav (`NAV` in `pagekit.py`, so generated pages
   keep them), `sitemap.xml` and the `sw.js` offline list.
@@ -449,6 +448,7 @@ always newest first, so it needs no updating. Shorts count as uploads too.
   self-hosted fonts from `/fonts/`, the GoatCounter page view `/count.js`).
   `pagekit.head()` uses it for generated pages; run it after adding a
   hand-made page. Test folders (`*-test/`, `preview/`) are skipped.
+* `check_counts.py`: compares game counts across `index.html`, `data/shelf-games.json`, `consoles.html`, `stats.html`, and `/best/`. Exits non-zero if any disagree.
 * `sync_counts.py`: writes the shelf's game and system counts into the
   hand-made pages' titles, share tags and fallbacks. It also rewrites
   standing whole-collection lines ("collection of N games", and a homepage
@@ -468,3 +468,29 @@ always newest first, so it needs no updating. Shorts count as uploads too.
   Set it to true to bring back the Play badge, the rate card and the
   "Get the Android app" links. `APP_STORE_URL` is the live App Store
   listing beside it. Leave that empty to show "coming soon" instead.
+
+## `build_search_index.py` and `apply_site_header.py`: sticky header
+
+```
+python3 tools/build_search_index.py
+python3 tools/apply_site_header.py
+```
+
+`build_search_index.py` writes `data/search-index.json` for the site-wide
+Content Router search and Random Game pool. `apply_site_header.py` adds
+`css/site-header.css` and `js/site-header.js` to every public page and
+strips the old shop bar and 18-button nav grids. `pagekit.py` already
+emits the same header assets, so regenerating game, console, review, and
+best pages keeps the unified header. Re-run both after a shelf or review
+change.
+
+## `arcade_seo.py`: crawlable notes on the arcade and `/play/`
+
+```
+python3 tools/arcade_seo.py
+```
+
+Writes a visible game-info block, a real `<h1>`, and `VideoGame` JSON-LD
+onto each `/arcade/<game>/` page and `/play/`. Also gives `/arcade/` a
+proper `<h1>` plus `CollectionPage` / `ItemList` JSON-LD. The game canvas
+and controls stay as they are. Safe to re-run.

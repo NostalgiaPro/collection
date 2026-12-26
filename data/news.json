@@ -1,127 +1,13 @@
 {
-  "generated": "2026-12-19T19:53:26Z",
+  "generated": "2026-12-26T20:12:06Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
-      "headline": "Megabonk Creator Finally Reveals Their Secret Identity",
-      "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T19:41:29Z",
-      "excerpt": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
-      "also": [
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
-        }
-      ],
-      "shelf": [],
-      "game": "Megabonk Creator Finally",
-      "trailer": null
-    },
-    {
-      "headline": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
-      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
-      "outlet": "Push Square",
-      "published": "2026-12-19T18:30:00Z",
-      "excerpt": "Accusations of user info being leaked or sold. We’ve known all year that PlayStation has a huge problem with social engineering , but I think this issue gets bleaker as more information comes to light.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
-      "url": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
-      "outlet": "IGN",
-      "published": "2026-12-19T18:00:00Z",
-      "excerpt": "Resident Evil Veronica has the chance to turn one of the series' most flawed games into the stone-cold classic it deserves to be.",
-      "also": [],
-      "shelf": [],
-      "game": "Resident Evil Veronica Is Capcom",
-      "trailer": null
-    },
-    {
-      "headline": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
-      "outlet": "Push Square",
-      "published": "2026-12-19T18:00:00Z",
-      "excerpt": "No Kratos? No problem.",
-      "also": [],
-      "shelf": [],
-      "game": "PS5's Most Pre-Ordered 2027 Games",
-      "trailer": null
-    },
-    {
-      "headline": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-      "outlet": "Eurogamer",
-      "published": "2026-12-19T16:31:10Z",
-      "excerpt": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards .",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
-      "url": "https://www.polygon.com/indie-release-date-gta-6-murals/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T16:00:17Z",
-      "excerpt": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
-      "also": [],
-      "shelf": [],
-      "game": "Picking a Game Release Date",
-      "trailer": null
-    },
-    {
-      "headline": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
-      "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
+      "headline": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
+      "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
       "outlet": "Nintendo Life",
-      "published": "2026-12-19T16:00:00Z",
-      "excerpt": "He showed me a thing or three. If you’ve played Xenoblade Chronicles 2 , you probably remember its most famous scene.",
-      "also": [],
-      "shelf": [],
-      "game": "To Rex From Xenoblade Chronicles 2",
-      "trailer": null
-    },
-    {
-      "headline": "Poll: It's Time To Vote For The Pure Xbox Game Of The Year!",
-      "url": "https://www.purexbox.com/features/poll-its-time-to-vote-for-the-pure-xbox-game-of-the-year",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-19T16:00:00Z",
-      "excerpt": "Get 'em in! It's that time of year again!",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-      "outlet": "Eurogamer",
-      "published": "2026-12-19T15:20:50Z",
-      "excerpt": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December.",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2"
-        }
-      ],
-      "shelf": [],
-      "game": "Call of Duty: Modern Warfare 4",
-      "trailer": {
-        "id": "A1rhKIdDTto",
-        "title": "Call of Duty: Modern Warfare 4 - Reveal Trailer | PS5 Games",
-        "channel": "PlayStation Asia",
-        "url": "https://www.youtube.com/watch?v=A1rhKIdDTto"
-      }
-    },
-    {
-      "headline": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
-      "url": "https://www.ign.com/articles/best-deals-for-december-19-2026",
-      "outlet": "IGN",
-      "published": "2026-12-19T15:17:14Z",
-      "excerpt": "",
+      "published": "2026-12-26T20:00:00Z",
+      "excerpt": "And other legendary adventures. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 .",
       "also": [],
       "shelf": [],
       "game": "The Legend of Zelda: Ocarina of Time",
@@ -133,262 +19,340 @@
       }
     },
     {
-      "headline": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
-      "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T15:13:19Z",
-      "excerpt": "The Culling Game Part 2 will air in Oct.",
+      "headline": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
+      "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+      "outlet": "Push Square",
+      "published": "2026-12-26T20:00:00Z",
+      "excerpt": "But I did. Platinum Trophy #42: Sonic Frontiers Date Earned: 25th November 2022 Read the full article on pushsquare.com",
       "also": [],
-      "shelf": [],
-      "game": "Jujutsu Kaisen Season 4",
-      "trailer": null
-    },
-    {
-      "headline": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
-      "url": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
-      "outlet": "IGN",
-      "published": "2026-12-19T15:05:00Z",
-      "excerpt": "BioShock creator Ken Levine has been working on his next project, the \"narrative Lego\" first-person shooter and BioShock spiritual successor Judas, for a while now.",
-      "also": [],
-      "shelf": [],
-      "game": "BioShock Creator Ken Levine Not Involved With Remake: \"You",
-      "trailer": null
-    },
-    {
-      "headline": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
-      "url": "https://www.polygon.com/crimson-desert-sequel-future/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T15:00:17Z",
-      "excerpt": "While Pearl Abyss isn't ready to announce Crimson Desert 2, expect more updates in 2027 and potential spinoffs",
-      "also": [],
-      "shelf": [],
-      "game": "Crimson Desert Franchise",
-      "trailer": null
-    },
-    {
-      "headline": "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance",
-      "url": "https://www.polygon.com/halo-movie-warcraft-show/",
-      "outlet": "Polygon",
-      "published": "2026-12-19T14:39:15Z",
-      "excerpt": "Xbox forays into TV and film with new adaptations of two of its biggest franchises",
-      "also": [
+      "shelf": [
         {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox"
-        },
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
+          "title": "Sonic Frontiers",
+          "system": "Xbox One",
+          "href": "/game/sonic-frontiers-xbox-one.html"
         }
       ],
+      "game": "Going Platinum: I Don't Really Know Why I Bothered",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
+      "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-26T18:00:00Z",
+      "excerpt": "The Adventure of Link cables. About this time last year, the Nintendo Life team unleashed their 2026 predictions into the world, and under ‘Switch Online Additions’ Gavin offered up the following: “I can see Zelda: Four Swords Adventure coming to a Switch 2 near you…” Read the full article on nintendolife.com",
+      "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
-      "url": "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
+      "headline": "What to Expect From Nintendo in 2027",
+      "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
       "outlet": "IGN",
-      "published": "2026-12-19T14:30:00Z",
-      "excerpt": "Stepping into a numbered sequel for what is widely considered the best game in that style is a tall order, but I got to sit down and watch Until Dawn 2’s cast play through a section of the game live at an event after The Game Awards, and based on that, it seems like new series…",
+      "published": "2026-12-26T17:00:00Z",
+      "excerpt": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
       "also": [],
       "shelf": [],
-      "game": "Until Dawn 2",
+      "game": "to Expect From Nintendo in 2027",
+      "trailer": null
+    },
+    {
+      "headline": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
+      "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
+      "outlet": "VGC",
+      "published": "2026-12-26T16:00:54Z",
+      "excerpt": "2027 Preview: Virtua Fighter Crossroads is set to be the freshest fighting game in years",
+      "also": [],
+      "shelf": [],
+      "game": "Virtua Fighter Crossroads",
       "trailer": {
-        "id": "FxiJooWolt4",
-        "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=FxiJooWolt4"
+        "id": "e9_pg896v6s",
+        "title": "VIRTUA FIGHTER CROSSROADS | Official Reveal Trailer",
+        "channel": "SEGA",
+        "url": "https://www.youtube.com/watch?v=e9_pg896v6s"
       }
     },
     {
-      "headline": "Guide: Xbox Game Pass In 2027: The Full List Of Everything Announced So Far",
-      "url": "https://www.purexbox.com/guides/xbox-game-pass-in-2027-the-full-list-of-everything-announced-so-far",
+      "headline": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
+      "outlet": "Push Square",
+      "published": "2026-12-26T16:00:00Z",
+      "excerpt": "S-Game debuts with an S rank. Phantom Blade Zero is the first game S-Game released in the West, so to go from unknown newcomer to Game of the Year contender within just one release is a highly commendable feat in itself.",
+      "also": [],
+      "shelf": [],
+      "game": "and Incredible",
+      "trailer": null
+    },
+    {
+      "headline": "Talking Point: Which Xbox Games Have You Managed To Finish In 2026?",
+      "url": "https://www.purexbox.com/features/talking-point-which-xbox-games-have-you-managed-to-finish-in-2026",
       "outlet": "Pure Xbox",
-      "published": "2026-12-19T14:30:00Z",
-      "excerpt": "The complete list of all games. Xbox Game Pass is already starting to fill up for 2027, and if you're looking for a list of everything coming to Game Pass in 2027 , you've come to the right place!",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026"
-        }
-      ],
+      "published": "2026-12-26T16:00:00Z",
+      "excerpt": "Reaching the credits. So, with Christmas out the way and just a few days left of 2026 to go, we thought this would be a good opportunity to ask about the games you've played this year - and more specifically the games you've managed to finish.",
+      "also": [],
+      "shelf": [],
+      "game": "You Managed To Finish In 2026",
+      "trailer": null
+    },
+    {
+      "headline": "2026’s Weirdest Little Guys in Video Games, Ranked",
+      "url": "https://www.polygon.com/best-video-game-weirdos-2026/",
+      "outlet": "Polygon",
+      "published": "2026-12-26T15:30:17Z",
+      "excerpt": "From scholarly body-snatchers to killer clowns, games turned out a bumper crop of eccentric characters this year",
+      "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
-      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "headline": "Feature: Nintendo Life's Alternative Game Awards 2026",
+      "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
       "outlet": "Nintendo Life",
-      "published": "2026-12-19T14:00:00Z",
-      "excerpt": "Update 1.1.1 arrives next month. RuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wanted it to be at launch , it has slowly updated this version.",
+      "published": "2026-12-26T15:00:00Z",
+      "excerpt": "Odds and nods. It's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026.",
       "also": [],
       "shelf": [],
-      "game": "RuneScape: Dragonwilds Switch 2 Performance",
+      "game": "Feature: Nintendo Life",
       "trailer": null
     },
     {
-      "headline": "These Nine Games Are Coming To Xbox Next Week (December 21-25)",
-      "url": "https://www.purexbox.com/news/2026/12/these-nine-games-are-coming-to-xbox-next-week-december-21-25",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-19T13:00:00Z",
-      "excerpt": "Titles bold enough to release during the Christmas period. Welcome to your Xbox games roundup for December 21-25 !",
-      "also": [
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december"
-        }
-      ],
+      "headline": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To New Year's Party",
+      "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-26T14:35:00Z",
+      "excerpt": "A two-part limited-time event for the Holiday season. The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 202 7 , bringing some festive flare to Pokopia.",
+      "also": [],
       "shelf": [],
-      "game": "December 21",
+      "game": "Guide: Pokémon Pokopia Delibird",
       "trailer": null
     },
     {
-      "headline": "An Outlast movie is once again in the works",
-      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+      "headline": "Guide: Xbox Game Pass: All Games Coming Soon In January 2027",
+      "url": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-january-2027",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-26T14:30:00Z",
+      "excerpt": "All the confirmed reveals so far. Looking for a complete list of games coming to Xbox Game Pass in January 2027?",
+      "also": [],
+      "shelf": [],
+      "game": "Xbox Game Pass: All Games",
+      "trailer": null
+    },
+    {
+      "headline": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?",
+      "url": "https://www.videogameschronicle.com/features/fable-2027/",
+      "outlet": "VGC",
+      "published": "2026-12-26T14:00:32Z",
+      "excerpt": "2027 Preview: After numerous delays Fable is finally, definitely, probably coming in February",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027",
+      "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
+      "outlet": "Push Square",
+      "published": "2026-12-26T14:00:00Z",
+      "excerpt": "We hardly knew ye. As Sony’s deadline for physical games gets agonisingly close, these articles about delisted games are only going to grow in importance.",
+      "also": [],
+      "shelf": [],
+      "game": "These 3",
+      "trailer": null
+    },
+    {
+      "headline": "The 50 best games of 2026, ranked: 50-41",
+      "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
       "outlet": "Eurogamer",
-      "published": "2026-12-19T12:05:00Z",
-      "excerpt": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script.",
+      "published": "2026-12-26T13:00:00Z",
+      "excerpt": "It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as ever, but rather than publishing them in one big go, we're going to tease you a little - sorry - and spread them out over several days.",
       "also": [],
       "shelf": [],
-      "game": "Outlast movie",
+      "game": "ranked: 50-41",
       "trailer": null
     },
     {
-      "headline": "Talking Point: What Are You Playing This Weekend? (December 19-20)",
-      "url": "https://www.purexbox.com/features/talking-point-what-are-you-playing-this-weekend-december-19-20",
+      "headline": "Feature: The Bittersweet Business Of Recalling Pokémania",
+      "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-26T13:00:00Z",
+      "excerpt": "Trying to find Pallet Town. 2026 marked three decades of Pocket Monsters.",
+      "also": [],
+      "shelf": [],
+      "game": "Feature: The Bittersweet Business Of Recalling Pokémania",
+      "trailer": null
+    },
+    {
+      "headline": "These Six Games Are Coming To Xbox Next Week (December 28-31)",
+      "url": "https://www.purexbox.com/news/2026/12/these-six-games-are-coming-to-xbox-next-week-december-28-31",
       "outlet": "Pure Xbox",
-      "published": "2026-12-19T12:00:00Z",
-      "excerpt": "Catching up on your backlog? Welcome to the weekend!",
+      "published": "2026-12-26T13:00:00Z",
+      "excerpt": "The final new releases of 2026. Welcome to your Xbox games roundup for December 28-31 !",
+      "also": [],
+      "shelf": [],
+      "game": "December 28",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: What Are You Playing This Weekend? (December 26-27)",
+      "url": "https://www.purexbox.com/features/what-are-you-playing-this-weekend-december-26-27",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-26T12:00:00Z",
+      "excerpt": "Any new Christmas presents of the Xbox variety? Christmas is over, and now it's time for the weekend!",
       "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
-        },
         {
           "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december"
+          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december"
         },
         {
           "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663"
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664"
         }
       ],
       "shelf": [],
-      "game": "Talking Point",
+      "game": "Feature",
       "trailer": null
     },
     {
-      "headline": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "headline": "Game of the Year: Jenny's Top 5 PS5 Games of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-26T11:00:00Z",
+      "excerpt": "Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer Jenny Jones .",
+      "also": [],
+      "shelf": [],
+      "game": "Game of the Year: Jenny's Top 5 PS5 Games of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+      "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
       "outlet": "Eurogamer",
-      "published": "2026-12-19T11:33:50Z",
-      "excerpt": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left.",
+      "published": "2026-12-26T10:00:00Z",
+      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months. Today, Marie recalls her introduction to The Legend of Zelda: Ocarina of Time and a very special song.",
       "also": [],
       "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
-      "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-19T05:45:00Z",
-      "excerpt": "Inspired by titles like Crash Bash and Poy Poy. Poncle, the developer behind the hit title Vampire Survivors (and the more recent release Vampire Crawlers ) has this week surprised fans with the release of the four-player \"couch party\" title, Vampire Party .",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Professor Layton and the New World of Steam Review",
-      "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
-      "outlet": "IGN",
-      "published": "2026-12-19T01:15:26Z",
-      "excerpt": "A brain teasing revival that's enjoyable, but doesn’t quite live up to its legacy.",
-      "also": [],
-      "shelf": [],
-      "game": "Professor Layton and the New World of",
+      "game": "The Legend of Zelda: Ocarina of Time",
       "trailer": {
-        "id": "mSVlO801eEc",
-        "title": "Professor Layton and the New World of Steam – Reveal trailer (Nintendo Switch)",
-        "channel": "Nintendo UK",
-        "url": "https://www.youtube.com/watch?v=mSVlO801eEc"
+        "id": "T4Eh0M-Sh_g",
+        "title": "The Legend of Zelda: Ocarina of Time – Launch Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=T4Eh0M-Sh_g"
       }
     },
     {
-      "headline": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-19T01:05:00Z",
-      "excerpt": "Celebrating 40 years of adventure. The legendary JRPG series Final Fantasy is celebrating its 40th anniversary next year in 2027, and to celebrate this, Japanese clothing maker Uniqlo has revealed a new themed collection.",
+      "headline": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+      "outlet": "VGC",
+      "published": "2026-12-25T14:00:07Z",
+      "excerpt": "2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans",
       "also": [],
       "shelf": [],
-      "game": "Final Fantasy 40th Anniversary Uniqlo Range",
+      "game": "The Witcher 3",
+      "trailer": {
+        "id": "XHrskkHf958",
+        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
+      }
+    },
+    {
+      "headline": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
+      "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
+      "outlet": "Push Square",
+      "published": "2026-12-25T13:30:00Z",
+      "excerpt": "Worse than the winter flu. I’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer.",
+      "also": [],
+      "shelf": [],
+      "game": "This Disturbing PS5 Horror",
       "trailer": null
     },
     {
-      "headline": "How to Play the Grand Theft Auto Games in Order",
-      "url": "https://www.ign.com/articles/gta-games-in-order",
-      "outlet": "IGN",
-      "published": "2026-12-18T21:19:00Z",
-      "excerpt": "How to navigate every GTA timeline.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
-        }
-      ],
+      "headline": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
+      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-25T13:00:00Z",
+      "excerpt": "A Christmas Miiracle. We've all seen that video of the excited child on Christmas morning opening a present and screaming, \"It's a Nintendo 64!!!\" For Christmas 2007, I had dreams of being the very same.",
+      "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
-      "url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-      "outlet": "IGN",
-      "published": "2026-12-18T21:17:48Z",
-      "excerpt": "Right after Vampire Survivors developer Poncle just celebrated the game's 5-year anniversary, it has suddenly released Vampire Party on Steam, and it's free as long as you grab it before December 20.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free"
-        }
-      ],
+      "headline": "Feature: We Wish You a Very Merry Christmas",
+      "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+      "outlet": "Push Square",
+      "published": "2026-12-25T12:00:00Z",
+      "excerpt": "Compliments of the season to you. Merry Christmas !",
+      "also": [],
       "shelf": [],
-      "game": "Vampire Survivors Developer Poncle Suddenly",
+      "game": "Feature: We Wish You a Very Merry Christmas",
       "trailer": null
     },
     {
-      "headline": "Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
-      "url": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
-      "outlet": "IGN",
-      "published": "2026-12-18T20:13:26Z",
-      "excerpt": "Simu Liu says that Angelina Jolie was the first person to sit down with him at a Marvel dinner after he was revealed as Shang-Chi — and the topic of their introductory conversation centered on League of Legends, of all things.",
+      "headline": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+      "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-25T11:00:00Z",
+      "excerpt": "Issue #43 - December 2026. Ho ho ho, welcome, one and all!",
       "also": [],
       "shelf": [],
-      "game": "Legends",
+      "game": "Holiday Edition",
       "trailer": {
-        "id": "12-nyZLqvxo",
-        "title": "Legends - Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=12-nyZLqvxo"
+        "id": "ouaG3VrtpTU",
+        "title": "The Sims™ 2 Holiday Edition Official Trailer",
+        "channel": "Electronic Arts",
+        "url": "https://www.youtube.com/watch?v=ouaG3VrtpTU"
       }
     },
     {
-      "headline": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
-      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+      "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-25T09:00:00Z",
+      "excerpt": "And otherwise, natch. Feliz Navidad do-do-do-do-do-doo, Feliz Navidad do-do-do-do-do-doo...",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/merry-christmas-and-happy-holidays-from-your-friends-at-pure-xbox"
+        }
+      ],
+      "shelf": [],
+      "game": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+      "trailer": null
+    },
+    {
+      "headline": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
       "outlet": "Eurogamer",
-      "published": "2026-12-18T20:01:20Z",
-      "excerpt": "Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about using AI for anything creative.",
+      "published": "2026-12-25T08:00:00Z",
+      "excerpt": "Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different.",
       "also": [],
       "shelf": [],
-      "game": "BioShock co-creator Ken Levine reckons AI",
+      "game": "we'll be playing this festive period - \"It",
+      "trailer": null
+    },
+    {
+      "headline": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
+      "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+      "outlet": "IGN",
+      "published": "2026-12-24T18:26:12Z",
+      "excerpt": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Poll: What Kind Of Review Scores Are You Predicting For Fable?",
+      "url": "https://www.purexbox.com/features/poll-what-kind-of-review-scores-are-you-predicting-for-fable",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-24T18:00:00Z",
+      "excerpt": "We're just a few weeks away now! Can you believe we're just a few weeks away from Fable ?!",
+      "also": [],
+      "shelf": [],
+      "game": null,
       "trailer": null
     }
   ]

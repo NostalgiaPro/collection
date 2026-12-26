@@ -40,6 +40,8 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css">
+<link rel="stylesheet" href="/css/live.css?v=261">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -59,7 +61,7 @@
       radial-gradient(circle at 50% 0%, rgba(90,110,180,.14), transparent 62%),
       repeating-linear-gradient(to bottom, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
   }
-  .wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 22px 90px}
+  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 22px 90px}
   header{padding:44px 0 0}
   .wordmark{margin:0 0 18px;line-height:0}
   .wordmark a{display:inline-block;line-height:0;color:inherit;text-decoration:none}
@@ -70,13 +72,13 @@
   .navbtn{
     display:inline-flex;align-items:center;text-decoration:none;
     border:2px solid var(--line);color:var(--dim);
-    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
     padding:9px 14px;border-radius:2px;
   }
   .navbtn:hover{border-color:var(--hot);color:var(--hot)}
   .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-  .barlabel{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
-  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
+  .barlabel{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
+  .note{font-size:14px;color:var(--dim);margin-top:34px;max-width:64ch}
   .xpost{
     margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);
     border-left:4px solid var(--c,var(--hot));border-radius:2px;padding:14px 18px;
@@ -84,15 +86,20 @@
   .xpost blockquote{margin:0;white-space:pre-line;font-size:15px}
   .xpost .meta{
     display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0;
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:var(--dim);
   }
-  .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
+  .xpost .meta a{color:#d5d8e2;text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
   .dek{color:var(--dim);font-family:"Righteous",sans-serif;font-size:13px;letter-spacing:.04em;margin:12px 0 0}
-  .review{margin:22px 0 0;max-width:68ch}
+  .review-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:22px 0 0}
+  .review{margin:0;max-width:68ch}
   .review p{margin:0 0 1em;font-size:17px;line-height:1.65}
-  .shot{margin:22px 0 0;max-width:360px}
-  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#0a0c11}
+  .shot{margin:0;max-width:420px}
+  .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#0a0c11}
+  @media (min-width:860px){
+    .review-hero{grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:start;gap:28px}
+    .shot{max-width:none}
+  }
   .links{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
   .links a{font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.06em;color:var(--dim);text-decoration:none;
     border:1px solid var(--line);border-radius:2px;padding:6px 10px}
@@ -109,65 +116,79 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<script src="/site-chrome.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Review",
-  "url": "https://thenostalgiapro.com/reviews/no-47-mario-kart-double-dash.html",
-  "name": "Mario Kart: Double Dash!! (GameCube) Review - 4/5",
-  "datePublished": "2026-09-22",
-  "author": {
-    "@type": "Organization",
-    "name": "The Nostalgia Pro"
-  },
-  "itemReviewed": {
-    "@type": "VideoGame",
-    "name": "Mario Kart: Double Dash!!",
-    "gamePlatform": "GameCube",
-    "image": "https://thenostalgiapro.com/images/reviews/47-mario-kart-double-dash.webp"
-  },
-  "reviewBody": "Honest and Unpopular Reviews No. 47\nMario Kart: Double Dash!! (GameCube)\n\nStill to this day most people say Mario Kart 64 is the best Mario Kart game ever made. Those people are incorrect. It’s only nostalgia talking. MK64 isn’t even the 2nd best MK game ever made. It’s 3rd and it’s behind Double Dash.\n\nDouble Dash is unquestionably the second best Mario Kart ever made. Super Mario Kart is still best and extremely unlikely to ever lose the top spot, but this one beats Mario Kart 64 and every Mario Kart Nintendo has put out since, including MK 8 Deluxe.\n\nPutting two characters on one kart was the only real change the series ever made to its own formula and it was a good one. One drives and the other throws whichever items you pick up, with a button to swap them at any time. If you had a buddy over, you could each take a spot on the same kart, one of you driving while the other threw the items.\n\nOne of the best parts of this version of Mario Kart was that every character had a special item of their own, so Bowser was out there with a giant shell while Donkey Kong was dropping a giant banana. King Boo and Petey Piranha could use any of them once you unlocked them.\n\nNintendo dropped the driving partners after one game and never brought them back, not even for Mario Kart World. Which is really unfortunate.\n\nDouble Dash ranks 3rd on my GameCube top games list, only behind Metroid Prime and Star Fox Adventures.\n\nI rate this one a 4 out of 5.",
-  "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": 4.0,
-    "bestRating": 5,
-    "worstRating": 1
-  },
-  "image": "https://thenostalgiapro.com/images/reviews/47-mario-kart-double-dash.webp"
+  "@graph": [
+    {
+      "@type": "Review",
+      "url": "https://thenostalgiapro.com/reviews/no-47-mario-kart-double-dash.html",
+      "mainEntityOfPage": "https://thenostalgiapro.com/reviews/no-47-mario-kart-double-dash.html",
+      "name": "Mario Kart: Double Dash!! (GameCube) Review - 4/5",
+      "datePublished": "2026-09-22",
+      "author": {
+        "@type": "Person",
+        "name": "RC"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Nostalgia Pro",
+        "url": "https://thenostalgiapro.com/"
+      },
+      "itemReviewed": {
+        "@type": "VideoGame",
+        "name": "Mario Kart: Double Dash!!",
+        "gamePlatform": "GameCube",
+        "image": "https://thenostalgiapro.com/images/reviews/47-mario-kart-double-dash.webp"
+      },
+      "reviewBody": "Honest and Unpopular Reviews No. 47\nMario Kart: Double Dash!! (GameCube)\n\nStill to this day most people say Mario Kart 64 is the best Mario Kart game ever made. Those people are incorrect. It’s only nostalgia talking. MK64 isn’t even the 2nd best MK game ever made. It’s 3rd and it’s behind Double Dash.\n\nDouble Dash is unquestionably the second best Mario Kart ever made. Super Mario Kart is still best and extremely unlikely to ever lose the top spot, but this one beats Mario Kart 64 and every Mario Kart Nintendo has put out since, including MK 8 Deluxe.\n\nPutting two characters on one kart was the only real change the series ever made to its own formula and it was a good one. One drives and the other throws whichever items you pick up, with a button to swap them at any time. If you had a buddy over, you could each take a spot on the same kart, one of you driving while the other threw the items.\n\nOne of the best parts of this version of Mario Kart was that every character had a special item of their own, so Bowser was out there with a giant shell while Donkey Kong was dropping a giant banana. King Boo and Petey Piranha could use any of them once you unlocked them.\n\nNintendo dropped the driving partners after one game and never brought them back, not even for Mario Kart World. Which is really unfortunate.\n\nDouble Dash ranks 3rd on my GameCube top games list, only behind Metroid Prime and Star Fox Adventures.\n\nI rate this one a 4 out of 5.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 4.0,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "image": "https://thenostalgiapro.com/images/reviews/47-mario-kart-double-dash.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thenostalgiapro.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reviews",
+          "item": "https://thenostalgiapro.com/reviews.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mario Kart: Double Dash!! (GameCube) Review - 4/5",
+          "item": "https://thenostalgiapro.com/reviews/no-47-mario-kart-double-dash.html"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
 <body>
 <script src="/eras.js"></script>
+<script src="/js/site-header.js"></script>
 <div class="wrap">
 
 <header>
-  <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1200" height="498" alt="The Nostalgia Pro"></a></p>
+  
   <h1>Mario Kart: Double Dash!! (GameCube) Review - 4/5</h1>
   <p class="dek">GameCube &middot; <time datetime="2026-09-22">Sep 22, 2026</time></p>
-  <div class="navrow">
-    <a class="navbtn" href="/">The shelf</a>
-    <a class="navbtn" href="/digital.html">Digital</a>
-    <a class="navbtn here" href="/reviews.html">Reviews</a>
-    <a class="navbtn" href="/lists.html">Lists</a>
-    <a class="navbtn" href="/rankings.html">Rankings</a>
-    <a class="navbtn" href="/best/">Best games</a>
-    <a class="navbtn" href="/overrated.html">Overrated</a>
-    <a class="navbtn" href="/rank.html">Rank games</a>
-    <a class="navbtn" href="/match.html">Shelf vs. Mine</a>
-    <a class="navbtn" href="/first.html">Which Came First?</a>
-    <a class="navbtn" href="/streaks.html">Streaks &amp; badges</a>
-    <a class="navbtn" href="/spines.html">Spine shelf</a>
-    <a class="navbtn" href="/tonight.html">Play tonight</a>
-    <a class="navbtn" href="/anniversaries.html">Anniversaries</a>
-    <a class="navbtn" href="/onthisday.html">On this day</a>
-    <a class="navbtn" href="/consoles.html">Consoles</a>
-    <a class="navbtn" href="/gaps.html">The gaps</a>
-    <a class="navbtn" href="/stats.html">The numbers</a>
-  </div>
 </header>
 
+<div class="review-hero">
 <figure class="shot"><img src="/images/reviews/47-mario-kart-double-dash.webp" width="600" height="797" alt="Mario Kart: Double Dash!!, the photo from the post"></figure>
 <div class="review">
 <p>Honest and Unpopular Reviews No. 47<br>
@@ -180,7 +201,9 @@ Mario Kart: Double Dash!! (GameCube)</p>
 <p>Double Dash ranks 3rd on my GameCube top games list, only behind Metroid Prime and Star Fox Adventures.</p>
 <p>I rate this one a 4 out of 5.</p>
 </div>
-<p class="links"><a href="/reviews.html#r-47">All reviews</a><a href="/game/mario-kart-double-dash-gamecube.html">Mario Kart: Double Dash!! on the shelf</a></p>
+</div>
+<section class="np-vote" id="npReviewVote" aria-label="Agree with RC's score"></section>
+<p class="links"><a href="/reviews.html#r-47">All reviews</a><a href="/game/mario-kart-double-dash-gamecube.html">Mario Kart: Double Dash!! on the shelf</a><a href="/console/gamecube.html">GameCube collection</a><a href="/best/gamecube-games.html">Best GameCube Games</a><a href="/reviews/no-46-halo-combat-evolved.html">&larr; No. 46: Halo: Combat Evolved</a><a href="/reviews/no-48-super-mario-bros-2.html">No. 48: Super Mario Bros. 2 &rarr;</a></p>
 <aside class="shopstrip" aria-label="Merch">
   <p>Shop the merch<small>Tees, hats, caps and desk stuff.</small></p>
   <a href="https://shop.thenostalgiapro.com/" target="_blank" rel="noopener">Shop the merch &rarr;</a>
@@ -210,6 +233,8 @@ if ("serviceWorker" in navigator)
   check();
 })();
 </script>
+<script src="/js/live-api.js?v=261"></script>
+<script src="/js/live-votes.js?v=261"></script>
 <script src="/growth.js"></script>
 </body>
 </html>

@@ -19,21 +19,21 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nostalgia Pro">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="All 865 games in my collection, A to Z. Each one links to the page for my copy.">
+<meta name="description" content="The 870 photographed games in the shelf catalog, A to Z. Each one links to the page for my copy.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nostalgia Pro">
 <meta property="og:title" content="All Games, A to Z | The Nostalgia Pro">
-<meta property="og:description" content="All 865 games in my collection, A to Z. Each one links to the page for my copy.">
+<meta property="og:description" content="The 870 photographed games in the shelf catalog, A to Z. Each one links to the page for my copy.">
 <meta property="og:url" content="https://thenostalgiapro.com/games/">
-<meta property="og:image" content="https://thenostalgiapro.com/og-image.png">
+<meta property="og:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="All Games, A to Z | The Nostalgia Pro">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@NostalgiaPro">
 <meta name="twitter:title" content="All Games, A to Z | The Nostalgia Pro">
-<meta name="twitter:description" content="All 865 games in my collection, A to Z. Each one links to the page for my copy.">
-<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png">
+<meta name="twitter:description" content="The 870 photographed games in the shelf catalog, A to Z. Each one links to the page for my copy.">
+<meta name="twitter:image" content="https://thenostalgiapro.com/og-image.png?v=870">
 <link rel="canonical" href="https://thenostalgiapro.com/games/">
 <title>All Games, A to Z | The Nostalgia Pro</title>
 <link rel="stylesheet" href="/fonts/site.css">
@@ -42,6 +42,7 @@
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css">
 <script src="/theme.js"></script>
 <style>
   :root{
@@ -72,13 +73,13 @@
   .navbtn{
     display:inline-flex;align-items:center;text-decoration:none;
     border:2px solid var(--line);color:var(--dim);
-    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
     padding:9px 14px;border-radius:2px;
   }
   .navbtn:hover{border-color:var(--hot);color:var(--hot)}
   .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-  .barlabel{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
-  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
+  .barlabel{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
+  .note{font-size:14px;color:var(--dim);margin-top:34px;max-width:64ch}
   .xpost{
     margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);
     border-left:4px solid var(--c,var(--hot));border-radius:2px;padding:14px 18px;
@@ -86,9 +87,9 @@
   .xpost blockquote{margin:0;white-space:pre-line;font-size:15px}
   .xpost .meta{
     display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0;
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:var(--dim);
   }
-  .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
+  .xpost .meta a{color:#d5d8e2;text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
   .az{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
   .az a{font-family:"Righteous",sans-serif;font-size:12px;color:var(--dim);text-decoration:none;
@@ -120,42 +121,17 @@
 </style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<script src="/site-chrome.js" defer></script>
 </head>
 <body>
 <script src="/eras.js"></script>
+<script src="/js/site-header.js"></script>
 <div class="wrap">
 
 <header>
-  <p class="wordmark"><a href="/" aria-label="The Nostalgia Pro home"><img src="/images/np-script-games.webp" width="1200" height="498" alt="The Nostalgia Pro"></a></p>
-  <nav class="navmenu" aria-label="Site">
-  <button type="button" class="navtoggle" aria-expanded="false" aria-controls="siteNav">&#9776; Menu</button>
-  <div class="navrow" id="siteNav">
-    <a class="navbtn" href="/">The shelf</a>
-    <a class="navbtn" href="/digital.html">Digital</a>
-    <a class="navbtn" href="/reviews.html">Reviews</a>
-    <a class="navbtn" href="/lists.html">Lists</a>
-    <a class="navbtn" href="/rankings.html">Rankings</a>
-    <a class="navbtn" href="/best/">Best games</a>
-    <a class="navbtn" href="/overrated.html">Overrated</a>
-    <a class="navbtn" href="/rank.html">Rank games</a>
-    <a class="navbtn" href="/match.html">Shelf vs. Mine</a>
-    <a class="navbtn" href="/first.html">Which Came First?</a>
-    <a class="navbtn" href="/streaks.html">Streaks &amp; badges</a>
-    <a class="navbtn" href="/spines.html">Spine shelf</a>
-    <a class="navbtn" href="/tonight.html">Play tonight</a>
-    <a class="navbtn" href="/anniversaries.html">Anniversaries</a>
-    <a class="navbtn" href="/onthisday.html">On this day</a>
-    <a class="navbtn" href="/consoles.html">Consoles</a>
-    <a class="navbtn" href="/gaps.html">The gaps</a>
-    <a class="navbtn" href="/stats.html">The numbers</a>
-  </div>
-  </nav>
-  <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
-  <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>
+  
   <p class="crumb"><a href="/">&larr; The shelf</a></p>
   <h1>All games, A to Z</h1>
-  <p class="standfirst">865 games on the shelf. <a href="/consoles.html" style="color:inherit">Browse by console</a>.</p>
+  <p class="standfirst">870 photographed games in the shelf catalog. <a href="/consoles.html" style="color:inherit">Browse by console</a>.</p>
 </header>
 <nav class="az" aria-label="Letters">
   <a href="#num">#</a>
@@ -390,6 +366,7 @@
   <li><a href="/game/dogz-game-boy-color.html">Dogz <span style="color:var(--dim)">(Game Boy Color)</span></a></li>
   <li><a href="/game/donkey-kong-64-nintendo-64.html">Donkey Kong 64 <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
   <li><a href="/game/donkey-kong-bananza-nintendo-switch-2.html">Donkey Kong Bananza <span style="color:var(--dim)">(Nintendo Switch 2)</span></a></li>
+  <li><a href="/game/donkey-kong-country-snes.html">Donkey Kong Country <span style="color:var(--dim)">(SNES)</span></a></li>
   <li><a href="/game/donkey-kong-country-returns-hd-nintendo-switch.html">Donkey Kong Country Returns HD <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
   <li><a href="/game/doom-snes.html">Doom <span style="color:var(--dim)">(SNES)</span></a></li>
   <li><a href="/game/doom-collector-s-edition-xbox-one.html">DOOM [Collector's Edition] <span style="color:var(--dim)">(Xbox One)</span></a></li>
@@ -553,6 +530,7 @@
   <li><a href="/game/jaws-nes.html">Jaws <span style="color:var(--dim)">(NES)</span></a></li>
   <li><a href="/game/john-carpenter-s-toxic-commando-xbox-series-x-s.html">John Carpenter's Toxic Commando <span style="color:var(--dim)">(Xbox Series X/S)</span></a></li>
   <li><a href="/game/john-elway-s-quarterback-nes.html">John Elway's Quarterback <span style="color:var(--dim)">(NES)</span></a></li>
+  <li><a href="/game/john-madden-football-93-limited-1st-round-edition-sega-genesis.html">John Madden Football '93 [Limited 1st Round Edition] <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
   <li><a href="/game/judge-dredd-snes.html">Judge Dredd <span style="color:var(--dim)">(SNES)</span></a></li>
   <li><a href="/game/judge-dredd-playstation-1.html">Judge Dredd <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
   <li><a href="/game/judge-dredd-sega-genesis.html">Judge Dredd <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
@@ -584,6 +562,7 @@
   <li><a href="/game/legend-of-mana-playstation-1.html">Legend of Mana <span style="color:var(--dim)">(PlayStation 1)</span></a></li>
   <li><a href="/game/legend-of-zelda-nes.html">Legend of Zelda <span style="color:var(--dim)">(NES)</span></a></li>
   <li><a href="/game/legend-of-zelda-a-link-between-worlds-nintendo-3ds.html">Legend of Zelda: A Link Between Worlds <span style="color:var(--dim)">(Nintendo 3DS)</span></a></li>
+  <li><a href="/game/legend-of-zelda-a-link-to-the-past-snes.html">Legend of Zelda: A Link to the Past <span style="color:var(--dim)">(SNES)</span></a></li>
   <li><a href="/game/legend-of-zelda-breath-of-the-wild-nintendo-switch.html">Legend of Zelda: Breath of the Wild <span style="color:var(--dim)">(Nintendo Switch)</span></a></li>
   <li><a href="/game/legend-of-zelda-collector-s-edition-gamecube.html">Legend of Zelda: Collector's Edition <span style="color:var(--dim)">(GameCube)</span></a></li>
   <li><a href="/game/legend-of-zelda-majora-s-mask-collector-s-edition-nintendo-64.html">Legend of Zelda: Majora's Mask [Collector's Edition] <span style="color:var(--dim)">(Nintendo 64)</span></a></li>
@@ -741,6 +720,8 @@
   <li><a href="/game/nhl-07-xbox-360.html">NHL 07 <span style="color:var(--dim)">(Xbox 360)</span></a></li>
   <li><a href="/game/nhl-2001-playstation-2.html">NHL 2001 <span style="color:var(--dim)">(PlayStation 2)</span></a></li>
   <li><a href="/game/nhl-2k-sega-dreamcast.html">NHL 2K <span style="color:var(--dim)">(Sega Dreamcast)</span></a></li>
+  <li><a href="/game/nhl-94-sega-genesis.html">NHL '94 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
+  <li><a href="/game/nhl-95-sega-genesis.html">NHL 95 <span style="color:var(--dim)">(Sega Genesis)</span></a></li>
   <li><a href="/game/nhl-stanley-cup-snes.html">NHL Stanley Cup <span style="color:var(--dim)">(SNES)</span></a></li>
   <li><a href="/game/nickleodeon-teenage-mutant-ninja-turtles-master-splinter-s-training-pack-nintendo-3ds.html">Nickleodeon Teenage Mutant Ninja Turtles: Master Splinter's Training Pack <span style="color:var(--dim)">(Nintendo 3DS)</span></a></li>
   <li><a href="/game/ninja-gaiden-iii-the-ancient-ship-of-doom-nes.html">Ninja Gaiden III: The Ancient Ship of Doom <span style="color:var(--dim)">(NES)</span></a></li>

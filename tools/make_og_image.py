@@ -87,7 +87,7 @@ def draw(n, ns):
     centred(y, [("Is it on the shelf?", font("Fredoka-normal-latin", 58, 600), TEXT)])
     big = font("TitilliumWeb-700-normal-latin", 40)
     reg = font("TitilliumWeb-400-normal-latin", 40)
-    centred(y + 86, [(f"{n:,}", big, HOT), (" games across ", reg, TEXT),
+    centred(y + 86, [(f"{n:,}", big, HOT), (" photographed games across ", reg, TEXT),
                      (str(ns), big, HOT), (" systems", reg, TEXT)])
     centred(y + 140, [("plus movies, TV, music and board games", font("TitilliumWeb-400-normal-latin", 28), DIM)])
 

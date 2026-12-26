@@ -105,8 +105,8 @@ def youtube(previous=()):
             "kind": "short" if short else "video",
             "title": clean_title(title) or title.strip(),
             "url": url,
-            # maxresdefault: 1280x720 for videos, the vertical 720x1280 frame for Shorts.
-            "thumb": "https://i.ytimg.com/vi/%s/maxresdefault.jpg" % vid,
+            # Shorts: oar2.jpg is the true 9:16 frame. Long videos keep maxresdefault.
+            "thumb": ("https://i.ytimg.com/vi/%s/oar2.jpg" if short else "https://i.ytimg.com/vi/%s/maxresdefault.jpg") % vid,
             "thumb_alt": "https://i.ytimg.com/vi/%s/hqdefault.jpg" % vid,
             "published": when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         })

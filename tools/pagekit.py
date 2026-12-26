@@ -9,7 +9,7 @@ from sitedata import esc
 import site_config as cfg
 import site_head
 
-NAV = [("/", "The shelf"), ("/digital.html", "Digital"), ("/reviews.html", "Reviews"), ("/lists.html", "Lists"),
+NAV = [("/", "The shelf"), ("/digital.html", "Digital"), ("/reviews.html", "Reviews"),
        ("/rankings.html", "Rankings"), ("/best/", "Best games"), ("/overrated.html", "Overrated"),
        ("/rank.html", "Rank games"), ("/match.html", "Shelf vs. Mine"), ("/first.html", "Which Came First?"),
        ("/streaks.html", "Streaks &amp; badges"), ("/spines.html", "Spine shelf"), ("/tonight.html", "Play tonight"),
@@ -45,13 +45,13 @@ BASE_CSS = """  :root{
   .navbtn{
     display:inline-flex;align-items:center;text-decoration:none;
     border:2px solid var(--line);color:var(--dim);
-    font-family:"Righteous",sans-serif;font-size:11px;letter-spacing:.05em;
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.05em;
     padding:9px 14px;border-radius:2px;
   }
   .navbtn:hover{border-color:var(--hot);color:var(--hot)}
   .navbtn.here{border-color:var(--hot);background:var(--hot);color:#12070a}
-  .barlabel{font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
-  .note{font-size:13px;color:var(--dim);margin-top:34px;max-width:64ch}
+  .barlabel{font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:34px 0 10px}
+  .note{font-size:14px;color:var(--dim);margin-top:34px;max-width:64ch}
   .xpost{
     margin:0 0 14px;background:var(--bg2);border:1px solid var(--line);
     border-left:4px solid var(--c,var(--hot));border-radius:2px;padding:14px 18px;
@@ -59,9 +59,9 @@ BASE_CSS = """  :root{
   .xpost blockquote{margin:0;white-space:pre-line;font-size:15px}
   .xpost .meta{
     display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0;
-    font-family:"Righteous",sans-serif;font-size:10px;letter-spacing:.06em;color:var(--dim);
+    font-family:"Righteous",sans-serif;font-size:12px;letter-spacing:.06em;color:var(--dim);
   }
-  .xpost .meta a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
+  .xpost .meta a{color:#d5d8e2;text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:4px 8px}
   .xpost .meta a:hover{border-color:var(--hot);color:var(--hot)}
 """
 
@@ -107,12 +107,12 @@ def head(title, desc, path, image=None, width="900px", css="", image_alt=None):
 <link rel="stylesheet" href="/eras.css">
 <link rel="stylesheet" href="/growth.css">
 <link rel="stylesheet" href="/type.css">
+<link rel="stylesheet" href="/css/site-header.css">
 <script src="/theme.js"></script>
 <style>
 {BASE_CSS.replace("WIDTH", width)}{css}</style>
 <link rel="stylesheet" href="/merch.css">
 <link rel="stylesheet" href="/shop-layout.css">
-<script src="/site-chrome.js" defer></script>
 </head>
 """, path.lstrip("/"))
 
@@ -130,22 +130,9 @@ NAV_CSS = """  .navtoggle{display:none;align-items:center;gap:8px;margin:18px 0 
 
 
 def nav(here=None, collapse=False):
-    """The row of page links. collapse=True folds it behind a Menu button on
-    phones, so the page's own content is on the first screen."""
-    out = []
-    for href, label in NAV:
-        cls = "navbtn here" if href == here else "navbtn"
-        out.append(f'    <a class="{cls}" href="{href}">{label}</a>')
-    row = '  <div class="navrow" id="siteNav">\n' + "\n".join(out) + "\n  </div>\n"
-    if not collapse:
-        return row.replace(' id="siteNav"', "")
-    return ('  <nav class="navmenu" aria-label="Site">\n'
-            '  <button type="button" class="navtoggle" aria-expanded="false" aria-controls="siteNav">&#9776; Menu</button>\n'
-            + row +
-            '  </nav>\n'
-            '  <script>(function(){var m=document.currentScript.previousElementSibling,b=m.querySelector(".navtoggle");'
-            'b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>\n'
-            '  <noscript><style>.navmenu .navrow{display:flex!important}.navtoggle{display:none!important}</style></noscript>\n')
+    """The unified sticky header replaced the old 18-button nav row.
+    Generators still call nav(); it now emits nothing."""
+    return ""
 
 
 FOOT_CSS = """  .elsewhere{margin:44px 0 0;padding:18px 18px 20px;background:var(--bg2);border:1px solid var(--line);border-radius:2px}
@@ -179,7 +166,8 @@ def elsewhere(lead="Watch the ASMR shorts, get the weekly roundup, or play the f
 
 # Time Machine (eras.js + eras.css): first thing inside <body>, so the era's
 # class is on before the page paints. Replaces the old inline 1996 switch.
-BODY_JS = '<script src="/eras.js"></script>\n'
+# The unified header script follows immediately and stays synchronous with it.
+BODY_JS = '<script src="/eras.js"></script>\n<script src="/js/site-header.js"></script>\n'
 
 
 FOOT_JS = """<script>
@@ -226,11 +214,8 @@ SCRIPT_SRC = {
 }
 
 def wordmark(href="/", variant="games", alt="The Nostalgia Pro"):
-    src = SCRIPT_SRC[variant]
-    img = f'<img src="{src}" width="1200" height="498" alt="{alt}">'
-    if href:
-        return f'<p class="wordmark"><a href="{href}" aria-label="The Nostalgia Pro home">{img}</a></p>'
-    return f'<p class="wordmark">{img}</p>'
+    """Brand mark now lives in the sticky header."""
+    return ""
 
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
@@ -260,15 +245,12 @@ def shelf_game_count():
 
 
 def refresh_collection_counts(text, n=None):
-    """Standing lines that state the size of the whole collection follow the shelf.
-    The tweet archive keeps the number from the day it was posted; published
-    pages and the homepage feed do not."""
-    if n is None:
-        if not _COLLECTION_OF.search(text) and not _TOTAL_OWNED.search(text):
-            return text
-        n = shelf_game_count()
-    text = _COLLECTION_OF.sub(rf"\g<1>{n}\g<2>", text)
-    text = _TOTAL_OWNED.sub(rf"\g<1>{n}", text)
+    """Leave posted collection-size lines as written.
+
+    The photographed shelf catalog count is not the size of the whole
+    collection, so published pages and the homepage feed must not rewrite
+    those lines to the current shelf total. The tweet archive already keeps
+    the number from the day it was posted."""
     return text
 
 

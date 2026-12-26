@@ -20,15 +20,41 @@ SYS_ALIASES = {
     "nes": "NES", "nintendo": "NES", "snes": "SNES", "super nintendo": "SNES",
     "n64": "Nintendo 64", "nintendo 64": "Nintendo 64", "gamecube": "GameCube",
     "nintendo gamecube": "GameCube", "game boy": "Game Boy", "game boy color": "Game Boy Color",
-    "3ds": "Nintendo 3DS", "ds": "Nintendo DS", "wii": "Wii", "switch": "Nintendo Switch",
+    "3ds": "Nintendo 3DS", "ds": "Nintendo DS", "wii": "Wii",
+    "switch 2": "Nintendo Switch 2", "nintendo switch 2": "Nintendo Switch 2",
+    "switch": "Nintendo Switch", "nintendo switch": "Nintendo Switch",
     "ps1": "PlayStation 1", "playstation": "PlayStation 1", "playstation 1": "PlayStation 1",
     "ps2": "PlayStation 2", "playstation 2": "PlayStation 2", "ps3": "PlayStation 3",
     "playstation 3": "PlayStation 3", "ps4": "PlayStation 4", "psp": "PSP",
     "xbox": "Xbox", "og xbox": "Xbox", "xbox 360": "Xbox 360", "xbox one": "Xbox One",
+    "xbox series x": "Xbox Series X/S", "xbox series": "Xbox Series X/S",
+    "xbox series x/s": "Xbox Series X/S", "series x": "Xbox Series X/S",
     "genesis": "Sega Genesis", "sega genesis": "Sega Genesis", "dreamcast": "Sega Dreamcast",
     "sega dreamcast": "Sega Dreamcast", "saturn": "Sega Saturn", "sega saturn": "Sega Saturn",
     "pc": "PC",
 }
+
+
+def named_systems(text):
+    """Consoles named anywhere in the post, longest alias first so
+    'Switch 2' does not also count as 'Switch'."""
+    low = (text or "").lower()
+    found = set()
+    for key, system in sorted(SYS_ALIASES.items(), key=lambda kv: -len(kv[0])):
+        if re.search(r"\b" + re.escape(key) + r"\b", low):
+            found.add(system)
+            low = re.sub(r"\b" + re.escape(key) + r"\b", " ", low)
+    return found
+
+
+def release_stamp(game):
+    rel = game.get("released") or []
+    if not rel or not rel[-1]:
+        return ""
+    year = int(rel[-1])
+    month = int(rel[0] or 1)
+    day = int(rel[1] or 1)
+    return f"{year:04d}-{month:02d}-{day:02d}"
 
 # Short names RC uses in posts -> nkey of the shelf title. Only names that
 # can't mean another game.
@@ -142,18 +168,33 @@ class Matcher:
             gs = [g for g in gs if g["system"] == DEFAULT_SYSTEM[k]]
         return gs
 
-    def games_in(self, text, context=""):
+    def games_in(self, text, context="", post_date=""):
         """context: the first post of the thread this one replies to, used
-        only to pick the right system when a title is on more than one."""
+        only to pick the right system when a title is on more than one.
+        A post that names a different console, or that predates a remake,
+        never lands on the other console's page."""
         found = self._games_in(text)
-        systems = {g["system"] for g in found}
-        if context and len(systems) > 1:
-            head = context.split("\n")[0].lower() + " " + " ".join(context.split("\n")[1:3]).lower()
-            named = {v for k, v in SYS_ALIASES.items() if re.search(r"\b" + re.escape(k) + r"\b", head)}
-            keep = [g for g in found if g["system"] in named]
-            if keep:
-                found = keep
-        return found
+        blob = (text or "") + "\n" + (context or "")
+        named = named_systems(blob)
+        if named:
+            found = [g for g in found if g["system"] in named]
+        if post_date:
+            stamp = post_date[:10]
+            found = [g for g in found if not release_stamp(g) or stamp >= release_stamp(g)]
+        by_key = {}
+        for g in found:
+            by_key.setdefault(g["nkey"], []).append(g)
+        out = []
+        remake = bool(re.search(r"\b(remake|switch 2|reboot)\b", blob, re.I))
+        for gs in by_key.values():
+            systems = {g["system"] for g in gs}
+            if len(systems) <= 1:
+                out.extend(gs)
+                continue
+            years = [((g.get("released") or [0, 0, 0])[-1] or 0) for g in gs]
+            pick = max(years) if remake else min(y for y in years if y) if any(years) else 0
+            out.extend([g for g in gs if ((g.get("released") or [0, 0, 0])[-1] or 0) == pick or not pick])
+        return out
 
     def _games_in(self, text):
         found = []
