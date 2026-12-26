@@ -1,7 +1,43 @@
 {
-  "generated": "2026-12-26T01:28:25Z",
+  "generated": "2026-12-26T10:26:11Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+      "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
+      "outlet": "Eurogamer",
+      "published": "2026-12-26T10:00:00Z",
+      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months. Today, Marie recalls her introduction to The Legend of Zelda: Ocarina of Time and a very special song.",
+      "also": [],
+      "shelf": [],
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "trailer": {
+        "id": "T4Eh0M-Sh_g",
+        "title": "The Legend of Zelda: Ocarina of Time – Launch Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=T4Eh0M-Sh_g"
+      }
+    },
+    {
+      "headline": "Talking Point: What Are You Playing This Weekend? (26th December)",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-26T10:00:00Z",
+      "excerpt": "The boxiest of boxing days. Hello friends, hope you all had a pleasant, restful Christmas – however you celebrate!",
+      "also": [
+        {
+          "outlet": "Push Square",
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664"
+        },
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
+        }
+      ],
+      "shelf": [],
+      "game": "Talking Point: What",
+      "trailer": null
+    },
     {
       "headline": "6 Upcoming Steam Games to Wishlist After Christmas",
       "url": "https://www.polygon.com/wishlister-dec-25/",
@@ -28,22 +64,6 @@
         "channel": "Nintendo of America",
         "url": "https://www.youtube.com/watch?v=id5nUf_86HE"
       }
-    },
-    {
-      "headline": "Talking Point: What Are You Playing This Weekend? - Issue 664",
-      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
-      "outlet": "Push Square",
-      "published": "2026-12-26T00:00:00Z",
-      "excerpt": "Box clever. That’s Christmas done and dusted now!",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
-        }
-      ],
-      "shelf": [],
-      "game": "Talking Point",
-      "trailer": null
     },
     {
       "headline": "Game of the Year: Best PS5 Art Direction of 2026",
@@ -353,17 +373,6 @@
       "outlet": "Eurogamer",
       "published": "2026-12-24T12:41:10Z",
       "excerpt": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "outlet": "Eurogamer",
-      "published": "2026-12-24T12:40:10Z",
-      "excerpt": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair.",
       "also": [],
       "shelf": [],
       "game": null,
