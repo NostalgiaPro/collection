@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:22:14Z",
+ "updated": "2026-12-26T01:28:19Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -51,6 +51,24 @@
    "published": "2026-12-16T16:00:06Z"
   },
   {
+   "id": "avnLlm0y5WQ",
+   "kind": "short",
+   "title": "The Jungle Book, the first jungle level on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/avnLlm0y5WQ",
+   "thumb": "https://i.ytimg.com/vi/avnLlm0y5WQ/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/avnLlm0y5WQ/hqdefault.jpg",
+   "published": "2026-12-26T01:00:18Z"
+  },
+  {
+   "id": "ji405UcGN18",
+   "kind": "short",
+   "title": "Doom, shooting through the halls on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/ji405UcGN18",
+   "thumb": "https://i.ytimg.com/vi/ji405UcGN18/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/ji405UcGN18/hqdefault.jpg",
+   "published": "2026-12-25T22:00:19Z"
+  },
+  {
    "id": "oEBu_i6RQj4",
    "kind": "short",
    "title": "Clint Eastwood: \"Go ahead, make my day\" (Sudden Impact, 1983) - RIP Legend",
@@ -85,24 +103,6 @@
    "thumb": "https://i.ytimg.com/vi/JFP2nAtBxbg/oar2.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/JFP2nAtBxbg/hqdefault.jpg",
    "published": "2026-12-24T22:00:26Z"
-  },
-  {
-   "id": "AyNoCYyR9t0",
-   "kind": "short",
-   "title": "Infiltrator, the story text and mission start on my NES",
-   "url": "https://www.youtube.com/shorts/AyNoCYyR9t0",
-   "thumb": "https://i.ytimg.com/vi/AyNoCYyR9t0/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/AyNoCYyR9t0/hqdefault.jpg",
-   "published": "2026-12-24T19:00:26Z"
-  },
-  {
-   "id": "cPbYI2pEOj0",
-   "kind": "short",
-   "title": "College Slam, my boxed SNES copy",
-   "url": "https://www.youtube.com/shorts/cPbYI2pEOj0",
-   "thumb": "https://i.ytimg.com/vi/cPbYI2pEOj0/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/cPbYI2pEOj0/hqdefault.jpg",
-   "published": "2026-12-24T16:00:21Z"
   }
  ],
  "tiktok": [
@@ -110,48 +110,48 @@
    "id": "7722998039094332685",
    "title": "Climbing Bob-omb Battlefield in Super Mario 64 on the Nintendo 64 with the Retro Fighters Brawler64 Pro controller.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7722998039094332685",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ognLDfoKCEcSQeMAhCrgFBBbQoVZAaXShDXVCV~tplv-tiktokx-origin.image?dr=9636&x-expires=1798405200&x-signature=d4aiQareLYV97M%2BCSX%2BYKyBfLs4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798405200,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ognLDfoKCEcSQeMAhCrgFBBbQoVZAaXShDXVCV~tplv-tiktokx-origin.image?dr=9636&x-expires=1798419600&x-signature=XEcZe60o5tbgFoNmiCbGapzSv4g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798419600,
    "published": "2026-12-24T22:16:44Z"
   },
   {
    "id": "7722693484380982542",
    "title": "\"Get off my lawn.\" Clint Eastwood in Gran Torino (2008). Rest in peace to a legend.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7722693484380982542",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owBvFItggI4pIAUw3XPESARiByGyaAhOiImls~tplv-tiktokx-origin.image?dr=9636&x-expires=1798405200&x-signature=C6k1S9A2A7z%2F4t9yzb99hR3xpPA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798405200,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/owBvFItggI4pIAUw3XPESARiByGyaAhOiImls~tplv-tiktokx-origin.image?dr=9636&x-expires=1798419600&x-signature=my%2FOeKHSZEOtXYybs1qAG3PrpUs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798419600,
    "published": "2026-12-24T02:34:54Z"
   },
   {
    "id": "7722693292571233549",
    "title": "Dirty Harry on my NES and a CRT. Mindscape, 1990. Rest in peace, Clint Eastwood.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7722693292571233549",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMIsIAHZrhlWAHGWmL0pe5UZrkeEtIuAkeQLCl~tplv-tiktokx-origin.image?dr=9636&x-expires=1798405200&x-signature=%2BuXFAdOAg28hmVtbtWIQWbW64k4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798405200,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMIsIAHZrhlWAHGWmL0pe5UZrkeEtIuAkeQLCl~tplv-tiktokx-origin.image?dr=9636&x-expires=1798419600&x-signature=dtzWtShsug990shDsiKBZK5MxZ0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798419600,
    "published": "2026-12-24T02:34:10Z"
   },
   {
    "id": "7717397101637897485",
    "title": "Army Men: Sarge's Heroes 2 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717397101637897485",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oA9VkGEICQelUZS9C2OEssgIDfAJFDBmABbrbI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798405200&x-signature=kiPdERTdaDGlOwAAxc91FzAT1sM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798405200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oA9VkGEICQelUZS9C2OEssgIDfAJFDBmABbrbI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798419600&x-signature=4vwmbQqL%2BWrlHfuJC%2FpGqAA0WOU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798419600,
    "published": "2026-12-09T20:02:14Z"
   },
   {
    "id": "7717396333165956365",
    "title": "California Speed on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717396333165956365",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQgvPyAw1ZBIl4U3xVM1riz9aByxsiIaAmIBS~tplv-tiktokx-origin.image?dr=9636&x-expires=1798405200&x-signature=B76r7G6k5W7BleU1tcaXc9jIcic%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798405200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQgvPyAw1ZBIl4U3xVM1riz9aByxsiIaAmIBS~tplv-tiktokx-origin.image?dr=9636&x-expires=1798419600&x-signature=bBVvPU8hHWNmCA33sZ89B6Jbs%2BY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798419600,
    "published": "2026-12-09T19:59:15Z"
   },
   {
    "id": "7717138668510514445",
    "title": "Mortal Kombat II on my SNES and a CRT. Acclaim, 1994.",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7717138668510514445",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIPAISSVyCmMj8DDDigFeGM2IfyJrtEBEBhxYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798405200&x-signature=VUSDb3%2BWbeC3wMoYhUktoY5jiKk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798405200,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIPAISSVyCmMj8DDDigFeGM2IfyJrtEBEBhxYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798419600&x-signature=atn%2BmV6%2Bf5aPTsIvNeJzU4N9jyk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798419600,
    "published": "2026-12-09T03:19:23Z"
   }
  ]
