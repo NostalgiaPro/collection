@@ -13,7 +13,25 @@ CONSOLE="$OUT/app-console.txt"
 
 echo "Boot $UDID"
 xcrun simctl boot "$UDID" || true
-xcrun simctl bootstatus "$UDID" -b
+# bootstatus can hang on a stalled hosted simulator. Fail the step instead of
+# sitting until the job timeout.
+xcrun simctl bootstatus "$UDID" -b &
+BOOT_PID=$!
+BOOTED=0
+for _ in $(seq 1 300); do
+  if ! kill -0 "$BOOT_PID" 2>/dev/null; then
+    wait "$BOOT_PID"
+    BOOTED=1
+    break
+  fi
+  sleep 1
+done
+if [ "$BOOTED" -ne 1 ]; then
+  echo "Timed out waiting for simulator boot"
+  kill "$BOOT_PID" || true
+  wait "$BOOT_PID" || true
+  exit 1
+fi
 xcrun simctl install "$UDID" "$APP"
 xcrun simctl terminate "$UDID" "$BUNDLE" || true
 
@@ -73,7 +91,10 @@ wait_loaded() {
 }
 
 shot() {
-  xcrun simctl io "$UDID" screenshot "$OUT/$1"
+  if ! xcrun simctl io "$UDID" screenshot "$OUT/$1"; then
+    # Dual-display simulators such as iPhone Duo need an explicit display.
+    xcrun simctl io "$UDID" screenshot --display=1 "$OUT/$1"
+  fi
   echo "saved $1"
 }
 
