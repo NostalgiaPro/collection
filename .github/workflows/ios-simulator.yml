@@ -21,7 +21,7 @@ permissions:
 jobs:
   ios:
     runs-on: xcode-27
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -39,6 +39,7 @@ jobs:
           else
             sudo xcode-select -s /Applications/Xcode.app
           fi
+          echo "Image: ${ImageOS:-unknown} ${ImageVersion:-unknown}"
           xcodebuild -version > "$RUNNER_TEMP/xcode-version.txt"
           cat "$RUNNER_TEMP/xcode-version.txt"
           grep -q "^Xcode 27" "$RUNNER_TEMP/xcode-version.txt"
@@ -111,11 +112,47 @@ jobs:
         run: |
           set -euo pipefail
           APP="$(find ios/build/Build/Products -name 'App.app' -type d | head -1)"
-          pick() { xcrun simctl list devices available | grep -F "$1 (" | grep -v unavailable | head -1 || true; }
-          LINE="$(pick "iPhone 17")"
-          if [ -z "$LINE" ]; then LINE="$(pick "iPhone 16")"; fi
-          if [ -z "$LINE" ]; then LINE="$(xcrun simctl list devices available | grep "iPhone" | grep -v unavailable | head -1)"; fi
-          UDID="$(printf '%s\n' "$LINE" | sed -E 's/.*\(([A-F0-9-]+)\).*/\1/')"
+          echo "Available simulator devices:"
+          xcrun simctl list devices available
+          # Prefer the newest installed iOS runtime. On the current xcode-27 image,
+          # booting iOS 27.0 can overload the runner and stall screenshot capture.
+          RUNTIME_ID="$(xcrun simctl list runtimes available -j | python3 -c '
+          import json, sys
+          data = json.load(sys.stdin)
+          runtimes = [
+              r for r in data.get("runtimes", [])
+              if r.get("isAvailable") and str(r.get("name", "")).startswith("iOS")
+          ]
+          runtimes.sort(key=lambda r: [int(p) for p in str(r.get("version", "0")).split(".")])
+          print(runtimes[-1]["identifier"] if runtimes else "")
+          ')"
+          echo "Using runtime $RUNTIME_ID"
+          test -n "$RUNTIME_ID"
+          pick() {
+            xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          name, runtime = sys.argv[1], sys.argv[2]
+          data = json.load(sys.stdin)
+          for device in data.get("devices", {}).get(runtime, []):
+              if device.get("isAvailable") and device.get("name") == name:
+                  print(device.get("udid", ""))
+                  break
+          ' "$1" "$RUNTIME_ID"
+          }
+          UDID="$(pick "iPhone 17")"
+          if [ -z "$UDID" ]; then UDID="$(pick "iPhone 16")"; fi
+          if [ -z "$UDID" ]; then
+            UDID="$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          runtime = sys.argv[1]
+          data = json.load(sys.stdin)
+          for device in data.get("devices", {}).get(runtime, []):
+              if device.get("isAvailable") and "iPhone" in device.get("name", ""):
+                  print(device.get("udid", ""))
+                  break
+          ' "$RUNTIME_ID")"
+          fi
+          echo "Using device $UDID"
           test -n "$UDID"
           bash scripts/simulator-capture.sh "$UDID" "$APP" "$RUNNER_TEMP/simulator-media"
 

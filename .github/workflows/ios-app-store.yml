@@ -82,6 +82,7 @@ jobs:
           else
             sudo xcode-select -s /Applications/Xcode.app
           fi
+          echo "Image: ${ImageOS:-unknown} ${ImageVersion:-unknown}"
           xcodebuild -version > "$RUNNER_TEMP/xcode-version.txt"
           cat "$RUNNER_TEMP/xcode-version.txt"
           grep -q "^Xcode 27" "$RUNNER_TEMP/xcode-version.txt"
