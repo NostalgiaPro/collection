@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T18:13:16Z",
+  "generated": "2026-12-27T19:54:54Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -74,17 +74,6 @@
       "trailer": null
     },
     {
-      "headline": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
-      "url": "https://www.polygon.com/metaphor-refantazio-director-new-project/",
-      "outlet": "Polygon",
-      "published": "2026-12-27T14:37:25Z",
-      "excerpt": "Katsura Hashino confirmed he's directing a new RPG, but he isn't ready to announce it just yet",
-      "also": [],
-      "shelf": [],
-      "game": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
-      "trailer": null
-    },
-    {
       "headline": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
       "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
       "outlet": "VGC",
@@ -99,17 +88,6 @@
         "channel": "IGN",
         "url": "https://www.youtube.com/watch?v=Nft6oDD1CNw"
       }
-    },
-    {
-      "headline": "The 9 Biggest Gaming Disappointments of 2026",
-      "url": "https://www.polygon.com/biggest-gaming-disappointments-2026/",
-      "outlet": "Polygon",
-      "published": "2026-12-27T14:00:17Z",
-      "excerpt": "From Sony killing physical games to the closure of BioWare and cancellation of Mass Effect, these are the worst gaming stories of the year",
-      "also": [],
-      "shelf": [],
-      "game": "The 9 Biggest Gaming Disappointments of 2026",
-      "trailer": null
     },
     {
       "headline": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
@@ -339,6 +317,28 @@
       "also": [],
       "shelf": [],
       "game": "You Managed To Finish In 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: Nintendo Life's Alternative Game Awards 2026",
+      "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-26T15:00:00Z",
+      "excerpt": "Odds and nods. It's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026.",
+      "also": [],
+      "shelf": [],
+      "game": "Feature: Nintendo Life",
+      "trailer": null
+    },
+    {
+      "headline": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To New Year's Party",
+      "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-26T14:35:00Z",
+      "excerpt": "A two-part limited-time event for the Holiday season. The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 202 7 , bringing some festive flare to Pokopia.",
+      "also": [],
+      "shelf": [],
+      "game": "Guide: Pokémon Pokopia Delibird",
       "trailer": null
     }
   ]
