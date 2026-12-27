@@ -1,7 +1,138 @@
 {
-  "generated": "2026-12-27T13:46:25Z",
+  "generated": "2026-12-27T18:13:16Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game",
+      "url": "https://www.polygon.com/earthbound-mother-like-rpg-hermit-pig/",
+      "outlet": "Polygon",
+      "published": "2026-12-27T17:30:17Z",
+      "excerpt": "Hermit and Pig's developers break down exactly how Earthbound and Mother 3 inspired one of the year's best RPG hidden gems",
+      "also": [],
+      "shelf": [],
+      "game": "2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game",
+      "trailer": null
+    },
+    {
+      "headline": "What to Expect From Xbox in 2027",
+      "url": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
+      "outlet": "IGN",
+      "published": "2026-12-27T17:00:00Z",
+      "excerpt": "Fable, Project Helix, Fallout 3 Remaster and The Elder Scrolls 6: Sentinel.",
+      "also": [],
+      "shelf": [],
+      "game": "to Expect From Xbox in 2027",
+      "trailer": null
+    },
+    {
+      "headline": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
+      "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
+      "outlet": "VGC",
+      "published": "2026-12-27T16:00:51Z",
+      "excerpt": "2027 Preview: Capcom is keen to introduce Claire's adventure to a new generation of players",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Feature: My Parents Bought An N64 To Stay Sane With A Nightmare Newborn (Me)",
+      "url": "https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-27T16:00:00Z",
+      "excerpt": "\"We didn't play it for recreation, we played it as therapy\". Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 .",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
+      "outlet": "Push Square",
+      "published": "2026-12-27T16:00:00Z",
+      "excerpt": "Total eclipse. Housemarque is one of my favourite game studios working today, and that's in no small part because of its output during the PS5 generation.",
+      "also": [],
+      "shelf": [],
+      "game": "Game of the Year: #6 - Saros",
+      "trailer": null
+    },
+    {
+      "headline": "Game Of The Year: Fraser's Top 5 Xbox Games Of 2026",
+      "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-27T16:00:00Z",
+      "excerpt": "Including somewhat of a hidden gem in fifth place. Our individual Game of the Year articles let our small but lovely team share their own personal Xbox picks for 2026.",
+      "also": [
+        {
+          "outlet": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "Game Of The Year: Fraser",
+      "trailer": null
+    },
+    {
+      "headline": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
+      "url": "https://www.polygon.com/metaphor-refantazio-director-new-project/",
+      "outlet": "Polygon",
+      "published": "2026-12-27T14:37:25Z",
+      "excerpt": "Katsura Hashino confirmed he's directing a new RPG, but he isn't ready to announce it just yet",
+      "also": [],
+      "shelf": [],
+      "game": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
+      "trailer": null
+    },
+    {
+      "headline": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
+      "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
+      "outlet": "VGC",
+      "published": "2026-12-27T14:00:18Z",
+      "excerpt": "2027 Preview: Kirby's next 3D game promises to finally be a fully open-world adventure",
+      "also": [],
+      "shelf": [],
+      "game": "Kirby and the World Beyond",
+      "trailer": {
+        "id": "Nft6oDD1CNw",
+        "title": "Kirby and the World Beyond - Official Reveal Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Nft6oDD1CNw"
+      }
+    },
+    {
+      "headline": "The 9 Biggest Gaming Disappointments of 2026",
+      "url": "https://www.polygon.com/biggest-gaming-disappointments-2026/",
+      "outlet": "Polygon",
+      "published": "2026-12-27T14:00:17Z",
+      "excerpt": "From Sony killing physical games to the closure of BioWare and cancellation of Mass Effect, these are the worst gaming stories of the year",
+      "also": [],
+      "shelf": [],
+      "game": "The 9 Biggest Gaming Disappointments of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
+      "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-27T14:00:00Z",
+      "excerpt": "Midna the Hollower. In 2026, we celebrated Zelda 's 40th anniversary, and honestly, I expected Nintendo to make a bigger deal of it.",
+      "also": [],
+      "shelf": [],
+      "game": "2026's Best Zelda Game Isn't Even A Zelda Game",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: Pure Xbox's Game Of The Year 2026: The Results You Didn't See",
+      "url": "https://www.purexbox.com/features/pure-xboxs-game-of-the-year-2026-the-results-you-didnt-see",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-27T14:00:00Z",
+      "excerpt": "Including how many votes the winner got! Earlier this week, we published our Pure Xbox Game of the Year results for 2026 , and the winner was crowned as GTA 6 (no surprise there!), followed by Xbox first-party titles Gears of War: E-Day and Forza Horizon 6 .",
+      "also": [],
+      "shelf": [],
+      "game": "Feature: Pure",
+      "trailer": null
+    },
     {
       "headline": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down",
       "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
@@ -14,22 +145,6 @@
       "trailer": null
     },
     {
-      "headline": "The Best Video Game Music of 2026, Ranked",
-      "url": "https://www.polygon.com/best-video-game-music-2026/",
-      "outlet": "Polygon",
-      "published": "2026-12-27T12:00:18Z",
-      "excerpt": "007 First Light, GTA 6, and Ace Combat 8 have a few of our favorite tracks in a banner year for video game music.",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked"
-        }
-      ],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
       "headline": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
       "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
       "outlet": "Nintendo Life",
@@ -38,33 +153,6 @@
       "also": [],
       "shelf": [],
       "game": "Community: Which Switch 2 Games",
-      "trailer": null
-    },
-    {
-      "headline": "Game Of The Year: Craig's Top 5 Xbox Games Of 2026",
-      "url": "https://www.purexbox.com/features/game-of-the-year-craigs-top-5-xbox-games-of-2026",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-27T12:00:00Z",
-      "excerpt": "Zee one and only. Our individual Game of the Year articles let our small but lovely team share their own personal Xbox picks for 2026.",
-      "also": [
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026"
-        }
-      ],
-      "shelf": [],
-      "game": "Game Of The Year: Craig",
-      "trailer": null
-    },
-    {
-      "headline": "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
-      "url": "https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/",
-      "outlet": "Polygon",
-      "published": "2026-12-27T11:00:17Z",
-      "excerpt": "Kinji Fukasaku’s Battle Royale helped shape an entire video game genre. The brutal Japanese action thriller is free to watch on Tubi.",
-      "also": [],
-      "shelf": [],
-      "game": null,
       "trailer": null
     },
     {
@@ -216,17 +304,6 @@
       "trailer": null
     },
     {
-      "headline": "What to Expect From Nintendo in 2027",
-      "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
-      "outlet": "IGN",
-      "published": "2026-12-26T17:00:00Z",
-      "excerpt": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
-      "also": [],
-      "shelf": [],
-      "game": "to Expect From Nintendo in 2027",
-      "trailer": null
-    },
-    {
       "headline": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
       "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
       "outlet": "VGC",
@@ -262,83 +339,6 @@
       "also": [],
       "shelf": [],
       "game": "You Managed To Finish In 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Feature: Nintendo Life's Alternative Game Awards 2026",
-      "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-26T15:00:00Z",
-      "excerpt": "Odds and nods. It's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026.",
-      "also": [],
-      "shelf": [],
-      "game": "Feature: Nintendo Life",
-      "trailer": null
-    },
-    {
-      "headline": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To New Year's Party",
-      "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-26T14:35:00Z",
-      "excerpt": "A two-part limited-time event for the Holiday season. The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 202 7 , bringing some festive flare to Pokopia.",
-      "also": [],
-      "shelf": [],
-      "game": "Guide: Pokémon Pokopia Delibird",
-      "trailer": null
-    },
-    {
-      "headline": "Guide: Xbox Game Pass: All Games Coming Soon In January 2027",
-      "url": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-january-2027",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-26T14:30:00Z",
-      "excerpt": "All the confirmed reveals so far. Looking for a complete list of games coming to Xbox Game Pass in January 2027?",
-      "also": [],
-      "shelf": [],
-      "game": "Xbox Game Pass: All Games",
-      "trailer": null
-    },
-    {
-      "headline": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?",
-      "url": "https://www.videogameschronicle.com/features/fable-2027/",
-      "outlet": "VGC",
-      "published": "2026-12-26T14:00:32Z",
-      "excerpt": "2027 Preview: After numerous delays Fable is finally, definitely, probably coming in February",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027",
-      "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
-      "outlet": "Push Square",
-      "published": "2026-12-26T14:00:00Z",
-      "excerpt": "We hardly knew ye. As Sony’s deadline for physical games gets agonisingly close, these articles about delisted games are only going to grow in importance.",
-      "also": [],
-      "shelf": [],
-      "game": "These 3",
-      "trailer": null
-    },
-    {
-      "headline": "Feature: The Bittersweet Business Of Recalling Pokémania",
-      "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-26T13:00:00Z",
-      "excerpt": "Trying to find Pallet Town. 2026 marked three decades of Pocket Monsters.",
-      "also": [],
-      "shelf": [],
-      "game": "Feature: The Bittersweet Business Of Recalling Pokémania",
-      "trailer": null
-    },
-    {
-      "headline": "These Six Games Are Coming To Xbox Next Week (December 28-31)",
-      "url": "https://www.purexbox.com/news/2026/12/these-six-games-are-coming-to-xbox-next-week-december-28-31",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-26T13:00:00Z",
-      "excerpt": "The final new releases of 2026. Welcome to your Xbox games roundup for December 28-31 !",
-      "also": [],
-      "shelf": [],
-      "game": "December 28",
       "trailer": null
     }
   ]
