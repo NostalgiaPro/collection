@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-27T01:40:35Z",
+  "generated": "2026-12-27T06:12:47Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
+      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-27T06:00:00Z",
+      "excerpt": "He's already thinking about how to \"further leverage its capabilities\". Nintendo has already demonstrated what the Switch 2 is capable of, but it's reportedly confident it can get even more out of its new system.",
+      "also": [],
+      "shelf": [],
+      "game": "Zelda Producer Eiji Aonuma",
+      "trailer": null
+    },
+    {
+      "headline": "PSA: Sonic's First Live-Action Movie Is Apparently Leaving Paramount+ (US)",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-27T03:00:00Z",
+      "excerpt": "Speeding away. Sonic the Hedgehog 4 arrives in cinemas next March, and if you're planning on catching up on the previous movies before this, you might want to read on.",
+      "also": [],
+      "shelf": [],
+      "game": "PSA: Sonic",
+      "trailer": null
+    },
+    {
+      "headline": "Mega Man Team Hopes To Celebrate Series' 40th Anniversary With \"Lots Of Good News\"",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-27T02:00:00Z",
+      "excerpt": "So, Dual Override and...? The Mega Man series is gearing up for its 40th anniversary in 2027, and as part of the celebrations, Capcom is releasing the brand-new entry Mega Man: Dual Override .",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
     {
       "headline": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
       "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
@@ -315,49 +348,6 @@
       "also": [],
       "shelf": [],
       "game": "Feature: We Wish You a Very Merry Christmas",
-      "trailer": null
-    },
-    {
-      "headline": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
-      "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-25T11:00:00Z",
-      "excerpt": "Issue #43 - December 2026. Ho ho ho, welcome, one and all!",
-      "also": [],
-      "shelf": [],
-      "game": "Holiday Edition",
-      "trailer": {
-        "id": "ouaG3VrtpTU",
-        "title": "The Sims™ 2 Holiday Edition Official Trailer",
-        "channel": "Electronic Arts",
-        "url": "https://www.youtube.com/watch?v=ouaG3VrtpTU"
-      }
-    },
-    {
-      "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
-      "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-25T09:00:00Z",
-      "excerpt": "And otherwise, natch. Feliz Navidad do-do-do-do-do-doo, Feliz Navidad do-do-do-do-do-doo...",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/merry-christmas-and-happy-holidays-from-your-friends-at-pure-xbox"
-        }
-      ],
-      "shelf": [],
-      "game": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
-      "trailer": null
-    },
-    {
-      "headline": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
-      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
-      "outlet": "Eurogamer",
-      "published": "2026-12-25T08:00:00Z",
-      "excerpt": "Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different.",
-      "also": [],
-      "shelf": [],
-      "game": "we'll be playing this festive period - \"It",
       "trailer": null
     }
   ]
