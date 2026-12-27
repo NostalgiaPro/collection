@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:47:26Z",
+ "updated": "2026-12-27T18:12:48Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -51,6 +51,15 @@
    "published": "2026-12-16T16:00:06Z"
   },
   {
+   "id": "jRM-ry8bFdc",
+   "kind": "short",
+   "title": "Indiana Jones and the Temple of Doom, first level, NES",
+   "url": "https://www.youtube.com/shorts/jRM-ry8bFdc",
+   "thumb": "https://i.ytimg.com/vi/jRM-ry8bFdc/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/jRM-ry8bFdc/hqdefault.jpg",
+   "published": "2026-12-27T16:00:26Z"
+  },
+  {
    "id": "2sB1VZUEqVU",
    "kind": "short",
    "title": "Clint Eastwood: \"Do I feel lucky?\" (Dirty Harry, 1971) - RIP Legend",
@@ -94,15 +103,6 @@
    "thumb": "https://i.ytimg.com/vi/KauHJEIecXM/oar2.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/KauHJEIecXM/hqdefault.jpg",
    "published": "2026-12-26T16:00:23Z"
-  },
-  {
-   "id": "QctTh8R1t4c",
-   "kind": "short",
-   "title": "Clint Eastwood: \"Deserve's got nothing to do with it\" (Unforgiven, 1992) - RIP Legend",
-   "url": "https://www.youtube.com/shorts/QctTh8R1t4c",
-   "thumb": "https://i.ytimg.com/vi/QctTh8R1t4c/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/QctTh8R1t4c/hqdefault.jpg",
-   "published": "2026-12-26T04:00:21Z"
   }
  ],
  "tiktok": [
