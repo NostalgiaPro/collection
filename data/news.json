@@ -1,7 +1,45 @@
 {
-  "generated": "2026-12-26T22:13:26Z",
+  "generated": "2026-12-27T01:40:35Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
+      "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-27T01:00:00Z",
+      "excerpt": "One crossover to rule them all. Following the release of the first trailer for The Lord of The Rings: The Hunt for Gollum recently, Epic's popular free-to-play battle royale Fortnite has now announced a new crossover.",
+      "also": [],
+      "shelf": [],
+      "game": "The Lord Of The Rings Journeys Into Fortnite",
+      "trailer": null
+    },
+    {
+      "headline": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-27T00:00:00Z",
+      "excerpt": "Happy Holidays from Nintendo Land. The Nintendo Music app has received regular updates in 2026, and this week to celebrate the festive period, the Nintendo Land soundtrack has been added.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
+      "url": "https://www.ign.com/articles/best-deals-for-december-26-2026",
+      "outlet": "IGN",
+      "published": "2026-12-26T22:16:49Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "Splatoon 3",
+      "trailer": {
+        "id": "cJQRBlnoKHE",
+        "title": "Splatoon 3 - Overview Trailer - Nintendo Switch",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=cJQRBlnoKHE"
+      }
+    },
     {
       "headline": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
       "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
@@ -320,39 +358,6 @@
       "also": [],
       "shelf": [],
       "game": "we'll be playing this festive period - \"It",
-      "trailer": null
-    },
-    {
-      "headline": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
-      "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
-      "outlet": "IGN",
-      "published": "2026-12-24T18:26:12Z",
-      "excerpt": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Poll: What Kind Of Review Scores Are You Predicting For Fable?",
-      "url": "https://www.purexbox.com/features/poll-what-kind-of-review-scores-are-you-predicting-for-fable",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-24T18:00:00Z",
-      "excerpt": "We're just a few weeks away now! Can you believe we're just a few weeks away from Fable ?!",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Pokémon Winds and Waves Could Completely Revitalize the Franchise in 2027",
-      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027",
-      "outlet": "IGN",
-      "published": "2026-12-24T16:00:00Z",
-      "excerpt": "With potentially hundreds of new Pokémon and the freedom to evolve battles in exciting new ways, Pokémon Winds and Waves could be the start of a very special 10th generation.",
-      "also": [],
-      "shelf": [],
-      "game": "Pokémon Winds and Waves",
       "trailer": null
     }
   ]
