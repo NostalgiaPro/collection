@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:12:48Z",
+ "updated": "2026-12-27T19:56:06Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -51,6 +51,15 @@
    "published": "2026-12-16T16:00:06Z"
   },
   {
+   "id": "qktH_dJShko",
+   "kind": "short",
+   "title": "Ghostbusters: \"See You on the Other Side, Ray\" (1984)",
+   "url": "https://www.youtube.com/shorts/qktH_dJShko",
+   "thumb": "https://i.ytimg.com/vi/qktH_dJShko/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/qktH_dJShko/hqdefault.jpg",
+   "published": "2026-12-27T19:00:33Z"
+  },
+  {
    "id": "jRM-ry8bFdc",
    "kind": "short",
    "title": "Indiana Jones and the Temple of Doom, first level, NES",
@@ -94,15 +103,6 @@
    "thumb": "https://i.ytimg.com/vi/bgLmfJD0wBI/oar2.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/bgLmfJD0wBI/hqdefault.jpg",
    "published": "2026-12-26T19:00:22Z"
-  },
-  {
-   "id": "KauHJEIecXM",
-   "kind": "short",
-   "title": "Super Mario Bros. – Super Mario All-Stars (SNES)",
-   "url": "https://www.youtube.com/shorts/KauHJEIecXM",
-   "thumb": "https://i.ytimg.com/vi/KauHJEIecXM/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/KauHJEIecXM/hqdefault.jpg",
-   "published": "2026-12-26T16:00:23Z"
   }
  ],
  "tiktok": [
