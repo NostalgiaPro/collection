@@ -1,16 +1,113 @@
 {
-  "generated": "2026-12-27T19:57:58Z",
+  "generated": "2026-12-28T01:27:12Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
-      "headline": "2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game",
-      "url": "https://www.polygon.com/earthbound-mother-like-rpg-hermit-pig/",
-      "outlet": "Polygon",
-      "published": "2026-12-27T17:30:17Z",
-      "excerpt": "Hermit and Pig's developers break down exactly how Earthbound and Mother 3 inspired one of the year's best RPG hidden gems",
+      "headline": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-28T01:00:00Z",
+      "excerpt": "\"We hope to make 2027 a year of celebration\". More anniversary celebrations are on the way in 2027, and next year in October, the developer Atlus will celebrate the 35th anniversary of its JRPG series, Shin Megami Tensei .",
       "also": [],
       "shelf": [],
-      "game": "2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game",
+      "game": "Atlus To Celebrate 35",
+      "trailer": null
+    },
+    {
+      "headline": "Rune Factory Dev Says Fans Will Have To Wait \"Just A Little Longer\" For Rune Factory 6",
+      "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-28T00:00:00Z",
+      "excerpt": "\"Please look forward to it\". The fantasy RPG and farming sim series Rune Factory has continued to grow over the years, and following release of the spin-off ‘ Guardians of Azuma ’ on the Switch 2 and other platforms in 2025, Marvelous is now once again focused on the future.",
+      "also": [],
+      "shelf": [],
+      "game": "For Rune Factory 6",
+      "trailer": null
+    },
+    {
+      "headline": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+      "outlet": "IGN",
+      "published": "2026-12-27T23:28:33Z",
+      "excerpt": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Sylvester Stallone’s Rocky Biopic Just Vanished From Most Theaters — Here’s Where to Watch It At Home",
+      "url": "https://www.polygon.com/sylvester-stallones-rocky-biopic-just-vanished-from-most-theaters-heres-where-to-watch-it-at-home/",
+      "outlet": "Polygon",
+      "published": "2026-12-27T23:00:17Z",
+      "excerpt": "The Amazon MGM movie stars Anthony Ippolito as Sylvester Stallone. It is set during the writing and production of 'Rocky.'",
+      "also": [],
+      "shelf": [],
+      "game": "Sylvester Stallone",
+      "trailer": {
+        "id": "cdmIsBopWLs",
+        "title": "Armor - Exclusive Official Trailer (2024) Sylvester Stallone, Jason Patric",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=cdmIsBopWLs"
+      }
+    },
+    {
+      "headline": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+      "url": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+      "outlet": "IGN",
+      "published": "2026-12-27T21:42:41Z",
+      "excerpt": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
+      "url": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/",
+      "outlet": "Polygon",
+      "published": "2026-12-27T20:13:12Z",
+      "excerpt": "An insider claims that at least six Final Fantasy 7 Remake characters are coming to Fortnite in the upcoming collaboration.",
+      "also": [],
+      "shelf": [],
+      "game": "Fortnite",
+      "trailer": {
+        "id": "2GSfjeYVpkQ",
+        "title": "Fortnite Trailer",
+        "channel": "Epic Games",
+        "url": "https://www.youtube.com/watch?v=2GSfjeYVpkQ"
+      }
+    },
+    {
+      "headline": "The 8 Best Cozy Games for People with Real-Life Schedules",
+      "url": "https://www.polygon.com/best-cozy-games-real-life-schedules/",
+      "outlet": "Polygon",
+      "published": "2026-12-27T20:00:18Z",
+      "excerpt": "From Stardew Valley to Spiritfarer, these eight cozy games come with built-in bedtimes, so a quick session never turns into a lost weekend",
+      "also": [],
+      "shelf": [],
+      "game": "The 8",
+      "trailer": null
+    },
+    {
+      "headline": "Game of the Year: Best PS5 RPG of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-rpg-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-27T20:00:00Z",
+      "excerpt": "Let's role. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "Game of the Year: Best PS5 RPG of 2026",
       "trailer": null
     },
     {
@@ -58,22 +155,6 @@
       "trailer": null
     },
     {
-      "headline": "Game Of The Year: Fraser's Top 5 Xbox Games Of 2026",
-      "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-27T16:00:00Z",
-      "excerpt": "Including somewhat of a hidden gem in fifth place. Our individual Game of the Year articles let our small but lovely team share their own personal Xbox picks for 2026.",
-      "also": [
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026"
-        }
-      ],
-      "shelf": [],
-      "game": "Game Of The Year: Fraser",
-      "trailer": null
-    },
-    {
       "headline": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
       "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
       "outlet": "VGC",
@@ -83,10 +164,10 @@
       "shelf": [],
       "game": "Kirby and the World Beyond",
       "trailer": {
-        "id": "mL4JXbpllfA",
-        "title": "Kirby and the World Beyond - Official Gameplay Reveal Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=mL4JXbpllfA"
+        "id": "Nft6oDD1CNw",
+        "title": "Kirby and the World Beyond - Official Reveal Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Nft6oDD1CNw"
       }
     },
     {
@@ -268,77 +349,6 @@
         }
       ],
       "game": "Going Platinum: I Don't Really Know Why I Bothered",
-      "trailer": null
-    },
-    {
-      "headline": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
-      "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-26T18:00:00Z",
-      "excerpt": "The Adventure of Link cables. About this time last year, the Nintendo Life team unleashed their 2026 predictions into the world, and under ‘Switch Online Additions’ Gavin offered up the following: “I can see Zelda: Four Swords Adventure coming to a Switch 2 near you…” Read the full article on nintendolife.com",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
-      "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
-      "outlet": "VGC",
-      "published": "2026-12-26T16:00:54Z",
-      "excerpt": "2027 Preview: Virtua Fighter Crossroads is set to be the freshest fighting game in years",
-      "also": [],
-      "shelf": [],
-      "game": "Virtua Fighter Crossroads",
-      "trailer": {
-        "id": "e9_pg896v6s",
-        "title": "VIRTUA FIGHTER CROSSROADS | Official Reveal Trailer",
-        "channel": "SEGA",
-        "url": "https://www.youtube.com/watch?v=e9_pg896v6s"
-      }
-    },
-    {
-      "headline": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
-      "outlet": "Push Square",
-      "published": "2026-12-26T16:00:00Z",
-      "excerpt": "S-Game debuts with an S rank. Phantom Blade Zero is the first game S-Game released in the West, so to go from unknown newcomer to Game of the Year contender within just one release is a highly commendable feat in itself.",
-      "also": [],
-      "shelf": [],
-      "game": "and Incredible",
-      "trailer": null
-    },
-    {
-      "headline": "Talking Point: Which Xbox Games Have You Managed To Finish In 2026?",
-      "url": "https://www.purexbox.com/features/talking-point-which-xbox-games-have-you-managed-to-finish-in-2026",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-26T16:00:00Z",
-      "excerpt": "Reaching the credits. So, with Christmas out the way and just a few days left of 2026 to go, we thought this would be a good opportunity to ask about the games you've played this year - and more specifically the games you've managed to finish.",
-      "also": [],
-      "shelf": [],
-      "game": "You Managed To Finish In 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Feature: Nintendo Life's Alternative Game Awards 2026",
-      "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-26T15:00:00Z",
-      "excerpt": "Odds and nods. It's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026.",
-      "also": [],
-      "shelf": [],
-      "game": "Feature: Nintendo Life",
-      "trailer": null
-    },
-    {
-      "headline": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To New Year's Party",
-      "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-26T14:35:00Z",
-      "excerpt": "A two-part limited-time event for the Holiday season. The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 202 7 , bringing some festive flare to Pokopia.",
-      "also": [],
-      "shelf": [],
-      "game": "Guide: Pokémon Pokopia Delibird",
       "trailer": null
     }
   ]
