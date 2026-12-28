@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T23:01:27Z",
+  "generated": "2026-12-28T23:02:36Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -153,7 +153,12 @@
       "also": [],
       "shelf": [],
       "game": "Capcom",
-      "trailer": null
+      "trailer": {
+        "id": "M_FH2FWMMBg",
+        "title": "Monster Hunter Wilds: Ascendance - Official 1st Trailer (Extended Cut) | Capcom Spotlight TGS 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=M_FH2FWMMBg"
+      }
     },
     {
       "headline": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
@@ -186,10 +191,10 @@
       "shelf": [],
       "game": "Final Fantasy 7",
       "trailer": {
-        "id": "8JszLth0_Gc",
-        "title": "Final Fantasy VII Revelation - Announcement Trailer | PS5 Games",
+        "id": "pfqrUIGUC1o",
+        "title": "Final Fantasy VII Revelation - Release Date Reveal Trailer | PS5 Games",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=8JszLth0_Gc"
+        "url": "https://www.youtube.com/watch?v=pfqrUIGUC1o"
       }
     },
     {
