@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T22:54:44Z",
+  "generated": "2026-12-28T22:55:51Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -142,7 +142,12 @@
       "also": [],
       "shelf": [],
       "game": "Capcom",
-      "trailer": null
+      "trailer": {
+        "id": "HqWWhi24wWA",
+        "title": "Dragon's Dogma 2: Dark Arisen - Official Main Trailer | Capcom Spotlight TGS 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=HqWWhi24wWA"
+      }
     },
     {
       "headline": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
@@ -175,10 +180,10 @@
       "shelf": [],
       "game": "Final Fantasy 7",
       "trailer": {
-        "id": "8JszLth0_Gc",
-        "title": "Final Fantasy VII Revelation - Announcement Trailer | PS5 Games",
+        "id": "pfqrUIGUC1o",
+        "title": "Final Fantasy VII Revelation - Release Date Reveal Trailer | PS5 Games",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=8JszLth0_Gc"
+        "url": "https://www.youtube.com/watch?v=pfqrUIGUC1o"
       }
     },
     {
