@@ -1,7 +1,106 @@
 {
-  "generated": "2026-12-28T02:20:52Z",
+  "generated": "2026-12-28T12:01:41Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
+      "url": "https://www.purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-28T11:10:00Z",
+      "excerpt": "Our first departure confirmations for next year. We've still got a few days to go until we lose our final batch of Xbox Game Pass titles for December 2026, after which we'll get an announcement for January's leavers around the 3rd, but we've also got a few other departures to mention.",
+      "also": [],
+      "shelf": [],
+      "game": "Game Pass Ultimate In Early 2027",
+      "trailer": null
+    },
+    {
+      "headline": "Game of the Year: Stephen's Top 5 PS5 Games of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-28T11:00:00Z",
+      "excerpt": "Starting from zero. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "Game of the Year: Stephen's Top 5 PS5 Games of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "outlet": "Eurogamer",
+      "published": "2026-12-28T10:59:30Z",
+      "excerpt": "It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch.",
+      "also": [],
+      "shelf": [],
+      "game": "Kingdom Hearts 4",
+      "trailer": {
+        "id": "8GQrxFL3PQ8",
+        "title": "Kingdom Hearts IV - TGA 2026 Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=8GQrxFL3PQ8"
+      }
+    },
+    {
+      "headline": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
+      "url": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
+      "outlet": "Eurogamer",
+      "published": "2026-12-28T10:00:00Z",
+      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Zero Parades: For Dead Spies takes a deliciously cruel turn, for Alexis Ong.",
+      "also": [],
+      "shelf": [],
+      "game": "Zero Parades: For Dead Spies",
+      "trailer": {
+        "id": "hx42cSlFs7Q",
+        "title": "Zero Parades - For Dead Spies - Reveal Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=hx42cSlFs7Q"
+      }
+    },
+    {
+      "headline": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards",
+      "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-28T06:00:00Z",
+      "excerpt": "\"I thought it was really important that we did it right\". Game-Key Card releases have become standard practice for many publishers and developers working with the Switch 2, but not everyone is on board.",
+      "also": [],
+      "shelf": [],
+      "game": "Switch 2 Game Publisher PM Studios Says It",
+      "trailer": null
+    },
+    {
+      "headline": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
+      "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-28T03:00:00Z",
+      "excerpt": "It's already been discussed \"internally\". Although BioWare recently closed its doors, its legendary RPG STAR WARS: Knights of the Old Republic will be returning in the future as a remake.",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely"
+        },
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/new-mass-effect-game-saber-interactive"
+        },
+        {
+          "outlet": "VGC",
+          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/"
+        }
+      ],
+      "shelf": [],
+      "game": "Star Wars: Knights Of The Old Republic Remake",
+      "trailer": {
+        "id": "DQkzaW_jhP0",
+        "title": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0"
+      }
+    },
     {
       "headline": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
       "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
@@ -12,10 +111,10 @@
       "shelf": [],
       "game": "Sonic Racing: CrossWorlds",
       "trailer": {
-        "id": "MdwpXxYHyI8",
-        "title": "Sonic Racing: CrossWorlds - Launch Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=MdwpXxYHyI8"
+        "id": "L0zbZhoDU20",
+        "title": "Sonic Racing: CrossWorlds | Launch Trailer",
+        "channel": "SEGA",
+        "url": "https://www.youtube.com/watch?v=L0zbZhoDU20"
       }
     },
     {
@@ -65,7 +164,12 @@
       "also": [],
       "shelf": [],
       "game": "Sylvester Stallone",
-      "trailer": null
+      "trailer": {
+        "id": "cdmIsBopWLs",
+        "title": "Armor - Exclusive Official Trailer (2024) Sylvester Stallone, Jason Patric",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=cdmIsBopWLs"
+      }
     },
     {
       "headline": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
@@ -76,44 +180,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
-      "url": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/",
-      "outlet": "Polygon",
-      "published": "2026-12-27T20:13:12Z",
-      "excerpt": "An insider claims that at least six Final Fantasy 7 Remake characters are coming to Fortnite in the upcoming collaboration.",
-      "also": [],
-      "shelf": [],
-      "game": "Fortnite",
-      "trailer": null
-    },
-    {
-      "headline": "The 8 Best Cozy Games for People with Real-Life Schedules",
-      "url": "https://www.polygon.com/best-cozy-games-real-life-schedules/",
-      "outlet": "Polygon",
-      "published": "2026-12-27T20:00:18Z",
-      "excerpt": "From Stardew Valley to Spiritfarer, these eight cozy games come with built-in bedtimes, so a quick session never turns into a lost weekend",
-      "also": [],
-      "shelf": [],
-      "game": "The 8",
-      "trailer": null
-    },
-    {
-      "headline": "Game of the Year: Best PS5 RPG of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-rpg-of-2026",
-      "outlet": "Push Square",
-      "published": "2026-12-27T20:00:00Z",
-      "excerpt": "Let's role. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026"
-        }
-      ],
-      "shelf": [],
-      "game": "Game of the Year: Best PS5 RPG of 2026",
       "trailer": null
     },
     {
@@ -170,10 +236,10 @@
       "shelf": [],
       "game": "Kirby and the World Beyond",
       "trailer": {
-        "id": "Nft6oDD1CNw",
-        "title": "Kirby and the World Beyond - Official Reveal Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Nft6oDD1CNw"
+        "id": "mL4JXbpllfA",
+        "title": "Kirby and the World Beyond - Official Gameplay Reveal Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=mL4JXbpllfA"
       }
     },
     {
@@ -296,49 +362,6 @@
       "shelf": [],
       "game": "The Lord Of The Rings Journeys Into Fortnite",
       "trailer": null
-    },
-    {
-      "headline": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T00:00:00Z",
-      "excerpt": "Happy Holidays from Nintendo Land. The Nintendo Music app has received regular updates in 2026, and this week to celebrate the festive period, the Nintendo Land soundtrack has been added.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
-      "url": "https://www.ign.com/articles/best-deals-for-december-26-2026",
-      "outlet": "IGN",
-      "published": "2026-12-26T22:16:49Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "Splatoon 3",
-      "trailer": {
-        "id": "cJQRBlnoKHE",
-        "title": "Splatoon 3 - Overview Trailer - Nintendo Switch",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=cJQRBlnoKHE"
-      }
-    },
-    {
-      "headline": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
-      "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-26T20:00:00Z",
-      "excerpt": "And other legendary adventures. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 .",
-      "also": [],
-      "shelf": [],
-      "game": "The Legend of Zelda: Ocarina of Time",
-      "trailer": {
-        "id": "T4Eh0M-Sh_g",
-        "title": "The Legend of Zelda: Ocarina of Time – Launch Trailer – Nintendo Switch 2",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=T4Eh0M-Sh_g"
-      }
     }
   ]
 }
