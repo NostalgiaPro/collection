@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:57:57Z",
+ "updated": "2026-12-28T01:28:08Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -51,6 +51,24 @@
    "published": "2026-12-16T16:00:06Z"
   },
   {
+   "id": "A7pgzoQR5Io",
+   "kind": "short",
+   "title": "Batman: The Animated Series 1992 Intro",
+   "url": "https://www.youtube.com/shorts/A7pgzoQR5Io",
+   "thumb": "https://i.ytimg.com/vi/A7pgzoQR5Io/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/A7pgzoQR5Io/hqdefault.jpg",
+   "published": "2026-12-28T01:00:08Z"
+  },
+  {
+   "id": "Z7enlAxA3Oo",
+   "kind": "short",
+   "title": "Batman Forever, my boxed SNES copy on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/Z7enlAxA3Oo",
+   "thumb": "https://i.ytimg.com/vi/Z7enlAxA3Oo/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/Z7enlAxA3Oo/hqdefault.jpg",
+   "published": "2026-12-27T22:00:35Z"
+  },
+  {
    "id": "qktH_dJShko",
    "kind": "short",
    "title": "Ghostbusters: \"See You on the Other Side, Ray\" (1984)",
@@ -85,24 +103,6 @@
    "thumb": "https://i.ytimg.com/vi/D7QNsBRVd3U/oar2.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/D7QNsBRVd3U/hqdefault.jpg",
    "published": "2026-12-27T01:00:09Z"
-  },
-  {
-   "id": "E57gmhKbknI",
-   "kind": "short",
-   "title": "Ken Griffey Jr. on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/E57gmhKbknI",
-   "thumb": "https://i.ytimg.com/vi/E57gmhKbknI/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/E57gmhKbknI/hqdefault.jpg",
-   "published": "2026-12-26T22:00:36Z"
-  },
-  {
-   "id": "bgLmfJD0wBI",
-   "kind": "short",
-   "title": "Back to the Future: \"Roads? Where We're Going, We Don't Need Roads\" (1985)",
-   "url": "https://www.youtube.com/shorts/bgLmfJD0wBI",
-   "thumb": "https://i.ytimg.com/vi/bgLmfJD0wBI/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/bgLmfJD0wBI/hqdefault.jpg",
-   "published": "2026-12-26T19:00:22Z"
   }
  ],
  "tiktok": [
