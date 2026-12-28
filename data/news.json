@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T02:14:56Z",
+  "generated": "2026-12-28T02:15:51Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -92,7 +92,12 @@
       "also": [],
       "shelf": [],
       "game": "Fortnite",
-      "trailer": null
+      "trailer": {
+        "id": "2GSfjeYVpkQ",
+        "title": "Fortnite Trailer",
+        "channel": "Epic Games",
+        "url": "https://www.youtube.com/watch?v=2GSfjeYVpkQ"
+      }
     },
     {
       "headline": "The 8 Best Cozy Games for People with Real-Life Schedules",
