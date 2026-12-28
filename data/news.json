@@ -1,7 +1,246 @@
 {
-  "generated": "2026-12-28T12:05:38Z",
+  "generated": "2026-12-28T22:49:43Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
+      "url": "https://www.polygon.com/titanium-court-ap-thomson-interview/",
+      "outlet": "Polygon",
+      "published": "2026-12-28T20:46:48Z",
+      "excerpt": "Titanium Court developer AP Thomson explains how the quirky indie was built in short spurts that defined its design.",
+      "also": [],
+      "shelf": [],
+      "game": "One of the Year's Best Indie Games",
+      "trailer": null
+    },
+    {
+      "headline": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
+      "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+      "outlet": "Polygon",
+      "published": "2026-12-28T20:17:52Z",
+      "excerpt": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Game of the Year: Best PS5 Story Game of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-story-game-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-28T20:00:00Z",
+      "excerpt": "Proper page turners. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "Game of the Year: Best PS5 Story Game of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+      "url": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+      "outlet": "IGN",
+      "published": "2026-12-28T18:14:43Z",
+      "excerpt": "GTA 6 actor Michael Jai White has ruffled some feathers after saying he feels gaming is \"wasted time.\"",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
+      "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
+      "outlet": "Polygon",
+      "published": "2026-12-28T17:20:11Z",
+      "excerpt": "Sony's new privacy policy adds disclosure that PlayStation Account holders' personal information can be used to train AI.",
+      "also": [],
+      "shelf": [],
+      "game": "and Your Data Can Now Train AI",
+      "trailer": null
+    },
+    {
+      "headline": "What to Expect from PlayStation in 2027",
+      "url": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
+      "outlet": "IGN",
+      "published": "2026-12-28T17:00:00Z",
+      "excerpt": "God of War Laufey, Final Fantasy 7 Revelation, and every other game coming to PS5.",
+      "also": [],
+      "shelf": [],
+      "game": "to Expect from PlayStation in 2027",
+      "trailer": null
+    },
+    {
+      "headline": "Ex-PlayStation Boss Highlights Why A Successful Xbox Is Beneficial For Both Companies",
+      "url": "https://www.purexbox.com/news/2026/12/ex-playstation-boss-highlights-why-a-successful-xbox-is-beneficial-for-both-companies",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-28T17:00:00Z",
+      "excerpt": "\"That will make both of them stronger\". Ex-PlayStation boss Shawn Layden has been speaking recently as part of an episode of the Kit & Krysta podcast, and as is often the case when he appears on these shows, he usually ends up talking a little bit about the Xbox brand.",
+      "also": [],
+      "shelf": [],
+      "game": "Ex-PlayStation Boss Highlights Why A Successful",
+      "trailer": null
+    },
+    {
+      "headline": "Pokémon Winds and Waves needs to avoid Scarlet and Violet’s biggest mistakes on Switch 2",
+      "url": "https://www.videogameschronicle.com/features/pokemon-winds-and-waves/",
+      "outlet": "VGC",
+      "published": "2026-12-28T16:00:30Z",
+      "excerpt": "2027 preview: Can Pokémon kick off the next generation with a bang?",
+      "also": [],
+      "shelf": [],
+      "game": "Pokémon Winds and Waves",
+      "trailer": null
+    },
+    {
+      "headline": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
+      "outlet": "Push Square",
+      "published": "2026-12-28T16:00:00Z",
+      "excerpt": "Weird and wonderful. Remedy is quite possibly the most inventive developer working today.",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Control Resonant",
+          "system": "Xbox Series X/S",
+          "href": "/game/control-resonant-xbox-series-x-s.html"
+        }
+      ],
+      "game": "Game of the Year: #5 - Control Resonant",
+      "trailer": null
+    },
+    {
+      "headline": "Warhounds Dev Cuts Xbox Version From 100GB To 18GB In Major Christmas Update",
+      "url": "https://www.purexbox.com/news/2026/12/warhounds-dev-cuts-xbox-version-from-100gb-to-18gb-in-major-christmas-update",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-28T15:30:00Z",
+      "excerpt": "\"Our team has identified and fixed an important problem\". The development team apparently ran into \"a series of unexpected technical issues\" ahead of the launch, and this culminated in control problems, graphical glitches and crashes within the first 24 hours-or-so.",
+      "also": [],
+      "shelf": [],
+      "game": "Warhounds Dev Cuts Xbox Version From 100GB To 18GB In Major Christmas",
+      "trailer": null
+    },
+    {
+      "headline": "‘We Really Wanted the Feeling of Having Swords Clash’ – How Capcom’s Swordplay Masters Used 160 Hours of Motion Capture Footage To Create Onimusha: Way of the Sword’s Hero",
+      "url": "https://www.ign.com/articles/we-really-wanted-the-feeling-of-having-swords-clash-how-capcoms-swordplay-masters-used-160-hours-of-motion-capture-footage-to-create-onimusha-way-of-the-swords-hero",
+      "outlet": "IGN",
+      "published": "2026-12-28T15:00:00Z",
+      "excerpt": "Capcom used 160 hours of motion capture footage to ensure Onimusha: Way of the Sword's combat really felt like \"having swords clash\".",
+      "also": [],
+      "shelf": [],
+      "game": "Capcom",
+      "trailer": {
+        "id": "M_FH2FWMMBg",
+        "title": "Monster Hunter Wilds: Ascendance - Official 1st Trailer (Extended Cut) | Capcom Spotlight TGS 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=M_FH2FWMMBg"
+      }
+    },
+    {
+      "headline": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
+      "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
+      "outlet": "Push Square",
+      "published": "2026-12-28T14:30:00Z",
+      "excerpt": "But is it shameless? Ananta has showcased a series of short promo videos which will presumably run on YouTube and television in the weeks leading up to its 15th January launch.",
+      "also": [],
+      "shelf": [],
+      "game": "Ananta",
+      "trailer": {
+        "id": "nzeg4tW_6U4",
+        "title": "Ananta - Gameplay Trailer | PS5 Games",
+        "channel": "PlayStation Asia",
+        "url": "https://www.youtube.com/watch?v=nzeg4tW_6U4"
+      }
+    },
+    {
+      "headline": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited",
+      "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
+      "outlet": "VGC",
+      "published": "2026-12-28T14:00:30Z",
+      "excerpt": "2027 Preview: Square Enix's epic remake trilogy will roll credits on all formats at once",
+      "also": [
+        {
+          "outlet": "IGN",
+          "url": "https://www.ign.com/articles/can-final-fantasy-7-revelation-do-the-great-original-story-justice"
+        }
+      ],
+      "shelf": [],
+      "game": "Final Fantasy 7",
+      "trailer": {
+        "id": "tO7eYn0Q25I",
+        "title": "Final Fantasy VII Revelation | Reveal Trailer | PS5",
+        "channel": "PlayStation Australia",
+        "url": "https://www.youtube.com/watch?v=tO7eYn0Q25I"
+      }
+    },
+    {
+      "headline": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training",
+      "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
+      "outlet": "Push Square",
+      "published": "2026-12-28T14:00:00Z",
+      "excerpt": "It's not sitting well. PS5 fans are fuming over a new global PS5 privacy policy which appears to suggest Sony can use your data to train AI tools.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Feature: The Top 10 Xbox Game Pass Titles Of 2026, As Determined By Your Votes",
+      "url": "https://www.purexbox.com/features/the-top-10-xbox-game-pass-titles-of-2026-as-determined-by-your-votes",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-28T14:00:00Z",
+      "excerpt": "You voted, we've got the results! A few days ago, we asked you to vote on your favourite Xbox Game Pass titles of 2026 , made up of a list of 74 games plus an \"something else\" category where you could tell us about any additional games you wanted to vote for.",
+      "also": [],
+      "shelf": [],
+      "game": "The Top 10",
+      "trailer": null
+    },
+    {
+      "headline": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+      "outlet": "Eurogamer",
+      "published": "2026-12-28T12:51:00Z",
+      "excerpt": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes.",
+      "also": [],
+      "shelf": [],
+      "game": "PlayStation UK tells fans to throw away their PS5 boxes and",
+      "trailer": null
+    },
+    {
+      "headline": "68 Arcade Archives Games Have Been Released For Xbox Series X|S In 2026",
+      "url": "https://www.purexbox.com/news/2026/12/68-arcade-archives-games-have-been-released-for-xbox-series-xs-in-2026",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-28T12:30:00Z",
+      "excerpt": "And Hamster Corporation is holding a sale to celebrate! Every now and again, we like to highlight the Arcade Archives games that release on Xbox , mainly because their release dates are announced at the very last minute, and therefore they end up getting missed on our monthly roundups.",
+      "also": [],
+      "shelf": [],
+      "game": "68 Arcade Archives Games",
+      "trailer": null
+    },
+    {
+      "headline": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "outlet": "Eurogamer",
+      "published": "2026-12-28T12:20:10Z",
+      "excerpt": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window.",
+      "also": [],
+      "shelf": [],
+      "game": "Game Freak",
+      "trailer": null
+    },
     {
       "headline": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
       "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
@@ -22,22 +261,6 @@
       "also": [],
       "shelf": [],
       "game": "Game Pass Ultimate In Early 2027",
-      "trailer": null
-    },
-    {
-      "headline": "Game of the Year: Stephen's Top 5 PS5 Games of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026",
-      "outlet": "Push Square",
-      "published": "2026-12-28T11:00:00Z",
-      "excerpt": "Starting from zero. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026"
-        }
-      ],
-      "shelf": [],
-      "game": "Game of the Year: Stephen's Top 5 PS5 Games of 2026",
       "trailer": null
     },
     {
@@ -93,10 +316,6 @@
         {
           "outlet": "Eurogamer",
           "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely"
-        },
-        {
-          "outlet": "IGN",
-          "url": "https://www.ign.com/articles/new-mass-effect-game-saber-interactive"
         },
         {
           "outlet": "VGC",
@@ -165,203 +384,6 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
-    },
-    {
-      "headline": "Sylvester Stallone’s Rocky Biopic Just Vanished From Most Theaters — Here’s Where to Watch It At Home",
-      "url": "https://www.polygon.com/sylvester-stallones-rocky-biopic-just-vanished-from-most-theaters-heres-where-to-watch-it-at-home/",
-      "outlet": "Polygon",
-      "published": "2026-12-27T23:00:17Z",
-      "excerpt": "The Amazon MGM movie stars Anthony Ippolito as Sylvester Stallone. It is set during the writing and production of 'Rocky.'",
-      "also": [],
-      "shelf": [],
-      "game": "Sylvester Stallone",
-      "trailer": {
-        "id": "cdmIsBopWLs",
-        "title": "Armor - Exclusive Official Trailer (2024) Sylvester Stallone, Jason Patric",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=cdmIsBopWLs"
-      }
-    },
-    {
-      "headline": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
-      "url": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
-      "outlet": "IGN",
-      "published": "2026-12-27T21:42:41Z",
-      "excerpt": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "What to Expect From Xbox in 2027",
-      "url": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
-      "outlet": "IGN",
-      "published": "2026-12-27T17:00:00Z",
-      "excerpt": "Fable, Project Helix, Fallout 3 Remaster and The Elder Scrolls 6: Sentinel.",
-      "also": [],
-      "shelf": [],
-      "game": "to Expect From Xbox in 2027",
-      "trailer": null
-    },
-    {
-      "headline": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
-      "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
-      "outlet": "VGC",
-      "published": "2026-12-27T16:00:51Z",
-      "excerpt": "2027 Preview: Capcom is keen to introduce Claire's adventure to a new generation of players",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Feature: My Parents Bought An N64 To Stay Sane With A Nightmare Newborn (Me)",
-      "url": "https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T16:00:00Z",
-      "excerpt": "\"We didn't play it for recreation, we played it as therapy\". Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 .",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
-      "outlet": "Push Square",
-      "published": "2026-12-27T16:00:00Z",
-      "excerpt": "Total eclipse. Housemarque is one of my favourite game studios working today, and that's in no small part because of its output during the PS5 generation.",
-      "also": [],
-      "shelf": [],
-      "game": "Game of the Year: #6 - Saros",
-      "trailer": null
-    },
-    {
-      "headline": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
-      "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
-      "outlet": "VGC",
-      "published": "2026-12-27T14:00:18Z",
-      "excerpt": "2027 Preview: Kirby's next 3D game promises to finally be a fully open-world adventure",
-      "also": [],
-      "shelf": [],
-      "game": "Kirby and the World Beyond",
-      "trailer": {
-        "id": "Nft6oDD1CNw",
-        "title": "Kirby and the World Beyond - Official Reveal Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=Nft6oDD1CNw"
-      }
-    },
-    {
-      "headline": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
-      "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T14:00:00Z",
-      "excerpt": "Midna the Hollower. In 2026, we celebrated Zelda 's 40th anniversary, and honestly, I expected Nintendo to make a bigger deal of it.",
-      "also": [],
-      "shelf": [],
-      "game": "2026's Best Zelda Game Isn't Even A Zelda Game",
-      "trailer": null
-    },
-    {
-      "headline": "Feature: Pure Xbox's Game Of The Year 2026: The Results You Didn't See",
-      "url": "https://www.purexbox.com/features/pure-xboxs-game-of-the-year-2026-the-results-you-didnt-see",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-27T14:00:00Z",
-      "excerpt": "Including how many votes the winner got! Earlier this week, we published our Pure Xbox Game of the Year results for 2026 , and the winner was crowned as GTA 6 (no surprise there!), followed by Xbox first-party titles Gears of War: E-Day and Forza Horizon 6 .",
-      "also": [],
-      "shelf": [],
-      "game": "Feature: Pure",
-      "trailer": null
-    },
-    {
-      "headline": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down",
-      "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
-      "outlet": "Push Square",
-      "published": "2026-12-27T13:00:00Z",
-      "excerpt": "It's coming. Naughty Dog’s new game Intergalactic: The Heretic Prophet has always felt like it’s on course for a release next year, but “multiple sources” now claim it will launch specifically in Fall 2027.",
-      "also": [],
-      "shelf": [],
-      "game": "Rumour: Naughty Dog",
-      "trailer": null
-    },
-    {
-      "headline": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
-      "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T12:00:00Z",
-      "excerpt": "As 2026 draws to a close, it's time to look ahead to the coming year. We've got months' worth of last year's games still to enjoy, but 2027 isn't giving us much of a breather, with January including Danganronpa 2x2 , Terranigma , Witchbrook , and the return of Samus in Metroid Ravenous .",
-      "also": [],
-      "shelf": [],
-      "game": "Community: Which Switch 2 Games",
-      "trailer": null
-    },
-    {
-      "headline": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
-      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-      "outlet": "Eurogamer",
-      "published": "2026-12-27T10:00:00Z",
-      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight of his life in Onimusha: Way of the Sword.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Poll: Which Nintendo 2026 Box Art Is The Best?",
-      "url": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T10:00:00Z",
-      "excerpt": "Year in review. We have reached the final Box Art Brawl of 2026, and we have a special edition to finish.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
-      "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T07:00:00Z",
-      "excerpt": "We're ready for the game now. The free-to-play team-based multiplayer title Marvel Rivals has apparently been in the works for the Switch 2 for some time now, but there's been no official updates since earlier this year.",
-      "also": [],
-      "shelf": [],
-      "game": "Marvel Rivals Switch 2",
-      "trailer": null
-    },
-    {
-      "headline": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
-      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T06:00:00Z",
-      "excerpt": "He's already thinking about how to \"further leverage its capabilities\". Nintendo has already demonstrated what the Switch 2 is capable of, but it's reportedly confident it can get even more out of its new system.",
-      "also": [],
-      "shelf": [],
-      "game": "Zelda Producer Eiji Aonuma",
-      "trailer": null
-    },
-    {
-      "headline": "PSA: Sonic's First Live-Action Movie Is Apparently Leaving Paramount+ (US)",
-      "url": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T03:00:00Z",
-      "excerpt": "Speeding away. Sonic the Hedgehog 4 arrives in cinemas next March, and if you're planning on catching up on the previous movies before this, you might want to read on.",
-      "also": [],
-      "shelf": [],
-      "game": "PSA: Sonic",
-      "trailer": null
-    },
-    {
-      "headline": "Mega Man Team Hopes To Celebrate Series' 40th Anniversary With \"Lots Of Good News\"",
-      "url": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T02:00:00Z",
-      "excerpt": "So, Dual Override and...? The Mega Man series is gearing up for its 40th anniversary in 2027, and as part of the celebrations, Capcom is releasing the brand-new entry Mega Man: Dual Override .",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
     }
   ]
 }
