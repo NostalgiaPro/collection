@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T02:15:51Z",
+  "generated": "2026-12-28T02:16:50Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -65,12 +65,7 @@
       "also": [],
       "shelf": [],
       "game": "Sylvester Stallone",
-      "trailer": {
-        "id": "cdmIsBopWLs",
-        "title": "Armor - Exclusive Official Trailer (2024) Sylvester Stallone, Jason Patric",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=cdmIsBopWLs"
-      }
+      "trailer": null
     },
     {
       "headline": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
