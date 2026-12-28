@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T02:19:38Z",
+  "generated": "2026-12-28T02:20:52Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -65,12 +65,7 @@
       "also": [],
       "shelf": [],
       "game": "Sylvester Stallone",
-      "trailer": {
-        "id": "cdmIsBopWLs",
-        "title": "Armor - Exclusive Official Trailer (2024) Sylvester Stallone, Jason Patric",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=cdmIsBopWLs"
-      }
+      "trailer": null
     },
     {
       "headline": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
@@ -92,12 +87,7 @@
       "also": [],
       "shelf": [],
       "game": "Fortnite",
-      "trailer": {
-        "id": "2GSfjeYVpkQ",
-        "title": "Fortnite Trailer",
-        "channel": "Epic Games",
-        "url": "https://www.youtube.com/watch?v=2GSfjeYVpkQ"
-      }
+      "trailer": null
     },
     {
       "headline": "The 8 Best Cozy Games for People with Real-Life Schedules",
@@ -180,10 +170,10 @@
       "shelf": [],
       "game": "Kirby and the World Beyond",
       "trailer": {
-        "id": "mL4JXbpllfA",
-        "title": "Kirby and the World Beyond - Official Gameplay Reveal Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=mL4JXbpllfA"
+        "id": "Nft6oDD1CNw",
+        "title": "Kirby and the World Beyond - Official Reveal Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Nft6oDD1CNw"
       }
     },
     {
