@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-28T12:04:37Z",
+  "generated": "2026-12-28T12:05:38Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
+      "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-28T12:00:00Z",
+      "excerpt": "Our hopes for 2027 and the games we're most excited to play. Remember when we were gearing up for our first full year with the Switch 2?",
+      "also": [],
+      "shelf": [],
+      "game": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
+      "trailer": null
+    },
     {
       "headline": "Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
       "url": "https://www.purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
@@ -164,7 +175,12 @@
       "also": [],
       "shelf": [],
       "game": "Sylvester Stallone",
-      "trailer": null
+      "trailer": {
+        "id": "cdmIsBopWLs",
+        "title": "Armor - Exclusive Official Trailer (2024) Sylvester Stallone, Jason Patric",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=cdmIsBopWLs"
+      }
     },
     {
       "headline": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
@@ -231,10 +247,10 @@
       "shelf": [],
       "game": "Kirby and the World Beyond",
       "trailer": {
-        "id": "mL4JXbpllfA",
-        "title": "Kirby and the World Beyond - Official Gameplay Reveal Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=mL4JXbpllfA"
+        "id": "Nft6oDD1CNw",
+        "title": "Kirby and the World Beyond - Official Reveal Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=Nft6oDD1CNw"
       }
     },
     {
@@ -345,17 +361,6 @@
       "also": [],
       "shelf": [],
       "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
-      "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-27T01:00:00Z",
-      "excerpt": "One crossover to rule them all. Following the release of the first trailer for The Lord of The Rings: The Hunt for Gollum recently, Epic's popular free-to-play battle royale Fortnite has now announced a new crossover.",
-      "also": [],
-      "shelf": [],
-      "game": "The Lord Of The Rings Journeys Into Fortnite",
       "trailer": null
     }
   ]
