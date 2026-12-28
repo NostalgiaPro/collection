@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T23:00:22Z",
+  "generated": "2026-12-28T23:01:27Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -34,10 +34,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -66,10 +66,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -153,12 +153,7 @@
       "also": [],
       "shelf": [],
       "game": "Capcom",
-      "trailer": {
-        "id": "roK2xPoN3IQ",
-        "title": "PRAGMATA Official Gameplay Teaser Trailer | Capcom Showcase 2023",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=roK2xPoN3IQ"
-      }
+      "trailer": null
     },
     {
       "headline": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
@@ -191,10 +186,10 @@
       "shelf": [],
       "game": "Final Fantasy 7",
       "trailer": {
-        "id": "pfqrUIGUC1o",
-        "title": "Final Fantasy VII Revelation - Release Date Reveal Trailer | PS5 Games",
+        "id": "8JszLth0_Gc",
+        "title": "Final Fantasy VII Revelation - Announcement Trailer | PS5 Games",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pfqrUIGUC1o"
+        "url": "https://www.youtube.com/watch?v=8JszLth0_Gc"
       }
     },
     {
