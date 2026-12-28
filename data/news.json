@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-28T22:55:51Z",
+  "generated": "2026-12-28T22:56:55Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
+      "url": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+      "outlet": "IGN",
+      "published": "2026-12-28T22:53:17Z",
+      "excerpt": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested.",
+      "also": [],
+      "shelf": [],
+      "game": "Robert Eggers",
+      "trailer": null
+    },
     {
       "headline": "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
       "url": "https://www.polygon.com/titanium-court-ap-thomson-interview/",
@@ -143,10 +154,10 @@
       "shelf": [],
       "game": "Capcom",
       "trailer": {
-        "id": "HqWWhi24wWA",
-        "title": "Dragon's Dogma 2: Dark Arisen - Official Main Trailer | Capcom Spotlight TGS 2026",
+        "id": "M_FH2FWMMBg",
+        "title": "Monster Hunter Wilds: Ascendance - Official 1st Trailer (Extended Cut) | Capcom Spotlight TGS 2026",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=HqWWhi24wWA"
+        "url": "https://www.youtube.com/watch?v=M_FH2FWMMBg"
       }
     },
     {
@@ -180,10 +191,10 @@
       "shelf": [],
       "game": "Final Fantasy 7",
       "trailer": {
-        "id": "pfqrUIGUC1o",
-        "title": "Final Fantasy VII Revelation - Release Date Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pfqrUIGUC1o"
+        "id": "tO7eYn0Q25I",
+        "title": "Final Fantasy VII Revelation | Reveal Trailer | PS5",
+        "channel": "PlayStation Australia",
+        "url": "https://www.youtube.com/watch?v=tO7eYn0Q25I"
       }
     },
     {
@@ -368,22 +379,6 @@
       "shelf": [],
       "game": "For Rune Factory 6",
       "trailer": null
-    },
-    {
-      "headline": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
-      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
-      "outlet": "IGN",
-      "published": "2026-12-27T23:28:33Z",
-      "excerpt": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
     }
   ]
 }
