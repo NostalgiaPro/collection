@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T00:40:12Z",
+  "generated": "2026-12-29T00:41:24Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -61,10 +61,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -93,10 +93,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -180,7 +180,12 @@
       "also": [],
       "shelf": [],
       "game": "Capcom",
-      "trailer": null
+      "trailer": {
+        "id": "M_FH2FWMMBg",
+        "title": "Monster Hunter Wilds: Ascendance - Official 1st Trailer (Extended Cut) | Capcom Spotlight TGS 2026",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=M_FH2FWMMBg"
+      }
     },
     {
       "headline": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
