@@ -661,9 +661,9 @@ def build():
     gaps = [n for n in range(1, max(nums) + 1) if n not in nums]
     desc = (f"My Honest and Unpopular Reviews, all {len(revs)} of them: the score out of five, "
             f"a short excerpt, and a link to the full review.")
+    write_review_pages(revs)
     from build_wave2_inner import build_reviews
     build_reviews()
-    write_review_pages(revs)
     sync_review_sitemap(revs)
     sync_index(revs)
     sync_home_strip(revs)

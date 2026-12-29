@@ -8,7 +8,7 @@ Reads the public feed at https://nostalgiapro.substack.com/feed (title, link,
 date, and the post HTML). The archive JSON API is used only when the feed
 cannot be read, or a feed item has no body. Every request sends a browser
 User-Agent and Accept headers and is retried with backoff. If Substack blocks
-the client, the run logs a warning and exits without writing.
+the client, the run logs an error and exits non-zero without writing.
 
 For each post titled "Honest and Unpopular Reviews No. N" that is not already
 in tools/data/reviews.json, the review is copied word for word, filed on the
@@ -636,9 +636,9 @@ if __name__ == "__main__":
     try:
         sys.exit(main())
     except SubstackBlocked as e:
-        print(f"warning: Substack blocked the request ({e}). "
+        print(f"error: Substack blocked the request ({e}). "
               "Leaving every file unchanged.", file=sys.stderr)
-        sys.exit(0)
+        sys.exit(1)
     except ParseError as e:
         print(f"error: {e}", file=sys.stderr)
         sys.exit(1)
