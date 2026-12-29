@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-29T20:24:52Z",
+  "generated": "2026-12-29T22:16:36Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-29T21:00:00Z",
+      "excerpt": "Gotta sell fast. Sonic the Hedgehog ’s fourth live-action movie outing isn’t out until next March, but fans are already spotting themed merchandise in stores.",
+      "also": [],
+      "shelf": [],
+      "game": "Sonic 4 Movie Toys",
+      "trailer": null
+    },
     {
       "headline": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
       "url": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
@@ -194,7 +205,12 @@
       "also": [],
       "shelf": [],
       "game": "GTA 6",
-      "trailer": null
+      "trailer": {
+        "id": "GngdDIlOtVc",
+        "title": "Every Grand Theft Auto VI (GTA 6) Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=GngdDIlOtVc"
+      }
     },
     {
       "headline": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
@@ -373,22 +389,6 @@
       "shelf": [],
       "game": "December 29",
       "trailer": null
-    },
-    {
-      "headline": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
-      "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-      "outlet": "IGN",
-      "published": "2026-12-29T10:18:43Z",
-      "excerpt": "Cal Hampton actor Bobby Moynihan says Rockstar told him to delete a selfie he took while wearing a motion bodysuit. He had taken the photo while working on the game, but waited until GTA 6 was out before sharing it online.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
     }
   ]
 }
