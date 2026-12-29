@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:50:41Z",
+  "generated": "2026-12-29T23:51:40Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -22,7 +22,12 @@
       "also": [],
       "shelf": [],
       "game": "Tom Holland",
-      "trailer": null
+      "trailer": {
+        "id": "pB2Y8Yr8j5A",
+        "title": "Spider-Man: Brand New Day - Official Trailer (2026) Tom Holland, Zendaya, Jon Bernthal",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=pB2Y8Yr8j5A"
+      }
     },
     {
       "headline": "Game of the Year: Best PS5 Action Game of 2026",
@@ -126,10 +131,10 @@
       "shelf": [],
       "game": "Intergalactic: The Heretic Prophet",
       "trailer": {
-        "id": "VLGy63pt9vA",
-        "title": "Intergalactic: The Heretic Prophet - Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=VLGy63pt9vA"
+        "id": "V0x8olX_p3o",
+        "title": "Intergalactic: The Heretic Prophet - Reveal Trailer | The Game Awards 2024",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=V0x8olX_p3o"
       }
     },
     {
