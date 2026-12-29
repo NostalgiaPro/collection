@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:52:40Z",
+  "generated": "2026-12-29T23:53:36Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -70,7 +70,12 @@
       "also": [],
       "shelf": [],
       "game": "Blade 2",
-      "trailer": null
+      "trailer": {
+        "id": "pv_6HY0wdQw",
+        "title": "THE LAST BLADE 2 Trailer | PS4, PS Vita",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=pv_6HY0wdQw"
+      }
     },
     {
       "headline": "Xbox Unveils Lunar New Year Special Edition Controller",
