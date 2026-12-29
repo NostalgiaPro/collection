@@ -12177,6 +12177,30 @@
       "region": "United States of America",
       "region_abbr": "USA",
       "gameye_release_date": "1992-04-13"
+    },
+    "team-usa-basketball-sega-genesis": {
+      "title": "Team USA Basketball",
+      "system": "Sega Genesis",
+      "nkey": "team usa basketball",
+      "publisher": "EA Sports",
+      "developer": "Electronic Arts",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
+    },
+    "star-wars-shadows-of-the-empire-nintendo-64": {
+      "title": "Star Wars: Shadows of the Empire",
+      "system": "Nintendo 64",
+      "nkey": "star wars shadows of the empire",
+      "publisher": "Nintendo",
+      "developer": "LucasArts",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
     }
   }
 }
