@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:49:39Z",
+  "generated": "2026-12-29T23:50:41Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -22,12 +22,7 @@
       "also": [],
       "shelf": [],
       "game": "Tom Holland",
-      "trailer": {
-        "id": "pB2Y8Yr8j5A",
-        "title": "Spider-Man: Brand New Day - Official Trailer (2026) Tom Holland, Zendaya, Jon Bernthal",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=pB2Y8Yr8j5A"
-      }
+      "trailer": null
     },
     {
       "headline": "Game of the Year: Best PS5 Action Game of 2026",
