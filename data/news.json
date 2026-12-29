@@ -1,7 +1,34 @@
 {
-  "generated": "2026-12-28T23:04:54Z",
+  "generated": "2026-12-29T00:40:12Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-29T00:00:00Z",
+      "excerpt": "It's almost slime time! Next month just got a little busier with Slime Rancher 2 now confirmed to be coming to the Switch 2 on 13th January 2027 .",
+      "also": [],
+      "shelf": [],
+      "game": "Slime Rancher 2",
+      "trailer": {
+        "id": "fjrksrEn7-Y",
+        "title": "Slime Rancher 2 – Announcement Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=fjrksrEn7-Y"
+      }
+    },
+    {
+      "headline": "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
+      "url": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
+      "outlet": "Polygon",
+      "published": "2026-12-28T23:05:24Z",
+      "excerpt": "To prevent AI clones from popping up before launch, an indie studio has published it on Roblox ahead of release.",
+      "also": [],
+      "shelf": [],
+      "game": "Indie Studio Pre",
+      "trailer": null
+    },
     {
       "headline": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
       "url": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
@@ -153,12 +180,7 @@
       "also": [],
       "shelf": [],
       "game": "Capcom",
-      "trailer": {
-        "id": "M_FH2FWMMBg",
-        "title": "Monster Hunter Wilds: Ascendance - Official 1st Trailer (Extended Cut) | Capcom Spotlight TGS 2026",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=M_FH2FWMMBg"
-      }
+      "trailer": null
     },
     {
       "headline": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
@@ -191,10 +213,10 @@
       "shelf": [],
       "game": "Final Fantasy 7",
       "trailer": {
-        "id": "pfqrUIGUC1o",
-        "title": "Final Fantasy VII Revelation - Release Date Reveal Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pfqrUIGUC1o"
+        "id": "T5qF29xPdNY",
+        "title": "FINAL FANTASY VII REVELATION Trailer #4 | The Battle for the Planet",
+        "channel": "スクウェア・エニックス",
+        "url": "https://www.youtube.com/watch?v=T5qF29xPdNY"
       }
     },
     {
@@ -357,28 +379,6 @@
         "channel": "PlayStation",
         "url": "https://www.youtube.com/watch?v=MdwpXxYHyI8"
       }
-    },
-    {
-      "headline": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-28T01:00:00Z",
-      "excerpt": "\"We hope to make 2027 a year of celebration\". More anniversary celebrations are on the way in 2027, and next year in October, the developer Atlus will celebrate the 35th anniversary of its JRPG series, Shin Megami Tensei .",
-      "also": [],
-      "shelf": [],
-      "game": "Atlus To Celebrate 35",
-      "trailer": null
-    },
-    {
-      "headline": "Rune Factory Dev Says Fans Will Have To Wait \"Just A Little Longer\" For Rune Factory 6",
-      "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-28T00:00:00Z",
-      "excerpt": "\"Please look forward to it\". The fantasy RPG and farming sim series Rune Factory has continued to grow over the years, and following release of the spin-off ‘ Guardians of Azuma ’ on the Switch 2 and other platforms in 2025, Marvelous is now once again focused on the future.",
-      "also": [],
-      "shelf": [],
-      "game": "For Rune Factory 6",
-      "trailer": null
     }
   ]
 }
