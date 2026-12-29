@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:53:36Z",
+  "generated": "2026-12-29T23:54:37Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -70,12 +70,7 @@
       "also": [],
       "shelf": [],
       "game": "Blade 2",
-      "trailer": {
-        "id": "pv_6HY0wdQw",
-        "title": "THE LAST BLADE 2 Trailer | PS4, PS Vita",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=pv_6HY0wdQw"
-      }
+      "trailer": null
     },
     {
       "headline": "Xbox Unveils Lunar New Year Special Edition Controller",
@@ -136,10 +131,10 @@
       "shelf": [],
       "game": "Intergalactic: The Heretic Prophet",
       "trailer": {
-        "id": "VLGy63pt9vA",
-        "title": "Intergalactic: The Heretic Prophet - Announcement Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=VLGy63pt9vA"
+        "id": "V0x8olX_p3o",
+        "title": "Intergalactic: The Heretic Prophet - Reveal Trailer | The Game Awards 2024",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=V0x8olX_p3o"
       }
     },
     {
