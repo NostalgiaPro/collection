@@ -817,6 +817,18 @@
       "href": "/reviews/no-73-star-fox.html",
       "blurb": "Star Fox (Nintendo Switch 2) DO A BARREL ROLL! I bought this game right after my Zelda edition Switch 2 showed up and I played for about 30 minutes or so. My immediate thoughts...",
       "date": "2026-12-19"
+    },
+    "legend-of-zelda-a-link-to-the-past-snes": {
+      "n": 75,
+      "title": "Legend of Zelda: A Link to the Past",
+      "score": 5.0,
+      "kind": "game",
+      "systems": [
+        "SNES"
+      ],
+      "href": "/reviews/no-75-legend-of-zelda-a-link-to-the-past.html",
+      "blurb": "Legend of Zelda: A Link to the Past (SNES) A lot of people have been waiting for this review. So here it is. I played this game 30+ years ago at a friend's house when I was 10 years old. Never made it out of the...",
+      "date": "2026-12-28"
     }
   },
   "consoles": {
@@ -869,7 +881,7 @@
       "date": "2026-10-26"
     }
   },
-  "count": 72,
+  "count": 73,
   "hardware": {
     "retro-fighters-brawler64-pro-controller": {
       "n": 74,

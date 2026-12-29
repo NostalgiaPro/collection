@@ -3,7 +3,8 @@ name: Substack reviews
 # Adds new Honest and Unpopular Reviews from the Substack feed and
 # publishes one static page per review. Direct commit to main. A parse
 # failure exits before any file is written, so a bad post is not half-added.
-# If Substack blocks the client, the sync exits 0 and leaves files alone.
+# If Substack blocks the client or returns a non-200, the sync exits 1
+# and leaves files alone so the miss is visible in Actions.
 on:
   schedule:
     # 1:15 AM America/Phoenix (no DST) = 08:15 UTC, after that day's posts.

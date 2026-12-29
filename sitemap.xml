@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/reviews.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -931,6 +931,14 @@
       <image:title>Retro Fighters Brawler64 Pro Controller</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://thenostalgiapro.com/reviews/no-75-legend-of-zelda-a-link-to-the-past.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://thenostalgiapro.com/images/reviews/75-legend-of-zelda-a-link-to-the-past.webp</image:loc>
+      <image:title>Legend of Zelda: A Link to the Past</image:title>
+    </image:image>
+  </url>
   <!-- /review pages -->
   <url>
     <loc>https://thenostalgiapro.com/best/</loc>
@@ -1115,7 +1123,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/snes.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/console/wii.html</loc>
@@ -1256,6 +1264,10 @@
   <url>
     <loc>https://thenostalgiapro.com/game/killer-instinct-snes.html</loc>
     <lastmod>2026-11-22</lastmod>
+  </url>
+  <url>
+    <loc>https://thenostalgiapro.com/game/legend-of-zelda-a-link-to-the-past-snes.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://thenostalgiapro.com/game/legend-of-zelda-majora-s-mask-collector-s-edition-nintendo-64.html</loc>
@@ -1507,7 +1519,7 @@
   </url>
   <url>
     <loc>https://thenostalgiapro.com/games/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <!-- end game pages -->
 </urlset>

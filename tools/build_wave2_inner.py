@@ -368,22 +368,19 @@ def build_reviews():
         slug = sh.get("slug")
         if slug and os.path.exists(os.path.join(ROOT, "game", slug + ".html")):
             latest_game = "/game/" + slug + ".html"
-    latest_links = [f'<a href="{latest_href}">Read the full review</a>']
+    latest_links = [f'<a href="{latest_href}">Read Review No. {latest["n"]}</a>']
     if latest.get("substack_url"):
         latest_links.append(f'<a href="{escape(latest["substack_url"])}" target="_blank" rel="noopener">Read on Substack</a>')
     if latest.get("url"):
         latest_links.append(f'<a href="{escape(latest["url"])}" target="_blank" rel="noopener">Read on X</a>')
     if latest.get("youtube_url"):
-        latest_links.append(f'<a href="{escape(latest["youtube_url"])}" target="_blank" rel="noopener">Watch gameplay</a>')
+        latest_links.append('<a href="/index.html#npTheater">Watch gameplay</a>')
     if latest_game:
         latest_links.append(f'<a href="{latest_game}">Open the game page</a>')
     elif latest.get("kind") == "console":
         slug = CONSOLE_SLUG.get((latest.get("systems") or [""])[0])
         if slug:
             latest_links.append(f'<a href="/console/{slug}.html">Open the console hub</a>')
-    sys_options = [f'<option value="all">All systems ({len(revs)})</option>']
-    for s in order:
-        sys_options.append(f'<option value="{escape(s)}">{escape(s)} ({tally[s]})</option>')
 
     ld = {
         "@context": "https://schema.org",
@@ -401,33 +398,69 @@ def build_reviews():
         "https://thenostalgiapro.com/reviews.html",
         extra=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n',
     )
-    html += f"""<header>
-  <p class="np-kicker">Honest &amp; Unpopular Reviews</p>
-  <h1>The review magazine</h1>
-  <p class="np-standfirst">Every review I've posted, newest first. Scores are out of five. Search a title, filter by score or hardware, or sort newest and highest rated.</p>
-  <div class="np-kpis">
-    <div class="np-kpi"><b>{len(revs)}</b><span>Reviews</span></div>
-    <div class="np-kpi"><b>{len(order)}</b><span>Systems</span></div>
-    <div class="np-kpi"><b>{avg:.1f}</b><span>Average</span></div>
-    <div class="np-kpi"><b>{fives}</b><span>Perfect scores</span></div>
-  </div>
-</header>
-
-<div class="np-spot np-spot-flagship">
-  <a class="np-spot-frame" href="{latest_href}">
-    <img class="np-spot-blur" src="{latest_img}" alt="" aria-hidden="true" width="600" height="799" decoding="async">
-    <img class="np-spot-photo" src="{latest_img}" alt="{escape(latest["title"])}" width="600" height="799" decoding="async" fetchpriority="high">
-  </a>
-  <div class="np-spot-copy">
-    <p class="np-kicker">Featured review</p>
-    <div class="np-meta"><span class="np-badge">No. {latest["n"]}</span><span class="np-score np-score-hero">{fmt_score(latest["score"])} / 5</span><span class="np-plat">{escape(" / ".join(latest["systems"]))}</span></div>
-    <h2>{escape(latest["title"])}</h2>
-    <p>{escape(latest_excerpt)}</p>
-    <div class="np-spot-actions">
-      {"".join(latest_links)}
+    html = html.replace(
+        '<link rel="stylesheet" href="/css/live.css?v=261">\n',
+        '<link rel="stylesheet" href="/css/live.css?v=261">\n'
+        '<link rel="stylesheet" href="/css/flagship-live.css?v=272">\n'
+        '<link rel="stylesheet" href="/css/premier.css?v=275">\n',
+        1,
+    )
+    html = html.replace(
+        '<link rel="stylesheet" href="/shop-layout.css">\n',
+        '<link rel="stylesheet" href="/shop-layout.css">\n'
+        '<link rel="stylesheet" href="/css/standout.css?v=275">\n',
+        1,
+    )
+    html = html.replace('<body class="np-inner">', '<body class="np-inner np-premier">', 1)
+    latest_score = latest.get("score")
+    latest_score_attr = "" if latest_score is None else latest_score
+    html += f"""<section class="np-review-desk" aria-label="Review Desk">
+  <header>
+    <p class="np-kicker">The Review Desk · Issue {latest["n"]}</p>
+    <h1>Honest and Unpopular Reviews</h1>
+    <p class="np-standfirst">Every review I've posted, newest first. Scores are out of five. RC's score sits next to The World's live average on every review.</p>
+    <div class="np-kpis">
+      <div class="np-kpi"><b>{len(revs)}</b><span>Reviews</span></div>
+      <div class="np-kpi"><b>{len(order)}</b><span>Systems</span></div>
+      <div class="np-kpi"><b>{avg:.1f}</b><span>Average</span></div>
+      <div class="np-kpi"><b>{fives}</b><span>Perfect scores</span></div>
     </div>
+  </header>
+
+  <div class="np-review-desk-grid">
+    <div class="np-spot np-spot-flagship" data-n="{latest["n"]}" data-v="{latest_score_attr}">
+      <a class="np-spot-frame" href="{latest_href}">
+        <img class="np-spot-blur" src="{latest_img}" alt="" aria-hidden="true" width="600" height="799" decoding="async">
+        <img class="np-spot-photo" src="{latest_img}" alt="{escape(latest["title"])}" width="600" height="799" decoding="async" fetchpriority="high">
+      </a>
+      <div class="np-spot-copy">
+        <p class="np-kicker">Cover review · The Verdict</p>
+        <div class="np-meta"><span class="np-badge">No. {latest["n"]}</span><span class="np-score np-score-hero">{fmt_score(latest["score"])} / 5</span><span class="np-plat">{escape(" / ".join(latest["systems"]))}</span></div>
+        <h2>{escape(latest["title"])}</h2>
+        <p>{escape(latest_excerpt)}</p>
+        <div class="np-spot-actions">
+          {"".join(latest_links)}
+        </div>
+      </div>
+    </div>
+    <section class="np-flagship" id="npRcWorldBoard" aria-labelledby="npRcWorldH"></section>
   </div>
-</div>
+</section>
+
+<section class="np-flagship" id="npShowdownReviews" data-np-showdown aria-label="Nostalgia Pro Showdown"></section>
+
+<section class="np-standout" id="npScoreBreak" aria-labelledby="npScoreH">
+  <p class="np-kicker">{len(revs)} posted reviews</p>
+  <h2 id="npScoreH">Score Breakdown</h2>
+  <p class="np-standout-lead">Click a score bar to filter the review grid. Hall of Fame is 4.5 to 5. Hardware covers the console and controller reviews.</p>
+  <div class="np-review-tabs" id="npReviewTabs" role="group" aria-label="Review tabs">
+    <button type="button" data-tab="all" aria-pressed="true">All</button>
+    <button type="button" data-tab="hof" aria-pressed="false">Hall of Fame 4.5-5/5</button>
+    <button type="button" data-tab="low" aria-pressed="false">Lowest Rated</button>
+    <button type="button" data-tab="hardware" aria-pressed="false">Hardware</button>
+  </div>
+  <div class="np-scoreboard" id="npScoreBoard"></div>
+</section>
 
 <div class="np-toolbar np-toolbar-compact">
   <div class="np-tool-search">
@@ -437,7 +470,7 @@ def build_reviews():
   <div>
     <label for="sysSelect">System</label>
     <select id="sysSelect">
-    {"".join(sys_options)}
+      <option value="all">All systems</option>
     </select>
   </div>
   <div class="np-tool-score">
@@ -447,7 +480,9 @@ def build_reviews():
       <button type="button" data-score="5" aria-pressed="false">5/5</button>
       <button type="button" data-score="4.5" aria-pressed="false">4.5/5</button>
       <button type="button" data-score="4" aria-pressed="false">4/5</button>
-      <button type="button" data-score="low" aria-pressed="false">&le;3.5/5</button>
+      <button type="button" data-score="3.5" aria-pressed="false">3.5/5</button>
+      <button type="button" data-score="3" aria-pressed="false">3/5</button>
+      <button type="button" data-score="under3" aria-pressed="false">Under 3</button>
     </div>
   </div>
   <div>
@@ -466,11 +501,15 @@ def build_reviews():
 <p class="np-note">Each card opens the full review, copied from my post. Scores are out of five.</p>
 {FOOT}</div>
 <script src="/js/reviews-hub.js?v={V}"></script>
-<script src="/js/live-api.js?v=261"></script>
+<script src="/js/live-api.js?v=272"></script>
 <script src="/js/live-votes.js?v=261"></script>
+<script src="/js/showdown.js?v=274"></script>
+<script src="/js/review-ratings.js?v=273"></script>
 {TAIL_JS}"""
     write("reviews.html", html)
-    write("data/reviews-index.json", json.dumps(index, ensure_ascii=False, indent=2) + "\n")
+    index_json = json.dumps(index, ensure_ascii=False, indent=2) + "\n"
+    write("data/reviews-index.json", index_json)
+    write("data/reviews.json", index_json)
 
 
 def build_consoles():

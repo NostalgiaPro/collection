@@ -144,6 +144,9 @@
       if (featured.n === 74) {
         spotExcerpt = "Retro Fighters sent this 3rd party Nintendo 64 controller over for me to review, and let me start off by saying that this controller is a massive upgrade over the original N64 controller.";
       }
+      if (featured.n === 75) {
+        spotExcerpt = "A lot of people have been waiting for this review. So here it is.";
+      }
       spot.innerHTML =
         (img ? '<img src="' + esc(img) + '" alt="" width="360" height="478" decoding="async"' +
           (shelfImg && shelfImg !== img ? ' data-fallback="' + esc(shelfImg) + '"' : "") + ">" : "") +
@@ -164,7 +167,7 @@
       return card({ href: b.href, title: b.name, meta: n + " games on the shelf", img: b.img, cls: "console" });
     }).join(""));
 
-    fillRail("magReviewRail", latest.filter(function (r) { return r.n !== 74; }).slice(0, 12).map(function (r) {
+    fillRail("magReviewRail", latest.filter(function (r) { return !featured || r.n !== featured.n; }).slice(0, 12).map(function (r) {
       var primary = reviewImage(r, reviewsByN);
       var fallback = shelfFallback(r, games);
       return card({
