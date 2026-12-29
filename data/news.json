@@ -1,7 +1,77 @@
 {
-  "generated": "2026-12-29T17:30:23Z",
+  "generated": "2026-12-29T20:24:52Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
+      "url": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
+      "outlet": "Polygon",
+      "published": "2026-12-29T20:06:31Z",
+      "excerpt": "Tom Holland's Uncharted movie is leaving Hulu soon, so here's what to know before it goes and where you can rent the video game adaptation afterward.",
+      "also": [],
+      "shelf": [],
+      "game": "Tom Holland",
+      "trailer": {
+        "id": "pB2Y8Yr8j5A",
+        "title": "Spider-Man: Brand New Day - Official Trailer (2026) Tom Holland, Zendaya, Jon Bernthal",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=pB2Y8Yr8j5A"
+      }
+    },
+    {
+      "headline": "Game of the Year: Best PS5 Action Game of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-action-game-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-29T20:00:00Z",
+      "excerpt": "And... action! Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "Game of the Year: Best PS5 Action Game of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
+      "url": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
+      "outlet": "IGN",
+      "published": "2026-12-29T19:30:00Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "trailer": {
+        "id": "T4Eh0M-Sh_g",
+        "title": "The Legend of Zelda: Ocarina of Time – Launch Trailer – Nintendo Switch 2",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=T4Eh0M-Sh_g"
+      }
+    },
+    {
+      "headline": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
+      "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
+      "outlet": "IGN",
+      "published": "2026-12-29T17:47:27Z",
+      "excerpt": "A dispute in the Mount and Blade community is said to have led Warner Bros. to shut down a popular Game of Thrones mod.",
+      "also": [],
+      "shelf": [],
+      "game": "Blade 2",
+      "trailer": null
+    },
+    {
+      "headline": "Xbox Unveils Lunar New Year Special Edition Controller",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-29T17:45:00Z",
+      "excerpt": "Pre-orders start next week! Xbox announced the Lunar New Year Special Edition Xbox Wireless Controller today, rounding off its series of Breaker gamepads.",
+      "also": [],
+      "shelf": [],
+      "game": "Xbox Unveils Lunar New Year Special Edition Controller",
+      "trailer": null
+    },
     {
       "headline": "Someone Built A Handheld Xbox Series S, And It's An Absolute Beast",
       "url": "https://www.purexbox.com/news/2026/12/someone-built-a-handheld-xbox-series-s-and-its-an-absolute-beast",
@@ -68,28 +138,6 @@
       "trailer": null
     },
     {
-      "headline": "Game of the Year: #4 - Star Wars: Galactic Racer Is One of PS5's Absolute Best Racing Games",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-4-star-wars-galactic-racer-is-one-of-ps5s-absolute-best-racing-games",
-      "outlet": "Push Square",
-      "published": "2026-12-29T16:00:00Z",
-      "excerpt": "Search your feelings, you know it to be true. A long time ago in a galaxy far, far away, racing games used to be everywhere, and each one was unique and cool and exciting.",
-      "also": [],
-      "shelf": [
-        {
-          "title": "Star Wars: Galactic Racer",
-          "system": "Xbox Series X/S",
-          "href": "/game/star-wars-galactic-racer-xbox-series-x-s.html"
-        }
-      ],
-      "game": "Star Wars: Galactic Racer",
-      "trailer": {
-        "id": "70oDGN1FgF4",
-        "title": "Star Wars: Galactic Racer - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=70oDGN1FgF4"
-      }
-    },
-    {
       "headline": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
       "url": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
       "outlet": "IGN",
@@ -103,17 +151,6 @@
       ],
       "shelf": [],
       "game": "000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
-      "trailer": null
-    },
-    {
-      "headline": "Elden Ring Movie Star Teases A24’s Wild Video Game Adaptation",
-      "url": "https://www.polygon.com/elden-ring-film-a24-tease-cailee-spaeny-lynch/",
-      "outlet": "Polygon",
-      "published": "2026-12-29T15:29:30Z",
-      "excerpt": "Elden Ring film star Cailee Spaeny cites Lynch and more as inspirations for A24 and Alex Garland's video game adaptation",
-      "also": [],
-      "shelf": [],
-      "game": "Elden Ring Movie Star Teases A24",
       "trailer": null
     },
     {
@@ -224,16 +261,7 @@
       "outlet": "Nintendo Life",
       "published": "2026-12-29T14:00:00Z",
       "excerpt": "A Mai-vellous year. The end of the year is here, and you know what that means?",
-      "also": [
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026"
-        },
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026"
-        }
-      ],
+      "also": [],
       "shelf": [],
       "game": "Video: Here Are Mai",
       "trailer": null
@@ -361,44 +389,6 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
-    },
-    {
-      "headline": "My favourite moment of the year was the worst part of GTA 6",
-      "url": "https://www.eurogamer.net/gta-6-best-of-2026",
-      "outlet": "Eurogamer",
-      "published": "2026-12-29T10:00:00Z",
-      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-29T05:00:00Z",
-      "excerpt": "\"Please look forward to it!\". We heard earlier this year how the Final Fantasy Tactics: The Ivalice Chronicles team was considering future game updates for the tactical RPG, and it seems 2027 will be the big year exciting new content is revealed.",
-      "also": [],
-      "shelf": [],
-      "game": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
-      "trailer": null
-    },
-    {
-      "headline": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-29T04:00:00Z",
-      "excerpt": "Pokémon Pokopia takes out the top spot! As we approach the end of 2026, Nintendo has officially revealed the most-downloaded Switch 2 games of the year in Japan.",
-      "also": [],
-      "shelf": [],
-      "game": "Games In 2026",
-      "trailer": null
     }
   ]
 }
