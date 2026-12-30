@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:52:11Z",
+  "generated": "2026-12-30T23:53:13Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -87,7 +87,12 @@
       "also": [],
       "shelf": [],
       "game": "Warhammer 40",
-      "trailer": null
+      "trailer": {
+        "id": "QbA4ZQI7AN8",
+        "title": "Total War: Warhammer 40,000 - Official Reveal Trailer | The Game Awards 2025",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=QbA4ZQI7AN8"
+      }
     },
     {
       "headline": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
@@ -157,13 +162,8 @@
       "excerpt": "\"The New Year is upon us. It’s a time to make wishes come true\".",
       "also": [],
       "shelf": [],
-      "game": "STALKER 2",
-      "trailer": {
-        "id": "_NuPJmiQh-A",
-        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
-      }
+      "game": "Next Chapter'",
+      "trailer": null
     },
     {
       "headline": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
