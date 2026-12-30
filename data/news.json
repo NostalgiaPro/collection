@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T07:10:21Z",
+  "generated": "2026-12-30T07:11:19Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -39,10 +39,10 @@
       "shelf": [],
       "game": "Professor Layton And The New World Of",
       "trailer": {
-        "id": "mSVlO801eEc",
+        "id": "rQaH9et9jzo",
         "title": "Professor Layton and the New World of Steam – Reveal trailer (Nintendo Switch)",
-        "channel": "Nintendo UK",
-        "url": "https://www.youtube.com/watch?v=mSVlO801eEc"
+        "channel": "NintendoAU",
+        "url": "https://www.youtube.com/watch?v=rQaH9et9jzo"
       }
     },
     {
@@ -92,12 +92,7 @@
       "also": [],
       "shelf": [],
       "game": "Tom Holland",
-      "trailer": {
-        "id": "pB2Y8Yr8j5A",
-        "title": "Spider-Man: Brand New Day - Official Trailer (2026) Tom Holland, Zendaya, Jon Bernthal",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=pB2Y8Yr8j5A"
-      }
+      "trailer": null
     },
     {
       "headline": "Game of the Year: Best PS5 Action Game of 2026",
