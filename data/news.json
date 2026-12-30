@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T22:30:16Z",
+  "generated": "2026-12-30T22:31:17Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -124,12 +124,7 @@
       "also": [],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "-f1FCpaawmI",
-        "title": "27\" Gaming Monitor with DualSense Charging Hook - Features Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=-f1FCpaawmI"
-      }
+      "trailer": null
     },
     {
       "headline": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
@@ -364,10 +359,10 @@
       "shelf": [],
       "game": "Digimon Story Time Stranger: A Hero",
       "trailer": {
-        "id": "aIUBZ6_AIZA",
-        "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy - Story Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=aIUBZ6_AIZA"
+        "id": "o4NZdf3VBCI",
+        "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy — Story Trailer",
+        "channel": "Bandai Namco Entertainment Southeast Asia",
+        "url": "https://www.youtube.com/watch?v=o4NZdf3VBCI"
       }
     }
   ]
