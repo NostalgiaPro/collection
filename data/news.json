@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T22:32:20Z",
+  "generated": "2026-12-30T22:33:17Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -119,12 +119,7 @@
       "also": [],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "-f1FCpaawmI",
-        "title": "27\" Gaming Monitor with DualSense Charging Hook - Features Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=-f1FCpaawmI"
-      }
+      "trailer": null
     },
     {
       "headline": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
@@ -223,10 +218,10 @@
       "shelf": [],
       "game": "Kingdom Hearts 4",
       "trailer": {
-        "id": "8GQrxFL3PQ8",
-        "title": "Kingdom Hearts IV - TGA 2026 Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=8GQrxFL3PQ8"
+        "id": "IJo8cwH2hYA",
+        "title": "KINGDOM HEARTS IV | TGA 2026 Trailer",
+        "channel": "スクウェア・エニックス",
+        "url": "https://www.youtube.com/watch?v=IJo8cwH2hYA"
       }
     },
     {
