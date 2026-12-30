@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-30T20:04:42Z",
+  "generated": "2026-12-30T20:06:04Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Game of the Year: Best PS5 Developer of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-30T20:00:00Z",
+      "excerpt": "Going the extra mile. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/game-of-the-year-craigs-top-5-xbox-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "Game of the Year: Best PS5 Developer of 2026",
+      "trailer": null
+    },
     {
       "headline": "Every Delisted Game in 2026",
       "url": "https://www.polygon.com/all-delisted-games-2026/",
@@ -103,7 +119,12 @@
       "also": [],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": null
+      "trailer": {
+        "id": "-f1FCpaawmI",
+        "title": "27\" Gaming Monitor with DualSense Charging Hook - Features Trailer | PlayStation",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=-f1FCpaawmI"
+      }
     },
     {
       "headline": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
@@ -167,10 +188,6 @@
       "published": "2026-12-30T15:00:00Z",
       "excerpt": "An Olney new year. Wellm, well, well, wouldn't you know it — we're back for part two as our lovely video team talk about their favourite Switch 1 & 2 games of 2026.",
       "also": [
-        {
-          "outlet": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026"
-        },
         {
           "outlet": "Pure Xbox",
           "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026"
@@ -347,17 +364,6 @@
         "channel": "PlayStation",
         "url": "https://www.youtube.com/watch?v=aIUBZ6_AIZA"
       }
-    },
-    {
-      "headline": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
-      "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-30T03:00:00Z",
-      "excerpt": "\"The 40th anniversary celebration period will be a playful one\". 2026 has been quite a big year for Street Fighter with the release of a new live-action movie, but next year should be even bigger with the series' celebrating its 40th anniversary.",
-      "also": [],
-      "shelf": [],
-      "game": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
-      "trailer": null
     }
   ]
 }
