@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T19:55:03Z",
+  "generated": "2026-12-30T19:56:01Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -76,7 +76,12 @@
       "also": [],
       "shelf": [],
       "game": "Warhammer 40",
-      "trailer": null
+      "trailer": {
+        "id": "QbA4ZQI7AN8",
+        "title": "Total War: Warhammer 40,000 - Official Reveal Trailer | The Game Awards 2025",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=QbA4ZQI7AN8"
+      }
     },
     {
       "headline": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
@@ -103,12 +108,7 @@
       "also": [],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "-f1FCpaawmI",
-        "title": "27\" Gaming Monitor with DualSense Charging Hook - Features Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=-f1FCpaawmI"
-      }
+      "trailer": null
     },
     {
       "headline": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
@@ -352,10 +352,10 @@
       "shelf": [],
       "game": "Digimon Story Time Stranger: A Hero",
       "trailer": {
-        "id": "Gkdo_qZYmm4",
-        "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy | Story Trailer",
-        "channel": "BANDAI NAMCO Europe",
-        "url": "https://www.youtube.com/watch?v=Gkdo_qZYmm4"
+        "id": "aIUBZ6_AIZA",
+        "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy - Story Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=aIUBZ6_AIZA"
       }
     },
     {
