@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T02:48:06Z",
+  "generated": "2026-12-30T02:48:56Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -237,7 +237,12 @@
       "also": [],
       "shelf": [],
       "game": "GTA 6",
-      "trailer": null
+      "trailer": {
+        "id": "GngdDIlOtVc",
+        "title": "Every Grand Theft Auto VI (GTA 6) Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=GngdDIlOtVc"
+      }
     },
     {
       "headline": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
