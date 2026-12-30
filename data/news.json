@@ -1,7 +1,34 @@
 {
-  "generated": "2026-12-30T02:49:51Z",
+  "generated": "2026-12-30T06:57:26Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-30T05:00:00Z",
+      "excerpt": "Update: Producer provides development update. Back in September, Bandai Namco announced Digimon Story Time Stranger would be getting a major DLC expansion ' A Hero's Eternal Legacy ' in 2027 .",
+      "also": [],
+      "shelf": [],
+      "game": "Digimon Story Time Stranger: A Hero",
+      "trailer": {
+        "id": "Gkdo_qZYmm4",
+        "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy | Story Trailer",
+        "channel": "BANDAI NAMCO Europe",
+        "url": "https://www.youtube.com/watch?v=Gkdo_qZYmm4"
+      }
+    },
+    {
+      "headline": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
+      "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-30T03:00:00Z",
+      "excerpt": "\"The 40th anniversary celebration period will be a playful one\". 2026 has been quite a big year for Street Fighter with the release of a new live-action movie, but next year should be even bigger with the series' celebrating its 40th anniversary.",
+      "also": [],
+      "shelf": [],
+      "game": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
+      "trailer": null
+    },
     {
       "headline": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
@@ -366,33 +393,6 @@
       "also": [],
       "shelf": [],
       "game": "Metroid Prime 4",
-      "trailer": null
-    },
-    {
-      "headline": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
-      "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-29T12:00:00Z",
-      "excerpt": "Datamine reveals it's there, but where? Rockstar Games looks set to add a filter toggle to remove that pesky vignette, finally letting GTA 6 players turn off those dark edges.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Fresh Pokémon Winds and Waves Leak Sparks Debate About Combat System Despite Appearing to Come From a Years Old Build",
-      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
-      "outlet": "IGN",
-      "published": "2026-12-29T11:34:51Z",
-      "excerpt": "Pokémon fans are reacting to fresh Winds and Waves leaks that were shared online over the holidays, although they revolve around an old build of the game.",
-      "also": [],
-      "shelf": [],
-      "game": null,
       "trailer": null
     }
   ]
