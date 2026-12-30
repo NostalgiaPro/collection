@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T07:12:38Z",
+  "generated": "2026-12-30T07:13:37Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -39,10 +39,10 @@
       "shelf": [],
       "game": "Professor Layton And The New World Of",
       "trailer": {
-        "id": "rQaH9et9jzo",
+        "id": "mSVlO801eEc",
         "title": "Professor Layton and the New World of Steam – Reveal trailer (Nintendo Switch)",
-        "channel": "NintendoAU",
-        "url": "https://www.youtube.com/watch?v=rQaH9et9jzo"
+        "channel": "Nintendo UK",
+        "url": "https://www.youtube.com/watch?v=mSVlO801eEc"
       }
     },
     {
@@ -77,10 +77,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -92,7 +92,12 @@
       "also": [],
       "shelf": [],
       "game": "Tom Holland",
-      "trailer": null
+      "trailer": {
+        "id": "pB2Y8Yr8j5A",
+        "title": "Spider-Man: Brand New Day - Official Trailer (2026) Tom Holland, Zendaya, Jon Bernthal",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=pB2Y8Yr8j5A"
+      }
     },
     {
       "headline": "Game of the Year: Best PS5 Action Game of 2026",
@@ -135,7 +140,12 @@
       "also": [],
       "shelf": [],
       "game": "Blade 2",
-      "trailer": null
+      "trailer": {
+        "id": "pv_6HY0wdQw",
+        "title": "THE LAST BLADE 2 Trailer | PS4, PS Vita",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=pv_6HY0wdQw"
+      }
     },
     {
       "headline": "Xbox Unveils Lunar New Year Special Edition Controller",
@@ -228,10 +238,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -271,10 +281,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -314,10 +324,10 @@
       "shelf": [],
       "game": "Tomb Raider: Legacy of Atlantis",
       "trailer": {
-        "id": "KglbzrTRUMU",
-        "title": "Tomb Raider Legacy of Atlantis Story Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=KglbzrTRUMU"
+        "id": "NyEBIG64vD0",
+        "title": "Tomb Raider: Legacy of Atlantis - Story Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=NyEBIG64vD0"
       }
     },
     {
@@ -341,10 +351,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -357,10 +367,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
