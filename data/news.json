@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T22:16:50Z",
+  "generated": "2026-12-30T22:17:45Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -109,10 +109,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -125,10 +125,10 @@
       "shelf": [],
       "game": "PlayStation",
       "trailer": {
-        "id": "ubF0c5HtTtQ",
-        "title": "PULSE Wireless Headset - Features Trailer | PlayStation",
+        "id": "-f1FCpaawmI",
+        "title": "27\" Gaming Monitor with DualSense Charging Hook - Features Trailer | PlayStation",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ubF0c5HtTtQ"
+        "url": "https://www.youtube.com/watch?v=-f1FCpaawmI"
       }
     },
     {
@@ -161,13 +161,8 @@
       "excerpt": "\"The New Year is upon us. It’s a time to make wishes come true\".",
       "also": [],
       "shelf": [],
-      "game": "STALKER 2",
-      "trailer": {
-        "id": "_NuPJmiQh-A",
-        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
-      }
+      "game": "Next Chapter'",
+      "trailer": null
     },
     {
       "headline": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
@@ -304,10 +299,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -342,10 +337,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
