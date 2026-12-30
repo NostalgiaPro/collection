@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T19:56:01Z",
+  "generated": "2026-12-30T19:56:58Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -140,13 +140,8 @@
       "excerpt": "\"The New Year is upon us. It’s a time to make wishes come true\".",
       "also": [],
       "shelf": [],
-      "game": "STALKER 2",
-      "trailer": {
-        "id": "_NuPJmiQh-A",
-        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
-      }
+      "game": "Next Chapter'",
+      "trailer": null
     },
     {
       "headline": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
@@ -211,10 +206,10 @@
       "shelf": [],
       "game": "Kingdom Hearts 4",
       "trailer": {
-        "id": "8GQrxFL3PQ8",
-        "title": "Kingdom Hearts IV - TGA 2026 Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=8GQrxFL3PQ8"
+        "id": "IJo8cwH2hYA",
+        "title": "KINGDOM HEARTS IV | TGA 2026 Trailer",
+        "channel": "スクウェア・エニックス",
+        "url": "https://www.youtube.com/watch?v=IJo8cwH2hYA"
       }
     },
     {
