@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:59:42Z",
+ "updated": "2026-12-30T19:52:05Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -51,6 +51,24 @@
    "published": "2026-12-16T16:00:06Z"
   },
   {
+   "id": "S3BLEouINDQ",
+   "kind": "short",
+   "title": "The Jungle Book, later in the jungle on my SNES",
+   "url": "https://www.youtube.com/shorts/S3BLEouINDQ",
+   "thumb": "https://i.ytimg.com/vi/S3BLEouINDQ/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/S3BLEouINDQ/hqdefault.jpg",
+   "published": "2026-12-30T19:06:07Z"
+  },
+  {
+   "id": "uho3jHYqeVE",
+   "kind": "short",
+   "title": "Clint Eastwood: \"I Reckon I'm Right Popular\" (The Outlaw Josey Wales, 1976) - RIP Legend",
+   "url": "https://www.youtube.com/shorts/uho3jHYqeVE",
+   "thumb": "https://i.ytimg.com/vi/uho3jHYqeVE/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/uho3jHYqeVE/hqdefault.jpg",
+   "published": "2026-12-30T04:00:01Z"
+  },
+  {
    "id": "Y-Ux68dHcU4",
    "kind": "short",
    "title": "X-Men: The Animated Series Theme Song (1992)",
@@ -85,24 +103,6 @@
    "thumb": "https://i.ytimg.com/vi/tzC7KNl5JYY/oar2.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/tzC7KNl5JYY/hqdefault.jpg",
    "published": "2026-12-29T19:00:10Z"
-  },
-  {
-   "id": "-oCYSELv-oI",
-   "kind": "short",
-   "title": "Captain Lou Albano as Mario: \"Neatness Counts!\" (Super Mario Bros. Super Show, 1989)",
-   "url": "https://www.youtube.com/shorts/-oCYSELv-oI",
-   "thumb": "https://i.ytimg.com/vi/-oCYSELv-oI/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/-oCYSELv-oI/hqdefault.jpg",
-   "published": "2026-12-29T16:00:35Z"
-  },
-  {
-   "id": "6H5kYUaRY7s",
-   "kind": "short",
-   "title": "Mario is Missing, the opening on a real SNES and CRT",
-   "url": "https://www.youtube.com/shorts/6H5kYUaRY7s",
-   "thumb": "https://i.ytimg.com/vi/6H5kYUaRY7s/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/6H5kYUaRY7s/hqdefault.jpg",
-   "published": "2026-12-29T16:00:04Z"
   }
  ],
  "tiktok": [
@@ -110,49 +110,49 @@
    "id": "7724499060672990478",
    "title": "My top 5 SNES exclusives that I own. Did your favorite make the list?",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724499060672990478",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oArdSuyAnBrIuAFVyDRIYxFBaMCeg2fgi77DET~tplv-tiktokx-origin.image?dr=9636&x-expires=1798783200&x-signature=V9C2AqUiZmpZ6ttEbfbiC7%2Baf9Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1798783200,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oArdSuyAnBrIuAFVyDRIYxFBaMCeg2fgi77DET~tplv-tiktokx-origin.image?dr=9636&x-expires=1798830000&x-signature=qTqRdhQhljS0z5d8gywZDfDRQ2s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798830000,
    "published": "2026-12-28T23:21:28Z"
+  },
+  {
+   "id": "7724067034383781134",
+   "title": "NFL Quarterback Club 98 on a real N64",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724067034383781134",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAliiBalPrGW4wEVblIAgnPzAAxYixB8Z7UFI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798830000&x-signature=6LTUEGbhbu7twK35Bo4ixp3C%2BxE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798830000,
+   "published": "2026-12-27T19:24:59Z"
+  },
+  {
+   "id": "7724066602894757133",
+   "title": "NBA Jam 2000 on a real N64",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724066602894757133",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oktpDkfDSQtIVqrCwyiURMzWiB3AeEVpFCWrQg~tplv-tiktokx-origin.image?dr=9636&x-expires=1798830000&x-signature=nN%2B9geSVxTfYAt24t03ehDF6Xvc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798830000,
+   "published": "2026-12-27T19:23:18Z"
   },
   {
    "id": "7724065733809835278",
    "title": "Mario Kart 64 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724065733809835278",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osF4FIYAvKZgXv0KAaim1l8UEBxkiizWI7BPx~tplv-tiktokx-origin.image?dr=9636&x-expires=1798783200&x-signature=lWCccYkJeroQBQ83Ck0dUnA62ug%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1798783200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osF4FIYAvKZgXv0KAaim1l8UEBxkiizWI7BPx~tplv-tiktokx-origin.image?dr=9636&x-expires=1798830000&x-signature=iOzv3NbQcDWbo4nMokHvAUBbZYU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798830000,
    "published": "2026-12-27T19:19:56Z"
   },
   {
    "id": "7724065554302127373",
    "title": "Diddy Kong Racing on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724065554302127373",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oorTfHd8AClgKEzWAskWQl7YgCt8vrfFjAMkEf~tplv-tiktokx-origin.image?dr=9636&x-expires=1798783200&x-signature=TsZI3wjZ9XK5v%2FDHC%2B8L%2Foq4Gqc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1798783200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oorTfHd8AClgKEzWAskWQl7YgCt8vrfFjAMkEf~tplv-tiktokx-origin.image?dr=9636&x-expires=1798830000&x-signature=X3Pjbt8B1m5cAvpZH5cKlcoBDMw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798830000,
    "published": "2026-12-27T19:19:14Z"
   },
   {
    "id": "7724065378179091726",
    "title": "Madden NFL 2001 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724065378179091726",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQWYxIPyQcs4CplEQXJi6HAICrLU5keefAcGjI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798783200&x-signature=1Hc5Txl4%2ByJSsSFez7%2FAPypaJZM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1798783200,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQWYxIPyQcs4CplEQXJi6HAICrLU5keefAcGjI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798830000&x-signature=fuMhSaydXhscFnTY%2Fq69H1XF8WE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb_expires": 1798830000,
    "published": "2026-12-27T19:18:33Z"
-  },
-  {
-   "id": "7724065122129415454",
-   "title": "Extreme-G on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724065122129415454",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oA3QeAGxQZwOGLW6sJefDCIJAQHxFNXQUeJZIv~tplv-tiktokx-origin.image?dr=9636&x-expires=1798783200&x-signature=mcm4mYwUPCGlkd%2FEYi9PkSG1f5c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1798783200,
-   "published": "2026-12-27T19:17:34Z"
-  },
-  {
-   "id": "7724064945465330958",
-   "title": "California Speed on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724064945465330958",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ogKY7BByA64IuBD11LpiiIqmIAdfUMqxBwBZBq~tplv-tiktokx-origin.image?dr=9636&x-expires=1798783200&x-signature=3qnyLFf3%2BPu%2F%2F8g86Tb8JLxQg68%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "thumb_expires": 1798783200,
-   "published": "2026-12-27T19:16:52Z"
   }
  ]
 }
