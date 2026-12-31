@@ -1,7 +1,7 @@
 /* Owned hardware museum. Counts come from data/shelf-games.json. */
 (function () {
   "use strict";
-  var FALLBACK_GAMES = 872;
+  var FALLBACK_GAMES = 877;
   var COLORS = {
     "NES": "#d3d0c8", "Famicom": "#d1553f", "SNES": "#8f6fd6", "Nintendo 64": "#3fa65b",
     "GameCube": "#6f68c9", "Game Boy Color": "#3fb8b0", "Nintendo DS": "#5aa2e0",

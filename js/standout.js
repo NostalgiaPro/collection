@@ -123,7 +123,7 @@
       "Nintendo Switch": 1, "Nintendo Switch 2": 1, "PlayStation 1": 1,
       "PlayStation 2": 1, "PlayStation 3": 1, "PlayStation 4": 1, "Xbox": 1,
       "Xbox 360": 1, "Xbox One": 1, "Xbox Series X/S": 1, "Sega Genesis": 1,
-      "Sega Dreamcast": 1, "Sega Saturn": 1, "Atari 7800+": 1, "PC": 1,
+      "Sega Dreamcast": 1, "Sega Saturn": 1, "Atari 2600": 1, "Atari 7800+": 1, "PC": 1,
       "Game Boy": 1, "PSP": 1, "Sega Master System": 1, "Intellivision": 1,
       "Game & Watch": 1, "Arcade1Up": 1
     };
@@ -163,7 +163,7 @@
         (g.y ? '<span class="np-chip">' + esc(String(g.y)) + "</span>" : "") +
         (score != null ? '<span class="np-chip score">' + esc(String(score)) + " / 5</span>" : "") +
       "</div>" +
-      (blurb ? "<p>" + esc(excerpt(blurb.blurb)) + "</p>" : "<p>A real photographed copy from the 872-game photographed shelf catalog.</p>") +
+      (blurb ? "<p>" + esc(excerpt(blurb.blurb)) + "</p>" : "<p>A real photographed copy from the 877-game photographed shelf catalog.</p>") +
       '<div class="np-pull-actions">' +
         '<button type="button" class="hot" id="npPullDossier">Open Collector Dossier</button>' +
         '<button type="button" id="npPullAgain">Pull another game</button>' +
