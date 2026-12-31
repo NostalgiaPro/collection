@@ -1,7 +1,62 @@
 {
-  "generated": "2026-12-31T06:59:33Z",
+  "generated": "2026-12-31T07:00:31Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Sonic Racing: CrossWorlds Balance Update Announced For January",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T03:00:00Z",
+      "excerpt": "\"We received a wide range of feedback from players\". Sonic Racing: CrossWorlds has been a fun ride so far, but on the competitive front recently there has been some feedback from players, including \"World Championship competitors\".",
+      "also": [],
+      "shelf": [],
+      "game": "Sonic Racing: CrossWorlds Balance",
+      "trailer": null
+    },
+    {
+      "headline": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T02:00:00Z",
+      "excerpt": "Experience non-stop thrills with Kung-Fu Taikun. Hamster Corporation had another amazing year reviving retro releases, and to end the year, it's released Arcade Archives Kung-Fu Taikun .",
+      "also": [],
+      "shelf": [],
+      "game": "Final Arcade Archives Game Of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
+      "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T01:00:00Z",
+      "excerpt": "\"We kindly ask that you refrain from watching\". Danganronpa 2x2 is set to launch on the Switch 1 & 2 early next year, but it seems footage of the title is already circulating after a leak.",
+      "also": [],
+      "shelf": [],
+      "game": "Spike Chunsoft",
+      "trailer": null
+    },
+    {
+      "headline": "Here Are Japan's Best-Selling Physical Games Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T00:00:00Z",
+      "excerpt": "Tomodachi Life takes out the top spot. As 2026 comes to a close, Japanese outlet Famitsu has now shared a list of this year's \"best-selling\" physical games in Japan.",
+      "also": [],
+      "shelf": [],
+      "game": "Here Are Japan",
+      "trailer": null
+    },
+    {
+      "headline": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
+      "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+      "outlet": "Push Square",
+      "published": "2026-12-31T00:00:00Z",
+      "excerpt": "Co-op mode available separately. As was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential .",
+      "also": [],
+      "shelf": [],
+      "game": "Ghost of Yotei Legends",
+      "trailer": null
+    },
     {
       "headline": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
       "url": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
@@ -11,6 +66,22 @@
       "also": [],
       "shelf": [],
       "game": "The Blood of Dawnwalker’s Timer",
+      "trailer": null
+    },
+    {
+      "headline": "Game of the Year: Best PS5 Developer of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-30T20:00:00Z",
+      "excerpt": "Going the extra mile. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/game-of-the-year-craigs-top-5-xbox-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "Game of the Year: Best PS5 Developer of 2026",
       "trailer": null
     },
     {
@@ -52,6 +123,17 @@
       "trailer": null
     },
     {
+      "headline": "Xbox & Microsoft Maintain Their Dominance Over Annual 'Most Covered' Gaming Companies List",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-and-microsoft-maintain-their-dominance-over-annual-most-covered-gaming-companies-list",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-30T18:06:00Z",
+      "excerpt": "Xbox Game Studios also wins two individual Steam categories. The team over at GamesIndustry.biz recently shared their annual \"Year in Numbers\" roundup of the games industry for 2026.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
       "headline": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
       "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
       "outlet": "Eurogamer",
@@ -79,6 +161,17 @@
       }
     },
     {
+      "headline": "PS Plus Essential Games for January 2027 Announced",
+      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
+      "outlet": "Push Square",
+      "published": "2026-12-30T16:30:00Z",
+      "excerpt": "A solid start to the year? Sony’s announced the first PS Plus Essential lineup of 2027, with four games up for grabs starting next week, from the 5th January.",
+      "also": [],
+      "shelf": [],
+      "game": "PS Plus Essential Games for January 2027",
+      "trailer": null
+    },
+    {
       "headline": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
       "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
       "outlet": "Eurogamer",
@@ -87,12 +180,40 @@
       "also": [],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "lgn9VHKFDd0",
-        "title": "PULSE Elevate Wireless Speakers - Features Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=lgn9VHKFDd0"
-      }
+      "trailer": null
+    },
+    {
+      "headline": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
+      "url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
+      "outlet": "VGC",
+      "published": "2026-12-30T16:00:00Z",
+      "excerpt": "2027 Preview: Sega's reboot shows potential from what we've played, but needs to nail the landing",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "Game of the Year: #3 - Resident Evil Requiem Weds the Series' Greatest Pillars Under One Roof",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-3-resident-evil-requiem-weds-the-series-greatest-pillars-under-one-roof",
+      "outlet": "Push Square",
+      "published": "2026-12-30T16:00:00Z",
+      "excerpt": "A dual pack of Capcom specialty. For 30 years, the Resident Evil franchise has been all about survival horror.",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "STALKER 2 Team Teases Its 'Next Chapter' Coming In 2027",
+      "url": "https://www.purexbox.com/news/2026/12/stalker-2-team-teases-its-next-chapter-coming-in-2027",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-30T16:00:00Z",
+      "excerpt": "\"The New Year is upon us. It’s a time to make wishes come true\".",
+      "also": [],
+      "shelf": [],
+      "game": "Next Chapter'",
+      "trailer": null
     },
     {
       "headline": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
@@ -117,6 +238,49 @@
       "trailer": null
     },
     {
+      "headline": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-30T15:00:00Z",
+      "excerpt": "An Olney new year. Wellm, well, well, wouldn't you know it — we're back for part two as our lovely video team talk about their favourite Switch 1 & 2 games of 2026.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/game-of-the-year-frasers-top-5-xbox-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "Video: Check Out Alex",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: 10 New Xbox Indie Games That Should Be On Your Radar In January 2027",
+      "url": "https://www.purexbox.com/features/10-new-xbox-indie-games-that-should-be-on-your-radar-in-january-2027",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-30T15:00:00Z",
+      "excerpt": "Including a couple of Game Pass titles! We're so close to kicking off a fresh new year with Xbox, so we thought we'd look forward and spotlight 10 indie games we reckon should be on your radar throughout January.",
+      "also": [],
+      "shelf": [],
+      "game": "On Your Radar In January 2027",
+      "trailer": null
+    },
+    {
+      "headline": "Kingdom Hearts 4 could be the series’ most important entry since the original",
+      "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
+      "outlet": "VGC",
+      "published": "2026-12-30T14:00:03Z",
+      "excerpt": "2027 Preview: Square Enix's Disney crossover is as impenetrable as it is irresistible",
+      "also": [],
+      "shelf": [],
+      "game": "Kingdom Hearts 4",
+      "trailer": {
+        "id": "8GQrxFL3PQ8",
+        "title": "Kingdom Hearts IV - TGA 2026 Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=8GQrxFL3PQ8"
+      }
+    },
+    {
       "headline": "Hogwarts Legacy Map and Guide: Your Comprehensive Companion Tool",
       "url": "https://www.ign.com/articles/hogwarts-legacy-map-and-guide-your-comprehensive-companion-tool",
       "outlet": "IGN",
@@ -125,6 +289,28 @@
       "also": [],
       "shelf": [],
       "game": "Hogwarts Legacy Map and Guide: Your Comprehensive Companion Tool",
+      "trailer": null
+    },
+    {
+      "headline": "Two First-Party Xbox Games Feature In Digital Foundry's 'Graphics Of The Year' Awards",
+      "url": "https://www.purexbox.com/news/2026/12/two-first-party-xbox-games-feature-in-digital-foundrys-graphics-of-the-year-awards",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-30T13:03:00Z",
+      "excerpt": "Both make it into the top five. Last week, we posted our Pure Xbox community-voted GOTY feature.",
+      "also": [],
+      "shelf": [],
+      "game": "Two First-Party Xbox Games Feature In Digital Foundry",
+      "trailer": null
+    },
+    {
+      "headline": "Feature: 12 Nintendo Switch 2 Ports We'd Love To See In 2027",
+      "url": "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-30T13:00:00Z",
+      "excerpt": "Spectator port. 2026 brought a good crop of totally fresh Switch 2 games, but it was also a bumper year for ports and remakes.",
+      "also": [],
+      "shelf": [],
+      "game": "We'd Love To See In 2027",
       "trailer": null
     },
     {
@@ -139,235 +325,24 @@
       "trailer": null
     },
     {
-      "headline": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
-      "url": "https://www.ign.com/articles/relationship-level-patch-gta-6",
-      "outlet": "IGN",
-      "published": "2026-12-30T12:20:11Z",
-      "excerpt": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-      "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
-      "outlet": "Eurogamer",
-      "published": "2026-12-30T10:11:00Z",
-      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that flips everything on its head in Queen's Domain.",
-      "also": [],
-      "shelf": [],
-      "game": "Queen",
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
-      "url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
-      "outlet": "IGN",
-      "published": "2026-12-30T09:36:29Z",
-      "excerpt": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Discover Everything New in Crimson Desert With Our Updated Interactive Map and Guide",
-      "url": "https://www.ign.com/articles/complete-crimson-deserts-charting-the-unknown-dlc-with-our-updated-map-and-guide",
-      "outlet": "IGN",
-      "published": "2026-12-30T07:00:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
-      "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
-      "outlet": "IGN",
-      "published": "2026-12-29T23:22:11Z",
-      "excerpt": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
-      "url": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
-      "outlet": "IGN",
-      "published": "2026-12-29T19:30:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "The Legend of Zelda: Ocarina of Time",
-      "trailer": {
-        "id": "T4Eh0M-Sh_g",
-        "title": "The Legend of Zelda: Ocarina of Time – Launch Trailer – Nintendo Switch 2",
-        "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=T4Eh0M-Sh_g"
-      }
-    },
-    {
-      "headline": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
-      "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
-      "outlet": "IGN",
-      "published": "2026-12-29T17:47:27Z",
-      "excerpt": "A dispute in the Mount and Blade community is said to have led Warner Bros. to shut down a popular Game of Thrones mod.",
-      "also": [],
-      "shelf": [],
-      "game": "Blade 2",
-      "trailer": null
-    },
-    {
-      "headline": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
-      "url": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
-      "outlet": "IGN",
-      "published": "2026-12-29T16:55:07Z",
-      "excerpt": "A beloved indie game known as Marbles on Stream is getting slammed for using AI, but its creator is doubling down.",
+      "headline": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
+      "outlet": "Push Square",
+      "published": "2026-12-30T12:30:00Z",
+      "excerpt": "Not-so hot together. GTA 6 may do its very best to fool you into thinking its open world is real, but like almost any game its systems are based on numbers changing in the background.",
       "also": [
         {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-harder-to-maintain-your-relationship"
         }
       ],
       "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
-      "url": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
-      "outlet": "IGN",
-      "published": "2026-12-29T15:38:59Z",
-      "excerpt": "Hotly anticipated cRPG Warhammer: 40,000: Dark Heresy suffers month-long delay.",
-      "also": [],
-      "shelf": [],
-      "game": "000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
-      "trailer": null
-    },
-    {
-      "headline": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
-      "url": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
-      "outlet": "IGN",
-      "published": "2026-12-29T15:20:13Z",
-      "excerpt": "Days after getting out of jail, Soulja Boy has started vibe coding his own official AI video game — typing prompts that ask for elements lifted straight from GTA 6.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-      "outlet": "Eurogamer",
-      "published": "2026-12-29T15:14:20Z",
-      "excerpt": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.",
-      "also": [],
-      "shelf": [],
       "game": "GTA 6",
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
-      "url": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
-      "outlet": "IGN",
-      "published": "2026-12-29T15:00:00Z",
-      "excerpt": "The world of GTA 6 is amazing, but exploring Leonida and Vice City exclusively on foot reveals all the incredible details that you miss when driving at 100mph.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-      "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-      "outlet": "Eurogamer",
-      "published": "2026-12-29T14:30:30Z",
-      "excerpt": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games.",
-      "also": [],
-      "shelf": [],
-      "game": "Silent Hill 1",
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
-      "url": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
-      "outlet": "IGN",
-      "published": "2026-12-29T13:49:33Z",
-      "excerpt": "Mallory Wu, who played Lucia’s longterm bestie, Andy, in GTA 6, has opened up about what the cast was and wasn't allowed to do, and in the process revealed that Rockstar had to send a reminder to the actors after someone broke NDA.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Fresh Pokémon Winds and Waves Leak Sparks Debate About Combat System Despite Appearing to Come From a Years Old Build",
-      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
-      "outlet": "IGN",
-      "published": "2026-12-29T11:34:51Z",
-      "excerpt": "Pokémon fans are reacting to fresh Winds and Waves leaks that were shared online over the holidays, although they revolve around an old build of the game.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Astartes 2 Was the Most Anticipated Warhammer 40,000 Animation of All Time, So Why Did It Fall So Flat?",
-      "url": "https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat",
-      "outlet": "IGN",
-      "published": "2026-12-29T11:01:16Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": "Astartes 2",
-      "trailer": null
-    },
-    {
-      "headline": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
-      "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-      "outlet": "IGN",
-      "published": "2026-12-29T10:18:43Z",
-      "excerpt": "Cal Hampton actor Bobby Moynihan says Rockstar told him to delete a selfie he took while wearing a motion bodysuit. He had taken the photo while working on the game, but waited until GTA 6 was out before sharing it online.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "GngdDIlOtVc",
+        "title": "Every Grand Theft Auto VI (GTA 6) Trailer",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=GngdDIlOtVc"
       }
     }
   ]
