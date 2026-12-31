@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T02:50:49Z",
+  "generated": "2026-12-31T02:51:56Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -169,7 +169,12 @@
       "also": [],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": null
+      "trailer": {
+        "id": "5FB8SIlnd6c",
+        "title": "LEGO PlayStation - Reveal Trailer",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=5FB8SIlnd6c"
+      }
     },
     {
       "headline": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
