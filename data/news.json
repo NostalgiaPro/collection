@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-30T23:53:13Z",
+  "generated": "2026-12-31T02:50:49Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T02:00:00Z",
+      "excerpt": "Experience non-stop thrills with Kung-Fu Taikun. Hamster Corporation had another amazing year reviving retro releases, and to end the year, it's released Arcade Archives Kung-Fu Taikun .",
+      "also": [],
+      "shelf": [],
+      "game": "Final Arcade Archives Game Of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
+      "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T01:00:00Z",
+      "excerpt": "\"We kindly ask that you refrain from watching\". Danganronpa 2x2 is set to launch on the Switch 1 & 2 early next year, but it seems footage of the title is already circulating after a leak.",
+      "also": [],
+      "shelf": [],
+      "game": "Spike Chunsoft",
+      "trailer": null
+    },
+    {
+      "headline": "Here Are Japan's Best-Selling Physical Games Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T00:00:00Z",
+      "excerpt": "Tomodachi Life takes out the top spot. As 2026 comes to a close, Japanese outlet Famitsu has now shared a list of this year's \"best-selling\" physical games in Japan.",
+      "also": [],
+      "shelf": [],
+      "game": "Here Are Japan",
+      "trailer": null
+    },
+    {
+      "headline": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
+      "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+      "outlet": "Push Square",
+      "published": "2026-12-31T00:00:00Z",
+      "excerpt": "Co-op mode available separately. As was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential .",
+      "also": [],
+      "shelf": [],
+      "game": "Ghost of Yotei Legends",
+      "trailer": null
+    },
     {
       "headline": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
       "url": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
@@ -87,12 +131,7 @@
       "also": [],
       "shelf": [],
       "game": "Warhammer 40",
-      "trailer": {
-        "id": "QbA4ZQI7AN8",
-        "title": "Total War: Warhammer 40,000 - Official Reveal Trailer | The Game Awards 2025",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=QbA4ZQI7AN8"
-      }
+      "trailer": null
     },
     {
       "headline": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
@@ -305,55 +344,6 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
-    },
-    {
-      "headline": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?",
-      "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-30T12:00:00Z",
-      "excerpt": "Expect the unexpected, no? Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 .",
-      "also": [],
-      "shelf": [],
-      "game": "Feature: \"Demoralisation",
-      "trailer": null
-    },
-    {
-      "headline": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-      "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
-      "outlet": "Eurogamer",
-      "published": "2026-12-30T10:11:00Z",
-      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that flips everything on its head in Queen's Domain.",
-      "also": [],
-      "shelf": [],
-      "game": "Queen",
-      "trailer": null
-    },
-    {
-      "headline": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
-      "url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
-      "outlet": "IGN",
-      "published": "2026-12-30T09:36:29Z",
-      "excerpt": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Discover Everything New in Crimson Desert With Our Updated Interactive Map and Guide",
-      "url": "https://www.ign.com/articles/complete-crimson-deserts-charting-the-unknown-dlc-with-our-updated-map-and-guide",
-      "outlet": "IGN",
-      "published": "2026-12-30T07:00:00Z",
-      "excerpt": "",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
     }
   ]
 }
