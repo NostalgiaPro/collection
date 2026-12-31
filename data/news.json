@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-31T22:00:18Z",
+  "generated": "2026-12-31T22:01:27Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "The Video Games We Played the Most in 2026",
+      "url": "https://www.polygon.com/most-played-video-games-2026-hours/",
+      "outlet": "Polygon",
+      "published": "2026-12-31T22:00:21Z",
+      "excerpt": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
+      "also": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers"
+        }
+      ],
+      "shelf": [],
+      "game": "The Video Games We Played the Most in 2026",
+      "trailer": null
+    },
     {
       "headline": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
       "url": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
@@ -114,10 +130,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "9yy3Q15WVZ8",
-        "title": "METRO 2039 | The Game Awards Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
+        "id": "QAbuVZlaBqk",
+        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk"
       }
     },
     {
@@ -378,17 +394,6 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
-    },
-    {
-      "headline": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T11:30:00Z",
-      "excerpt": "\"At that time I was the only person working on its scenario\". Seven years after it began, the Final Fantasy VII Remake trilogy concludes in 2027 with Final Fantasy VII Revelation , which looks to be absolutely massive.",
-      "also": [],
-      "shelf": [],
-      "game": "Final Fantasy VII Nearly",
-      "trailer": null
     }
   ]
 }
