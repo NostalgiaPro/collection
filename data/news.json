@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T02:53:04Z",
+  "generated": "2026-12-31T02:54:07Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -169,12 +169,7 @@
       "also": [],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": {
-        "id": "ubF0c5HtTtQ",
-        "title": "PULSE Wireless Headset - Features Trailer | PlayStation",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ubF0c5HtTtQ"
-      }
+      "trailer": null
     },
     {
       "headline": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
