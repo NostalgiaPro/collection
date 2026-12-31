@@ -147,6 +147,9 @@
       if (featured.n === 75) {
         spotExcerpt = "A lot of people have been waiting for this review. So here it is.";
       }
+      if (featured.n === 76) {
+        spotExcerpt = "Who knew a turn-based JRPG could have me this hooked?";
+      }
       spot.innerHTML =
         (img ? '<img src="' + esc(img) + '" alt="" width="360" height="478" decoding="async"' +
           (shelfImg && shelfImg !== img ? ' data-fallback="' + esc(shelfImg) + '"' : "") + ">" : "") +

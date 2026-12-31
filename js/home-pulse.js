@@ -42,7 +42,7 @@
     host.innerHTML =
       '<div class="np-pulse-head"><h2>Happening Now</h2><span>Live community pulse</span></div>' +
       '<div class="np-pulse-grid">' +
-        '<a href="/reviews/no-75-legend-of-zelda-a-link-to-the-past.html"><b>Latest review</b><span>Legend of Zelda: A Link to the Past · 5 / 5</span><em>Honest and Unpopular Reviews</em></a>' +
+        '<a href="/reviews/no-76-final-fantasy-resonance.html"><b>Latest review</b><span>Final Fantasy Resonance · 4.5 / 5</span><em>Honest and Unpopular Reviews</em></a>' +
         '<a href="/arcade.html"><b>Arcade #1</b><span>' + arcadeText + "</span><em>Today's high score</em></a>" +
         '<a href="/trivia.html"><b>Trivia #1</b><span>' + triviaText + "</span><em>Daily photo trivia</em></a>" +
         '<a href="' + debateHref(debate) + '"><b>Hottest debate</b><span>' + debateText + "</span><em>Community votes</em></a>" +
