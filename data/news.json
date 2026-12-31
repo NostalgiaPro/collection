@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-31T20:10:02Z",
+  "generated": "2026-12-31T21:56:19Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
+      "url": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
+      "outlet": "Polygon",
+      "published": "2026-12-31T20:30:21Z",
+      "excerpt": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
+      "also": [],
+      "shelf": [],
+      "game": "The Witcher 3",
+      "trailer": {
+        "id": "XHrskkHf958",
+        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
+      }
+    },
     {
       "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
       "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
@@ -98,10 +114,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "QAbuVZlaBqk",
-        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk"
+        "id": "9yy3Q15WVZ8",
+        "title": "METRO 2039 | The Game Awards Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
       }
     },
     {
@@ -130,10 +146,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "KVAwSrOLGg0",
-        "title": "Mega Man: Dual Override - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+        "id": "ns9PeyTg2pk",
+        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     },
     {
@@ -232,10 +248,10 @@
       "shelf": [],
       "game": "Silent Hill",
       "trailer": {
-        "id": "fTPHkslPCr0",
-        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
+        "id": "7f5qac5f3mE",
+        "title": "Silent Hill 2 - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=7f5qac5f3mE"
       }
     },
     {
@@ -368,22 +384,6 @@
       "shelf": [],
       "game": "Final Fantasy VII Nearly",
       "trailer": null
-    },
-    {
-      "headline": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
-      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
-      "outlet": "IGN",
-      "published": "2026-12-31T11:02:48Z",
-      "excerpt": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
     }
   ]
 }
