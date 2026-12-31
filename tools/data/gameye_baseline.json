@@ -6961,6 +6961,14 @@
       "site_title": "Team USA Basketball",
       "ge_title": "Team USA Basketball",
       "ge_platform_id": 18
+    },
+    {
+      "uuid": "01a2c47a-9f69-753f-8fe1-455b11151e3c",
+      "item_id": 238,
+      "site_system": "Nintendo 64",
+      "site_title": "Forsaken 64",
+      "ge_title": "Forsaken 64",
+      "ge_platform_id": 3
     }
   ],
   "uuids": [
@@ -7833,7 +7841,8 @@
     "01a2a5a1-3ea0-743e-86e9-eb27dee6bc99",
     "01a2a5a1-e8b6-76d4-990e-5754ff8a9224",
     "01a2bf53-2f04-778f-9cf4-3365edd27bcd",
-    "01a2bf53-3957-7293-93d1-c28a80fa9716"
+    "01a2bf53-3957-7293-93d1-c28a80fa9716",
+    "01a2c47a-9f69-753f-8fe1-455b11151e3c"
   ],
   "item_ids": [
     37,
@@ -7869,6 +7878,7 @@
     229,
     234,
     235,
+    238,
     245,
     249,
     251,
@@ -8746,5 +8756,5 @@
       "kind": "variant"
     }
   ],
-  "updated_at": "2026-12-30T18:58:07Z"
+  "updated_at": "2026-12-31T19:25:58Z"
 }
