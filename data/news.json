@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T07:11:26Z",
+  "generated": "2026-12-31T07:12:31Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -181,10 +181,10 @@
       "shelf": [],
       "game": "PlayStation",
       "trailer": {
-        "id": "lgn9VHKFDd0",
-        "title": "PULSE Elevate Wireless Speakers - Features Trailer | PlayStation",
+        "id": "-f1FCpaawmI",
+        "title": "27\" Gaming Monitor with DualSense Charging Hook - Features Trailer | PlayStation",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=lgn9VHKFDd0"
+        "url": "https://www.youtube.com/watch?v=-f1FCpaawmI"
       }
     },
     {
@@ -217,13 +217,8 @@
       "excerpt": "\"The New Year is upon us. It’s a time to make wishes come true\".",
       "also": [],
       "shelf": [],
-      "game": "STALKER 2",
-      "trailer": {
-        "id": "_NuPJmiQh-A",
-        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
-      }
+      "game": "Next Chapter'",
+      "trailer": null
     },
     {
       "headline": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
