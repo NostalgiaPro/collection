@@ -1,39 +1,7 @@
 {
-  "generated": "2026-12-31T22:02:38Z",
+  "generated": "2026-12-31T22:04:00Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
-    {
-      "headline": "The Video Games We Played the Most in 2026",
-      "url": "https://www.polygon.com/most-played-video-games-2026-hours/",
-      "outlet": "Polygon",
-      "published": "2026-12-31T22:00:21Z",
-      "excerpt": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers"
-        }
-      ],
-      "shelf": [],
-      "game": "The Video Games We Played the Most in 2026",
-      "trailer": null
-    },
-    {
-      "headline": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
-      "url": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
-      "outlet": "Polygon",
-      "published": "2026-12-31T20:30:21Z",
-      "excerpt": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
-      "also": [],
-      "shelf": [],
-      "game": "The Witcher 3",
-      "trailer": {
-        "id": "XHrskkHf958",
-        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
-      }
-    },
     {
       "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
       "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
@@ -48,22 +16,6 @@
       ],
       "shelf": [],
       "game": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
-      "trailer": null
-    },
-    {
-      "headline": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-      "url": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
-      "outlet": "Polygon",
-      "published": "2026-12-31T19:25:18Z",
-      "excerpt": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026"
-        }
-      ],
-      "shelf": [],
-      "game": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
       "trailer": null
     },
     {
@@ -86,17 +38,6 @@
       "also": [],
       "shelf": [],
       "game": "The Music Of Mother Will Celebrate Mother 3",
-      "trailer": null
-    },
-    {
-      "headline": "What Can We Learn From the State of Video Games in 2026? Nothing!",
-      "url": "https://www.polygon.com/video-game-industry-2026-analysis/",
-      "outlet": "Polygon",
-      "published": "2026-12-31T17:30:20Z",
-      "excerpt": "A complicated year for video games made it hard to figure out what's working and what's not in a troubled industry.",
-      "also": [],
-      "shelf": [],
-      "game": "Can We Learn From the State of Video Games in 2026? Nothing!",
       "trailer": null
     },
     {
@@ -137,22 +78,6 @@
       }
     },
     {
-      "headline": "Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time",
-      "url": "https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/",
-      "outlet": "Polygon",
-      "published": "2026-12-31T16:13:46Z",
-      "excerpt": "The Epic Games Store has a selection of free PC games that changes every week. The latest free offering will be available until Jan.",
-      "also": [],
-      "shelf": [],
-      "game": "Epic Games Store",
-      "trailer": {
-        "id": "NNgzG9yUBpI",
-        "title": "Dawn of Ages - Epic Games Store Launch Trailer",
-        "channel": "Epic Games",
-        "url": "https://www.youtube.com/watch?v=NNgzG9yUBpI"
-      }
-    },
-    {
       "headline": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
       "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
       "outlet": "VGC",
@@ -162,10 +87,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "KVAwSrOLGg0",
-        "title": "Mega Man: Dual Override - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+        "id": "ns9PeyTg2pk",
+        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     },
     {
@@ -204,7 +129,12 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": null
+      "trailer": {
+        "id": "_NuPJmiQh-A",
+        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
+      }
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -388,6 +318,76 @@
         "title": "Grand Theft Auto VI Launch Trailer",
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T11:30:00Z",
+      "excerpt": "\"At that time I was the only person working on its scenario\". Seven years after it began, the Final Fantasy VII Remake trilogy concludes in 2027 with Final Fantasy VII Revelation , which looks to be absolutely massive.",
+      "also": [],
+      "shelf": [],
+      "game": "Final Fantasy VII Nearly",
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+      "outlet": "IGN",
+      "published": "2026-12-31T11:02:48Z",
+      "excerpt": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
+      "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
+      "outlet": "Push Square",
+      "published": "2026-12-31T11:00:00Z",
+      "excerpt": "Who's the all-seer? The year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/pure-xboxs-game-of-the-year-2026-the-results-you-didnt-see"
+        }
+      ],
+      "shelf": [],
+      "game": "Feature: Our PS5 Predictions for 2026 - Results",
+      "trailer": null
+    },
+    {
+      "headline": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+      "url": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+      "outlet": "IGN",
+      "published": "2026-12-31T10:14:53Z",
+      "excerpt": "IGN interviews Pragmata director Cho Yonghee to get fresh details on the making of Capcom's new hit game, and reveals whether he accepts Diana as a real person.",
+      "also": [],
+      "shelf": [],
+      "game": "Pragmata Director Says It",
+      "trailer": null
+    },
+    {
+      "headline": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+      "outlet": "Eurogamer",
+      "published": "2026-12-31T10:00:00Z",
+      "excerpt": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault – although this was a very temporary kind of success.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto 6",
+      "trailer": {
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     }
   ]
