@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T07:07:57Z",
+  "generated": "2026-12-31T07:09:10Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -180,7 +180,12 @@
       "also": [],
       "shelf": [],
       "game": "PlayStation",
-      "trailer": null
+      "trailer": {
+        "id": "-f1FCpaawmI",
+        "title": "27\" Gaming Monitor with DualSense Charging Hook - Features Trailer | PlayStation",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=-f1FCpaawmI"
+      }
     },
     {
       "headline": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
