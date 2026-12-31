@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:52:14Z",
+  "generated": "2026-12-31T23:53:34Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -27,12 +27,7 @@
       "also": [],
       "shelf": [],
       "game": "The Witcher 3",
-      "trailer": {
-        "id": "XHrskkHf958",
-        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
-      }
+      "trailer": null
     },
     {
       "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
@@ -130,10 +125,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "9bMiy7ApF5c",
-        "title": "METRO 2039 - Gameplay Reveal Trailer | Hunter",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=9bMiy7ApF5c"
+        "id": "9yy3Q15WVZ8",
+        "title": "METRO 2039 | The Game Awards Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
       }
     },
     {
