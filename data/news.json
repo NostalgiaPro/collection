@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:54:47Z",
+  "generated": "2026-12-31T23:55:47Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -361,7 +361,12 @@
       "also": [],
       "shelf": [],
       "game": "Warhammer 40",
-      "trailer": null
+      "trailer": {
+        "id": "8we-uKZaQqs",
+        "title": "Total War: WARHAMMER 40,000 - Announce Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=8we-uKZaQqs"
+      }
     },
     {
       "headline": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
