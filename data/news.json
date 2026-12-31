@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:50:05Z",
+  "generated": "2026-12-31T23:51:01Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -28,10 +28,10 @@
       "shelf": [],
       "game": "The Witcher 3",
       "trailer": {
-        "id": "XHrskkHf958",
-        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
+        "id": "n-aLO1pGtzc",
+        "title": "An Epic Year for The Witcher 3 - Official Trailer",
         "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
+        "url": "https://www.youtube.com/watch?v=n-aLO1pGtzc"
       }
     },
     {
@@ -109,10 +109,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "cv041_93_0Q",
+        "title": "Grand Theft Auto VI - Trailer 2 | PS5",
+        "channel": "PlayStation Brasil",
+        "url": "https://www.youtube.com/watch?v=cv041_93_0Q"
       }
     },
     {
@@ -204,12 +204,7 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": {
-        "id": "_NuPJmiQh-A",
-        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
-      }
+      "trailer": null
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -221,10 +216,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "cv041_93_0Q",
+        "title": "Grand Theft Auto VI - Trailer 2 | PS5",
+        "channel": "PlayStation Brasil",
+        "url": "https://www.youtube.com/watch?v=cv041_93_0Q"
       }
     },
     {
@@ -253,10 +248,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "cv041_93_0Q",
+        "title": "Grand Theft Auto VI - Trailer 2 | PS5",
+        "channel": "PlayStation Brasil",
+        "url": "https://www.youtube.com/watch?v=cv041_93_0Q"
       }
     },
     {
@@ -384,10 +379,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "cv041_93_0Q",
+        "title": "Grand Theft Auto VI - Trailer 2 | PS5",
+        "channel": "PlayStation Brasil",
+        "url": "https://www.youtube.com/watch?v=cv041_93_0Q"
       }
     }
   ]
