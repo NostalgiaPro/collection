@@ -151,13 +151,13 @@ const SYS_ALIAS = {
   seriesx:"Xbox Series X/S", xboxseriesx:"Xbox Series X/S", xboxseriess:"Xbox Series X/S", xboxseriesxs:"Xbox Series X/S", genesis:"Sega Genesis",
   segagenesis:"Sega Genesis", megadrive:"Sega Genesis", dreamcast:"Sega Dreamcast", dc:"Sega Dreamcast", segadreamcast:"Sega Dreamcast",
   saturn:"Sega Saturn", segasaturn:"Sega Saturn", sms:"Sega Master System", mastersystem:"Sega Master System", segamastersystem:"Sega Master System",
-  atari:"Atari 7800+", atari7800:"Atari 7800+", intellivision:"Intellivision", arcade1up:"Arcade1Up", pc:"PC"
+  atari:"Atari 7800+", atari7800:"Atari 7800+", atari2600:"Atari 2600", intellivision:"Intellivision", arcade1up:"Arcade1Up", pc:"PC"
 };
 /* The parsed search: q.text is the folded search, q.ts its squashed form (or its
    alias), q.sys a console named in it ("n64", "mario n64"), q.rest what's left. */
 let Q = null;
 /* Shelves with their own page in /console/ (shelf id -> page name). */
-const CONSOLE_PAGES = new Map(Object.entries({"nes":"nes","famicom":"famicom","snes":"snes","nintendo-64":"nintendo-64","gamecube":"gamecube","game-boy":"game-boy","game-boy-color":"game-boy-color","nintendo-ds":"nintendo-ds","nintendo-3ds":"nintendo-3ds","wii":"wii","nintendo-switch":"nintendo-switch","nintendo-switch-2":"nintendo-switch-2","game-watch":"game-watch","playstation-1":"playstation-1","playstation-2":"playstation-2","playstation-3":"playstation-3","psp":"psp","playstation-4":"playstation-4","xbox":"xbox","xbox-360":"xbox-360","xbox-one":"xbox-one","xbox-series-x-s":"xbox-series-x-s","sega-genesis":"sega-genesis","sega-dreamcast":"sega-dreamcast","sega-saturn":"sega-saturn","sega-master-system":"sega-master-system","atari-7800-":"atari-7800-","intellivision":"intellivision","arcade1up":"arcade1up","pc":"pc"}));
+const CONSOLE_PAGES = new Map(Object.entries({"nes":"nes","famicom":"famicom","snes":"snes","nintendo-64":"nintendo-64","gamecube":"gamecube","game-boy":"game-boy","game-boy-color":"game-boy-color","nintendo-ds":"nintendo-ds","nintendo-3ds":"nintendo-3ds","wii":"wii","nintendo-switch":"nintendo-switch","nintendo-switch-2":"nintendo-switch-2","game-watch":"game-watch","playstation-1":"playstation-1","playstation-2":"playstation-2","playstation-3":"playstation-3","psp":"psp","playstation-4":"playstation-4","xbox":"xbox","xbox-360":"xbox-360","xbox-one":"xbox-one","xbox-series-x-s":"xbox-series-x-s","sega-genesis":"sega-genesis","sega-dreamcast":"sega-dreamcast","sega-saturn":"sega-saturn","sega-master-system":"sega-master-system","atari-2600":"atari-2600","atari-7800-":"atari-7800-","intellivision":"intellivision","arcade1up":"arcade1up","pc":"pc"}));
 function parseQuery(raw){
   const f = fold((raw || "").trim());
   if (!f) return null;

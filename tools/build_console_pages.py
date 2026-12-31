@@ -131,6 +131,7 @@ HW_PHOTO = {
     "Sega Genesis": "/images/sega-genesis-console.webp",
     "Sega Dreamcast": "/images/sega-dreamcast-console.webp",
     "Sega Saturn": "/images/sega-saturn-console.webp",
+    "Atari 2600": "/images/e-t-the-extra-terrestrial-boxed-atari-2600.webp",
     "Atari 7800+": "/images/atari-7800-console.webp",
     # No hardware photo on file: use a real photographed copy from that shelf.
     "Game Boy Color": "/images/legend-of-zelda-oracle-of-seasons-game-boy-color.webp",

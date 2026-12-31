@@ -12086,8 +12086,7 @@
       "co_op": "",
       "region": "United States of America",
       "region_abbr": "USA"
-    }
-,
+    },
     "john-carpenter-s-toxic-commando-xbox-series-x-s": {
       "title": "John Carpenter's Toxic Commando",
       "system": "Xbox Series X/S",
@@ -12196,6 +12195,66 @@
       "nkey": "star wars shadows of the empire",
       "publisher": "Nintendo",
       "developer": "LucasArts",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
+    },
+    "castlevania-iii-dracula-s-curse-nes": {
+      "title": "Castlevania III: Dracula's Curse",
+      "system": "NES",
+      "nkey": "castlevania iii dracula s curse",
+      "publisher": "Konami",
+      "developer": "Konami",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
+    },
+    "metroid-nes": {
+      "title": "Metroid",
+      "system": "NES",
+      "nkey": "metroid",
+      "publisher": "Nintendo",
+      "developer": "Nintendo R&D1, Intelligent Systems",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
+    },
+    "e-t-the-extra-terrestrial-atari-2600": {
+      "title": "E.T. The Extra-Terrestrial",
+      "system": "Atari 2600",
+      "nkey": "e t the extra terrestrial",
+      "publisher": "Atari, Inc.",
+      "developer": "Atari, Inc.",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
+    },
+    "e-t-the-extra-terrestrial-boxed-atari-2600": {
+      "title": "E.T. The Extra-Terrestrial [Boxed]",
+      "system": "Atari 2600",
+      "nkey": "e t the extra terrestrial",
+      "publisher": "Atari, Inc.",
+      "developer": "Atari, Inc.",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
+    },
+    "legend-of-zelda-link-s-awakening-nintendo-switch": {
+      "title": "Legend of Zelda: Link's Awakening",
+      "system": "Nintendo Switch",
+      "nkey": "legend of zelda link s awakening",
+      "publisher": "Nintendo",
+      "developer": "Nintendo EPD",
       "players": "",
       "players_possibly_online": false,
       "co_op": "",
