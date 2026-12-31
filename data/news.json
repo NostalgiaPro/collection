@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T07:00:31Z",
+  "generated": "2026-12-31T07:01:40Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -338,12 +338,7 @@
       ],
       "shelf": [],
       "game": "GTA 6",
-      "trailer": {
-        "id": "GngdDIlOtVc",
-        "title": "Every Grand Theft Auto VI (GTA 6) Trailer",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=GngdDIlOtVc"
-      }
+      "trailer": null
     }
   ]
 }
