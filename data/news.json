@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:58:16Z",
+  "generated": "2026-12-31T21:59:15Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -11,7 +11,12 @@
       "also": [],
       "shelf": [],
       "game": "The Witcher 3",
-      "trailer": null
+      "trailer": {
+        "id": "XHrskkHf958",
+        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
+      }
     },
     {
       "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
@@ -88,10 +93,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -109,10 +114,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "9yy3Q15WVZ8",
-        "title": "METRO 2039 | The Game Awards Trailer",
+        "id": "ua3WO3GNq2U",
+        "title": "METRO 2039 | Gameplay Trailer - Renegade",
         "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
+        "url": "https://www.youtube.com/watch?v=ua3WO3GNq2U"
       }
     },
     {
@@ -125,10 +130,10 @@
       "shelf": [],
       "game": "Epic Games Store",
       "trailer": {
-        "id": "oeCovuUMPPU",
-        "title": "Alchemist Adventure – Epic Games Store Release Trailer",
+        "id": "NNgzG9yUBpI",
+        "title": "Dawn of Ages - Epic Games Store Launch Trailer",
         "channel": "Epic Games",
-        "url": "https://www.youtube.com/watch?v=oeCovuUMPPU"
+        "url": "https://www.youtube.com/watch?v=NNgzG9yUBpI"
       }
     },
     {
@@ -141,10 +146,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
+        "id": "KVAwSrOLGg0",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
       }
     },
     {
@@ -183,12 +188,7 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": {
-        "id": "_NuPJmiQh-A",
-        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
-      }
+      "trailer": null
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -200,10 +200,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -232,10 +232,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -368,10 +368,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "tNf8kZJeqQo",
-        "title": "Grand Theft Auto VI: Launch Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
