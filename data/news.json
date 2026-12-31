@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T22:17:14Z",
+  "generated": "2026-12-31T23:47:57Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -109,10 +109,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -204,7 +204,12 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": null
+      "trailer": {
+        "id": "_NuPJmiQh-A",
+        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
+      }
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -216,10 +221,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -248,10 +253,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -264,10 +269,10 @@
       "shelf": [],
       "game": "Silent Hill",
       "trailer": {
-        "id": "M_WNxWctGsk",
-        "title": "Silent Hill 2 - Official Launch Trailer",
+        "id": "fTPHkslPCr0",
+        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=M_WNxWctGsk"
+        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
       }
     },
     {
@@ -361,7 +366,12 @@
       "also": [],
       "shelf": [],
       "game": "Warhammer 40",
-      "trailer": null
+      "trailer": {
+        "id": "QbA4ZQI7AN8",
+        "title": "Total War: Warhammer 40,000 - Official Reveal Trailer | The Game Awards 2025",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=QbA4ZQI7AN8"
+      }
     },
     {
       "headline": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
@@ -384,10 +394,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     }
   ]
