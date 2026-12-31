@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:02:49Z",
+ "updated": "2026-12-31T17:26:46Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -51,6 +51,24 @@
    "published": "2026-12-16T16:00:06Z"
   },
   {
+   "id": "82gw4z0quIg",
+   "kind": "short",
+   "title": "Secret of Mana, the opening story and Mana fortress",
+   "url": "https://www.youtube.com/shorts/82gw4z0quIg",
+   "thumb": "https://i.ytimg.com/vi/82gw4z0quIg/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/82gw4z0quIg/hqdefault.jpg",
+   "published": "2026-12-31T16:00:10Z"
+  },
+  {
+   "id": "9OX_GptuiAQ",
+   "kind": "short",
+   "title": "A Link to the Past, the Ganon fight on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/9OX_GptuiAQ",
+   "thumb": "https://i.ytimg.com/vi/9OX_GptuiAQ/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/9OX_GptuiAQ/hqdefault.jpg",
+   "published": "2026-12-31T04:45:57Z"
+  },
+  {
    "id": "VvFGGeuNNiY",
    "kind": "short",
    "title": "Super Mario 64 Rainbow Ride Star with the Brawler64 Pro",
@@ -85,74 +103,56 @@
    "thumb": "https://i.ytimg.com/vi/uho3jHYqeVE/oar2.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/uho3jHYqeVE/hqdefault.jpg",
    "published": "2026-12-30T04:00:01Z"
-  },
-  {
-   "id": "Y-Ux68dHcU4",
-   "kind": "short",
-   "title": "X-Men: The Animated Series Theme Song (1992)",
-   "url": "https://www.youtube.com/shorts/Y-Ux68dHcU4",
-   "thumb": "https://i.ytimg.com/vi/Y-Ux68dHcU4/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/Y-Ux68dHcU4/hqdefault.jpg",
-   "published": "2026-12-30T01:00:07Z"
-  },
-  {
-   "id": "giK4p4EihZw",
-   "kind": "short",
-   "title": "Blues Brothers 2000 on a real N64 and CRT",
-   "url": "https://www.youtube.com/shorts/giK4p4EihZw",
-   "thumb": "https://i.ytimg.com/vi/giK4p4EihZw/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/giK4p4EihZw/hqdefault.jpg",
-   "published": "2026-12-29T22:00:27Z"
   }
  ],
  "tiktok": [
   {
+   "id": "7724068310588935438",
+   "title": "Cliffhanger on a real SNES",
+   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724068310588935438",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4zi5W2eQfqsAWnBHCkQZAHzsNAYCeMhEQp8rV~tplv-tiktokx-origin.image?dr=9636&x-expires=1798909200&x-signature=HYUMFwPR10SapAg4Sq4q4gTgXwY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798909200,
+   "published": "2026-12-27T19:29:56Z"
+  },
+  {
    "id": "7724068082603379981",
    "title": "Batman Forever on a real SNES",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724068082603379981",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4x2O4iyCgKF0mBAiUpzyZa5JA4B0IAPHIlkC~tplv-tiktokx-origin.image?dr=9636&x-expires=1798873200&x-signature=ZC9Yp%2FirTagUUpGwygwtmoXxnJY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798873200,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4x2O4iyCgKF0mBAiUpzyZa5JA4B0IAPHIlkC~tplv-tiktokx-origin.image?dr=9636&x-expires=1798909200&x-signature=jOj43rau1ImerYK2DlRhLeVylBg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798909200,
    "published": "2026-12-27T19:29:03Z"
   },
   {
    "id": "7724067822548126990",
    "title": "Army Men: Sarge's Heroes 2 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724067822548126990",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQIDatD0FQ9hMZx1bVLpABVCgfiIISBfgrWOkE~tplv-tiktokx-origin.image?dr=9636&x-expires=1798873200&x-signature=0c2FWlK4mc%2FtG7dO0jfnWeppepY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798873200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQIDatD0FQ9hMZx1bVLpABVCgfiIISBfgrWOkE~tplv-tiktokx-origin.image?dr=9636&x-expires=1798909200&x-signature=%2B9qcMd2%2BvadLU%2B6rEW4hKhWha0M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798909200,
    "published": "2026-12-27T19:28:02Z"
   },
   {
    "id": "7724067477193379085",
    "title": "Wave Race 64 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724067477193379085",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAAiHBFOIclB4Ap0sPUamI4Wczx4Zii82gPQW~tplv-tiktokx-origin.image?dr=9636&x-expires=1798873200&x-signature=wEgkFwMEJ6EByzHI8hsJiOfF4dw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798873200,
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAAiHBFOIclB4Ap0sPUamI4Wczx4Zii82gPQW~tplv-tiktokx-origin.image?dr=9636&x-expires=1798909200&x-signature=g4J9YSYMRNkXJiOQWDZXVXVuOZg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798909200,
    "published": "2026-12-27T19:26:42Z"
   },
   {
    "id": "7724067331365850398",
    "title": "Quake II on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724067331365850398",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocIKMp1ALUrDkVGxBBIL5miglRBAawfxiZBjAm~tplv-tiktokx-origin.image?dr=9636&x-expires=1798873200&x-signature=zxhE7Wl%2FgqCRm7ZOQOpUsPFStTM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798873200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocIKMp1ALUrDkVGxBBIL5miglRBAawfxiZBjAm~tplv-tiktokx-origin.image?dr=9636&x-expires=1798909200&x-signature=gxLrka2fCtwfcZZjKN%2FVvzHH45U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798909200,
    "published": "2026-12-27T19:26:08Z"
   },
   {
    "id": "7724067034383781134",
    "title": "NFL Quarterback Club 98 on a real N64",
    "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724067034383781134",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAliiBalPrGW4wEVblIAgnPzAAxYixB8Z7UFI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798873200&x-signature=%2F1VwWSF3MKwQ8UR1%2FXQrcw4jgBE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798873200,
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAliiBalPrGW4wEVblIAgnPzAAxYixB8Z7UFI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798909200&x-signature=5YhlQgocGzFGJV9RV2alQlAccz0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb_expires": 1798909200,
    "published": "2026-12-27T19:24:59Z"
-  },
-  {
-   "id": "7724066602894757133",
-   "title": "NBA Jam 2000 on a real N64",
-   "url": "https://www.tiktok.com/@rc.the.nostalgia.pro/video/7724066602894757133",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oktpDkfDSQtIVqrCwyiURMzWiB3AeEVpFCWrQg~tplv-tiktokx-origin.image?dr=9636&x-expires=1798873200&x-signature=pDty2P%2B1umJeVwP6z0O9XohhmKo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "thumb_expires": 1798873200,
-   "published": "2026-12-27T19:23:18Z"
   }
  ]
 }
