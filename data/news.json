@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:53:34Z",
+  "generated": "2026-12-31T23:54:47Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -27,7 +27,12 @@
       "also": [],
       "shelf": [],
       "game": "The Witcher 3",
-      "trailer": null
+      "trailer": {
+        "id": "XHrskkHf958",
+        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
+      }
     },
     {
       "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
