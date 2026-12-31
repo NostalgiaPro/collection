@@ -1,7 +1,72 @@
 {
-  "generated": "2026-12-31T17:26:48Z",
+  "generated": "2026-12-31T20:10:02Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
+      "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
+      "outlet": "Push Square",
+      "published": "2026-12-31T20:00:00Z",
+      "excerpt": "\"A matter of interpretation, I’d say\". Game of the Year articles are always such a joy to put together.",
+      "also": [
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/the-top-10-xbox-game-pass-titles-of-2026-as-determined-by-your-votes"
+        }
+      ],
+      "shelf": [],
+      "game": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+      "url": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
+      "outlet": "Polygon",
+      "published": "2026-12-31T19:25:18Z",
+      "excerpt": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
+      "also": [
+        {
+          "outlet": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026"
+        }
+      ],
+      "shelf": [],
+      "game": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+      "trailer": null
+    },
+    {
+      "headline": "GameSir Reveals Project Tarantula 2, A Controller Than Can Swap Between Xbox And PlayStation Layouts",
+      "url": "https://www.purexbox.com/news/2026/12/gamesir-reveals-project-tarantula-2-a-controller-than-can-swap-between-xbox-and-playstation-layouts",
+      "outlet": "Pure Xbox",
+      "published": "2026-12-31T19:00:00Z",
+      "excerpt": "You can swap ABXY display buttons for custom animations. GameSir recently unveiled Project Tarantula 2 - a reimagining of its popular Taratula Series third-party controllers.",
+      "also": [],
+      "shelf": [],
+      "game": "GameSir",
+      "trailer": null
+    },
+    {
+      "headline": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
+      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T18:30:00Z",
+      "excerpt": "\"Everyone's waiting for you\". It's 2027 in Japan, and companies, developers, and people across the world are beginning to ring in the New Year with celebrations and announcements.",
+      "also": [],
+      "shelf": [],
+      "game": "The Music Of Mother Will Celebrate Mother 3",
+      "trailer": null
+    },
+    {
+      "headline": "What Can We Learn From the State of Video Games in 2026? Nothing!",
+      "url": "https://www.polygon.com/video-game-industry-2026-analysis/",
+      "outlet": "Polygon",
+      "published": "2026-12-31T17:30:20Z",
+      "excerpt": "A complicated year for video games made it hard to figure out what's working and what's not in a troubled industry.",
+      "also": [],
+      "shelf": [],
+      "game": "Can We Learn From the State of Video Games in 2026? Nothing!",
+      "trailer": null
+    },
     {
       "headline": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
       "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
@@ -267,17 +332,6 @@
       "trailer": null
     },
     {
-      "headline": "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
-      "url": "https://www.polygon.com/gaming-new-years-resolutions-2027/",
-      "outlet": "Polygon",
-      "published": "2026-12-31T12:00:22Z",
-      "excerpt": "Stop buying new games (…for the most part) and set a gaming bedtime! These 9 New Year’s resolutions for gamers have a shot at lasting past January",
-      "also": [],
-      "shelf": [],
-      "game": "9 Gaming New Year",
-      "trailer": null
-    },
-    {
       "headline": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
       "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
       "outlet": "Nintendo Life",
@@ -324,60 +378,6 @@
       "also": [],
       "shelf": [],
       "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
-      "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
-      "outlet": "Push Square",
-      "published": "2026-12-31T11:00:00Z",
-      "excerpt": "Who's the all-seer? The year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/features/pure-xboxs-game-of-the-year-2026-the-results-you-didnt-see"
-        }
-      ],
-      "shelf": [],
-      "game": "Feature: Our PS5 Predictions for 2026 - Results",
-      "trailer": null
-    },
-    {
-      "headline": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
-      "url": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
-      "outlet": "IGN",
-      "published": "2026-12-31T10:14:53Z",
-      "excerpt": "IGN interviews Pragmata director Cho Yonghee to get fresh details on the making of Capcom's new hit game, and reveals whether he accepts Diana as a real person.",
-      "also": [],
-      "shelf": [],
-      "game": "Pragmata Director Says It",
-      "trailer": null
-    },
-    {
-      "headline": "Magic: The Gathering’s Best and Worst Draft Formats of 2026 Expose a Bigger Problem",
-      "url": "https://www.polygon.com/mtg-magic-the-gathering-2026-draft-limited-review/",
-      "outlet": "Polygon",
-      "published": "2026-12-31T10:00:21Z",
-      "excerpt": "2026 had some great MTG sets to draft, like Reality Fracture, but also some total duds like Star Trek, and it all points to one big issue.",
-      "also": [],
-      "shelf": [],
-      "game": "Magic: The Gathering",
-      "trailer": null
-    },
-    {
-      "headline": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
-      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
-      "outlet": "Eurogamer",
-      "published": "2026-12-31T10:00:00Z",
-      "excerpt": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault – although this was a very temporary kind of success.",
-      "also": [],
-      "shelf": [],
-      "game": "Grand Theft Auto 6",
       "trailer": {
         "id": "rz1B4B2yBZY",
         "title": "Grand Theft Auto VI Launch Trailer",
