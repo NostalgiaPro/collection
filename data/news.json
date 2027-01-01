@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T02:58:48Z",
+  "generated": "2027-01-01T02:59:49Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -146,10 +146,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
+        "id": "KVAwSrOLGg0",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
       }
     },
     {
@@ -248,10 +248,10 @@
       "shelf": [],
       "game": "Silent Hill",
       "trailer": {
-        "id": "fTPHkslPCr0",
-        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
+        "id": "7f5qac5f3mE",
+        "title": "Silent Hill 2 - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=7f5qac5f3mE"
       }
     },
     {
@@ -275,10 +275,10 @@
       "shelf": [],
       "game": "Kingdom Come: Deliverance 2",
       "trailer": {
-        "id": "sXDoP90YkOc",
-        "title": "Kingdom Come: Deliverance II - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=sXDoP90YkOc"
+        "id": "RsV5o5hK39I",
+        "title": "Kingdom Come: Deliverance II | Launch Trailer | PS5",
+        "channel": "PlayStation Australia",
+        "url": "https://www.youtube.com/watch?v=RsV5o5hK39I"
       }
     },
     {
@@ -345,7 +345,12 @@
       "also": [],
       "shelf": [],
       "game": "Warhammer 40",
-      "trailer": null
+      "trailer": {
+        "id": "8we-uKZaQqs",
+        "title": "Total War: WARHAMMER 40,000 - Announce Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=8we-uKZaQqs"
+      }
     },
     {
       "headline": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
