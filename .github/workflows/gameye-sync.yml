@@ -26,14 +26,21 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install build dependencies
+        run: pip install "pillow>=10" fonttools brotli
+
       - name: Sync from GameEye
         id: sync
         run: |
           set -euo pipefail
           python3 tools/gameye_sync.py | tee /tmp/gameye-sync.log
+          if ! git diff --quiet -- data/catalog-home.js; then
+            python3 tools/gameye_publish.py
+          fi
           # Commit only when the shelf or tracking lists actually change.
           # Ignore gameye_sync_state.json alone (it always bumps last_run).
           if git diff --quiet -- index.html stats.html consoles.html \
+              data/catalog-home.js \
               data/shelf-games.json \
               tools/data/gameye_baseline.json \
               tools/data/gameye_pending_new.json \
@@ -50,9 +57,21 @@ jobs:
           set -euo pipefail
           git config user.name "gameye-sync[bot]"
           git config user.email "gameye-sync[bot]@users.noreply.github.com"
-          git add index.html stats.html consoles.html data/shelf-games.json \
-            tools/data/gameye_baseline.json tools/data/gameye_pending_new.json \
-            tools/data/gameye_removed_flags.json tools/data/gameye_sync_state.json
+          if ! git diff --quiet -- data/catalog-home.js; then
+            python3 tools/check_counts.py
+            # Stage every generated page and data file together with the catalog.
+            if [ -n "$(git ls-files --deleted)" ]; then
+              echo "Refusing to commit: GameEye rebuild deleted tracked files."
+              git ls-files --deleted
+              exit 1
+            fi
+            git add -u
+            git add -- game/*.html console/*.html best/*.html games/*.html
+          else
+            git add index.html stats.html consoles.html data/shelf-games.json \
+              tools/data/gameye_baseline.json tools/data/gameye_pending_new.json \
+              tools/data/gameye_removed_flags.json tools/data/gameye_sync_state.json
+          fi
           msg="GameEye sync: update shelf from thenostalgiapro"
           if grep -q "adding " /tmp/gameye-sync.log; then
             msg=$(grep "adding " /tmp/gameye-sync.log | head -1)

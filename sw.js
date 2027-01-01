@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v281";
+const CACHE = "nostalgiapro-v282";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
@@ -24,7 +24,7 @@ const PRECACHE = [
   "/css/timeline.css", "/js/timeline.js?v=261", "/css/live.css?v=261",
   "/js/live-api.js?v=272", "/js/live-arcade.js?v=261", "/js/live-votes.js?v=261",
   "/js/my-shelf.js?v=262", "/js/home-pulse.js?v=265", "/js/page-votes.js?v=262",
-  "/js/home-app.js?v=262", "/data/catalog-home.js?v=262", "/css/shelf.css?v=263",
+  "/js/home-app.js?v=262", "/data/catalog-home.js?v=282", "/css/shelf.css?v=263",
   "/css/home-index.css?v=262", "/js/trivia.js?v=262", "/tonight.html",
   "/css/console-hub.css?v=260", "/js/console-hub.js", "/js/console-hub.js?v=260",
   "/css/game-magazine.css", "/css/game-magazine.css?v=255", "/css/challenge-card.css", "/css/challenge-card.css?v=255", "/js/challenge-card.js",

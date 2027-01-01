@@ -173,6 +173,6 @@
   ]).then(function (pair) {
     render(pair[0], movieCountFromHtml(pair[1]) || 245, pair[2] || []);
   }).catch(function () {
-    document.getElementById("kpis").innerHTML = kpi('<span data-count="games">878</span>', "Games");
+    document.getElementById("kpis").innerHTML = kpi('<span data-count="games">879</span>', "Games");
   });
 })();
