@@ -1,7 +1,18 @@
 {
-  "generated": "2027-01-01T04:03:04Z",
+  "generated": "2027-01-01T07:24:30Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Happy New Year!",
+      "url": "https://www.purexbox.com/news/2027/01/happy-new-year",
+      "outlet": "Pure Xbox",
+      "published": "2027-01-01T05:00:00Z",
+      "excerpt": "The year of Fable, Clockwork Revolution & more... 2027 has officially begun, which means we're now entering the 26th year of Xbox's existence, following what can only be described as one of the most rollercoaster years in the history of the brand.",
+      "also": [],
+      "shelf": [],
+      "game": "Happy New Year!",
+      "trailer": null
+    },
     {
       "headline": "The Video Games We Played the Most in 2026",
       "url": "https://www.polygon.com/most-played-video-games-2026-hours/",
@@ -130,10 +141,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "QAbuVZlaBqk",
-        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk"
+        "id": "9yy3Q15WVZ8",
+        "title": "METRO 2039 | The Game Awards Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
       }
     },
     {
@@ -146,10 +157,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "KVAwSrOLGg0",
-        "title": "Mega Man: Dual Override - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+        "id": "ns9PeyTg2pk",
+        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     },
     {
@@ -188,7 +199,12 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": null
+      "trailer": {
+        "id": "EJvVeekzITc",
+        "title": "Stalker 2 - Official PS5 Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=EJvVeekzITc"
+      }
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -373,17 +389,6 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
-    },
-    {
-      "headline": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T11:30:00Z",
-      "excerpt": "\"At that time I was the only person working on its scenario\". Seven years after it began, the Final Fantasy VII Remake trilogy concludes in 2027 with Final Fantasy VII Revelation , which looks to be absolutely massive.",
-      "also": [],
-      "shelf": [],
-      "game": "Final Fantasy VII Nearly",
-      "trailer": null
     }
   ]
 }
