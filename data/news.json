@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T00:29:52Z",
+  "generated": "2027-01-01T00:30:54Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -137,22 +137,6 @@
       }
     },
     {
-      "headline": "Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time",
-      "url": "https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/",
-      "outlet": "Polygon",
-      "published": "2026-12-31T16:13:46Z",
-      "excerpt": "The Epic Games Store has a selection of free PC games that changes every week. The latest free offering will be available until Jan.",
-      "also": [],
-      "shelf": [],
-      "game": "Epic Games Store",
-      "trailer": {
-        "id": "NNgzG9yUBpI",
-        "title": "Dawn of Ages - Epic Games Store Launch Trailer",
-        "channel": "Epic Games",
-        "url": "https://www.youtube.com/watch?v=NNgzG9yUBpI"
-      }
-    },
-    {
       "headline": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
       "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
       "outlet": "VGC",
@@ -264,10 +248,10 @@
       "shelf": [],
       "game": "Silent Hill",
       "trailer": {
-        "id": "fTPHkslPCr0",
-        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
+        "id": "M_WNxWctGsk",
+        "title": "Silent Hill 2 - Official Launch Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
+        "url": "https://www.youtube.com/watch?v=M_WNxWctGsk"
       }
     },
     {
@@ -394,6 +378,17 @@
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
+    },
+    {
+      "headline": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+      "outlet": "Nintendo Life",
+      "published": "2026-12-31T11:30:00Z",
+      "excerpt": "\"At that time I was the only person working on its scenario\". Seven years after it began, the Final Fantasy VII Remake trilogy concludes in 2027 with Final Fantasy VII Revelation , which looks to be absolutely massive.",
+      "also": [],
+      "shelf": [],
+      "game": "Final Fantasy VII Nearly",
+      "trailer": null
     }
   ]
 }
