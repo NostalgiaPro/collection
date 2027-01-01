@@ -1,7 +1,38 @@
 {
-  "generated": "2027-01-01T17:43:48Z",
+  "generated": "2027-01-01T20:24:16Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
+      "outlet": "Push Square",
+      "published": "2027-01-01T20:00:00Z",
+      "excerpt": "Another huge year for PS5. As has become a Push Square tradition, we're wrapping up our Game of the Year coverage by looking towards the future.",
+      "also": [
+        {
+          "outlet": "Polygon",
+          "url": "https://www.polygon.com/most-anticipated-games-2027/"
+        },
+        {
+          "outlet": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/game-of-the-year-pure-xbox-readers-20-most-anticipated-xbox-games-of-2027"
+        }
+      ],
+      "shelf": [],
+      "game": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
+      "trailer": null
+    },
+    {
+      "headline": "PS5's Arknights: Endfield Doubles Down on Management Sim in Sequel-Sized Update",
+      "url": "https://www.pushsquare.com/news/2027/01/ps5s-arknights-endfield-doubles-down-on-management-sim-in-sequel-sized-update",
+      "outlet": "Push Square",
+      "published": "2027-01-01T19:00:00Z",
+      "excerpt": "Plus, PSSR improvements for better visuals on PS5 Pro. Two hours !",
+      "also": [],
+      "shelf": [],
+      "game": "PS5's Arknights: Endfield Doubles Down",
+      "trailer": null
+    },
     {
       "headline": "Sony Sues US Government Over Tariff Refunds, After Judge Ruled It Doesn't Need to Share Windfall with Consumers",
       "url": "https://www.pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers",
@@ -126,22 +157,6 @@
       "trailer": null
     },
     {
-      "headline": "The 50 Most Anticipated Games of 2027",
-      "url": "https://www.polygon.com/most-anticipated-games-2027/",
-      "outlet": "Polygon",
-      "published": "2027-01-01T11:00:21Z",
-      "excerpt": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/features/game-of-the-year-pure-xbox-readers-20-most-anticipated-xbox-games-of-2027"
-        }
-      ],
-      "shelf": [],
-      "game": "The 50 Most Anticipated Games of 2027",
-      "trailer": null
-    },
-    {
       "headline": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
       "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
       "outlet": "Eurogamer",
@@ -172,38 +187,6 @@
       "also": [],
       "shelf": [],
       "game": "Editorial: Happy 2027 From Team Nintendo Life",
-      "trailer": null
-    },
-    {
-      "headline": "The Video Games We Played the Most in 2026",
-      "url": "https://www.polygon.com/most-played-video-games-2026-hours/",
-      "outlet": "Polygon",
-      "published": "2026-12-31T22:00:21Z",
-      "excerpt": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers"
-        }
-      ],
-      "shelf": [],
-      "game": "The Video Games We Played the Most in 2026",
-      "trailer": null
-    },
-    {
-      "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
-      "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
-      "outlet": "Push Square",
-      "published": "2026-12-31T20:00:00Z",
-      "excerpt": "\"A matter of interpretation, I’d say\". Game of the Year articles are always such a joy to put together.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/features/the-top-10-xbox-game-pass-titles-of-2026-as-determined-by-your-votes"
-        }
-      ],
-      "shelf": [],
-      "game": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
       "trailer": null
     },
     {
@@ -259,10 +242,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "9yy3Q15WVZ8",
-        "title": "METRO 2039 | The Game Awards Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
+        "id": "QAbuVZlaBqk",
+        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk"
       }
     },
     {
@@ -377,10 +360,10 @@
       "shelf": [],
       "game": "Silent Hill",
       "trailer": {
-        "id": "fTPHkslPCr0",
-        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
+        "id": "M_WNxWctGsk",
+        "title": "Silent Hill 2 - Official Launch Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
+        "url": "https://www.youtube.com/watch?v=M_WNxWctGsk"
       }
     },
     {
@@ -393,6 +376,22 @@
       "shelf": [],
       "game": "Warren Spector",
       "trailer": null
+    },
+    {
+      "headline": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+      "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+      "outlet": "Eurogamer",
+      "published": "2026-12-31T14:13:40Z",
+      "excerpt": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine.",
+      "also": [],
+      "shelf": [],
+      "game": "Kingdom Come: Deliverance 2",
+      "trailer": {
+        "id": "sXDoP90YkOc",
+        "title": "Kingdom Come: Deliverance II - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=sXDoP90YkOc"
+      }
     }
   ]
 }
