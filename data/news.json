@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T03:53:16Z",
+  "generated": "2027-01-01T03:54:16Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -188,12 +188,7 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": {
-        "id": "_NuPJmiQh-A",
-        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
-      }
+      "trailer": null
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
