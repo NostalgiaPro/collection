@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T03:50:48Z",
+  "generated": "2027-01-01T03:52:01Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -146,10 +146,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "KVAwSrOLGg0",
-        "title": "Mega Man: Dual Override - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+        "id": "ns9PeyTg2pk",
+        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     },
     {
@@ -188,7 +188,12 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": null
+      "trailer": {
+        "id": "_NuPJmiQh-A",
+        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
+      }
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -216,10 +221,10 @@
       "shelf": [],
       "game": "Zenless Zone Zero",
       "trailer": {
-        "id": "Alr_9zIyDZ0",
-        "title": "Zenless Zone Zero - Announcement Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=Alr_9zIyDZ0"
+        "id": "iOousdE3hiE",
+        "title": "Zenless Zone Zero - Release Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=iOousdE3hiE"
       }
     },
     {
@@ -248,10 +253,10 @@
       "shelf": [],
       "game": "Silent Hill",
       "trailer": {
-        "id": "7f5qac5f3mE",
-        "title": "Silent Hill 2 - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=7f5qac5f3mE"
+        "id": "M_WNxWctGsk",
+        "title": "Silent Hill 2 - Official Launch Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=M_WNxWctGsk"
       }
     },
     {
