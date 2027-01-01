@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T03:13:39Z",
+  "generated": "2027-01-01T03:14:54Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -27,12 +27,7 @@
       "also": [],
       "shelf": [],
       "game": "The Witcher 3",
-      "trailer": {
-        "id": "XHrskkHf958",
-        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
-      }
+      "trailer": null
     },
     {
       "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
@@ -146,10 +141,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
+        "id": "KVAwSrOLGg0",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
       }
     },
     {
@@ -247,12 +242,7 @@
       "also": [],
       "shelf": [],
       "game": "Silent Hill",
-      "trailer": {
-        "id": "fTPHkslPCr0",
-        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
-      }
+      "trailer": null
     },
     {
       "headline": "Warren Spector's Thick as Thieves goes open source now that development has ended",
