@@ -3,7 +3,7 @@
 
 Reads the public GameEye collection API, compares against
 tools/data/gameye_baseline.json, and inserts only brand-new game ids into the
-RAW shelf in index.html (and mirrored RAW copies). Never removes games from
+RAW shelf in data/catalog-home.js (and mirrored RAW copies). Never removes games from
 the site; disappearances are flagged in tools/data/gameye_removed_flags.json.
 
 Usage:
