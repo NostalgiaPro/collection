@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T01:14:55Z",
+  "generated": "2027-01-01T02:50:56Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -130,10 +130,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "9yy3Q15WVZ8",
-        "title": "METRO 2039 | The Game Awards Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
+        "id": "QAbuVZlaBqk",
+        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk"
       }
     },
     {
@@ -188,7 +188,12 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": null
+      "trailer": {
+        "id": "_NuPJmiQh-A",
+        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
+      }
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
