@@ -52,7 +52,7 @@
 <link rel="stylesheet" href="/css/play.css?v=260">
 <link rel="stylesheet" href="/css/live.css?v=262">
 <link rel="stylesheet" href="/css/shelf.css?v=262">
-<link rel="stylesheet" href="/css/home-index.css?v=262">
+<link rel="stylesheet" href="/css/home-index.css?v=282">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -428,6 +428,12 @@
       </div>
       <div class="mag-rail" id="magAddedRail"></div>
     </section>
+
+    <section class="mag-rail-wrap" id="htPosts" aria-labelledby="htNewH" hidden>
+      <div class="mag-head"><h2 id="htNewH">Latest Posts</h2></div>
+      <div class="ht-row" id="htRow"></div>
+    </section>
+    <script src="/js/latest-posts.js?v=1" defer></script>
 
     <!-- LATEST VIDEOS: newest public uploads. /latest-videos.js fills both rows from /data/latest-videos.json
          (refreshed by the "Latest videos feed" GitHub Action). The channel cards stay if the file will not load. -->
