@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T00:45:01Z",
+  "generated": "2027-01-01T00:45:57Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -109,10 +109,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BCKMMsQULKg",
-        "title": "GTA 6 (Grand Theft Auto 6) - Official Extended Look Teaser Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=BCKMMsQULKg"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -188,7 +188,12 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": null
+      "trailer": {
+        "id": "_NuPJmiQh-A",
+        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
+      }
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -200,10 +205,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BCKMMsQULKg",
-        "title": "GTA 6 (Grand Theft Auto 6) - Official Extended Look Teaser Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=BCKMMsQULKg"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -232,10 +237,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BCKMMsQULKg",
-        "title": "GTA 6 (Grand Theft Auto 6) - Official Extended Look Teaser Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=BCKMMsQULKg"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
@@ -368,10 +373,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "BCKMMsQULKg",
-        "title": "GTA 6 (Grand Theft Auto 6) - Official Extended Look Teaser Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=BCKMMsQULKg"
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
       }
     },
     {
