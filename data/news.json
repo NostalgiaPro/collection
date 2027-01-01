@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T01:06:27Z",
+  "generated": "2027-01-01T01:07:49Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -35,57 +35,14 @@
       }
     },
     {
-      "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
-      "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
-      "outlet": "Push Square",
-      "published": "2026-12-31T20:00:00Z",
-      "excerpt": "\"A matter of interpretation, I’d say\". Game of the Year articles are always such a joy to put together.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/features/the-top-10-xbox-game-pass-titles-of-2026-as-determined-by-your-votes"
-        }
-      ],
-      "shelf": [],
-      "game": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
-      "trailer": null
-    },
-    {
       "headline": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
       "url": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
       "outlet": "Polygon",
       "published": "2026-12-31T19:25:18Z",
       "excerpt": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
-      "also": [
-        {
-          "outlet": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026"
-        }
-      ],
+      "also": [],
       "shelf": [],
       "game": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-      "trailer": null
-    },
-    {
-      "headline": "GameSir Reveals Project Tarantula 2, A Controller Than Can Swap Between Xbox And PlayStation Layouts",
-      "url": "https://www.purexbox.com/news/2026/12/gamesir-reveals-project-tarantula-2-a-controller-than-can-swap-between-xbox-and-playstation-layouts",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-31T19:00:00Z",
-      "excerpt": "You can swap ABXY display buttons for custom animations. GameSir recently unveiled Project Tarantula 2 - a reimagining of its popular Taratula Series third-party controllers.",
-      "also": [],
-      "shelf": [],
-      "game": "GameSir",
-      "trailer": null
-    },
-    {
-      "headline": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
-      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T18:30:00Z",
-      "excerpt": "\"Everyone's waiting for you\". It's 2027 in Japan, and companies, developers, and people across the world are beginning to ring in the New Year with celebrations and announcements.",
-      "also": [],
-      "shelf": [],
-      "game": "The Music Of Mother Will Celebrate Mother 3",
       "trailer": null
     },
     {
@@ -130,49 +87,11 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "9yy3Q15WVZ8",
-        "title": "METRO 2039 | The Game Awards Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
-      }
-    },
-    {
-      "headline": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
-      "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
-      "outlet": "VGC",
-      "published": "2026-12-31T16:00:38Z",
-      "excerpt": "2027 Preview: Hopefully Mega Man Dual Override is the first sign that the Blue Bomber is back for good",
-      "also": [],
-      "shelf": [],
-      "game": "Mega Man: Dual Override",
-      "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "id": "QAbuVZlaBqk",
+        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
         "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
+        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk"
       }
-    },
-    {
-      "headline": "Here Are All The Games Coming To The eShop This Week (31st December)",
-      "url": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-31st-december",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T16:00:00Z",
-      "excerpt": "Big Hops Together! Ridge Racer 2!",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign",
-      "outlet": "Push Square",
-      "published": "2026-12-31T16:00:00Z",
-      "excerpt": "For the players, James. For my money, IOI’s Hitman: World of Assassination trilogy is one of the greatest games of all time.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
     },
     {
       "headline": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
@@ -180,12 +99,7 @@
       "outlet": "Eurogamer",
       "published": "2026-12-31T15:41:00Z",
       "excerpt": "GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl , offering a glimpse of the game's next chapter.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/stalker-2-team-teases-its-next-chapter-coming-in-2027"
-        }
-      ],
+      "also": [],
       "shelf": [],
       "game": "Stalker 2",
       "trailer": {
@@ -212,22 +126,6 @@
       }
     },
     {
-      "headline": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027",
-      "url": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
-      "outlet": "Push Square",
-      "published": "2026-12-31T15:30:00Z",
-      "excerpt": "Time is limited. In the increasingly crowded PS5 gacha game space, competition is at an all-time high.",
-      "also": [],
-      "shelf": [],
-      "game": "Zenless Zone Zero",
-      "trailer": {
-        "id": "Alr_9zIyDZ0",
-        "title": "Zenless Zone Zero - Announcement Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=Alr_9zIyDZ0"
-      }
-    },
-    {
       "headline": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
       "url": "https://www.ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us",
       "outlet": "IGN",
@@ -241,22 +139,6 @@
         "title": "Grand Theft Auto VI Launch Trailer",
         "channel": "Rockstar Games",
         "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T15:00:00Z",
-      "excerpt": "Dead Island 2 also rated. If you thought ports would be calming down on Switch 2, think again.",
-      "also": [],
-      "shelf": [],
-      "game": "Silent Hill",
-      "trailer": {
-        "id": "fTPHkslPCr0",
-        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
       }
     },
     {
@@ -287,39 +169,6 @@
       }
     },
     {
-      "headline": "Game Of The Year: Pure Xbox Readers' 20 Most Anticipated Xbox Games Of 2027",
-      "url": "https://www.purexbox.com/features/game-of-the-year-pure-xbox-readers-20-most-anticipated-xbox-games-of-2027",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-31T14:10:00Z",
-      "excerpt": "As voted by you! It's time to wrap up our Game of the Year conversations for another year by looking ahead at what's to come.",
-      "also": [],
-      "shelf": [],
-      "game": "Pure Xbox Readers' 20",
-      "trailer": null
-    },
-    {
-      "headline": "There might never be another Nintendo Switch 2 game like The Duskbloods",
-      "url": "https://www.videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods/",
-      "outlet": "VGC",
-      "published": "2026-12-31T14:00:42Z",
-      "excerpt": "2027 Preview: Why The Duskbloods is FromSoftware's biggest gamble since Sekiro",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Queen's Domain Sequel Is Unlikely, But Next Game Will Take Place In \"Connected Universe\"",
-      "url": "https://www.nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T13:30:00Z",
-      "excerpt": "\"We were gonna probably not approach sequels ever\". It's safe to say that Queen's Domain has been a hit, selling 500,000 copies in just a few months and appearing in various Game of the Year lists across the industry — including our own.",
-      "also": [],
-      "shelf": [],
-      "game": "Queen",
-      "trailer": null
-    },
-    {
       "headline": "Explore Vale Sangora With IGN's The Blood of Dawnwalker Map and Guide",
       "url": "https://www.ign.com/articles/explore-vale-sangora-with-igns-the-blood-of-dawnwalker-map-and-guide",
       "outlet": "IGN",
@@ -331,17 +180,6 @@
       "trailer": null
     },
     {
-      "headline": "Seven Original Xbox Games We Hope To See More Of In 2027",
-      "url": "https://www.purexbox.com/news/2026/12/seven-original-xbox-games-we-hope-to-see-more-of-in-2027",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-31T12:34:00Z",
-      "excerpt": "Confirmed announcements, rumours, and wishful thinking. It's been 25 years since Microsoft debuted the original Xbox console alongside its 20 launch titles.",
-      "also": [],
-      "shelf": [],
-      "game": "To See More Of In 2027",
-      "trailer": null
-    },
-    {
       "headline": "What if the Emperor Actually Woke Up? We Asked 3 Warhammer 40,000 Lore Experts What That Might Look Like, and What Might Happen Next",
       "url": "https://www.ign.com/articles/what-if-the-emperor-actually-woke-up-we-asked-3-warhammer-40000-lore-experts-what-that-might-look-like-and-what-might-happen-next",
       "outlet": "IGN",
@@ -350,22 +188,6 @@
       "also": [],
       "shelf": [],
       "game": "Warhammer 40",
-      "trailer": {
-        "id": "QbA4ZQI7AN8",
-        "title": "Total War: Warhammer 40,000 - Official Reveal Trailer | The Game Awards 2025",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=QbA4ZQI7AN8"
-      }
-    },
-    {
-      "headline": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
-      "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T12:00:00Z",
-      "excerpt": "Breaking one's backlog. With just over 24 hours left in the year, I rolled credits on Ocarina of Time .",
-      "also": [],
-      "shelf": [],
-      "game": "I'm Binning The Backlog In 2027",
       "trailer": null
     },
     {
@@ -385,15 +207,198 @@
       }
     },
     {
-      "headline": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T11:30:00Z",
-      "excerpt": "\"At that time I was the only person working on its scenario\". Seven years after it began, the Final Fantasy VII Remake trilogy concludes in 2027 with Final Fantasy VII Revelation , which looks to be absolutely massive.",
+      "headline": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+      "outlet": "IGN",
+      "published": "2026-12-31T11:02:48Z",
+      "excerpt": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
       "also": [],
       "shelf": [],
-      "game": "Final Fantasy VII Nearly",
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+      "url": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+      "outlet": "IGN",
+      "published": "2026-12-31T10:14:53Z",
+      "excerpt": "IGN interviews Pragmata director Cho Yonghee to get fresh details on the making of Capcom's new hit game, and reveals whether he accepts Diana as a real person.",
+      "also": [],
+      "shelf": [],
+      "game": "Pragmata Director Says It",
       "trailer": null
+    },
+    {
+      "headline": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+      "outlet": "Eurogamer",
+      "published": "2026-12-31T10:00:00Z",
+      "excerpt": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault – although this was a very temporary kind of success.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto 6",
+      "trailer": {
+        "id": "3JUboYgqIxc",
+        "title": "Grand Theft Auto VI | Trailer de lançamento",
+        "channel": "Rockstar Games Brasil",
+        "url": "https://www.youtube.com/watch?v=3JUboYgqIxc"
+      }
+    },
+    {
+      "headline": "First PlayStation Plus Games for 2027 Confirmed",
+      "url": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
+      "outlet": "IGN",
+      "published": "2026-12-30T18:22:09Z",
+      "excerpt": "PlayStation has revealed the free games coming to PlayStation Plus in January 2027.",
+      "also": [
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/"
+        }
+      ],
+      "shelf": [],
+      "game": "PlayStation Plus Games for 2027 Confirmed",
+      "trailer": null
+    },
+    {
+      "headline": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "outlet": "Eurogamer",
+      "published": "2026-12-30T17:12:50Z",
+      "excerpt": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks.",
+      "also": [],
+      "shelf": [],
+      "game": "Warhammer 40",
+      "trailer": null
+    },
+    {
+      "headline": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+      "url": "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
+      "outlet": "IGN",
+      "published": "2026-12-30T16:46:39Z",
+      "excerpt": "YouTuber The Scenic Gamer went to Key Largo in Florida, which is what GTA 6’s first chapter area, Key Lento, is based on. As well as visiting what looks like Jason’s stilted seafront house, the YouTuber saw the marina and the Rusty Anchor bar, which looks exactly the same as it does in-game.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "outlet": "Eurogamer",
+      "published": "2026-12-30T16:14:20Z",
+      "excerpt": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out.",
+      "also": [],
+      "shelf": [],
+      "game": "PlayStation",
+      "trailer": {
+        "id": "-f1FCpaawmI",
+        "title": "27\" Gaming Monitor with DualSense Charging Hook - Features Trailer | PlayStation",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=-f1FCpaawmI"
+      }
+    },
+    {
+      "headline": "Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve",
+      "url": "https://www.ign.com/articles/resident-evil-has-ruled-horror-gaming-for-30-years-by-always-being-ahead-of-the-curve",
+      "outlet": "IGN",
+      "published": "2026-12-30T15:00:00Z",
+      "excerpt": "Resident Evil has been the king of horror gaming, console generation after console generation, by always staying ahead of what gamers would crave from horror.",
+      "also": [],
+      "shelf": [],
+      "game": "30 Years",
+      "trailer": null
+    },
+    {
+      "headline": "Hogwarts Legacy Map and Guide: Your Comprehensive Companion Tool",
+      "url": "https://www.ign.com/articles/hogwarts-legacy-map-and-guide-your-comprehensive-companion-tool",
+      "outlet": "IGN",
+      "published": "2026-12-30T14:00:00Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "Hogwarts Legacy Map and Guide: Your Comprehensive Companion Tool",
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+      "url": "https://www.ign.com/articles/relationship-level-patch-gta-6",
+      "outlet": "IGN",
+      "published": "2026-12-30T12:20:11Z",
+      "excerpt": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+      "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
+      "outlet": "Eurogamer",
+      "published": "2026-12-30T10:11:00Z",
+      "excerpt": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that flips everything on its head in Queen's Domain.",
+      "also": [],
+      "shelf": [],
+      "game": "Queen",
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+      "url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+      "outlet": "IGN",
+      "published": "2026-12-30T09:36:29Z",
+      "excerpt": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Discover Everything New in Crimson Desert With Our Updated Interactive Map and Guide",
+      "url": "https://www.ign.com/articles/complete-crimson-deserts-charting-the-unknown-dlc-with-our-updated-map-and-guide",
+      "outlet": "IGN",
+      "published": "2026-12-30T07:00:00Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": null,
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+      "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+      "outlet": "IGN",
+      "published": "2026-12-29T23:22:11Z",
+      "excerpt": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
     }
   ]
 }
