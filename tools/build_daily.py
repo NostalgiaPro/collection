@@ -5,9 +5,9 @@ the spine shelf and Play tonight.
 
 Writes data/shelf-games.json: every game on the shelf (title, system,
 condition, photo, release year, beaten, genre, game page, review number).
-Same source as everything else: the RAW block in index.html.
+Same source as everything else: the RAW block in data/catalog-home.js.
 """
-import json, os, sys
+import json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sitedata as sd
@@ -18,7 +18,6 @@ OUT_GAMES = os.path.join(ROOT, "data", "shelf-games.json")
 
 def display_title(t):
     """Drop [edition] tags, e.g. 'Excitebike [5 Screw]' -> 'Excitebike'."""
-    import re
     return re.sub(r"\s*\[[^\]]*\]", "", t).strip()
 
 
@@ -30,13 +29,21 @@ def build_games():
     for n, _t, _s, _score, slugs, _url in sd.load_reviews():
         for k in slugs:
             reviewed.setdefault(k, n)
+    # Keep the edition tag in display title when two games on the same system
+    # share the same stripped title (e.g. Metroid and Metroid [Classic Series]).
+    base_counts = {}
+    for g in games:
+        key = (display_title(g["title"]).lower(), g["system"])
+        base_counts[key] = base_counts.get(key, 0) + 1
     out = []
     for g in games:
         p = sd.photo_for(g["slug"])
         rel = g.get("released")
+        stripped = display_title(g["title"])
+        disp = g["title"] if base_counts.get((stripped.lower(), g["system"]), 0) > 1 else stripped
         out.append({
             "t": g["title"],
-            "d": display_title(g["title"]),
+            "d": disp,
             "s": sidx[g["system"]],
             "c": g["cond"],
             "k": g["slug"],

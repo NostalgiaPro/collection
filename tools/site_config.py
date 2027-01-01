@@ -13,7 +13,7 @@ IMAGE_TRIES = ["images/{slug}" + IMAGE_EXT, "images/{slug}" + IMAGE_FALLBACK_EXT
                "images/placeholders/{slug}.webp"]
 
 # Fallback share picture when a game has no photo.
-OG_FALLBACK = "/og-image.png?v=878"
+OG_FALLBACK = "/og-image.png?v=880"
 
 X_HANDLE = "NostalgiaPro"
 
