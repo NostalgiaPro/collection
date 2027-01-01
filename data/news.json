@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T00:38:36Z",
+  "generated": "2027-01-01T00:39:33Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -130,10 +130,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "9bMiy7ApF5c",
-        "title": "METRO 2039 - Gameplay Reveal Trailer | Hunter",
-        "channel": "GameSpot",
-        "url": "https://www.youtube.com/watch?v=9bMiy7ApF5c"
+        "id": "9yy3Q15WVZ8",
+        "title": "METRO 2039 | The Game Awards Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
       }
     },
     {
@@ -146,10 +146,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "KVAwSrOLGg0",
-        "title": "Mega Man: Dual Override - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+        "id": "ns9PeyTg2pk",
+        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     },
     {
@@ -248,10 +248,10 @@
       "shelf": [],
       "game": "Silent Hill",
       "trailer": {
-        "id": "fTPHkslPCr0",
-        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
+        "id": "7f5qac5f3mE",
+        "title": "Silent Hill 2 - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=7f5qac5f3mE"
       }
     },
     {
