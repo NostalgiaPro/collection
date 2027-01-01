@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T00:14:31Z",
+  "generated": "2027-01-01T00:15:27Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -109,10 +109,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -130,10 +130,10 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "9yy3Q15WVZ8",
-        "title": "METRO 2039 | The Game Awards Trailer",
-        "channel": "XBOX",
-        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
+        "id": "QAbuVZlaBqk",
+        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk"
       }
     },
     {
@@ -146,10 +146,10 @@
       "shelf": [],
       "game": "Epic Games Store",
       "trailer": {
-        "id": "NNgzG9yUBpI",
-        "title": "Dawn of Ages - Epic Games Store Launch Trailer",
+        "id": "oeCovuUMPPU",
+        "title": "Alchemist Adventure – Epic Games Store Release Trailer",
         "channel": "Epic Games",
-        "url": "https://www.youtube.com/watch?v=NNgzG9yUBpI"
+        "url": "https://www.youtube.com/watch?v=oeCovuUMPPU"
       }
     },
     {
@@ -204,12 +204,7 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": {
-        "id": "_NuPJmiQh-A",
-        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
-      }
+      "trailer": null
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -221,10 +216,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -253,10 +248,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     },
     {
@@ -296,10 +291,10 @@
       "shelf": [],
       "game": "Kingdom Come: Deliverance 2",
       "trailer": {
-        "id": "sXDoP90YkOc",
+        "id": "DUMAwWl2RA4",
         "title": "Kingdom Come: Deliverance II - Launch Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=sXDoP90YkOc"
+        "channel": "PlayStation Canada",
+        "url": "https://www.youtube.com/watch?v=DUMAwWl2RA4"
       }
     },
     {
@@ -394,10 +389,10 @@
       "shelf": [],
       "game": "Grand Theft Auto VI",
       "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+        "id": "tNf8kZJeqQo",
+        "title": "Grand Theft Auto VI: Launch Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=tNf8kZJeqQo"
       }
     }
   ]
