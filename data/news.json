@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T03:47:27Z",
+  "generated": "2027-01-01T03:48:26Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -27,7 +27,12 @@
       "also": [],
       "shelf": [],
       "game": "The Witcher 3",
-      "trailer": null
+      "trailer": {
+        "id": "XHrskkHf958",
+        "title": "Official Launch Trailer - The Witcher 3: Wild Hunt",
+        "channel": "GameSpot",
+        "url": "https://www.youtube.com/watch?v=XHrskkHf958"
+      }
     },
     {
       "headline": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
@@ -211,10 +216,10 @@
       "shelf": [],
       "game": "Zenless Zone Zero",
       "trailer": {
-        "id": "Os4wLZE-UJo",
-        "title": "Zenless Zone Zero | Official Release Trailer | PS5",
-        "channel": "PlayStation Australia",
-        "url": "https://www.youtube.com/watch?v=Os4wLZE-UJo"
+        "id": "iOousdE3hiE",
+        "title": "Zenless Zone Zero - Release Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=iOousdE3hiE"
       }
     },
     {
