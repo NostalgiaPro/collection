@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T01:05:28Z",
+  "generated": "2027-01-01T01:06:27Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -188,7 +188,12 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": null
+      "trailer": {
+        "id": "_NuPJmiQh-A",
+        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
+      }
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -216,10 +221,10 @@
       "shelf": [],
       "game": "Zenless Zone Zero",
       "trailer": {
-        "id": "iOousdE3hiE",
-        "title": "Zenless Zone Zero - Release Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=iOousdE3hiE"
+        "id": "Alr_9zIyDZ0",
+        "title": "Zenless Zone Zero - Announcement Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=Alr_9zIyDZ0"
       }
     },
     {
@@ -275,10 +280,10 @@
       "shelf": [],
       "game": "Kingdom Come: Deliverance 2",
       "trailer": {
-        "id": "DUMAwWl2RA4",
+        "id": "sXDoP90YkOc",
         "title": "Kingdom Come: Deliverance II - Launch Trailer | PS5 Games",
-        "channel": "PlayStation Canada",
-        "url": "https://www.youtube.com/watch?v=DUMAwWl2RA4"
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=sXDoP90YkOc"
       }
     },
     {
@@ -345,7 +350,12 @@
       "also": [],
       "shelf": [],
       "game": "Warhammer 40",
-      "trailer": null
+      "trailer": {
+        "id": "QbA4ZQI7AN8",
+        "title": "Total War: Warhammer 40,000 - Official Reveal Trailer | The Game Awards 2025",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=QbA4ZQI7AN8"
+      }
     },
     {
       "headline": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
