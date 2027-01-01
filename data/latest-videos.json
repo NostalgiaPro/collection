@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:27:29Z",
+ "updated": "2027-01-01T17:39:28Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,15 @@
    "published": "2026-12-16T16:00:06Z"
   },
   {
+   "id": "kO0XfAEnO7A",
+   "kind": "short",
+   "title": "Punch-Out!!, my boxed NES copy",
+   "url": "https://www.youtube.com/shorts/kO0XfAEnO7A",
+   "thumb": "https://i.ytimg.com/vi/kO0XfAEnO7A/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/kO0XfAEnO7A/hqdefault.jpg",
+   "published": "2027-01-01T16:00:16Z"
+  },
+  {
    "id": "CZGZ8AdOXtI",
    "kind": "short",
    "title": "Mortal Kombat II, another fight on a real SNES and CRT",
@@ -103,15 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/9OX_GptuiAQ/oar2.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/9OX_GptuiAQ/hqdefault.jpg",
    "published": "2026-12-31T04:45:57Z"
-  },
-  {
-   "id": "VvFGGeuNNiY",
-   "kind": "short",
-   "title": "Super Mario 64 Rainbow Ride Star with the Brawler64 Pro",
-   "url": "https://www.youtube.com/shorts/VvFGGeuNNiY",
-   "thumb": "https://i.ytimg.com/vi/VvFGGeuNNiY/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/VvFGGeuNNiY/hqdefault.jpg",
-   "published": "2026-12-31T01:45:21Z"
   }
  ],
  "tiktok": [
