@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T07:34:50Z",
+  "generated": "2027-01-01T07:35:51Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -227,10 +227,10 @@
       "shelf": [],
       "game": "Zenless Zone Zero",
       "trailer": {
-        "id": "iOousdE3hiE",
-        "title": "Zenless Zone Zero - Release Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=iOousdE3hiE"
+        "id": "Alr_9zIyDZ0",
+        "title": "Zenless Zone Zero - Announcement Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=Alr_9zIyDZ0"
       }
     },
     {
@@ -259,10 +259,10 @@
       "shelf": [],
       "game": "Silent Hill",
       "trailer": {
-        "id": "fTPHkslPCr0",
-        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
+        "id": "M_WNxWctGsk",
+        "title": "Silent Hill 2 - Official Launch Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
+        "url": "https://www.youtube.com/watch?v=M_WNxWctGsk"
       }
     },
     {
@@ -356,12 +356,7 @@
       "also": [],
       "shelf": [],
       "game": "Warhammer 40",
-      "trailer": {
-        "id": "QbA4ZQI7AN8",
-        "title": "Total War: Warhammer 40,000 - Official Reveal Trailer | The Game Awards 2025",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=QbA4ZQI7AN8"
-      }
+      "trailer": null
     },
     {
       "headline": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
