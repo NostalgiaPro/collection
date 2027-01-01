@@ -6969,6 +6969,30 @@
       "site_title": "Forsaken 64",
       "ge_title": "Forsaken 64",
       "ge_platform_id": 3
+    },
+    {
+      "uuid": "01a2c9a5-a873-7216-8754-1fcdafb9e225",
+      "item_id": 318,
+      "site_system": "NES",
+      "site_title": "Castlevania III: Dracula's Curse",
+      "ge_title": "Castlevania III: Dracula's Curse",
+      "ge_platform_id": 7
+    },
+    {
+      "uuid": "01a2c9a5-3cc2-7171-9497-0dc3310b5f0d",
+      "item_id": 53945,
+      "site_system": "Nintendo Switch",
+      "site_title": "Legend of Zelda: Link's Awakening",
+      "ge_title": "Legend of Zelda: Link's Awakening",
+      "ge_platform_id": 97
+    },
+    {
+      "uuid": "01a2c9a5-d86b-712f-883e-21592a3b5892",
+      "item_id": 51042,
+      "site_system": "NES",
+      "site_title": "Metroid [Classic Series]",
+      "ge_title": "Metroid [Classic Series]",
+      "ge_platform_id": 7
     }
   ],
   "uuids": [
@@ -7842,7 +7866,10 @@
     "01a2a5a1-e8b6-76d4-990e-5754ff8a9224",
     "01a2bf53-2f04-778f-9cf4-3365edd27bcd",
     "01a2bf53-3957-7293-93d1-c28a80fa9716",
-    "01a2c47a-9f69-753f-8fe1-455b11151e3c"
+    "01a2c47a-9f69-753f-8fe1-455b11151e3c",
+    "01a2c9a5-3cc2-7171-9497-0dc3310b5f0d",
+    "01a2c9a5-a873-7216-8754-1fcdafb9e225",
+    "01a2c9a5-d86b-712f-883e-21592a3b5892"
   ],
   "item_ids": [
     37,
@@ -7893,6 +7920,7 @@
     308,
     311,
     316,
+    318,
     320,
     321,
     323,
@@ -8584,6 +8612,7 @@
     50655,
     51000,
     51017,
+    51042,
     51473,
     51783,
     51790,
@@ -8592,6 +8621,7 @@
     53157,
     53498,
     53741,
+    53945,
     55109,
     55361,
     55454,
@@ -8756,5 +8786,5 @@
       "kind": "variant"
     }
   ],
-  "updated_at": "2026-12-31T19:25:58Z"
+  "updated_at": "2027-01-01T19:23:18Z"
 }
