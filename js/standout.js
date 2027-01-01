@@ -163,7 +163,7 @@
         (g.y ? '<span class="np-chip">' + esc(String(g.y)) + "</span>" : "") +
         (score != null ? '<span class="np-chip score">' + esc(String(score)) + " / 5</span>" : "") +
       "</div>" +
-      (blurb ? "<p>" + esc(excerpt(blurb.blurb)) + "</p>" : "<p>A real photographed copy from the 877-game photographed shelf catalog.</p>") +
+      (blurb ? "<p>" + esc(excerpt(blurb.blurb)) + "</p>" : "<p>A real photographed copy from the 878-game photographed shelf catalog.</p>") +
       '<div class="np-pull-actions">' +
         '<button type="button" class="hot" id="npPullDossier">Open Collector Dossier</button>' +
         '<button type="button" id="npPullAgain">Pull another game</button>' +

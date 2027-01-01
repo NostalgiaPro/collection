@@ -12260,6 +12260,18 @@
       "co_op": "",
       "region": "United States of America",
       "region_abbr": "USA"
+    },
+    "hyrule-warriors-age-of-imprisonment-nintendo-switch-2": {
+      "title": "Hyrule Warriors: Age of Imprisonment",
+      "system": "Nintendo Switch 2",
+      "nkey": "hyrule warriors age of imprisonment",
+      "publisher": "Nintendo",
+      "developer": "Koei Tecmo",
+      "players": "",
+      "players_possibly_online": false,
+      "co_op": "",
+      "region": "United States of America",
+      "region_abbr": "USA"
     }
   }
 }
