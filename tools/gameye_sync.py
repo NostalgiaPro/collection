@@ -3,7 +3,7 @@
 
 Reads the public GameEye collection API, compares against
 tools/data/gameye_baseline.json, and inserts only brand-new game ids into the
-RAW shelf in index.html (and mirrored RAW copies). Never removes games from
+RAW shelf in data/catalog-home.js (and mirrored RAW copies). Never removes games from
 the site; disappearances are flagged in tools/data/gameye_removed_flags.json.
 
 Usage:
@@ -499,7 +499,19 @@ def sync(dry_run: bool = False, simulate: str | None = None) -> int:
         )
         # Force platform map via synthetic: we'll use sys_name directly below
 
+    baseline_by_uuid = {
+        it["uuid"]: it for it in (baseline.get("items") or []) if it.get("uuid")
+    }
+    baseline_by_id = {
+        it["item_id"]: it
+        for it in (baseline.get("items") or [])
+        if it.get("item_id") not in (None, -1)
+    }
+    site_present = {(g["system"], g["title"].lower()) for g in site_games}
+
     new_items = []
+    restored_items = []
+    restored_keys = set()
     # A GameEye row that is already a game on this shelf, just worded differently.
     # Recorded on the baseline and not inserted as a second line.
     mapped_existing = []
@@ -508,6 +520,26 @@ def sync(dry_run: bool = False, simulate: str | None = None) -> int:
         uuid = u["uuid"]
         current_uuids.add(uuid)
         if uuid in known or r["id"] in known_ids:
+            b_item = baseline_by_uuid.get(uuid) or baseline_by_id.get(r["id"])
+            if b_item:
+                b_sys = b_item.get("site_system")
+                b_title = b_item.get("site_title")
+                if b_sys and b_title and (b_sys, b_title.lower()) not in site_present:
+                    nk_b, sk_b = nkey(b_title), soft(b_title)
+                    hit_b, _ = find_hit(b_sys, nk_b, sk_b, by_nkey, by_soft, by_sys)
+                    if not hit_b:
+                        rkey = (b_sys, b_title.lower())
+                        if rkey not in restored_keys:
+                            restored_keys.add(rkey)
+                            restored_items.append(
+                                {
+                                    "uuid": uuid,
+                                    "item_id": r["id"],
+                                    "title": b_title,
+                                    "system": b_sys,
+                                    "ge_platform_id": r.get("platform_id"),
+                                }
+                            )
             continue
         if simulate and uuid.startswith("simulate-"):
             title = r["title"]
@@ -607,7 +639,7 @@ def sync(dry_run: bool = False, simulate: str | None = None) -> int:
         baseline["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         save_json(BASELINE_PATH, baseline)
 
-    if not new_items:
+    if not new_items and not restored_items:
         print("no new games to add")
         if not dry_run:
             state["last_good_game_count"] = game_count
@@ -618,14 +650,26 @@ def sync(dry_run: bool = False, simulate: str | None = None) -> int:
             save_json(STATE_PATH, state)
         return 0
 
-    print(f"adding {len(new_items)} new game(s):")
-    for it in new_items:
-        print(f"  [{it['system']}] {it['title']} ({AUTO_COND})")
+    if restored_items:
+        print(f"restoring {len(restored_items)} game(s) still in GameEye but missing from catalog:")
+        for it in restored_items:
+            print(f"  [{it['system']}] {it['title']} ({AUTO_COND})")
+
+    if new_items:
+        print(f"adding {len(new_items)} new game(s):")
+        for it in new_items:
+            print(f"  [{it['system']}] {it['title']} ({AUTO_COND})")
 
     if dry_run:
         return 0
 
     changed = False
+    for it in restored_items:
+        for path in RAW_FILES:
+            if rewrite_raw_in_file(path, it["system"], it["title"], AUTO_COND):
+                changed = True
+                print(f"  restored RAW in {path}")
+
     for it in new_items:
         for path in RAW_FILES:
             if rewrite_raw_in_file(path, it["system"], it["title"], AUTO_COND):
@@ -648,26 +692,32 @@ def sync(dry_run: bool = False, simulate: str | None = None) -> int:
         if it["item_id"] not in baseline["item_ids"] and it["item_id"] != -1:
             baseline["item_ids"].append(it["item_id"])
 
-    baseline["uuids"] = sorted(set(baseline["uuids"]))
-    baseline["item_ids"] = sorted(set(baseline["item_ids"]))
-    baseline["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    save_json(BASELINE_PATH, baseline)
+    if new_items:
+        baseline["uuids"] = sorted(set(baseline["uuids"]))
+        baseline["item_ids"] = sorted(set(baseline["item_ids"]))
+        baseline["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        save_json(BASELINE_PATH, baseline)
 
     if changed:
-        print("running tools/build_daily.py")
+        print("running tools/gameye_publish.py")
         import subprocess
 
         r = subprocess.run(
-            [sys.executable, os.path.join(ROOT, "tools", "build_daily.py")],
+            [sys.executable, os.path.join(ROOT, "tools", "gameye_publish.py")],
             cwd=ROOT,
         )
         if r.returncode != 0:
-            print("build_daily failed", r.returncode)
+            print("gameye_publish failed", r.returncode)
             return r.returncode
 
     state["last_good_game_count"] = game_count
     state["last_run"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    state["last_result"] = f"added {len(new_items)}"
+    parts = []
+    if new_items:
+        parts.append(f"added {len(new_items)}")
+    if restored_items:
+        parts.append(f"restored {len(restored_items)}")
+    state["last_result"] = ", ".join(parts) if parts else "noop"
     save_json(STATE_PATH, state)
     return 0
 

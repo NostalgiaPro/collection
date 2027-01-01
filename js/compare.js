@@ -1,4 +1,4 @@
-/* Game-vs-game comparator across the 878 photographed shelf games. */
+/* Game-vs-game comparator across the 880 photographed shelf games. */
 (function () {
   "use strict";
   var P = window.NPPlay;
@@ -206,6 +206,6 @@
     }
     render();
   }).catch(function () {
-    if (els.grid) els.grid.innerHTML = '<p class="np-note">Compare needs JavaScript and the 878-game photographed shelf catalog.</p>';
+    if (els.grid) els.grid.innerHTML = '<p class="np-note">Compare needs JavaScript and the 880-game photographed shelf catalog.</p>';
   });
 })();
