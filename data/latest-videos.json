@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:11:15Z",
+ "updated": "2027-01-01T01:00:26Z",
  "channels": {
   "youtube": "https://www.youtube.com/@TheNostalgiaPro",
   "tiktok": "https://www.tiktok.com/@rc.the.nostalgia.pro"
@@ -60,6 +60,15 @@
    "published": "2026-12-16T16:00:06Z"
   },
   {
+   "id": "CZGZ8AdOXtI",
+   "kind": "short",
+   "title": "Mortal Kombat II, another fight on a real SNES and CRT",
+   "url": "https://www.youtube.com/shorts/CZGZ8AdOXtI",
+   "thumb": "https://i.ytimg.com/vi/CZGZ8AdOXtI/oar2.jpg",
+   "thumb_alt": "https://i.ytimg.com/vi/CZGZ8AdOXtI/hqdefault.jpg",
+   "published": "2027-01-01T01:00:18Z"
+  },
+  {
    "id": "-EEvplE4Kkc",
    "kind": "short",
    "title": "Big Hurt Baseball, my boxed SNES copy",
@@ -103,15 +112,6 @@
    "thumb": "https://i.ytimg.com/vi/VvFGGeuNNiY/oar2.jpg",
    "thumb_alt": "https://i.ytimg.com/vi/VvFGGeuNNiY/hqdefault.jpg",
    "published": "2026-12-31T01:45:21Z"
-  },
-  {
-   "id": "wxnfaRo9huE",
-   "kind": "short",
-   "title": "Dragon Warrior II, my boxed NES copy",
-   "url": "https://www.youtube.com/shorts/wxnfaRo9huE",
-   "thumb": "https://i.ytimg.com/vi/wxnfaRo9huE/oar2.jpg",
-   "thumb_alt": "https://i.ytimg.com/vi/wxnfaRo9huE/hqdefault.jpg",
-   "published": "2026-12-30T22:45:28Z"
   }
  ],
  "tiktok": [
