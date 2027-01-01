@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T02:50:56Z",
+  "generated": "2027-01-01T02:51:56Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -146,10 +146,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "KVAwSrOLGg0",
-        "title": "Mega Man: Dual Override - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+        "id": "ns9PeyTg2pk",
+        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     },
     {
@@ -188,12 +188,7 @@
       ],
       "shelf": [],
       "game": "Stalker 2",
-      "trailer": {
-        "id": "_NuPJmiQh-A",
-        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
-      }
+      "trailer": null
     },
     {
       "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
@@ -253,10 +248,10 @@
       "shelf": [],
       "game": "Silent Hill",
       "trailer": {
-        "id": "fTPHkslPCr0",
-        "title": "Return to Silent Hill - Official Trailer (2026) Hannah Emily Anderson, Jeremy Irvine, Robert Strange",
+        "id": "M_WNxWctGsk",
+        "title": "Silent Hill 2 - Official Launch Trailer",
         "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=fTPHkslPCr0"
+        "url": "https://www.youtube.com/watch?v=M_WNxWctGsk"
       }
     },
     {
