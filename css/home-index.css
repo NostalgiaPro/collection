@@ -615,6 +615,7 @@ a.score:hover::after,a.score:focus-visible::after{opacity:1}
 /* --- Latest purchases (movies & TV, music) + Latest Posts: box art standing on a shelf --- */
 .ht-new{margin:0}
 .ht-purchases{margin:0 0 28px}
+#htPosts[hidden],
 .ht-purchases[hidden]{display:none}
 .ht-row{display:grid;grid-template-columns:1fr;gap:0;margin:0}
 .ht-card{
