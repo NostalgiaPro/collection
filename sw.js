@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v285";
+const CACHE = "nostalgiapro-v286";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
