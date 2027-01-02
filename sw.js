@@ -1,5 +1,5 @@
 /* Bump this string whenever you upload new files, or phones keep the old ones. */
-const CACHE = "nostalgiapro-v282";
+const CACHE = "nostalgiapro-v285";
 
 /* Core shell only. Pages and images fill in at runtime. */
 const PRECACHE = [
@@ -13,7 +13,7 @@ const PRECACHE = [
   "/css/collection-browser.css?v=266", "/js/games-browser.js?v=267",
   "/js/reviews-hub.js?v=267", "/js/consoles-museum.js?v=267", "/js/home-flagship.js?v=266",
   "/css/standout.css?v=269", "/js/standout.js?v=269",
-  "/css/flagship-live.css?v=272", "/js/arcade-stage.js?v=273", "/js/showdown.js?v=274",
+  "/css/flagship-live.css?v=272", "/js/arcade-stage.js?v=273", "/js/showdown.js?v=283",
   "/js/passport.js?v=272", "/js/review-ratings.js?v=273", "/data/reviews.json",
   "/css/premier.css?v=275", "/css/standout.css?v=275", "/js/standout.js?v=273", "/js/consoles-museum.js?v=273",
   "/js/stats-dashboard.js?v=263", "/js/media-shelf.js?v=263", "/js/collection-shelf.js?v=263",
@@ -25,7 +25,7 @@ const PRECACHE = [
   "/js/live-api.js?v=272", "/js/live-arcade.js?v=261", "/js/live-votes.js?v=261",
   "/js/my-shelf.js?v=262", "/js/home-pulse.js?v=265", "/js/page-votes.js?v=262",
   "/js/home-app.js?v=262", "/data/catalog-home.js?v=262", "/css/shelf.css?v=263",
-  "/css/home-index.css?v=282", "/js/trivia.js?v=262", "/tonight.html",
+  "/css/home-index.css?v=285", "/js/trivia.js?v=262", "/tonight.html",
   "/css/console-hub.css?v=260", "/js/console-hub.js", "/js/console-hub.js?v=260",
   "/css/game-magazine.css", "/css/game-magazine.css?v=255", "/css/challenge-card.css", "/css/challenge-card.css?v=255", "/js/challenge-card.js",
   "/retro.css", "/type.css", "/themes.css", "/eras.css", "/eras.js", "/theme.js",

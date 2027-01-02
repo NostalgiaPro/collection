@@ -1,5 +1,20 @@
 {
-  "updated_at": "2026-11-06T18:11:52Z",
+  "updated_at": "2027-01-01T19:23:18Z",
   "note": "Games on GameEye not yet on the site. Confirm to add.",
-  "pending": []
+  "pending": [
+    {
+      "uuid": "01a2c9a5-5783-70b9-bdaf-d33bbf2eed25",
+      "item_id": 7165,
+      "title": "E.T. The Extra-Terrestrial",
+      "platform_id": 21,
+      "mapped_system": "unmapped platform_id 21"
+    },
+    {
+      "uuid": "01a2c9a6-41c3-7460-ab9e-6e65a6f2315a",
+      "item_id": 7165,
+      "title": "E.T. The Extra-Terrestrial",
+      "platform_id": 21,
+      "mapped_system": "unmapped platform_id 21"
+    }
+  ]
 }

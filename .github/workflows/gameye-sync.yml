@@ -26,18 +26,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install build dependencies
+        run: pip install "pillow>=10" fonttools brotli
+
       - name: Sync from GameEye
         id: sync
         run: |
           set -euo pipefail
           python3 tools/gameye_sync.py | tee /tmp/gameye-sync.log
-          # Commit only when the shelf or tracking lists actually change.
+          # Commit only when the shelf, generated pages, or tracking lists change.
           # Ignore gameye_sync_state.json alone (it always bumps last_run).
-          if git diff --quiet -- index.html stats.html consoles.html \
-              data/shelf-games.json \
-              tools/data/gameye_baseline.json \
-              tools/data/gameye_pending_new.json \
-              tools/data/gameye_removed_flags.json; then
+          dirty=$(git status --porcelain --untracked-files=all | grep -v ' tools/data/gameye_sync_state.json' || true)
+          if [ -z "$dirty" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             git checkout -- tools/data/gameye_sync_state.json || true
           else
@@ -50,12 +50,21 @@ jobs:
           set -euo pipefail
           git config user.name "gameye-sync[bot]"
           git config user.email "gameye-sync[bot]@users.noreply.github.com"
-          git add index.html stats.html consoles.html data/shelf-games.json \
-            tools/data/gameye_baseline.json tools/data/gameye_pending_new.json \
-            tools/data/gameye_removed_flags.json tools/data/gameye_sync_state.json
+          python3 tools/check_counts.py
+          if [ -n "$(git ls-files --deleted)" ]; then
+            echo "Refusing to commit: GameEye rebuild deleted tracked files."
+            git ls-files --deleted
+            exit 1
+          fi
+          # Stage every modified tracked file and every newly generated page together.
+          git add -u
+          git add -- game/ console/ best/ games/
           msg="GameEye sync: update shelf from thenostalgiapro"
           if grep -q "adding " /tmp/gameye-sync.log; then
             msg=$(grep "adding " /tmp/gameye-sync.log | head -1)
+            msg="GameEye sync: ${msg}"
+          elif grep -q "restoring " /tmp/gameye-sync.log; then
+            msg=$(grep "restoring " /tmp/gameye-sync.log | head -1)
             msg="GameEye sync: ${msg}"
           fi
           git commit -m "$msg"
