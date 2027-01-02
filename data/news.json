@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T06:57:31Z",
+  "generated": "2027-01-02T06:58:37Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
     {
@@ -23,10 +23,10 @@
       "shelf": [],
       "game": "The Legend of Zelda: Breath of the Wild",
       "trailer": {
-        "id": "t2tSpCSrPjQ",
-        "title": "The Legend of Zelda: Breath of the Wild - Trailer Presentazione Nintendo Switch",
-        "channel": "Nintendo Italia",
-        "url": "https://www.youtube.com/watch?v=t2tSpCSrPjQ"
+        "id": "3fr1Z07AV00",
+        "title": "Sequel to The Legend of Zelda: Breath of the Wild - First Look Trailer - Nintendo E3 2019",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=3fr1Z07AV00"
       }
     },
     {
@@ -363,10 +363,10 @@
       "shelf": [],
       "game": "Mega Man: Dual Override",
       "trailer": {
-        "id": "KVAwSrOLGg0",
-        "title": "Mega Man: Dual Override - Official Release Date Trailer",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=KVAwSrOLGg0"
+        "id": "ns9PeyTg2pk",
+        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     }
   ]
