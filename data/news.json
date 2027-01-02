@@ -1,7 +1,34 @@
 {
-  "generated": "2027-01-02T02:46:49Z",
+  "generated": "2027-01-02T06:54:14Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+      "url": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
+      "outlet": "Polygon",
+      "published": "2027-01-02T04:07:17Z",
+      "excerpt": "Remakes and remasters are all the rage, but five classics from Nintendo are good enough that no one ever needs to bother trying to improve them.",
+      "also": [],
+      "shelf": [],
+      "game": "5 Classic Nintendo Games That",
+      "trailer": null
+    },
+    {
+      "headline": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
+      "url": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
+      "outlet": "Polygon",
+      "published": "2027-01-02T03:15:20Z",
+      "excerpt": "Two former Nintendo marketing leads said that The Legend of Zelda series was in rough shape before Breath of the Wild.",
+      "also": [],
+      "shelf": [],
+      "game": "The Legend of Zelda: Breath of the Wild",
+      "trailer": {
+        "id": "3fr1Z07AV00",
+        "title": "Sequel to The Legend of Zelda: Breath of the Wild - First Look Trailer - Nintendo E3 2019",
+        "channel": "Nintendo of America",
+        "url": "https://www.youtube.com/watch?v=3fr1Z07AV00"
+      }
+    },
     {
       "headline": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
       "url": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
@@ -11,55 +38,6 @@
       "also": [],
       "shelf": [],
       "game": "Doom Team Game and Wolfenstein 3",
-      "trailer": null
-    },
-    {
-      "headline": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
-      "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
-      "outlet": "Nintendo Life",
-      "published": "2027-01-02T02:00:00Z",
-      "excerpt": "Fighting back this April. The upcoming 2D fighter Melty Blood: Twi-Lumina is on its way to the Switch 1 & 2 this April, and to prepare fans for the next battle, the official opening animation has now been revealed.",
-      "also": [],
-      "shelf": [],
-      "game": "Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
-      "trailer": null
-    },
-    {
-      "headline": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
-      "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
-      "outlet": "Nintendo Life",
-      "published": "2027-01-02T01:00:00Z",
-      "excerpt": "Services ended last month. Last year, the free-to-play title The New Denpa Men got a Switch 2 version, and this was followed by the news in December that its online service would be ending.",
-      "also": [],
-      "shelf": [],
-      "game": "Switch 1 & 2 F2P 'The New Denpa Men'",
-      "trailer": null
-    },
-    {
-      "headline": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
-      "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
-      "outlet": "Nintendo Life",
-      "published": "2027-01-02T00:00:00Z",
-      "excerpt": "Update: Three more sets listed. : LEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked. Read the full article on nintendolife.com",
-      "also": [],
-      "shelf": [],
-      "game": "Rumour: Another LEGO 'Smart Play' Pokémon Set",
-      "trailer": null
-    },
-    {
-      "headline": "Talking Point: What Are You Playing This Weekend? - Issue 665",
-      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665",
-      "outlet": "Push Square",
-      "published": "2027-01-02T00:00:00Z",
-      "excerpt": "The first of 2027. Welcome to the first WAYP of 2027!",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs"
-        }
-      ],
-      "shelf": [],
-      "game": "Talking Point",
       "trailer": null
     },
     {
@@ -85,107 +63,6 @@
       "trailer": null
     },
     {
-      "headline": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
-      "outlet": "Push Square",
-      "published": "2027-01-01T20:00:00Z",
-      "excerpt": "Another huge year for PS5. As has become a Push Square tradition, we're wrapping up our Game of the Year coverage by looking towards the future.",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/features/game-of-the-year-pure-xbox-readers-20-most-anticipated-xbox-games-of-2027"
-        }
-      ],
-      "shelf": [],
-      "game": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
-      "trailer": null
-    },
-    {
-      "headline": "PS5's Arknights: Endfield Doubles Down on Management Sim in Sequel-Sized Update",
-      "url": "https://www.pushsquare.com/news/2027/01/ps5s-arknights-endfield-doubles-down-on-management-sim-in-sequel-sized-update",
-      "outlet": "Push Square",
-      "published": "2027-01-01T19:00:00Z",
-      "excerpt": "Plus, PSSR improvements for better visuals on PS5 Pro. Two hours !",
-      "also": [],
-      "shelf": [],
-      "game": "PS5's Arknights: Endfield Doubles Down",
-      "trailer": null
-    },
-    {
-      "headline": "Sony Sues US Government Over Tariff Refunds, After Judge Ruled It Doesn't Need to Share Windfall with Consumers",
-      "url": "https://www.pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers",
-      "outlet": "Push Square",
-      "published": "2027-01-01T17:00:00Z",
-      "excerpt": "Ace attorney. Sony wants its refund on US President Donald Trump’s illegal tariffs, and has sued the government in an attempt to speed up the process.",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "Game of the Year: #1 - GTA 6 Is the Game of the Generation",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-1-gta-6-is-the-game-of-the-generation",
-      "outlet": "Push Square",
-      "published": "2027-01-01T16:00:00Z",
-      "excerpt": "Starting from zero. I bet you didn’t have GTA 6 on your Game of the Year bingo card, did you?",
-      "also": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special"
-        },
-        {
-          "outlet": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/"
-        }
-      ],
-      "shelf": [],
-      "game": "Grand Theft Auto VI",
-      "trailer": {
-        "id": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channel": "Rockstar Games",
-        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
-      }
-    },
-    {
-      "headline": "Eight Announcements We're Expecting To See From Xbox This Year",
-      "url": "https://www.purexbox.com/news/2027/01/eight-announcements-were-expecting-to-see-from-xbox-this-year",
-      "outlet": "Pure Xbox",
-      "published": "2027-01-01T16:00:00Z",
-      "excerpt": "From hardware to games. Welcome to a new year!",
-      "also": [],
-      "shelf": [],
-      "game": null,
-      "trailer": null
-    },
-    {
-      "headline": "‘I’m doing fine’: Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots",
-      "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
-      "outlet": "VGC",
-      "published": "2027-01-01T15:03:05Z",
-      "excerpt": "The Like A Dragon series creator apologizes for not being able to deliver Gang of Dragon",
-      "also": [],
-      "shelf": [],
-      "game": "vows to return to his roots",
-      "trailer": null
-    },
-    {
-      "headline": "Clockwork Revolution has more riding on it than developer InXile may have hoped",
-      "url": "https://www.videogameschronicle.com/features/clockwork-revolution-has-more-riding-on-it-than-developer-inxile-may-have-hoped/",
-      "outlet": "VGC",
-      "published": "2027-01-01T14:00:47Z",
-      "excerpt": "2027 Preview: As the second console exclusive since Xbox's U-turn, the pressure is on it to deliver",
-      "also": [],
-      "shelf": [],
-      "game": "Clockwork Revolution",
-      "trailer": {
-        "id": "8hwNM-OVS6s",
-        "title": "Clockwork Revolution - Official Gameplay Trailer | Xbox Games Showcase 2025",
-        "channel": "IGN",
-        "url": "https://www.youtube.com/watch?v=8hwNM-OVS6s"
-      }
-    },
-    {
       "headline": "Final Fantasy Resonance Map and Guide: Your 100% Completion Companion",
       "url": "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion",
       "outlet": "IGN",
@@ -194,44 +71,6 @@
       "also": [],
       "shelf": [],
       "game": "Your 100",
-      "trailer": null
-    },
-    {
-      "headline": "Feature: The Master Of Multiplayer - Finally Playing N64's Only 8-Player Game",
-      "url": "https://www.nintendolife.com/features/the-master-of-multiplayer-finally-playing-n64s-only-8-player-game",
-      "outlet": "Nintendo Life",
-      "published": "2027-01-01T14:00:00Z",
-      "excerpt": "Nintendo's friend machine. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 .",
-      "also": [],
-      "shelf": [],
-      "game": "Finally Playing N64's Only 8",
-      "trailer": null
-    },
-    {
-      "headline": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027",
-      "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
-      "outlet": "Nintendo Life",
-      "published": "2027-01-01T12:00:00Z",
-      "excerpt": "As we enter a whole new year, you may be thinking you've got time to catch your breath after a barnstorming 2026. Watch out, though, because 2027 is bringing out some big guns from the off.",
-      "also": [],
-      "shelf": [],
-      "game": "February 2027",
-      "trailer": null
-    },
-    {
-      "headline": "Feature: Happy New Year from the Push Square Team",
-      "url": "https://www.pushsquare.com/features/happy-new-year-from-the-push-square-team3",
-      "outlet": "Push Square",
-      "published": "2027-01-01T12:00:00Z",
-      "excerpt": "Take part in our reader survey for 2027. Are there flying cars yet?",
-      "also": [
-        {
-          "outlet": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2027/01/happy-new-year"
-        }
-      ],
-      "shelf": [],
-      "game": "Feature: Happy New Year from the Push Square",
       "trailer": null
     },
     {
@@ -254,39 +93,6 @@
       "also": [],
       "shelf": [],
       "game": "The Biggest New Game",
-      "trailer": null
-    },
-    {
-      "headline": "Editorial: Happy 2027 From Team Nintendo Life",
-      "url": "https://www.nintendolife.com/features/editorial-happy-2027-from-team-nintendo-life",
-      "outlet": "Nintendo Life",
-      "published": "2027-01-01T09:00:00Z",
-      "excerpt": "New year, new cheer. Welcome, one and all, to 2027AD!",
-      "also": [],
-      "shelf": [],
-      "game": "Editorial: Happy 2027 From Team Nintendo Life",
-      "trailer": null
-    },
-    {
-      "headline": "GameSir Reveals Project Tarantula 2, A Controller Than Can Swap Between Xbox And PlayStation Layouts",
-      "url": "https://www.purexbox.com/news/2026/12/gamesir-reveals-project-tarantula-2-a-controller-than-can-swap-between-xbox-and-playstation-layouts",
-      "outlet": "Pure Xbox",
-      "published": "2026-12-31T19:00:00Z",
-      "excerpt": "You can swap ABXY display buttons for custom animations. GameSir recently unveiled Project Tarantula 2 - a reimagining of its popular Taratula Series third-party controllers.",
-      "also": [],
-      "shelf": [],
-      "game": "GameSir",
-      "trailer": null
-    },
-    {
-      "headline": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
-      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T18:30:00Z",
-      "excerpt": "\"Everyone's waiting for you\". It's 2027 in Japan, and companies, developers, and people across the world are beginning to ring in the New Year with celebrations and announcements.",
-      "also": [],
-      "shelf": [],
-      "game": "The Music Of Mother Will Celebrate Mother 3",
       "trailer": null
     },
     {
@@ -320,48 +126,258 @@
       "shelf": [],
       "game": "Metro 2039",
       "trailer": {
-        "id": "QAbuVZlaBqk",
-        "title": "Metro 2039 - The Game Awards Trailer | PS5 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=QAbuVZlaBqk"
+        "id": "9yy3Q15WVZ8",
+        "title": "METRO 2039 | The Game Awards Trailer",
+        "channel": "XBOX",
+        "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
       }
     },
     {
-      "headline": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
-      "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
-      "outlet": "VGC",
-      "published": "2026-12-31T16:00:38Z",
-      "excerpt": "2027 Preview: Hopefully Mega Man Dual Override is the first sign that the Blue Bomber is back for good",
+      "headline": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+      "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+      "outlet": "Eurogamer",
+      "published": "2026-12-31T15:41:00Z",
+      "excerpt": "GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl , offering a glimpse of the game's next chapter.",
       "also": [],
       "shelf": [],
-      "game": "Mega Man: Dual Override",
+      "game": "Stalker 2",
       "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
+        "id": "_NuPJmiQh-A",
+        "title": "STALKER 2 - Official Trailer | Xbox Showcase 2020",
+        "channel": "IGN",
+        "url": "https://www.youtube.com/watch?v=_NuPJmiQh-A"
       }
     },
     {
-      "headline": "Here Are All The Games Coming To The eShop This Week (31st December)",
-      "url": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-31st-december",
-      "outlet": "Nintendo Life",
-      "published": "2026-12-31T16:00:00Z",
-      "excerpt": "Big Hops Together! Ridge Racer 2!",
+      "headline": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+      "url": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
+      "outlet": "IGN",
+      "published": "2026-12-31T15:39:26Z",
+      "excerpt": "The vignette effect in GTA 6 has been one of the most controversial design decisions Rockstar made with its open-world crime sequel. Thankfully, according to dataminers, we could soon be able to reduce its potency.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
+      "url": "https://www.ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us",
+      "outlet": "IGN",
+      "published": "2026-12-31T15:00:00Z",
+      "excerpt": "The wait for GTA 6 was too long for some. Three months after my friend died, I'm playing Rockstar's much-anticipated game for the both of us.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Warren Spector's Thick as Thieves goes open source now that development has ended",
+      "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+      "outlet": "Eurogamer",
+      "published": "2026-12-31T14:57:00Z",
+      "excerpt": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development.",
+      "also": [],
+      "shelf": [],
+      "game": "Warren Spector",
+      "trailer": null
+    },
+    {
+      "headline": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+      "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+      "outlet": "Eurogamer",
+      "published": "2026-12-31T14:13:40Z",
+      "excerpt": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine.",
+      "also": [],
+      "shelf": [],
+      "game": "Kingdom Come: Deliverance 2",
+      "trailer": {
+        "id": "sXDoP90YkOc",
+        "title": "Kingdom Come: Deliverance II - Launch Trailer | PS5 Games",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=sXDoP90YkOc"
+      }
+    },
+    {
+      "headline": "Explore Vale Sangora With IGN's The Blood of Dawnwalker Map and Guide",
+      "url": "https://www.ign.com/articles/explore-vale-sangora-with-igns-the-blood-of-dawnwalker-map-and-guide",
+      "outlet": "IGN",
+      "published": "2026-12-31T13:00:00Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "Explore Vale Sangora With IGN",
+      "trailer": null
+    },
+    {
+      "headline": "What if the Emperor Actually Woke Up? We Asked 3 Warhammer 40,000 Lore Experts What That Might Look Like, and What Might Happen Next",
+      "url": "https://www.ign.com/articles/what-if-the-emperor-actually-woke-up-we-asked-3-warhammer-40000-lore-experts-what-that-might-look-like-and-what-might-happen-next",
+      "outlet": "IGN",
+      "published": "2026-12-31T12:05:24Z",
+      "excerpt": "Will the Emperor ever actually wake up? We asked three leading Warhammer 40,000 lore experts.",
+      "also": [],
+      "shelf": [],
+      "game": "Warhammer 40",
+      "trailer": null
+    },
+    {
+      "headline": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+      "outlet": "Eurogamer",
+      "published": "2026-12-31T11:32:40Z",
+      "excerpt": "So there you have it! GTA 6 is Eurogamer's game of the year .",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+      "outlet": "IGN",
+      "published": "2026-12-31T11:02:48Z",
+      "excerpt": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+      "url": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+      "outlet": "IGN",
+      "published": "2026-12-31T10:14:53Z",
+      "excerpt": "IGN interviews Pragmata director Cho Yonghee to get fresh details on the making of Capcom's new hit game, and reveals whether he accepts Diana as a real person.",
+      "also": [],
+      "shelf": [],
+      "game": "Pragmata Director Says It",
+      "trailer": null
+    },
+    {
+      "headline": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+      "outlet": "Eurogamer",
+      "published": "2026-12-31T10:00:00Z",
+      "excerpt": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault – although this was a very temporary kind of success.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto 6",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "First PlayStation Plus Games for 2027 Confirmed",
+      "url": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
+      "outlet": "IGN",
+      "published": "2026-12-30T18:22:09Z",
+      "excerpt": "PlayStation has revealed the free games coming to PlayStation Plus in January 2027.",
+      "also": [
+        {
+          "outlet": "GameSpot",
+          "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/"
+        }
+      ],
+      "shelf": [],
+      "game": "PlayStation Plus Games for 2027 Confirmed",
+      "trailer": null
+    },
+    {
+      "headline": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "outlet": "Eurogamer",
+      "published": "2026-12-30T17:12:50Z",
+      "excerpt": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks.",
+      "also": [],
+      "shelf": [],
+      "game": "Warhammer 40",
+      "trailer": null
+    },
+    {
+      "headline": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+      "url": "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
+      "outlet": "IGN",
+      "published": "2026-12-30T16:46:39Z",
+      "excerpt": "YouTuber The Scenic Gamer went to Key Largo in Florida, which is what GTA 6’s first chapter area, Key Lento, is based on. As well as visiting what looks like Jason’s stilted seafront house, the YouTuber saw the marina and the Rusty Anchor bar, which looks exactly the same as it does in-game.",
+      "also": [],
+      "shelf": [],
+      "game": "Grand Theft Auto VI",
+      "trailer": {
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channel": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      }
+    },
+    {
+      "headline": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "outlet": "Eurogamer",
+      "published": "2026-12-30T16:14:20Z",
+      "excerpt": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out.",
+      "also": [],
+      "shelf": [],
+      "game": "PlayStation",
+      "trailer": {
+        "id": "ubF0c5HtTtQ",
+        "title": "PULSE Wireless Headset - Features Trailer | PlayStation",
+        "channel": "PlayStation",
+        "url": "https://www.youtube.com/watch?v=ubF0c5HtTtQ"
+      }
+    },
+    {
+      "headline": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "outlet": "Eurogamer",
+      "published": "2026-12-30T15:01:40Z",
+      "excerpt": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games.",
       "also": [],
       "shelf": [],
       "game": null,
       "trailer": null
     },
     {
-      "headline": "Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign",
-      "outlet": "Push Square",
-      "published": "2026-12-31T16:00:00Z",
-      "excerpt": "For the players, James. For my money, IOI’s Hitman: World of Assassination trilogy is one of the greatest games of all time.",
+      "headline": "Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve",
+      "url": "https://www.ign.com/articles/resident-evil-has-ruled-horror-gaming-for-30-years-by-always-being-ahead-of-the-curve",
+      "outlet": "IGN",
+      "published": "2026-12-30T15:00:00Z",
+      "excerpt": "Resident Evil has been the king of horror gaming, console generation after console generation, by always staying ahead of what gamers would crave from horror.",
       "also": [],
       "shelf": [],
-      "game": null,
+      "game": "30 Years",
+      "trailer": null
+    },
+    {
+      "headline": "Hogwarts Legacy Map and Guide: Your Comprehensive Companion Tool",
+      "url": "https://www.ign.com/articles/hogwarts-legacy-map-and-guide-your-comprehensive-companion-tool",
+      "outlet": "IGN",
+      "published": "2026-12-30T14:00:00Z",
+      "excerpt": "",
+      "also": [],
+      "shelf": [],
+      "game": "Hogwarts Legacy Map and Guide: Your Comprehensive Companion Tool",
       "trailer": null
     }
   ]
