@@ -1,7 +1,24 @@
 {
-  "generated": "2027-01-02T07:09:52Z",
+  "generated": "2027-01-02T07:11:00Z",
   "source": "Public RSS from IGN, GameSpot, Polygon, Eurogamer, VGC, Nintendo Life, Push Square, and Pure Xbox.",
   "stories": [
+    {
+      "headline": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+      "url": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
+      "outlet": "Nintendo Life",
+      "published": "2027-01-02T07:00:00Z",
+      "excerpt": "Hello there! At a convention in Zurich in 2025, LEGO Star Wars: The Skywalker Saga was spotted on a Switch 2 banner alongside multiple other LEGO titles.",
+      "also": [],
+      "shelf": [
+        {
+          "title": "Star Wars",
+          "system": "NES",
+          "href": "/game/star-wars-nes.html"
+        }
+      ],
+      "game": "LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+      "trailer": null
+    },
     {
       "headline": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
       "url": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
@@ -23,10 +40,10 @@
       "shelf": [],
       "game": "The Legend of Zelda: Breath of the Wild",
       "trailer": {
-        "id": "1rPxiXXxftE",
-        "title": "The Legend of Zelda: Breath of the Wild - Official Game Trailer - Nintendo E3 2016",
+        "id": "3fr1Z07AV00",
+        "title": "Sequel to The Legend of Zelda: Breath of the Wild - First Look Trailer - Nintendo E3 2019",
         "channel": "Nintendo of America",
-        "url": "https://www.youtube.com/watch?v=1rPxiXXxftE"
+        "url": "https://www.youtube.com/watch?v=3fr1Z07AV00"
       }
     },
     {
@@ -351,22 +368,6 @@
         "title": "METRO 2039 | The Game Awards Trailer",
         "channel": "XBOX",
         "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8"
-      }
-    },
-    {
-      "headline": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
-      "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
-      "outlet": "VGC",
-      "published": "2026-12-31T16:00:38Z",
-      "excerpt": "2027 Preview: Hopefully Mega Man Dual Override is the first sign that the Blue Bomber is back for good",
-      "also": [],
-      "shelf": [],
-      "game": "Mega Man: Dual Override",
-      "trailer": {
-        "id": "ns9PeyTg2pk",
-        "title": "Mega Man: Dual Override - Gameplay Trailer | PS5 & PS4 Games",
-        "channel": "PlayStation",
-        "url": "https://www.youtube.com/watch?v=ns9PeyTg2pk"
       }
     }
   ]
